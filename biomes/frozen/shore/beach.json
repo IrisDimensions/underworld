@@ -86,7 +86,25 @@
   "seaLayers": [
     {
       "minHeight": 1,
-      "maxHeight": 7,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX"
+      },
+      "zoom": 0.4,
+      "palette": [
+        {
+          "block": "minecraft:blackstone",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:magma_block",
+          "weight": 1
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 6,
       "palette": [
         {
           "block": "minecraft:blackstone"

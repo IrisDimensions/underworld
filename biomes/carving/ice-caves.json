@@ -1,0 +1,140 @@
+{
+  "name": "Underworld Ice Caves",
+  "derivative": "minecraft:soul_sand_valley",
+  "vanillaDerivative": "minecraft:soul_sand_valley",
+  "rarity": 1,
+  "caveMinDepthBelowSurface": 12,
+  "caveProfile": "snippet/cave-profile/caverns/ice-fbm-y620",
+  "wall": {
+    "style": {
+      "style": "SIMPLEX"
+    },
+    "zoom": 0.45,
+    "palette": [
+      {
+        "block": "minecraft:soul_soil",
+        "weight": 7
+      },
+      {
+        "block": "minecraft:quartz_block",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:soul_sand",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:bone_block",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX"
+      },
+      "zoom": 0.4,
+      "palette": [
+        {
+          "block": "minecraft:soul_sand",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:soul_soil",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:quartz_block",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX"
+      },
+      "zoom": 0.45,
+      "palette": [
+        {
+          "block": "minecraft:soul_soil",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:quartz_block",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:blackstone",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX"
+      },
+      "zoom": 0.45,
+      "palette": [
+        {
+          "block": "minecraft:soul_soil",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:bone_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:quartz_block",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    "snippet/decorator/soul/soul-layers-cave-c0-3",
+    "snippet/decorator/soul/bone-spike-hanging-c0-1",
+    "snippet/decorator/soul/bone-spike-hanging-pair-c0-06",
+    "snippet/decorator/soul/bone-spike-hanging-long-c0-025",
+    "snippet/decorator/soul/bone-spike-rising-c0-02",
+    "snippet/decorator/soul/soul-crystal-floor-c0-02",
+    "snippet/decorator/soul/soul-crystal-ceiling-c0-015"
+  ],
+  "proceduralObjects": "snippet/procedural-objects/frozen/soul-caves",
+  "children": [
+    "carving/ice-caves-hollows"
+  ],
+  "childStyle": {
+    "style": "SIMPLEX",
+    "zoom": 0.62
+  },
+  "childShrinkFactor": 1.3,
+  "color": "#748890",
+  "customDerivitives": [
+    {
+      "id": "underworld_carving_ice_caves_ab143b9b",
+      "category": "nether",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#111A1F",
+      "fogColor": "#1B4745",
+      "waterColor": "#609598",
+      "waterFogColor": "#22393D",
+      "grassColor": "#6A8183",
+      "foliageColor": "#66767A",
+      "ambientParticle": {
+        "particle": "minecraft:white_ash",
+        "rarity": 45
+      }
+    }
+  ]
+}
