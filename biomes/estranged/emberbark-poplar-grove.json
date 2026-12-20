@@ -262,15 +262,15 @@
     }
   ],
   "proceduralObjects": {
-    "trees": [
+    "recipes": [
       {
-        "name": "underworld-estranged-emberbark-poplar-grove-young",
+        "place": [
+          "procedural/trees/estranged/estranged-emberbark-poplar-grove-young"
+        ],
         "chance": 0.18,
         "density": 1,
-        "variants": 16,
-        "seed": 263100,
-        "plausible": true,
         "mode": "CENTER_STILT",
+        "carvingSupport": "SURFACE_ONLY",
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -280,17 +280,6 @@
             "interval": 90
           }
         },
-        "carvingSupport": "SURFACE_ONLY",
-        "trunk": "minecraft:warped_stem",
-        "leaves": "minecraft:warped_wart_block",
-        "profile": "POPLAR",
-        "heightMin": 6,
-        "heightMax": 9,
-        "trunkWidth": 1,
-        "roots": true,
-        "rootStyle": "TAPROOT",
-        "rootDepth": 2,
-        "rootFlare": 1.5,
         "stiltSettings": {
           "yMax": 4,
           "overStilt": 1,
@@ -299,20 +288,16 @@
             "minecraft:warped_wart_block",
             "minecraft:shroomlight"
           ]
-        },
-        "canopy": {
-          "crownStretchX": 1.1,
-          "crownStretchZ": 0.9
         }
       },
       {
-        "name": "underworld-estranged-emberbark-poplar-grove-mature",
+        "place": [
+          "procedural/trees/estranged/estranged-emberbark-poplar-grove-mature"
+        ],
         "chance": 0.42,
         "density": 1,
-        "variants": 16,
-        "seed": 263101,
-        "plausible": true,
         "mode": "CENTER_STILT",
+        "carvingSupport": "SURFACE_ONLY",
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -322,17 +307,6 @@
             "interval": 90
           }
         },
-        "carvingSupport": "SURFACE_ONLY",
-        "trunk": "minecraft:warped_stem",
-        "leaves": "minecraft:warped_wart_block",
-        "profile": "POPLAR",
-        "heightMin": 10,
-        "heightMax": 15,
-        "trunkWidth": 1,
-        "roots": true,
-        "rootStyle": "BUTTRESS",
-        "rootDepth": 2,
-        "rootFlare": 1.5,
         "stiltSettings": {
           "yMax": 4,
           "overStilt": 1,
@@ -341,41 +315,16 @@
             "minecraft:warped_wart_block",
             "minecraft:shroomlight"
           ]
-        },
-        "canopy": {
-          "crownStretchX": 1.1,
-          "crownStretchZ": 0.9,
-          "branches": {
-            "probabilityFunction": "TOP_HEAVY",
-            "probabilityExponent": 2,
-            "lengthFunction": "LINEAR",
-            "lengthBase": 1,
-            "lengthCrown": 3,
-            "azimuthMode": "RANDOM",
-            "elevation": 40,
-            "branchDepth": 0,
-            "leafStartUp": true,
-            "clusterRadius": 3,
-            "clusterMode": "TRIMMED"
-          }
-        },
-        "decorators": [
-          {
-            "target": "TRUNK_SURFACE",
-            "block": "minecraft:shroomlight",
-            "chance": 0.035,
-            "axisAware": true
-          }
-        ]
+        }
       },
       {
-        "name": "underworld-estranged-emberbark-poplar-grove-leaning",
+        "place": [
+          "procedural/trees/estranged/estranged-emberbark-poplar-grove-leaning"
+        ],
         "chance": 0.22,
         "density": 1,
-        "variants": 16,
-        "seed": 263202,
-        "plausible": true,
         "mode": "CENTER_STILT",
+        "carvingSupport": "SURFACE_ONLY",
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -385,17 +334,6 @@
             "interval": 90
           }
         },
-        "carvingSupport": "SURFACE_ONLY",
-        "trunk": "minecraft:warped_stem",
-        "leaves": "minecraft:warped_wart_block",
-        "profile": "POPLAR",
-        "heightMin": 9,
-        "heightMax": 13,
-        "trunkWidth": 1,
-        "roots": true,
-        "rootStyle": "BUTTRESS",
-        "rootDepth": 2,
-        "rootFlare": 1.5,
         "stiltSettings": {
           "yMax": 4,
           "overStilt": 1,
@@ -404,37 +342,16 @@
             "minecraft:warped_wart_block",
             "minecraft:shroomlight"
           ]
-        },
-        "canopy": {
-          "crownStretchX": 1.1,
-          "crownStretchZ": 0.9,
-          "branches": {
-            "probabilityFunction": "TOP_HEAVY",
-            "probabilityExponent": 2,
-            "lengthFunction": "LINEAR",
-            "lengthBase": 1,
-            "lengthCrown": 3,
-            "azimuthMode": "RANDOM",
-            "elevation": 40,
-            "branchDepth": 0,
-            "leafStartUp": true,
-            "clusterRadius": 3,
-            "clusterMode": "TRIMMED"
-          }
-        },
-        "leanAngle": 12,
-        "leanAzimuth": 25,
-        "trunkCurve": "SIGMOID",
-        "curveSteepness": 5
+        }
       },
       {
-        "name": "underworld-estranged-emberbark-poplar-grove-forked",
+        "place": [
+          "procedural/trees/estranged/estranged-emberbark-poplar-grove-forked"
+        ],
         "chance": 0.18,
         "density": 1,
-        "variants": 16,
-        "seed": 263203,
-        "plausible": true,
         "mode": "CENTER_STILT",
+        "carvingSupport": "SURFACE_ONLY",
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -444,17 +361,6 @@
             "interval": 90
           }
         },
-        "carvingSupport": "SURFACE_ONLY",
-        "trunk": "minecraft:warped_stem",
-        "leaves": "minecraft:warped_wart_block",
-        "profile": "POPLAR",
-        "heightMin": 11,
-        "heightMax": 16,
-        "trunkWidth": 1,
-        "roots": true,
-        "rootStyle": "BUTTRESS",
-        "rootDepth": 2,
-        "rootFlare": 1.5,
         "stiltSettings": {
           "yMax": 4,
           "overStilt": 1,
@@ -463,35 +369,7 @@
             "minecraft:warped_wart_block",
             "minecraft:shroomlight"
           ]
-        },
-        "canopy": {
-          "crownStretchX": 1.1,
-          "crownStretchZ": 0.9,
-          "branches": {
-            "probabilityFunction": "TOP_HEAVY",
-            "probabilityExponent": 3,
-            "lengthFunction": "LINEAR",
-            "lengthBase": 1,
-            "lengthCrown": 3,
-            "azimuthMode": "RANDOM",
-            "elevation": 40,
-            "branchDepth": 0,
-            "leafStartUp": true,
-            "clusterRadius": 2,
-            "clusterMode": "TRIMMED"
-          }
-        },
-        "trunkForks": 2,
-        "forkHeight": 0.45,
-        "forkAngle": 16,
-        "decorators": [
-          {
-            "target": "TRUNK_SURFACE",
-            "block": "minecraft:shroomlight",
-            "chance": 0.035,
-            "axisAware": true
-          }
-        ]
+        }
       }
     ]
   },

@@ -1,0 +1,103 @@
+{
+  "variants": 6,
+  "seed": 9303,
+  "materials": [
+    {
+      "role": "stalk",
+      "block": "minecraft:warped_stem",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX",
+          "zoom": 0.6
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_stem",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:warped_hyphae",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:warped_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:shroomlight",
+          "chance": 0.6,
+          "face": "DOWN"
+        },
+        {
+          "block": "minecraft:warped_wart_block",
+          "chance": 0.25,
+          "face": "UP",
+          "pattern": "PATCHES",
+          "scale": 1.6
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "stalk",
+      "stem": {
+        "length": [
+          6,
+          12
+        ],
+        "radius": 0.5,
+        "lean": [
+          2,
+          11
+        ],
+        "wave": 0.33,
+        "taper": [
+          [
+            0,
+            1.38
+          ],
+          [
+            0.5,
+            0.8
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "children": [
+        {
+          "role": "cap",
+          "blob": {
+            "radius": [
+              2,
+              4
+            ],
+            "height": 4,
+            "depth": 0.15,
+            "roughness": 0.09,
+            "profile": [
+              [
+                0,
+                1
+              ],
+              [
+                0.28,
+                0.86
+              ],
+              [
+                1,
+                0.15
+              ]
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -62,56 +62,13 @@
     "snippet/biome-palette/warped/netherrack-2-3"
   ],
   "proceduralObjects": {
-    "trees": [
+    "recipes": [
       {
-        "name": "stiltroot",
+        "place": [
+          "procedural/trees/estranged/stiltroot"
+        ],
         "chance": 0.55,
         "density": 2,
-        "variants": 6,
-        "seed": 8301,
-        "trunk": "minecraft:warped_hyphae",
-        "trunkPalette": {
-          "style": {
-            "style": "CELLULAR",
-            "zoom": 0.4
-          },
-          "zoom": 2,
-          "palette": [
-            {
-              "block": "minecraft:warped_hyphae",
-              "weight": 5
-            },
-            {
-              "block": "minecraft:warped_hyphae",
-              "weight": 2
-            }
-          ]
-        },
-        "leaves": "minecraft:warped_wart_block",
-        "leavesPalette": {
-          "style": {
-            "style": "CELLULAR",
-            "zoom": 0.3
-          },
-          "palette": [
-            {
-              "block": "minecraft:warped_wart_block",
-              "weight": 5
-            },
-            {
-              "block": "minecraft:warped_wart_block",
-              "weight": 2
-            }
-          ]
-        },
-        "profile": "WILLOW",
-        "heightMin": 12,
-        "heightMax": 18,
-        "trunkWidth": 2,
-        "roots": true,
-        "rootStyle": "STILT",
-        "rootDepth": 3,
-        "rootFlare": 3,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -120,34 +77,7 @@
             "max": 360,
             "interval": 90
           }
-        },
-        "canopy": {
-          "startAngle": 70,
-          "squish": 0.7,
-          "mode": "DENSITY",
-          "leafDensity": 0.82,
-          "branches": {
-            "probabilityFunction": "TOP_HEAVY",
-            "probabilityExponent": 1.8,
-            "lengthFunction": "LINEAR",
-            "lengthBase": 3,
-            "lengthCrown": 6,
-            "azimuthMode": "RANDOM",
-            "elevation": -14,
-            "sag": 0.4,
-            "clusterRadius": 2,
-            "clusterMode": "DENSITY",
-            "clusterDensity": 0.8
-          }
-        },
-        "decorators": [
-          {
-            "target": "CANOPY_HANG",
-            "block": "minecraft:twisting_vines",
-            "chance": 0.4,
-            "length": 4
-          }
-        ]
+        }
       }
     ]
   },

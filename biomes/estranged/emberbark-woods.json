@@ -67,71 +67,13 @@
     "snippet/biome-palette/soil/netherrack-1-3"
   ],
   "proceduralObjects": {
-    "trees": [
+    "recipes": [
       {
-        "name": "emberbark",
+        "place": [
+          "procedural/trees/estranged/emberbark"
+        ],
         "chance": 0.75,
         "density": 2,
-        "variants": 8,
-        "seed": 7301,
-        "trunk": "minecraft:warped_hyphae",
-        "trunkPalette": {
-          "style": {
-            "style": "STATIC"
-          },
-          "zoom": 1.5,
-          "palette": [
-            {
-              "block": "minecraft:warped_hyphae",
-              "weight": 5
-            },
-            {
-              "block": "minecraft:warped_hyphae",
-              "weight": 3
-            },
-            {
-              "block": "minecraft:warped_hyphae",
-              "weight": 2
-            },
-            {
-              "block": "minecraft:warped_hyphae",
-              "weight": 2
-            }
-          ]
-        },
-        "leaves": "minecraft:warped_wart_block",
-        "leavesPalette": {
-          "style": {
-            "style": "CELLULAR",
-            "zoom": 0.3
-          },
-          "zoom": 3.5,
-          "palette": [
-            {
-              "block": "minecraft:warped_wart_block",
-              "weight": 6
-            },
-            {
-              "block": "minecraft:warped_wart_block",
-              "weight": 3
-            },
-            {
-              "block": "minecraft:warped_wart_block",
-              "weight": 2
-            }
-          ]
-        },
-        "profile": "OAK",
-        "heightMin": 9,
-        "heightMax": 15,
-        "trunkWidth": 1,
-        "roots": true,
-        "rootStyle": "BUTTRESS",
-        "rootDepth": 2,
-        "rootFlare": 1.5,
-        "trunkShape": "SINE",
-        "shapeAmplitude": 0.25,
-        "shapePeriod": 0.5,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -140,98 +82,14 @@
             "max": 360,
             "interval": 90
           }
-        },
-        "canopy": {
-          "mode": "DENSITY",
-          "leafDensity": 0.85,
-          "branches": {
-            "probabilityFunction": "TOP_HEAVY",
-            "probabilityExponent": 2,
-            "lengthFunction": "LINEAR",
-            "lengthBase": 2,
-            "lengthCrown": 5,
-            "azimuthMode": "RANDOM",
-            "elevation": 0,
-            "sag": 0.3,
-            "branchDepth": 2,
-            "clusterRadius": 2,
-            "clusterMode": "DENSITY",
-            "clusterDensity": 0.82,
-            "subBranches": {
-              "count": 2,
-              "pitchDelta": -8,
-              "yawDelta": 55,
-              "lengthScale": 0.5,
-              "clusterRadius": 1,
-              "clusterMode": "TRIMMED"
-            }
-          }
-        },
-        "decorators": [
-          {
-            "target": "TRUNK_SURFACE",
-            "block": "minecraft:twisting_vines",
-            "chance": 0.12
-          }
-        ]
+        }
       },
       {
-        "name": "emberbark-tall",
+        "place": [
+          "procedural/trees/estranged/emberbark-tall"
+        ],
         "chance": 0.35,
         "density": 1,
-        "variants": 6,
-        "seed": 7302,
-        "trunk": "minecraft:warped_hyphae",
-        "trunkPalette": {
-          "style": {
-            "style": "STATIC"
-          },
-          "palette": [
-            {
-              "block": "minecraft:warped_hyphae",
-              "weight": 5
-            },
-            {
-              "block": "minecraft:warped_hyphae",
-              "weight": 3
-            },
-            {
-              "block": "minecraft:warped_hyphae",
-              "weight": 2
-            }
-          ]
-        },
-        "leaves": "minecraft:warped_wart_block",
-        "leavesPalette": {
-          "style": {
-            "style": "CELLULAR",
-            "zoom": 0.3
-          },
-          "palette": [
-            {
-              "block": "minecraft:warped_wart_block",
-              "weight": 6
-            },
-            {
-              "block": "minecraft:warped_wart_block",
-              "weight": 3
-            },
-            {
-              "block": "minecraft:warped_wart_block",
-              "weight": 1
-            }
-          ]
-        },
-        "profile": "OAK",
-        "heightMin": 15,
-        "heightMax": 19,
-        "trunkWidth": 2,
-        "roots": true,
-        "rootStyle": "BUTTRESS",
-        "rootDepth": 3,
-        "rootFlare": 2,
-        "trunkShape": "LOG",
-        "shapeBase": 2.2,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -239,22 +97,6 @@
             "min": 0,
             "max": 360,
             "interval": 90
-          }
-        },
-        "canopy": {
-          "mode": "DENSITY",
-          "leafDensity": 0.82,
-          "branches": {
-            "probabilityFunction": "TOP_HEAVY",
-            "probabilityExponent": 1.8,
-            "lengthFunction": "LINEAR",
-            "lengthBase": 3,
-            "lengthCrown": 6,
-            "azimuthMode": "RANDOM",
-            "sag": 0.25,
-            "clusterRadius": 3,
-            "clusterMode": "DENSITY",
-            "clusterDensity": 0.8
           }
         }
       }

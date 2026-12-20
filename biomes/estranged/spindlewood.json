@@ -60,56 +60,13 @@
     "snippet/biome-palette/soil/netherrack-1-3"
   ],
   "proceduralObjects": {
-    "trees": [
+    "recipes": [
       {
-        "name": "spindle-golden",
+        "place": [
+          "procedural/trees/estranged/spindle-golden"
+        ],
         "chance": 0.6,
         "density": 2,
-        "variants": 8,
-        "seed": 7501,
-        "trunk": "minecraft:warped_hyphae",
-        "trunkPalette": {
-          "style": {
-            "style": "CELLULAR",
-            "zoom": 0.4
-          },
-          "zoom": 2,
-          "palette": [
-            {
-              "block": "minecraft:warped_hyphae",
-              "weight": 5
-            },
-            {
-              "block": "minecraft:warped_hyphae",
-              "weight": 2
-            }
-          ]
-        },
-        "leaves": "minecraft:warped_wart_block",
-        "leavesPalette": {
-          "style": {
-            "style": "CELLULAR",
-            "zoom": 0.3
-          },
-          "palette": [
-            {
-              "block": "minecraft:warped_wart_block",
-              "weight": 5
-            },
-            {
-              "block": "minecraft:warped_wart_block",
-              "weight": 2
-            }
-          ]
-        },
-        "profile": "BUSH",
-        "heightMin": 8,
-        "heightMax": 13,
-        "trunkWidth": 1,
-        "roots": true,
-        "rootStyle": "TAPROOT",
-        "rootDepth": 2,
-        "rootFlare": 1,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -117,53 +74,15 @@
             "min": 0,
             "max": 360,
             "interval": 90
-          }
-        },
-        "canopy": {
-          "mode": "CLUMPED",
-          "leafDensity": 0.7,
-          "branches": {
-            "probabilityFunction": "LINEAR",
-            "probabilityBase": 0.2,
-            "probabilityCrown": 0.9,
-            "lengthFunction": "LINEAR",
-            "lengthBase": 2,
-            "lengthCrown": 4,
-            "azimuthMode": "GOLDEN_ANGLE",
-            "elevation": 15,
-            "sag": 0.15,
-            "branchDepth": 3,
-            "clusterRadius": 2,
-            "clusterMode": "CLUMPED",
-            "clusterDensity": 0.75,
-            "subBranches": {
-              "count": 2,
-              "pitchDelta": 20,
-              "yawDelta": 80,
-              "lengthScale": 0.55,
-              "clusterRadius": 1,
-              "clusterMode": "CLUMPED"
-            }
           }
         }
       },
       {
-        "name": "spindle-whorl",
+        "place": [
+          "procedural/trees/estranged/spindle-whorl"
+        ],
         "chance": 0.4,
         "density": 2,
-        "variants": 6,
-        "seed": 7502,
-        "trunk": "minecraft:warped_hyphae",
-        "leaves": "minecraft:warped_wart_block",
-        "profile": "COLUMNAR",
-        "heightMin": 11,
-        "heightMax": 16,
-        "trunkWidth": 1,
-        "roots": true,
-        "rootStyle": "TAPROOT",
-        "rootDepth": 2,
-        "rootFlare": 1,
-        "azimuthWhorlCount": 5,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -171,24 +90,6 @@
             "min": 0,
             "max": 360,
             "interval": 90
-          }
-        },
-        "canopy": {
-          "mode": "DENSITY",
-          "leafDensity": 0.78,
-          "branches": {
-            "probabilityFunction": "PERIODIC",
-            "probabilityConstant": 0.9,
-            "probabilityPeriods": 4,
-            "lengthFunction": "LINEAR",
-            "lengthBase": 2,
-            "lengthCrown": 4,
-            "azimuthMode": "WHORL",
-            "elevation": 8,
-            "sag": 0.1,
-            "clusterRadius": 2,
-            "clusterMode": "DENSITY",
-            "clusterDensity": 0.78
           }
         }
       }

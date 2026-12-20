@@ -1,0 +1,82 @@
+{
+  "variants": 16,
+  "seed": 5055003,
+  "materials": [
+    {
+      "role": "stone",
+      "block": "minecraft:soul_soil",
+      "palette": {
+        "style": {
+          "style": "CELLULAR",
+          "zoom": 0.55
+        },
+        "zoom": 2.5,
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:soul_sand",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:bone_block",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:bone_block",
+          "chance": 0.75,
+          "face": "UP"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "stone",
+      "stem": {
+        "length": [
+          12,
+          21
+        ],
+        "radius": 0.76
+      }
+    },
+    {
+      "role": "stone",
+      "stem": {
+        "length": [
+          12,
+          21
+        ],
+        "radius": 1.92,
+        "helixRadius": [
+          [
+            0,
+            0
+          ],
+          [
+            0.23,
+            1.6
+          ],
+          [
+            0.8,
+            1.45
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "helixTurns": [
+          1.15,
+          1.72
+        ]
+      }
+    }
+  ]
+}

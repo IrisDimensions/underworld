@@ -69,59 +69,13 @@
     "snippet/biome-palette/soil/netherrack-1-3"
   ],
   "proceduralObjects": {
-    "trees": [
+    "recipes": [
       {
-        "name": "bloomspire",
+        "place": [
+          "procedural/trees/estranged/bloomspire"
+        ],
         "chance": 0.6,
         "density": 2,
-        "variants": 6,
-        "seed": 8501,
-        "trunk": "minecraft:warped_hyphae",
-        "trunkPalette": {
-          "style": {
-            "style": "CELLULAR",
-            "zoom": 0.4
-          },
-          "zoom": 2,
-          "palette": [
-            {
-              "block": "minecraft:warped_hyphae",
-              "weight": 5
-            },
-            {
-              "block": "minecraft:warped_hyphae",
-              "weight": 2
-            }
-          ]
-        },
-        "leaves": "minecraft:warped_wart_block",
-        "leavesPalette": {
-          "style": {
-            "style": "CELLULAR",
-            "zoom": 0.3
-          },
-          "palette": [
-            {
-              "block": "minecraft:warped_wart_block",
-              "weight": 5
-            },
-            {
-              "block": "minecraft:warped_wart_block",
-              "weight": 2
-            }
-          ]
-        },
-        "profile": "CHERRY",
-        "heightMin": 10,
-        "heightMax": 16,
-        "trunkWidth": 1,
-        "roots": true,
-        "rootStyle": "BUTTRESS",
-        "rootDepth": 2,
-        "rootFlare": 1.5,
-        "trunkShape": "BELL",
-        "shapeStart": 1.0,
-        "shapeEnd": 0.8,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -130,38 +84,7 @@
             "max": 360,
             "interval": 90
           }
-        },
-        "canopy": {
-          "mode": "DENSITY",
-          "leafDensity": 0.88,
-          "crownStretchX": 1.2,
-          "crownStretchZ": 1.2,
-          "branches": {
-            "probabilityFunction": "TOP_HEAVY",
-            "probabilityExponent": 2,
-            "lengthFunction": "LINEAR",
-            "lengthBase": 2,
-            "lengthCrown": 4,
-            "azimuthMode": "GOLDEN_ANGLE",
-            "elevation": 10,
-            "sag": 0.2,
-            "clusterRadius": 2,
-            "clusterMode": "DENSITY",
-            "clusterDensity": 0.85
-          }
-        },
-        "decorators": [
-          {
-            "target": "GROUND_SCATTER",
-            "block": "minecraft:warped_fungus",
-            "chance": 0.12
-          },
-          {
-            "target": "LEAF_SURFACE",
-            "block": "minecraft:warped_wart_block",
-            "chance": 0.04
-          }
-        ]
+        }
       }
     ]
   },
