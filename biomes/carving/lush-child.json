@@ -36,27 +36,11 @@
       "zoom": 0.5,
       "palette": [
         {
-          "block": "minecraft:warped_wart_block",
-          "weight": 3
-        },
-        {
-          "block": "minecraft:netherrack",
+          "block": "minecraft:blackstone",
           "weight": 8
         },
         {
-          "block": "minecraft:netherrack",
-          "weight": 9
-        },
-        {
-          "block": "minecraft:netherrack",
-          "weight": 10
-        },
-        {
-          "block": "minecraft:warped_nylium",
-          "weight": 12
-        },
-        {
-          "block": "minecraft:netherrack",
+          "block": "minecraft:basalt",
           "weight": 2
         }
       ]
@@ -85,7 +69,7 @@
   ],
   "decorators": [
     {
-      "chance": 0.032,
+      "chance": 0.006,
       "absoluteMaxStack": 1,
       "palette": [
         {
@@ -94,7 +78,7 @@
       ]
     },
     {
-      "chance": 0.108,
+      "chance": 0.006,
       "absoluteMaxStack": 1,
       "palette": [
         {
@@ -116,28 +100,21 @@
     },
     {
       "partOf": "CEILING",
-      "chance": 0.118,
-      "absoluteMaxStack": 30,
+      "chance": 0.29,
+      "absoluteMaxStack": 12,
       "scaleStack": true,
-      "stackMin": 4,
-      "stackMax": 25,
+      "stackMin": 10,
+      "stackMax": 58,
       "topPalette": [
         {
-          "block": "minecraft:twisting_vines"
-        },
-        {
-          "block": "minecraft:warped_roots"
-        },
-        {
-          "block": "minecraft:twisting_vines"
+          "block": "minecraft:weeping_vines",
+          "weight": 1
         }
       ],
       "palette": [
         {
-          "block": "minecraft:twisting_vines"
-        },
-        {
-          "block": "minecraft:twisting_vines"
+          "block": "minecraft:weeping_vines_plant",
+          "weight": 1
         }
       ]
     },
@@ -151,6 +128,16 @@
           "block": "minecraft:glowstone"
         }
       ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.045,
+      "palette": [
+        {
+          "block": "minecraft:shroomlight",
+          "weight": 1
+        }
+      ]
     }
   ],
   "caveCeilingLayers": [
@@ -162,45 +149,18 @@
       "minHeight": 2,
       "palette": [
         {
-          "block": "minecraft:warped_wart_block",
-          "weight": 2
+          "block": "minecraft:nether_wart_block",
+          "weight": 8
         },
         {
-          "block": "minecraft:netherrack",
-          "weight": 10
-        },
-        {
-          "block": "minecraft:netherrack",
-          "weight": 2
+          "block": "minecraft:crimson_nylium",
+          "weight": 3
         }
       ]
     }
   ],
   "objects": [
-    "snippet/object-placer/warped/jungleclutt-carve-c0-21-d6",
-    "snippet/object-placer/warped/jungle-mixed-carve-c0-36",
-    "snippet/object-placer/warped/rock-boulder-carve-c0-1215",
-    {
-      "chance": 0.12636,
-      "density": 6,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "underworld/warped/clutter/jungleclutt1",
-        "underworld/warped/clutter/jungleclutt2",
-        "underworld/warped/clutter/jungleclutt3",
-        "underworld/warped/clutter/junglestone1",
-        "underworld/warped/clutter/junglestone2"
-      ],
-      "bottom": true,
-      "force": true,
-      "scale": {
-        "size": 0.75
-      }
-    }
+    "snippet/object-placer/warped/jungleclutt-carve-c0-21-d6"
   ],
   "caves": [
     "noise/biomes/carving/lush-child",
