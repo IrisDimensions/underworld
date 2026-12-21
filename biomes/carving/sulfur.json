@@ -227,8 +227,8 @@
   ],
   "objects": [
     {
-      "chance": 0.12,
-      "density": 1,
+      "chance": 0.78,
+      "density": 3,
       "carvingSupport": "CARVING_ONLY",
       "caveAnchorMode": "FLOOR",
       "mode": "MIN_HEIGHT",
@@ -247,10 +247,11 @@
           "max": 360,
           "interval": 90
         }
-      }
+      },
+      "forcePlace": true
     },
     {
-      "chance": 0.025,
+      "chance": 0.34,
       "density": 1,
       "carvingSupport": "CARVING_ONLY",
       "caveAnchorMode": "FLOOR",
@@ -269,7 +270,8 @@
           "max": 360,
           "interval": 90
         }
-      }
+      },
+      "forcePlace": true
     }
   ],
   "proceduralObjects": {

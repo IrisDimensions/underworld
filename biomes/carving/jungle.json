@@ -142,8 +142,8 @@
       }
     },
     {
-      "chance": 0.33792,
-      "density": 2,
+      "chance": 0.75,
+      "density": 3,
       "carvingSupport": "CARVING_ONLY",
       "caveAnchorMode": "PROFILE_DEFAULT",
       "translate": {
@@ -161,7 +161,9 @@
       "bottom": true,
       "force": true,
       "scale": {
-        "size": 0.375
+        "minimumScale": 0.31,
+        "maximumScale": 0.46,
+        "variations": 4
       }
     },
     "snippet/object-placer/soul/rock-boulder-carve-c0-0972-x0-75",
