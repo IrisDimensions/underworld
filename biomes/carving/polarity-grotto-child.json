@@ -1,0 +1,110 @@
+{
+  "name": "Pole Shadows",
+  "derivative": "minecraft:warped_forest",
+  "vanillaDerivative": "minecraft:warped_forest",
+  "caveMinDepthBelowSurface": 9,
+  "caves": [
+    "noise/biomes/carving/polarity-grotto",
+    "shapes/magnetic/pole-shadows"
+  ],
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 0.52
+    },
+    "palette": [
+      {
+        "block": "minecraft:blackstone",
+        "weight": 6
+      },
+      {
+        "block": "minecraft:soul_soil",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:basalt",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:obsidian",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:soul_soil",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:basalt",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:blackstone",
+          "weight": 6
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:blackstone",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:soul_soil",
+          "weight": 4
+        }
+      ]
+    }
+  ],
+  "rarity": 2,
+  "decorators": [
+    {
+      "chance": 0.018,
+      "partOf": "NONE",
+      "palette": [
+        {
+          "block": "minecraft:basalt",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:obsidian",
+          "weight": 1
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/formations/carving/flux-mineral-fissure"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        }
+      }
+    ]
+  }
+}
