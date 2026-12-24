@@ -1,0 +1,73 @@
+{
+  "name": "guest room",
+  "levels": [
+    "UPPER"
+  ],
+  "weight": 3,
+  "entrance": false,
+  "smallest": 4,
+  "largest": 16,
+  "furniture": [
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:smooth_quartz_stairs"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:warped_slab"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:candle[candles=1,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CEILING",
+      "blocks": [
+        {
+          "role": "light"
+        }
+      ]
+    },
+    {
+      "at": "FLOOR",
+      "chance": 0.8,
+      "blocks": [
+        {
+          "role": "rug"
+        },
+        {
+          "out": 1,
+          "role": "rug"
+        },
+        {
+          "right": 1,
+          "role": "rug"
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "role": "rug"
+        }
+      ]
+    }
+  ]
+}

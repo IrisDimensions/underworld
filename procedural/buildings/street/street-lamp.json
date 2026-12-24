@@ -1,0 +1,321 @@
+{
+  "variants": 5,
+  "seed": 131,
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "takes": "masonry",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "trim",
+      "takes": "masonry-trim",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:lantern"
+    },
+    {
+      "role": "hung_light",
+      "block": "minecraft:lantern[hanging=true]"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "children": [
+              {
+                "role": "wall",
+                "blocks": [
+                  {
+                    "form": "WALL"
+                  },
+                  {
+                    "up": 1,
+                    "role": "fence",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "role": "fence",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 3,
+                    "role": "fence",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 4,
+                    "role": "light"
+                  }
+                ]
+              },
+              {
+                "anchor": "entrance",
+                "offset": {
+                  "z": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "wall",
+                "blocks": [
+                  {
+                    "form": "WALL"
+                  },
+                  {
+                    "up": 1,
+                    "role": "fence",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "role": "fence",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 3,
+                    "role": "fence",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 4,
+                    "role": "fence",
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "fence",
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "role": "hung_light"
+                  }
+                ]
+              },
+              {
+                "anchor": "entrance",
+                "offset": {
+                  "z": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "wall",
+                "blocks": [
+                  {
+                    "form": "WALL"
+                  },
+                  {
+                    "up": 1,
+                    "role": "fence",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "role": "fence",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 3,
+                    "role": "fence",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 4,
+                    "role": "fence",
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "fence",
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "role": "hung_light"
+                  },
+                  {
+                    "right": -1,
+                    "up": 4,
+                    "role": "fence",
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -1,
+                    "up": 3,
+                    "role": "hung_light"
+                  }
+                ]
+              },
+              {
+                "anchor": "entrance",
+                "offset": {
+                  "z": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "wall",
+                "blocks": [
+                  {},
+                  {
+                    "up": 1,
+                    "form": "WALL"
+                  },
+                  {
+                    "up": 2,
+                    "form": "WALL"
+                  },
+                  {
+                    "up": 3,
+                    "role": "trim"
+                  },
+                  {
+                    "up": 4,
+                    "role": "light"
+                  }
+                ]
+              },
+              {
+                "anchor": "entrance",
+                "offset": {
+                  "z": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "frame",
+                "blocks": [
+                  {
+                    "role": "frame"
+                  },
+                  {
+                    "up": 1,
+                    "role": "frame"
+                  },
+                  {
+                    "up": 2,
+                    "role": "frame"
+                  },
+                  {
+                    "up": 3,
+                    "role": "trim",
+                    "form": "SLAB"
+                  },
+                  {
+                    "up": 2,
+                    "out": 1,
+                    "role": "hung_light"
+                  },
+                  {
+                    "up": 3,
+                    "out": 1,
+                    "role": "trim",
+                    "form": "SLAB"
+                  }
+                ]
+              },
+              {
+                "anchor": "entrance",
+                "offset": {
+                  "z": 2
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "BELOW",
+        "chance": 0.9,
+        "block": "minecraft:weeping_vines",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation",
+          "frame",
+          "roof"
+        ],
+        "takes": "climber",
+        "length": [
+          1,
+          4
+        ],
+        "pattern": "PATCHES",
+        "scale": 2
+      },
+      {
+        "at": "SIDE",
+        "chance": 0.25,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "lichen",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

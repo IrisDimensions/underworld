@@ -7,7 +7,33 @@
     "snippet/biome-palette/soul/obsidian-crying-glowstone-2-2",
     "snippet/biome-palette/soul/obsidian-crying-glowstone"
   ],
-  "decorators": [],
+  "decorators": [
+    {
+      "chance": 0.055,
+      "palette": [
+        {
+          "block": "minecraft:crying_obsidian",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:glowstone"
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.055,
+      "palette": [
+        {
+          "block": "minecraft:crying_obsidian",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:glowstone"
+        }
+      ]
+    }
+  ],
   "caveCeilingLayers": [
     "snippet/biome-palette/soul/obsidian-crying-glowstone-2-2",
     "snippet/biome-palette/soul/obsidian-crying-glowstone"
@@ -19,18 +45,15 @@
     "snippet/object-placer/soul/rock-boulder-carve-c0-0972-x0-75"
   ],
   "caves": [
-    "noise/shared/caverns/crystal-billow-y620",
+    "noise/shared/crystal/geode-caverns",
     "shapes/crystal/geode-galleries"
   ],
   "caveMinDepthBelowSurface": 10,
   "children": [
     "carving/amethyst-child"
   ],
-  "childStyle": {
-    "style": "CELLULAR_IRIS_DOUBLE",
-    "zoom": 0.74
-  },
-  "childShrinkFactor": 1.54,
+  "childStyle": "snippet/style/cave-rooms",
+  "childShrinkFactor": 1,
   "color": "#71848C",
   "customDerivitives": [
     {

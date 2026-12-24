@@ -98,10 +98,12 @@
       "absoluteMaxStack": 3,
       "palette": [
         {
-          "block": "minecraft:twisting_vines"
-        },
+          "block": "minecraft:weeping_vines_plant"
+        }
+      ],
+      "topPalette": [
         {
-          "block": "minecraft:twisting_vines"
+          "block": "minecraft:weeping_vines"
         }
       ]
     }
@@ -114,11 +116,8 @@
   "children": [
     "carving/prismatic-pink-child"
   ],
-  "childStyle": {
-    "style": "IRIS_HALF",
-    "zoom": 0.76
-  },
-  "childShrinkFactor": 1.42,
+  "childStyle": "snippet/style/cave-rooms",
+  "childShrinkFactor": 1,
   "objects": [
     "snippet/object-placer/soul/rock-rubble-carve-c0-18",
     "snippet/object-placer/soul/monolith-carve-c0-135",

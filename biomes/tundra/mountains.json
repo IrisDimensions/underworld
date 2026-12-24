@@ -138,7 +138,6 @@
     "snippet/decorator/shared/fire-ages-c0-0003",
     {
       "chance": 0.06,
-      "zoom": 0.3,
       "palette": [
         {
           "block": "minecraft:fire"
@@ -148,5 +147,17 @@
     "snippet/decorator/shared/surface-quartz"
   ],
   "childShrinkFactor": 8,
-  "terrain3D": "snippet/terrain-3d/mountains/amp30-perlin-crack448"
+  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
+  "structures": [
+    {
+      "placementId": "generated-mines",
+      "structures": [
+        "generated/mine/northern-mine"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 40,
+      "separation": 16,
+      "salt": 7307
+    }
+  ]
 }

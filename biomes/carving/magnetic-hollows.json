@@ -135,7 +135,6 @@
         "underworld/basalt/clutter/rock3"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.55
       }
@@ -157,7 +156,6 @@
         "underworld/basalt/clutter/boulder6"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.5
       }
@@ -176,7 +174,6 @@
         "underworld/soul/structures/monolith4"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.45
       }
@@ -195,7 +192,6 @@
         "underworld/soul/structures/crystal9"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.4
       }
@@ -204,9 +200,6 @@
   "children": [
     "carving/magnetic-hollows-child"
   ],
-  "childStyle": {
-    "style": "SIMPLEX",
-    "zoom": 0.74
-  },
-  "childShrinkFactor": 1.44
+  "childStyle": "snippet/style/cave-rooms",
+  "childShrinkFactor": 1
 }

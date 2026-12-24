@@ -1,5 +1,5 @@
 {
-  "proceduralObjects": "snippet/procedural-objects/frozen/magical-blackstone-spikes-surface",
+  "proceduralObjects": "snippet/procedural-objects/ice/blackstone-spires",
   "entitySpawners": [
     "nether/surface/basalt-deltas",
     "nether/cave"
@@ -116,17 +116,6 @@
     }
   ],
   "decorators": [
-    {
-      "chance": 0.5,
-      "palette": [
-        {
-          "block": "minecraft:blackstone"
-        },
-        {
-          "block": "minecraft:air"
-        }
-      ]
-    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "mergeFloatingChildBiomes": true,
@@ -197,7 +186,7 @@
         }
       },
       "wallWarpAmplitude": 5,
-      "carving": "carving/ice-child",
+      "carving": "carving/ice/rime-garden",
       "carveStyle": {
         "style": "SIMPLEX",
         "zoom": 0.2,
@@ -318,7 +307,7 @@
         }
       },
       "wallWarpAmplitude": 5,
-      "carving": "carving/glacial-child",
+      "carving": "carving/ice/needle-thicket",
       "carveStyle": {
         "style": "SIMPLEX",
         "zoom": 0.22,
@@ -464,7 +453,7 @@
         }
       },
       "wallWarpAmplitude": 4,
-      "carving": "carving/frost-shards-child",
+      "carving": "carving/ice/ice-forest",
       "carveStyle": {
         "style": "SIMPLEX",
         "zoom": 0.18,
@@ -539,5 +528,5 @@
       }
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hills/amp18-hexagon-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp18-hexagon-crack416"
 }

@@ -70,7 +70,6 @@
         "underworld/soul/clutter/amethyst-cluster4"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 1
       }
@@ -90,7 +89,6 @@
         "underworld/soul/clutter/amethyst-cluster5"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 1
       }
@@ -98,18 +96,15 @@
     "snippet/object-placer/soul/rock-boulder-carve-c0-0972-x0-75"
   ],
   "caves": [
-    "noise/shared/caverns/crystal-billow-y620",
+    "noise/shared/crystal/geode-caverns",
     "shapes/crystal/marble-shelves"
   ],
   "caveMinDepthBelowSurface": 10,
   "children": [
     "carving/calcite-child"
   ],
-  "childStyle": {
-    "style": "SIMPLEX",
-    "zoom": 0.78
-  },
-  "childShrinkFactor": 1.3,
+  "childStyle": "snippet/style/cave-rooms",
+  "childShrinkFactor": 1,
   "color": "#718489",
   "customDerivitives": [
     {

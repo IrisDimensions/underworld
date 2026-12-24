@@ -1,0 +1,164 @@
+{
+  "name": "mud",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:warped_wart_block",
+          "chance": 0.4,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:warped_wart_block",
+          "chance": 0.2,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "slab",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_brick_slab"
+          },
+          {
+            "block": "minecraft:blackstone_slab"
+          }
+        ]
+      }
+    },
+    {
+      "role": "stairs",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_brick_stairs[facing=north,half=bottom]"
+          },
+          {
+            "block": "minecraft:blackstone_stairs[facing=north,half=bottom]"
+          }
+        ]
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_brick_wall"
+          },
+          {
+            "block": "minecraft:blackstone_wall"
+          }
+        ]
+      }
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:stripped_warped_stem"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "fire",
+      "block": "minecraft:soul_campfire[lit=true]"
+    },
+    {
+      "role": "growth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:warped_fungus",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "dead_wood",
+      "block": "minecraft:warped_hyphae"
+    },
+    {
+      "role": "dead_twig",
+      "block": "minecraft:warped_fence"
+    },
+    {
+      "role": "climber",
+      "block": "minecraft:air"
+    }
+  ]
+}

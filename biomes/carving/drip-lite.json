@@ -68,18 +68,15 @@
     "snippet/object-placer/soul/rock-rubble-carve-c0-0972"
   ],
   "caves": [
-    "noise/shared/caverns/deep-perlin-y700",
+    "noise/shared/stone/veined-caverns",
     "shapes/stone/drip-ledges"
   ],
   "caveMinDepthBelowSurface": 10,
   "children": [
     "carving/drip-lite-child"
   ],
-  "childStyle": {
-    "style": "PERLIN_IRIS",
-    "zoom": 1.34
-  },
-  "childShrinkFactor": 1.42,
+  "childStyle": "snippet/style/cave-corners",
+  "childShrinkFactor": 1,
   "color": "#687D80",
   "customDerivitives": [
     {

@@ -25,7 +25,7 @@
       "chance": 0.03,
       "palette": [
         {
-          "block": "minecraft:soul_fire"
+          "block": "minecraft:weeping_vines"
         }
       ]
     },
@@ -55,24 +55,21 @@
       ]
     }
   ],
-  "childStyle": {
-    "style": "SIMPLEX",
-    "zoom": 0.86
-  },
+  "childStyle": "snippet/style/cave-rooms",
   "objects": [
     "snippet/object-placer/soul/stoneclutt-carve-c0-21-d4",
     "snippet/object-placer/soul/rock-rubble-carve-c0-165",
     "snippet/object-placer/soul/rock-rubble-carve-c0-0972"
   ],
   "caves": [
-    "noise/shared/ravines/drip-deep-y700",
+    "noise/shared/stone/ravine-chambers",
     "shapes/stone/rift"
   ],
   "caveMinDepthBelowSurface": 10,
   "children": [
     "carving/deepravine-child"
   ],
-  "childShrinkFactor": 1.3,
+  "childShrinkFactor": 1,
   "color": "#748F92",
   "customDerivitives": [
     {

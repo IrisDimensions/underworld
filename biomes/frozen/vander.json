@@ -1,5 +1,5 @@
 {
-  "proceduralObjects": "snippet/procedural-objects/frozen/magical-soul-spikes-surface",
+  "proceduralObjects": "snippet/procedural-objects/ice/ice-spires",
   "entitySpawners": [
     "nether/surface/soul-sand-valley",
     "nether/cave"
@@ -159,10 +159,7 @@
       "chance": 0.45,
       "density": 1,
       "edit": [
-        "snippet/object-block-replacer/shared/warped-planks-to-stripped-warped-hyphae",
-        "snippet/object-block-replacer/shared/warped-hyphae-to-warped-hyphae",
-        "snippet/object-block-replacer/shared/warped-fence-to-warped-fence",
-        "snippet/object-block-replacer/soul/warped-wart-to-warped-wart-perlin"
+        "snippet/object-block-replacer/shared/warped-planks-to-stripped-warped-hyphae"
       ],
       "rotation": {
         "yAxis": {
@@ -194,26 +191,8 @@
     }
   ],
   "decorators": [
-    {
-      "chance": 0.5,
-      "minHeight": 1,
-      "maxHeight": 1,
-      "style": {
-        "style": "NOWHERE",
-        "zoom": 0.7
-      },
-      "zoom": 0.6,
-      "palette": [
-        {
-          "block": "minecraft:soul_soil"
-        },
-        {
-          "block": "minecraft:air"
-        }
-      ]
-    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "childShrinkFactor": 20,
-  "terrain3D": "snippet/terrain-3d/hills/amp18-simplex-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp18-simplex-crack416"
 }

@@ -89,5 +89,114 @@
       }
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hills/amp20-nowhere-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp20-nowhere-crack416",
+  "structures": [
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/temple/desert-temple",
+        "generated/graveyard/desert-graveyard",
+        "generated/camp/desert-camp"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 24,
+      "separation": 10,
+      "salt": 7301
+    },
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/desert-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 48,
+      "separation": 20,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/desert-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 64,
+      "separation": 28,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-ruined-towns",
+      "structures": [
+        "generated/ruined-town/ruined-desert-town",
+        "generated/ruined-walled-town/ruined-desert-walled-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 72,
+      "separation": 32,
+      "salt": 7304
+    },
+    {
+      "placementId": "generated-forts",
+      "structures": [
+        "generated/fort/desert-fort",
+        "generated/ruined-fort/ruined-desert-fort"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7305
+    },
+    {
+      "placementId": "generated-walled-towns",
+      "structures": [
+        "generated/walled-town/desert-walled-town",
+        "generated/ruined-walled-town/ruined-desert-walled-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 48,
+      "separation": 22,
+      "salt": 7308
+    },
+    {
+      "placementId": "generated-desert-castles",
+      "structures": [
+        "generated/castle/desert-castle",
+        "generated/worn-castle/worn-desert-castle",
+        "generated/monastery/desert-monastery"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 28,
+      "separation": 12,
+      "salt": 7312
+    },
+    {
+      "placementId": "generated-crypts",
+      "structures": [
+        "generated/crypt/desert-crypt"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7306
+    },
+    {
+      "placementId": "generated-dungeons",
+      "structures": [
+        "generated/dungeon/desert-dungeon"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 128,
+      "separation": 52,
+      "salt": 7310
+    },
+    {
+      "placementId": "generated-mines",
+      "structures": [
+        "generated/mine/hot-mine"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 40,
+      "separation": 16,
+      "salt": 7307
+    }
+  ]
 }

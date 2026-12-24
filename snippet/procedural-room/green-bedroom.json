@@ -1,0 +1,140 @@
+{
+  "name": "bedroom",
+  "levels": [
+    "UPPER"
+  ],
+  "weight": 2,
+  "entrance": false,
+  "smallest": 4,
+  "most": 2,
+  "furniture": [
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:smooth_quartz_stairs"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:warped_slab"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "blocks": [
+        {
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "up": 1,
+          "role": "light"
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "chance": 0.4,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:smooth_quartz_stairs"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:warped_slab"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "chance": 0.6,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chest",
+            "loot": [
+              "buildings/home"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "row": [
+        1,
+        3
+      ],
+      "count": [
+        1,
+        2
+      ],
+      "blocks": [
+        {
+          "role": "shelf"
+        },
+        {
+          "up": 1,
+          "role": "shelf"
+        }
+      ]
+    },
+    {
+      "at": "CEILING",
+      "blocks": [
+        {
+          "role": "light"
+        }
+      ]
+    },
+    {
+      "at": "FLOOR",
+      "chance": 0.8,
+      "blocks": [
+        {
+          "role": "rug"
+        },
+        {
+          "out": 1,
+          "role": "rug"
+        },
+        {
+          "right": 1,
+          "role": "rug"
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "role": "rug"
+        },
+        {
+          "right": 2,
+          "role": "rug"
+        },
+        {
+          "right": 2,
+          "out": 1,
+          "role": "rug"
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "chance": 0.6,
+      "blocks": [
+        {
+          "role": "plants"
+        }
+      ]
+    }
+  ]
+}

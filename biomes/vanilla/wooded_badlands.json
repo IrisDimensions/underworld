@@ -26,8 +26,7 @@
         "style": "NOWHERE",
         "fracture": {
           "style": "STATIC",
-          "multiplier": 4,
-          "axialFracturing": true
+          "multiplier": 4
         },
         "zoom": 1.4
       },
@@ -202,5 +201,17 @@
     "slopeFade": 0.4,
     "fluidClearance": 8,
     "fluidFade": 24
-  }
+  },
+  "structures": [
+    {
+      "placementId": "generated-mines",
+      "structures": [
+        "generated/mine/hot-mine"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 40,
+      "separation": 16,
+      "salt": 7307
+    }
+  ]
 }

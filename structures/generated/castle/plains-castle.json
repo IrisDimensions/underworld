@@ -1,0 +1,128 @@
+{
+  "maxSizeChunks": 9,
+  "layout": {
+    "apart": 400,
+    "themes": [
+      "snippet/procedural-theme/buildings/plains"
+    ],
+    "compound": {
+      "outline": "FITTED",
+      "maxSlope": 0.22,
+      "wall": {
+        "role": "masonry",
+        "height": 8,
+        "towers": {
+          "width": 9,
+          "rise": 5,
+          "spacing": 30
+        },
+        "gates": {
+          "width": 3
+        },
+        "moat": {
+          "width": 5,
+          "bridge": {
+            "style": {
+              "style": "STATIC"
+            },
+            "palette": [
+              {
+                "block": "minecraft:nether_bricks"
+              }
+            ]
+          },
+          "wet": true,
+          "fluid": {
+            "style": {
+              "style": "STATIC"
+            },
+            "palette": [
+              {
+                "block": "minecraft:lava"
+              }
+            ]
+          },
+          "bed": {
+            "style": {
+              "style": "STATIC"
+            },
+            "palette": [
+              {
+                "block": "minecraft:blackstone",
+                "weight": 3
+              },
+              {
+                "block": "minecraft:basalt",
+                "weight": 2
+              },
+              {
+                "block": "minecraft:magma_block"
+              }
+            ]
+          }
+        }
+      },
+      "main": [
+        "snippet/layout-piece/structures/keep"
+      ],
+      "mainPlace": "HIGH_GROUND",
+      "buildings": [
+        "snippet/layout-piece/structures/great-hall",
+        "snippet/layout-piece/structures/yard-stable",
+        "snippet/layout-piece/structures/yard-smithy",
+        "snippet/layout-piece/structures/barracks",
+        "snippet/layout-piece/structures/yard-lodging",
+        "snippet/layout-piece/structures/yard-stores"
+      ],
+      "count": [
+        5,
+        7
+      ],
+      "center": [
+        "snippet/layout-piece/structures/well"
+      ],
+      "floor": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gravel"
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks"
+          }
+        ]
+      },
+      "path": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:gravel",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:basalt"
+          },
+          {
+            "block": "minecraft:soul_soil"
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "name": "Underworld Cinnabar",
+  "derivative": "minecraft:basalt_deltas",
+  "vanillaDerivative": "minecraft:basalt_deltas",
+  "customDerivitives": [
+    {
+      "id": "underworld_sulfur_cinnabar",
+      "category": "nether",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "fogColor": "#3A231D",
+      "skyColor": "#271A19",
+      "waterColor": "#BF622B",
+      "waterFogColor": "#582513",
+      "grassColor": "#6F6257",
+      "foliageColor": "#6F6257",
+      "ambientParticle": {
+        "particle": "minecraft:crimson_spore",
+        "rarity": 90
+      }
+    }
+  ],
+  "caveMinDepthBelowSurface": 14,
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 0.15
+    },
+    "zoom": 1,
+    "palette": [
+      {
+        "block": "minecraft:netherrack",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:magma_block"
+      },
+      {
+        "block": "minecraft:red_nether_bricks",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:smooth_basalt"
+      },
+      {
+        "block": "minecraft:shroomlight",
+        "weight": 2
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.225
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:netherrack",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:blackstone"
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.225
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:netherrack"
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.06,
+      "scaleStack": false,
+      "stackMin": 1,
+      "stackMax": 2,
+      "absoluteMaxStack": 2,
+      "whitelist": [
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:gilded_blackstone"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:nether_brick_wall"
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.1,
+      "scaleStack": false,
+      "stackMin": 1,
+      "stackMax": 3,
+      "absoluteMaxStack": 3,
+      "whitelist": [
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:gilded_blackstone"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:nether_brick_wall"
+        }
+      ]
+    },
+    {
+      "chance": 0.035,
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:gilded_blackstone"
+        },
+        {
+          "block": "minecraft:basalt"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:glow_lichen",
+          "data": {
+            "down": true
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "name": "Underworld Overgrowth",
+  "derivative": "minecraft:warped_forest",
+  "vanillaDerivative": "minecraft:warped_forest",
+  "customDerivitives": [
+    {
+      "id": "underworld_moss_overgrowth",
+      "category": "nether",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "fogColor": "#202F24",
+      "skyColor": "#17211D",
+      "waterColor": "#B0602C",
+      "waterFogColor": "#4A2016",
+      "grassColor": "#308C8B",
+      "foliageColor": "#2C857B",
+      "ambientParticle": {
+        "particle": "minecraft:warped_spore",
+        "rarity": 40
+      }
+    }
+  ],
+  "caveMinDepthBelowSurface": 14,
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 0.175
+    },
+    "zoom": 1,
+    "palette": [
+      {
+        "block": "minecraft:warped_wart_block",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:warped_hyphae",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:basalt",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:shroomlight",
+        "weight": 2
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 2,
+      "maxHeight": 3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.15
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:warped_nylium"
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.225
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:warped_wart_block",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:warped_hyphae",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.55,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:crimson_nylium"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:warped_roots",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:warped_fungus",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:crimson_fungus",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.16,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5
+      },
+      "scaleStack": false,
+      "stackMin": 2,
+      "stackMax": 9,
+      "absoluteMaxStack": 9,
+      "whitelist": [
+        {
+          "block": "minecraft:warped_wart_block"
+        },
+        {
+          "block": "minecraft:nether_wart_block"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:warped_hyphae"
+        },
+        {
+          "block": "minecraft:crimson_hyphae"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:weeping_vines_plant"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:weeping_vines"
+        }
+      ],
+      "headroom": {
+        "min": 13
+      }
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.03,
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:warped_wart_block"
+        },
+        {
+          "block": "minecraft:nether_wart_block"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:warped_hyphae"
+        },
+        {
+          "block": "minecraft:crimson_hyphae"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:shroomlight"
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.14,
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:warped_wart_block"
+        },
+        {
+          "block": "minecraft:nether_wart_block"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:warped_hyphae"
+        },
+        {
+          "block": "minecraft:crimson_hyphae"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:weeping_vines"
+        }
+      ]
+    },
+    {
+      "partOf": "WALL",
+      "chance": 0.07,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "scaleStack": false,
+      "stackMin": 1,
+      "stackMax": 3,
+      "absoluteMaxStack": 3,
+      "palette": [
+        {
+          "block": "minecraft:glow_lichen"
+        }
+      ],
+      "wallBand": {
+        "from": 0.25,
+        "ceilingGap": 1
+      },
+      "headroom": {
+        "min": 7
+      }
+    },
+    {
+      "partOf": "WALL",
+      "chance": 0.02,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:shelf_mushroom"
+        }
+      ],
+      "wallBand": {
+        "from": 0.08,
+        "to": 0.7
+      }
+    }
+  ]
+}

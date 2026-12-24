@@ -7,7 +7,33 @@
     "snippet/biome-palette/soul/obsidian-crying-glowstone-2-2",
     "snippet/biome-palette/soul/obsidian-crying-glowstone"
   ],
-  "decorators": [],
+  "decorators": [
+    {
+      "chance": 0.07,
+      "palette": [
+        {
+          "block": "minecraft:crying_obsidian",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:glowstone"
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.065,
+      "palette": [
+        {
+          "block": "minecraft:crying_obsidian",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:glowstone"
+        }
+      ]
+    }
+  ],
   "caveCeilingLayers": [
     "snippet/biome-palette/soul/obsidian-crying-glowstone-2-2",
     "snippet/biome-palette/soul/obsidian-crying-glowstone"
@@ -30,7 +56,6 @@
         "underworld/soul/clutter/amethyst-cluster5"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 1
       },
@@ -52,7 +77,6 @@
         "underworld/soul/clutter/amethyst-cluster3"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 1
       },

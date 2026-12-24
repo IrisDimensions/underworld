@@ -75,7 +75,6 @@
         "underworld/soul/clutter/boulder3"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.75
       }
@@ -90,11 +89,8 @@
   "children": [
     "carving/city-basin-child"
   ],
-  "childStyle": {
-    "style": "SIMPLEX",
-    "zoom": 0.78
-  },
-  "childShrinkFactor": 1.3,
+  "childStyle": "snippet/style/cave-corners",
+  "childShrinkFactor": 1,
   "color": "#768C91",
   "customDerivitives": [
     {

@@ -1,0 +1,188 @@
+{
+  "name": "mossy",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_wart_block"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "chance": 0.4,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:red_nether_bricks"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "chance": 0.25,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "trim",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:chiseled_nether_bricks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "slab",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_brick_slab"
+          },
+          {
+            "block": "minecraft:red_nether_brick_slab"
+          }
+        ]
+      }
+    },
+    {
+      "role": "stairs",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_brick_stairs[facing=north,half=bottom]"
+          },
+          {
+            "block": "minecraft:red_nether_brick_stairs[facing=north,half=bottom]"
+          }
+        ]
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_brick_wall"
+          },
+          {
+            "block": "minecraft:red_nether_brick_wall"
+          }
+        ]
+      }
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:chiseled_nether_bricks"
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_bricks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "light",
+      "block": "minecraft:lantern"
+    },
+    {
+      "role": "fire",
+      "block": "minecraft:campfire[lit=true]"
+    },
+    {
+      "role": "growth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_roots",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:crimson_fungus",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_sprouts"
+          }
+        ]
+      }
+    },
+    {
+      "role": "dead_wood",
+      "block": "minecraft:crimson_hyphae"
+    },
+    {
+      "role": "dead_twig",
+      "block": "minecraft:crimson_fence"
+    }
+  ]
+}

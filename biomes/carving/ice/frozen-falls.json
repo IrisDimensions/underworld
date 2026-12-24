@@ -1,0 +1,466 @@
+{
+  "name": "Underworld Frozen Falls",
+  "derivative": "minecraft:soul_sand_valley",
+  "vanillaDerivative": "minecraft:soul_sand_valley",
+  "customDerivitives": [
+    {
+      "id": "underworld_ice_frozen_falls",
+      "category": "nether",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "fogColor": "#2B4A56",
+      "skyColor": "#1E313B",
+      "waterColor": "#AB592E",
+      "waterFogColor": "#583027",
+      "grassColor": "#6A8183",
+      "foliageColor": "#66767A",
+      "ambientParticle": {
+        "particle": "minecraft:white_ash",
+        "rarity": 45
+      }
+    }
+  ],
+  "caveMinDepthBelowSurface": 14,
+  "caves": [
+    "noise/ice/shallow",
+    "shapes/ice/frozen-falls",
+    "shapes/ice/hall"
+  ],
+  "wall": {
+    "style": {
+      "style": "SIMPLEX",
+      "zoom": 0.175
+    },
+    "zoom": 1,
+    "palette": [
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 5
+      },
+      {
+        "block": "minecraft:soul_soil",
+        "weight": 6
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.225
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:soul_soil",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:soul_sand",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.225
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:soul_soil",
+          "weight": 3
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 1,
+      "maxHeight": 3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.225
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:soul_soil",
+          "weight": 4
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "partOf": "CEILING",
+      "chance": 0.16,
+      "scaleStack": false,
+      "stackMin": 2,
+      "stackMax": 2,
+      "absoluteMaxStack": 2,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:bone_block"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        },
+        {
+          "block": "minecraft:quartz_block"
+        },
+        {
+          "block": "minecraft:quartz_bricks"
+        },
+        {
+          "block": "minecraft:smooth_quartz"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:diorite_wall"
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.09,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5
+      },
+      "scaleStack": false,
+      "stackMin": 3,
+      "stackMax": 5,
+      "absoluteMaxStack": 5,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:bone_block"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        },
+        {
+          "block": "minecraft:quartz_block"
+        },
+        {
+          "block": "minecraft:quartz_bricks"
+        },
+        {
+          "block": "minecraft:smooth_quartz"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:diorite_wall"
+        }
+      ],
+      "headroom": {
+        "min": 9
+      }
+    },
+    {
+      "chance": 0.015,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:soul_fire"
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.03,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:bone_block"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        },
+        {
+          "block": "minecraft:quartz_block"
+        },
+        {
+          "block": "minecraft:quartz_bricks"
+        },
+        {
+          "block": "minecraft:smooth_quartz"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:glow_lichen",
+          "weight": 8,
+          "data": {
+            "up": true
+          }
+        },
+        {
+          "block": "minecraft:diorite_wall",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:shroomlight"
+        }
+      ]
+    },
+    {
+      "chance": 0.34,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:warped_roots"
+        }
+      ]
+    },
+    {
+      "partOf": "WALL",
+      "chance": 0.015,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:smooth_basalt"
+        },
+        {
+          "block": "minecraft:bone_block"
+        },
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        },
+        {
+          "block": "minecraft:quartz_block"
+        },
+        {
+          "block": "minecraft:quartz_bricks"
+        },
+        {
+          "block": "minecraft:smooth_quartz"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:glow_lichen"
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/formations/ice/hanging-icefall"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "mode": "CEILING_HANG",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "headroom": {
+          "min": 16
+        }
+      },
+      {
+        "place": [
+          "procedural/formations/ice/rising-icefall"
+        ],
+        "chance": 0.35,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "translate": {
+          "y": -1
+        },
+        "headroom": {
+          "min": 14
+        }
+      }
+    ]
+  },
+  "hydrologyPolicy": {
+    "cavePools": {
+      "density": 5,
+      "streamChance": 0,
+      "minArea": 20,
+      "maxArea": 300,
+      "maxDepth": 4,
+      "radius": [
+        8,
+        15
+      ],
+      "cut": 1,
+      "steps": 5,
+      "bed": {
+        "style": {
+          "style": "SIMPLEX",
+          "zoom": 0.2
+        },
+        "zoom": 1,
+        "palette": [
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 8
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:magma_block",
+            "weight": 2
+          }
+        ]
+      },
+      "rim": {
+        "style": {
+          "style": "SIMPLEX",
+          "zoom": 0.2
+        },
+        "zoom": 1,
+        "palette": [
+          {
+            "block": "minecraft:bone_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 2
+          }
+        ]
+      },
+      "crust": {
+        "style": {
+          "style": "SIMPLEX",
+          "zoom": 0.2
+        },
+        "zoom": 1,
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:magma_block",
+            "weight": 2
+          }
+        ]
+      },
+      "rimWidth": 2,
+      "crustCover": 0.7
+    },
+    "fluid": "lava"
+  }
+}

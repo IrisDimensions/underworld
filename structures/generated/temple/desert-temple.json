@@ -1,0 +1,115 @@
+{
+  "maxSizeChunks": 5,
+  "layout": {
+    "themes": [
+      "snippet/procedural-theme/sites/sand"
+    ],
+    "decay": [
+      0,
+      0.55
+    ],
+    "site": {
+      "pattern": "AXIS",
+      "count": [
+        6,
+        14
+      ],
+      "spacing": 3,
+      "ground": "LEVEL",
+      "terraces": 4,
+      "facing": "CENTER",
+      "objects": [
+        {
+          "place": [
+            "procedural/sites/temple/temple-column"
+          ],
+          "weight": 3
+        },
+        {
+          "place": [
+            "procedural/sites/temple/temple-brazier"
+          ],
+          "weight": 2,
+          "max": 4,
+          "zone": [
+            0.2,
+            0.85
+          ]
+        }
+      ],
+      "center": [
+        {
+          "place": [
+            "procedural/sites/temple/temple-shrine"
+          ]
+        }
+      ],
+      "fence": "snippet/layout-fence/structures/desert",
+      "floor": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 9
+          },
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      },
+      "path": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_bricks"
+          }
+        ]
+      },
+      "steps": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_brick_stairs"
+          },
+          {
+            "block": "minecraft:blackstone_stairs"
+          }
+        ]
+      },
+      "pathWidth": 5,
+      "retaining": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      }
+    }
+  }
+}

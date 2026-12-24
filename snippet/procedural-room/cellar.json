@@ -1,0 +1,116 @@
+{
+  "name": "cellar",
+  "levels": [
+    "BASEMENT"
+  ],
+  "weight": 2,
+  "entrance": false,
+  "least": 1,
+  "most": 3,
+  "furniture": [
+    {
+      "at": "WALL",
+      "row": [
+        2,
+        4
+      ],
+      "count": [
+        1,
+        2
+      ],
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:stripped_crimson_stem[axis=z]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:stripped_crimson_stem[axis=z]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "chance": 0.6,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chest",
+            "loot": [
+              "buildings/tavern"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "row": [
+        1,
+        2
+      ],
+      "blocks": [
+        {
+          "role": "shelf"
+        },
+        {
+          "up": 1,
+          "role": "shelf"
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "row": [
+        1,
+        2
+      ],
+      "blocks": [
+        {},
+        {
+          "up": 1,
+          "form": "TRAPDOOR"
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "blocks": [
+        {},
+        {
+          "up": 1,
+          "role": "light"
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "row": [
+        1,
+        2
+      ],
+      "chance": 0.8,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        }
+      ]
+    },
+    {
+      "at": "HIGH_ON_WALL",
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:wall_torch"
+          }
+        }
+      ]
+    }
+  ]
+}

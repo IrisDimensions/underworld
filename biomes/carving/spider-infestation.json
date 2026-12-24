@@ -1,0 +1,103 @@
+{
+  "name": "Underworld Spider Infestation",
+  "derivative": "minecraft:soul_sand_valley",
+  "vanillaDerivative": "minecraft:soul_sand_valley",
+  "wall": {
+    "palette": [
+      {
+        "block": "minecraft:blackstone"
+      }
+    ]
+  },
+  "layers": [
+    {
+      "maxHeight": 1,
+      "minHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:bone_block"
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.2,
+      "scaleStack": true,
+      "stackMin": 30,
+      "stackMax": 60,
+      "partOf": "CEILING",
+      "absoluteMaxStack": 5,
+      "palette": [
+        {
+          "block": "minecraft:cobweb"
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "maxHeight": 1,
+      "minHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:basalt"
+        }
+      ]
+    }
+  ],
+  "objects": [
+    {
+      "chance": 0.21,
+      "density": 4,
+      "carvingSupport": "CARVING_ONLY",
+      "caveAnchorMode": "PROFILE_DEFAULT",
+      "translate": {
+        "y": -1
+      },
+      "place": [
+        "underworld/soul/clutter/stoneclutt4",
+        "underworld/soul/clutter/stoneclutt5"
+      ],
+      "bottom": true,
+      "scale": {
+        "size": 0.75
+      }
+    },
+    "snippet/object-placer/soul/rock-rubble-carve-c0-165",
+    "snippet/object-placer/soul/rock-rubble-carve-c0-0972"
+  ],
+  "caves": [
+    "noise/biomes/carving/spider-infestation",
+    "shapes/stone/web-maze"
+  ],
+  "caveMinDepthBelowSurface": 10,
+  "children": [
+    "carving/spider-infestation-child"
+  ],
+  "childStyle": "snippet/style/cave-corners",
+  "childShrinkFactor": 1,
+  "rarity": 3,
+  "customDerivitives": [
+    {
+      "id": "underworld_spider_infestation",
+      "category": "nether",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "fogColor": "#20282B",
+      "skyColor": "#171D21",
+      "waterColor": "#AB592E",
+      "waterFogColor": "#583027",
+      "grassColor": "#6A8183",
+      "foliageColor": "#66767A",
+      "ambientParticle": {
+        "particle": "minecraft:white_ash",
+        "rarity": 60
+      }
+    }
+  ]
+}

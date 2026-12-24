@@ -135,7 +135,6 @@
             ]
           }
         },
-        "snippet/object-block-replacer/shared/warped-wart-to-warped-wart",
         {
           "find": [
             {
@@ -149,8 +148,7 @@
               }
             ]
           }
-        },
-        "snippet/object-block-replacer/shared/warped-fence-to-warped-fence"
+        }
       ],
       "rotation": {
         "enabled": true,
@@ -178,10 +176,27 @@
         "y": -2,
         "z": 0
       }
+    },
+    {
+      "chance": 0.1,
+      "density": 1,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "place": [
+        "underworld/warped/vanilla/trees/pale_oak_creaking",
+        "underworld/warped/vanilla/trees/pale_oak_creaking_2",
+        "underworld/warped/vanilla/trees/pale_oak_creaking_3"
+      ]
     }
   ],
   "decorators": [
-    "snippet/decorator/soul/soul-soil-air-c1",
     {
       "chance": 0.1032,
       "palette": [
@@ -197,5 +212,5 @@
     },
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/hills/amp18-simplex-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp18-simplex-crack416"
 }

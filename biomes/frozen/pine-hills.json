@@ -93,8 +93,7 @@
               }
             ]
           }
-        },
-        "snippet/object-block-replacer/soul/warped-wart-to-warped-wart-perlin"
+        }
       ],
       "place": [
         "underworld/soul/trees/spruce/pine1",
@@ -125,8 +124,19 @@
     }
   ],
   "decorators": [
-    "snippet/decorator/soul/soul-soil-air-c1",
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/hills/amp18-simplex-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp18-simplex-crack416",
+  "structures": [
+    {
+      "placementId": "generated-mines",
+      "structures": [
+        "generated/mine/northern-mine"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 40,
+      "separation": 16,
+      "salt": 7307
+    }
+  ]
 }

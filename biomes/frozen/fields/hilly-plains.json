@@ -1,5 +1,5 @@
 {
-  "proceduralObjects": "snippet/procedural-objects/frozen/magical-soul-surface",
+  "proceduralObjects": "snippet/procedural-objects/ice/ice-formations",
   "entitySpawners": [
     "nether/surface/soul-sand-valley",
     "nether/cave"
@@ -61,5 +61,17 @@
   ],
   "terrain3D": {
     "enabled": false
-  }
+  },
+  "structures": [
+    {
+      "placementId": "generated-mines",
+      "structures": [
+        "generated/mine/northern-mine"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 40,
+      "separation": 16,
+      "salt": 7307
+    }
+  ]
 }

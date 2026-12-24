@@ -190,6 +190,24 @@
         "underworld/basalt/trees/spruce/vgeneric11",
         "underworld/basalt/trees/spruce/vgeneric12"
       ]
+    },
+    {
+      "chance": 0.1,
+      "density": 1,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "place": [
+        "underworld/wastes/vanilla/trees/pale_oak_creaking",
+        "underworld/wastes/vanilla/trees/pale_oak_creaking_2",
+        "underworld/wastes/vanilla/trees/pale_oak_creaking_3"
+      ]
     }
   ],
   "decorators": [
@@ -221,5 +239,17 @@
     },
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/hills/amp22-perlin-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
+  "structures": [
+    {
+      "placementId": "generated-mines",
+      "structures": [
+        "generated/mine/plains-mine"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 40,
+      "separation": 16,
+      "salt": 7307
+    }
+  ]
 }

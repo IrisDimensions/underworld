@@ -140,6 +140,16 @@
     },
     {
       "partOf": "CEILING",
+      "chance": 0.004,
+      "absoluteMaxStack": 1,
+      "palette": [
+        {
+          "block": "minecraft:glowstone"
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
       "chance": 0.03,
       "scaleStack": true,
       "stackMin": 8,
@@ -160,11 +170,8 @@
   "children": [
     "carving/prismatic-yellow-child"
   ],
-  "childStyle": {
-    "style": "PERLIN_IRIS_THICK",
-    "zoom": 0.74
-  },
-  "childShrinkFactor": 1.36,
+  "childStyle": "snippet/style/cave-rooms",
+  "childShrinkFactor": 1,
   "objects": [
     "snippet/object-placer/soul/rock-rubble-carve-c0-18",
     "snippet/object-placer/soul/monolith-carve-c0-135",

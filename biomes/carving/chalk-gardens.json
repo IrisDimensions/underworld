@@ -89,7 +89,6 @@
         "underworld/soul/clutter/stoneclutt5"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.75
       }
@@ -106,7 +105,6 @@
         "underworld/soul/clutter/amethyst-cluster4"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 1
       }
@@ -126,25 +124,21 @@
         "underworld/soul/clutter/amethyst-cluster4"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 1
       }
     }
   ],
   "caves": [
-    "noise/shared/caverns/deep-perlin-y700",
+    "noise/shared/stone/veined-caverns",
     "shapes/stone/terraced-gardens"
   ],
   "caveMinDepthBelowSurface": 10,
   "children": [
     "carving/chalk-gardens-child"
   ],
-  "childStyle": {
-    "style": "SIMPLEX",
-    "zoom": 0.94
-  },
-  "childShrinkFactor": 1.3,
+  "childStyle": "snippet/style/cave-corners",
+  "childShrinkFactor": 1,
   "color": "#64767D",
   "customDerivitives": [
     {

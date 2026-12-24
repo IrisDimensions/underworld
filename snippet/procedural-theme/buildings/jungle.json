@@ -1,0 +1,186 @@
+{
+  "name": "jungle",
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 7
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 4
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      },
+      "rules": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.07
+        }
+      ]
+    },
+    {
+      "role": "upper",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "gable",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "inner",
+      "block": "minecraft:stripped_crimson_stem"
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "chimney",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "door",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "shutter",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "masonry",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 7
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      },
+      "rules": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.07
+        }
+      ]
+    },
+    {
+      "role": "masonry-trim",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "masonry-floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "tiles",
+      "block": "minecraft:warped_wart_block",
+      "forms": {
+        "stairs": "minecraft:warped_stairs",
+        "slab": "minecraft:warped_slab",
+        "wall": "minecraft:polished_blackstone_wall"
+      }
+    },
+    {
+      "role": "boards",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "plants",
+      "block": "minecraft:potted_crimson_fungus"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "climber",
+      "block": "minecraft:weeping_vines"
+    },
+    {
+      "role": "moss",
+      "block": "minecraft:glow_lichen"
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:crimson_shelf"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:warped_trapdoor"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "variants": 24,
+  "seed": 5055041,
+  "joined": true,
+  "params": [
+    {
+      "name": "size",
+      "value": [
+        0.95,
+        1.15
+      ]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/ice/snow-drift",
+    "snippet/procedural-material/ice/drift-shard"
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/snow-dune"
+        },
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/snow-dune-crest"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/drift-shards"
+        }
+      ]
+    }
+  ]
+}

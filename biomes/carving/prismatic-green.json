@@ -84,7 +84,7 @@
   ],
   "decorators": [
     "snippet/decorator/soul/sprouts-soul-fire-c0-1",
-    "snippet/decorator/soul/twisting-vines-ceiling-c0-08",
+    "snippet/decorator/soul/weeping-vines-ceiling-c0-08",
     {
       "partOf": "CEILING",
       "chance": 0.04,
@@ -94,7 +94,12 @@
       "absoluteMaxStack": 2,
       "palette": [
         {
-          "block": "minecraft:soul_fire"
+          "block": "minecraft:weeping_vines_plant"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:weeping_vines"
         }
       ]
     },
@@ -108,7 +113,7 @@
       ]
     },
     {
-      "chance": 0.025,
+      "chance": 0.006,
       "absoluteMaxStack": 1,
       "palette": [
         {
@@ -130,7 +135,12 @@
       "absoluteMaxStack": 3,
       "palette": [
         {
-          "block": "minecraft:twisting_vines"
+          "block": "minecraft:weeping_vines_plant"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:weeping_vines"
         }
       ]
     }
@@ -143,11 +153,8 @@
   "children": [
     "carving/prismatic-green-child"
   ],
-  "childStyle": {
-    "style": "FRACTAL_BILLOW_SIMPLEX",
-    "zoom": 0.76
-  },
-  "childShrinkFactor": 1.4,
+  "childStyle": "snippet/style/cave-rooms",
+  "childShrinkFactor": 1,
   "objects": [
     "snippet/object-placer/soul/rock-rubble-carve-c0-18",
     "snippet/object-placer/soul/monolith-carve-c0-135",

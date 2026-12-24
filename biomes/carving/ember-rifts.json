@@ -91,7 +91,6 @@
         "underworld/soul/clutter/magmaspire3"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.75
       }
@@ -117,7 +116,6 @@
         "underworld/soul/clutter/boulder4"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.75
       }
@@ -142,25 +140,21 @@
         "underworld/soul/clutter/boulder9"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.75
       }
     }
   ],
   "caves": [
-    "noise/shared/rifts/ember-volcanic-y520",
+    "noise/shared/volcanic/ember-rifts",
     "shapes/volcanic/ember-fissures"
   ],
   "caveMinDepthBelowSurface": 10,
   "children": [
     "carving/ember-rifts-child"
   ],
-  "childStyle": {
-    "style": "CELLULAR_IRIS_DOUBLE",
-    "zoom": 0.74
-  },
-  "childShrinkFactor": 1.54,
+  "childStyle": "snippet/style/cave-rooms",
+  "childShrinkFactor": 1,
   "color": "#63797D",
   "customDerivitives": [
     {

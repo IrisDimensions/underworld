@@ -23,35 +23,23 @@
   "caveBiomes": [
     {
       "biome": "carving/jungle",
-      "weight": 906
-    },
-    {
-      "biome": "carving/jungle-child",
-      "weight": 87
-    },
-    {
-      "biome": "carving/lush",
-      "weight": 355
-    },
-    {
-      "biome": "carving/sand-hollows",
-      "weight": 537
-    },
-    {
-      "biome": "carving/drip",
-      "weight": 537
-    },
-    {
-      "biome": "carving/moss-pillars",
-      "weight": 355
+      "weight": 900
     },
     {
       "biome": "carving/sulfur",
-      "weight": 230
+      "weight": 450
     },
     {
-      "biome": "carving/sulfur-hollows",
-      "weight": 763
+      "biome": "carving/moss",
+      "weight": 700
+    },
+    {
+      "biome": "carving/drip",
+      "weight": 400
+    },
+    {
+      "biome": "carving/sand-hollows",
+      "weight": 300
     }
   ],
   "shoreBiomes": [
@@ -86,5 +74,99 @@
   "caves": [
     "noise/regions/tropical"
   ],
-  "caveBiomeZoom": 3.4
+  "structures": [
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/temple/jungle-temple",
+        "generated/stone-circle/swamp-stone-circle",
+        "generated/camp/plains-camp"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 24,
+      "separation": 10,
+      "salt": 7301
+    },
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/jungle-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 48,
+      "separation": 20,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/jungle-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 64,
+      "separation": 28,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-ruined-towns",
+      "structures": [
+        "generated/ruined-town/ruined-jungle-town",
+        "generated/ruined-walled-town/ruined-jungle-walled-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 72,
+      "separation": 32,
+      "salt": 7304
+    },
+    {
+      "placementId": "generated-forts",
+      "structures": [
+        "generated/ruined-fort/ruined-jungle-fort"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7305
+    },
+    {
+      "placementId": "generated-walled-towns",
+      "structures": [
+        "generated/walled-town/jungle-walled-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 48,
+      "separation": 22,
+      "salt": 7308
+    },
+    {
+      "placementId": "generated-castles",
+      "structures": [
+        "generated/worn-castle/worn-jungle-castle"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7309
+    },
+    {
+      "placementId": "generated-dungeons",
+      "structures": [
+        "generated/dungeon/jungle-dungeon"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 128,
+      "separation": 52,
+      "salt": 7310
+    },
+    {
+      "placementId": "generated-ruins",
+      "structures": [
+        "generated/ruin/house-ruins"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 16,
+      "separation": 6,
+      "salt": 7311
+    }
+  ]
 }

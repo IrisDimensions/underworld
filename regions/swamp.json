@@ -21,23 +21,19 @@
   "caveBiomes": [
     {
       "biome": "carving/swamp",
-      "weight": 376
+      "weight": 450
     },
     {
-      "biome": "carving/lush",
-      "weight": 191
-    },
-    {
-      "biome": "carving/drip-lite",
-      "weight": 232
+      "biome": "carving/moss",
+      "weight": 550
     },
     {
       "biome": "carving/drip",
-      "weight": 191
+      "weight": 250
     },
     {
-      "biome": "carving/moss-pillars",
-      "weight": 376
+      "biome": "carving/drip-lite",
+      "weight": 150
     }
   ],
   "shoreBiomes": [
@@ -87,5 +83,48 @@
   "caves": [
     "noise/regions/swamp"
   ],
-  "caveBiomeZoom": 3.2
+  "structures": [
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/stone-circle/swamp-stone-circle",
+        "generated/graveyard/swamp-graveyard",
+        "generated/camp/plains-camp"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 24,
+      "separation": 10,
+      "salt": 7301
+    },
+    {
+      "placementId": "generated-crypts",
+      "structures": [
+        "generated/crypt/dark-crypt"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7306
+    },
+    {
+      "placementId": "generated-dungeons",
+      "structures": [
+        "generated/dungeon/jungle-dungeon"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 128,
+      "separation": 52,
+      "salt": 7310
+    },
+    {
+      "placementId": "generated-ruins",
+      "structures": [
+        "generated/ruin/house-ruins"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 16,
+      "separation": 6,
+      "salt": 7311
+    }
+  ]
 }

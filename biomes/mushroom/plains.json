@@ -89,9 +89,6 @@
     {
       "chance": 0.08,
       "density": 2,
-      "edit": [
-        "snippet/object-block-replacer/shared/warped-wart-to-warped-wart"
-      ],
       "rotation": {
         "yAxis": {
           "min": 0,
@@ -126,7 +123,6 @@
     "snippet/decorator/warped/blackstone-buttons-c0-005",
     {
       "chance": 0.007,
-      "zoom": 0.3,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -158,5 +154,17 @@
       }
     ]
   },
-  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
+  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
+  "structures": [
+    {
+      "placementId": "generated-ruins",
+      "structures": [
+        "generated/ruin/house-ruins"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 16,
+      "separation": 6,
+      "salt": 7311
+    }
+  ]
 }

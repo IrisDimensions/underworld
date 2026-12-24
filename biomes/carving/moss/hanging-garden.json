@@ -1,0 +1,399 @@
+{
+  "name": "Underworld Hanging Garden",
+  "derivative": "minecraft:crimson_forest",
+  "vanillaDerivative": "minecraft:crimson_forest",
+  "customDerivitives": [
+    {
+      "id": "underworld_moss_hanging_garden",
+      "category": "nether",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "fogColor": "#362D1A",
+      "skyColor": "#242017",
+      "waterColor": "#B0602C",
+      "waterFogColor": "#4A2016",
+      "grassColor": "#308C8B",
+      "foliageColor": "#2C857B",
+      "ambientParticle": {
+        "particle": "minecraft:crimson_spore",
+        "rarity": 18
+      }
+    }
+  ],
+  "caveMinDepthBelowSurface": 14,
+  "caves": [
+    "noise/moss/shallow",
+    "shapes/moss/hanging-garden",
+    "shapes/moss/hall"
+  ],
+  "wall": {
+    "style": {
+      "expression": "cave/strata"
+    },
+    "zoom": 1,
+    "palette": [
+      {
+        "block": "minecraft:netherrack",
+        "weight": 6
+      },
+      {
+        "block": "minecraft:nether_wart_block",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:blackstone",
+        "weight": 2
+      }
+    ]
+  },
+  "layers": [
+    {
+      "minHeight": 2,
+      "maxHeight": 3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.225
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:crimson_nylium",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:netherrack",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "caveCeilingLayers": [
+    {
+      "minHeight": 2,
+      "maxHeight": 3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.225
+      },
+      "zoom": 1,
+      "palette": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:crimson_hyphae",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "decorators": [
+    {
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:crimson_nylium"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:crimson_fungus",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:warped_fungus",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:crimson_roots",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "chance": 0.24,
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:crimson_nylium"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots",
+          "weight": 9
+        },
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "chance": 0.05,
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:crimson_nylium"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:twisting_vines",
+          "weight": 2
+        }
+      ],
+      "headroom": {
+        "min": 4
+      }
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5
+      },
+      "scaleStack": false,
+      "stackMin": 3,
+      "stackMax": 12,
+      "absoluteMaxStack": 12,
+      "whitelist": [
+        {
+          "block": "minecraft:warped_wart_block"
+        },
+        {
+          "block": "minecraft:nether_wart_block"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:warped_hyphae"
+        },
+        {
+          "block": "minecraft:crimson_hyphae"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:weeping_vines_plant"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:weeping_vines"
+        }
+      ],
+      "headroom": {
+        "min": 16
+      }
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.03,
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:warped_wart_block"
+        },
+        {
+          "block": "minecraft:nether_wart_block"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:warped_hyphae"
+        },
+        {
+          "block": "minecraft:crimson_hyphae"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:shroomlight"
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.14,
+      "absoluteMaxStack": 1,
+      "whitelist": [
+        {
+          "block": "minecraft:warped_wart_block"
+        },
+        {
+          "block": "minecraft:nether_wart_block"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:warped_hyphae"
+        },
+        {
+          "block": "minecraft:crimson_hyphae"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:weeping_vines"
+        }
+      ]
+    },
+    {
+      "partOf": "CEILING",
+      "chance": 0.28,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "scaleStack": false,
+      "stackMin": 1,
+      "stackMax": 3,
+      "absoluteMaxStack": 3,
+      "whitelist": [
+        {
+          "block": "minecraft:warped_wart_block"
+        },
+        {
+          "block": "minecraft:nether_wart_block"
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:warped_hyphae"
+        },
+        {
+          "block": "minecraft:crimson_hyphae"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:warped_wart_block"
+        }
+      ]
+    },
+    {
+      "partOf": "WALL",
+      "chance": 0.14,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "scaleStack": false,
+      "stackMin": 1,
+      "stackMax": 3,
+      "absoluteMaxStack": 3,
+      "palette": [
+        {
+          "block": "minecraft:glow_lichen"
+        }
+      ],
+      "wallBand": {
+        "from": 0.25,
+        "ceilingGap": 1
+      },
+      "headroom": {
+        "min": 7
+      }
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/formations/carving/mossy-rubble"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/fungi/carving/moss-fungi"
+        ],
+        "chance": 0.25,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 12
+        }
+      }
+    ]
+  }
+}

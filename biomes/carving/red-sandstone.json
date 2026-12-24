@@ -85,7 +85,7 @@
     "snippet/object-placer/soul/desertpost-rock-carve-c0-0972"
   ],
   "caves": [
-    "noise/shared/hollows/sandstone-y700",
+    "noise/shared/sand/veined-caverns",
     "shapes/sand/red-canyons"
   ],
   "caveMinDepthBelowSurface": 4,
@@ -95,11 +95,8 @@
   "children": [
     "carving/red-sandstone-child"
   ],
-  "childStyle": {
-    "style": "SIMPLEX",
-    "zoom": 0.7
-  },
-  "childShrinkFactor": 1.3,
+  "childStyle": "snippet/style/cave-rooms",
+  "childShrinkFactor": 1,
   "color": "#758E92",
   "customDerivitives": [
     {

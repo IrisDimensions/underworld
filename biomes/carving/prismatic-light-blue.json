@@ -1,5 +1,5 @@
 {
-  "proceduralObjects": "snippet/procedural-objects/frozen/magical-soul-cave",
+  "proceduralObjects": "snippet/procedural-objects/ice/ice-cave-formations",
   "name": "Underworld Prismatic Light Blue Caves",
   "derivative": "minecraft:soul_sand_valley",
   "vanillaDerivative": "minecraft:soul_sand_valley",
@@ -99,16 +99,6 @@
           "weight": 1
         }
       ]
-    },
-    {
-      "chance": 0.03,
-      "absoluteMaxStack": 1,
-      "palette": [
-        {
-          "block": "minecraft:soul_soil",
-          "weight": 2
-        }
-      ]
     }
   ],
   "caves": [
@@ -119,11 +109,8 @@
   "children": [
     "carving/prismatic-light-blue-child"
   ],
-  "childStyle": {
-    "style": "FRACTAL_CUBIC",
-    "zoom": 0.78
-  },
-  "childShrinkFactor": 1.4,
+  "childStyle": "snippet/style/cave-rooms",
+  "childShrinkFactor": 1,
   "objects": [
     "snippet/object-placer/soul/rock-rubble-carve-c0-18",
     "snippet/object-placer/soul/monolith-carve-c0-135",

@@ -1,0 +1,437 @@
+{
+  "variants": 6,
+  "seed": 9114,
+  "materials": [
+    {
+      "role": "wall",
+      "block": "minecraft:polished_blackstone_bricks",
+      "rules": [
+        {
+          "block": "minecraft:blackstone",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": [
+            [0, 0.7],
+            [0.3, 0.4],
+            [0.7, 0.1],
+            [1, 0]
+          ]
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "role": "upper",
+      "block": "minecraft:blackstone",
+      "rules": [
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.35
+        }
+      ]
+    },
+    {
+      "role": "gable",
+      "block": "minecraft:blackstone",
+      "rules": [
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:blackstone",
+      "rules": [
+        {
+          "block": "minecraft:basalt",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.4
+        }
+      ]
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:warped_stem"
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:warped_planks",
+      "rules": [
+        {
+          "block": "minecraft:soul_soil",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.45,
+          "height": {
+            "from": 0,
+            "to": 0.1
+          }
+        }
+      ]
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "chimney",
+      "block": "minecraft:blackstone",
+      "rules": [
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.25
+        }
+      ]
+    },
+    {
+      "role": "window",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "role": "water",
+      "block": "minecraft:lava"
+    }
+  ],
+  "themes": [
+    {
+      "name": "blackstone",
+      "materials": [
+        {
+          "role": "wall",
+          "block": "minecraft:polished_blackstone_bricks",
+          "rules": [
+            {
+              "block": "minecraft:blackstone",
+              "pattern": "PATCHES",
+              "scale": 3,
+              "chance": [
+                [0, 0.7],
+                [0.3, 0.4],
+                [0.7, 0.1],
+                [1, 0]
+              ]
+            },
+            {
+              "block": "minecraft:cracked_polished_blackstone_bricks",
+              "pattern": "PATCHES",
+              "scale": 2,
+              "chance": 0.3
+            }
+          ]
+        },
+        {
+          "role": "upper",
+          "block": "minecraft:blackstone",
+          "rules": [
+            {
+              "block": "minecraft:polished_blackstone_bricks",
+              "pattern": "PATCHES",
+              "scale": 3,
+              "chance": 0.35
+            }
+          ]
+        },
+        {
+          "role": "gable",
+          "block": "minecraft:blackstone",
+          "rules": [
+            {
+              "block": "minecraft:polished_blackstone_bricks",
+              "pattern": "PATCHES",
+              "scale": 3,
+              "chance": 0.3
+            }
+          ]
+        },
+        {
+          "role": "foundation",
+          "block": "minecraft:blackstone",
+          "rules": [
+            {
+              "block": "minecraft:basalt",
+              "pattern": "PATCHES",
+              "scale": 3,
+              "chance": 0.4
+            }
+          ]
+        },
+        {
+          "role": "trim",
+          "block": "minecraft:polished_blackstone"
+        },
+        {
+          "role": "frame",
+          "block": "minecraft:warped_stem"
+        },
+        {
+          "role": "floor",
+          "block": "minecraft:warped_planks",
+          "rules": [
+            {
+              "block": "minecraft:soul_soil",
+              "pattern": "PATCHES",
+              "scale": 2,
+              "chance": 0.45,
+              "height": {
+                "from": 0,
+                "to": 0.1
+              }
+            }
+          ]
+        },
+        {
+          "role": "roof",
+          "block": "minecraft:warped_planks"
+        },
+        {
+          "role": "furniture",
+          "block": "minecraft:warped_planks"
+        },
+        {
+          "role": "fence",
+          "block": "minecraft:warped_planks"
+        },
+        {
+          "role": "chimney",
+          "block": "minecraft:blackstone",
+          "rules": [
+            {
+              "block": "minecraft:polished_blackstone_bricks",
+              "pattern": "PATCHES",
+              "scale": 2,
+              "chance": 0.25
+            }
+          ]
+        },
+        {
+          "role": "window",
+          "block": "minecraft:iron_bars"
+        }
+      ]
+    },
+    {
+      "name": "nether-brick",
+      "materials": [
+        {
+          "role": "wall",
+          "block": "minecraft:nether_bricks",
+          "rules": [
+            {
+              "block": "minecraft:netherrack",
+              "pattern": "PATCHES",
+              "scale": 3,
+              "chance": [
+                [0, 0.6],
+                [0.3, 0.3],
+                [0.6, 0]
+              ]
+            },
+            {
+              "block": "minecraft:cracked_nether_bricks",
+              "pattern": "PATCHES",
+              "scale": 2,
+              "chance": 0.3
+            }
+          ]
+        },
+        {
+          "role": "upper",
+          "block": "minecraft:nether_bricks",
+          "rules": [
+            {
+              "block": "minecraft:cracked_nether_bricks",
+              "pattern": "PATCHES",
+              "scale": 3,
+              "chance": 0.35
+            }
+          ]
+        },
+        {
+          "role": "gable",
+          "block": "minecraft:nether_bricks",
+          "rules": [
+            {
+              "block": "minecraft:red_nether_bricks",
+              "pattern": "PATCHES",
+              "scale": 3,
+              "chance": 0.3
+            }
+          ]
+        },
+        {
+          "role": "foundation",
+          "block": "minecraft:blackstone",
+          "rules": [
+            {
+              "block": "minecraft:netherrack",
+              "pattern": "PATCHES",
+              "scale": 3,
+              "chance": 0.4
+            }
+          ]
+        },
+        {
+          "role": "trim",
+          "block": "minecraft:red_nether_bricks"
+        },
+        {
+          "role": "frame",
+          "block": "minecraft:crimson_stem"
+        },
+        {
+          "role": "floor",
+          "block": "minecraft:crimson_planks",
+          "rules": [
+            {
+              "block": "minecraft:soul_soil",
+              "pattern": "PATCHES",
+              "scale": 2,
+              "chance": 0.45,
+              "height": {
+                "from": 0,
+                "to": 0.1
+              }
+            }
+          ]
+        },
+        {
+          "role": "roof",
+          "block": "minecraft:crimson_planks"
+        },
+        {
+          "role": "furniture",
+          "block": "minecraft:crimson_planks"
+        },
+        {
+          "role": "fence",
+          "block": "minecraft:crimson_planks"
+        },
+        {
+          "role": "chimney",
+          "block": "minecraft:nether_bricks",
+          "rules": [
+            {
+              "block": "minecraft:cracked_nether_bricks",
+              "pattern": "PATCHES",
+              "scale": 2,
+              "chance": 0.25
+            }
+          ]
+        },
+        {
+          "role": "window",
+          "block": "minecraft:iron_bars"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/buildings/ruin-arch"
+  ],
+  "wear": {
+    "decay": [0.1, 0.35],
+    "keep": [
+      "foundation",
+      "water"
+    ],
+    "rubble": 0.45,
+    "overgrowth": [
+      {
+        "at": "BELOW",
+        "chance": 0.5,
+        "block": "minecraft:weeping_vines",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim"
+        ],
+        "pattern": "PATCHES",
+        "scale": 2,
+        "length": [1, 4]
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.05,
+        "block": "minecraft:cobweb",
+        "on": [
+          "floor"
+        ],
+        "max": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.03,
+        "block": "minecraft:bone_block",
+        "on": [
+          "floor"
+        ],
+        "max": 2,
+        "marker": "buildings/undead",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.004,
+        "block": "minecraft:spawner",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "spawner": "minecraft:skeleton",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.006,
+        "block": "minecraft:chest",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "loot": [
+          "buildings/ruin"
+        ],
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      }
+    ]
+  }
+}

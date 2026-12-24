@@ -1,0 +1,735 @@
+{
+  "variants": 5,
+  "seed": 133,
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "takes": "masonry",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "trim",
+      "takes": "masonry-trim",
+      "block": "minecraft:red_nether_bricks"
+    }
+  ],
+  "parts": [
+    {
+      "when": {
+        "decay": {
+          "to": 0.34
+        }
+      },
+      "choose": [
+        {
+          "part": {
+            "role": "furniture",
+            "blocks": [
+              {
+                "out": -1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": -1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": -1,
+                "fixture": {
+                  "block": "minecraft:crimson_trapdoor[facing=west,open=true,half=bottom]"
+                }
+              },
+              {
+                "right": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_trapdoor[facing=east,open=true,half=bottom]"
+                }
+              },
+              {
+                "out": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "out": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "up": 2,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "furniture",
+            "blocks": [
+              {
+                "out": -1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": -1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": -1,
+                "fixture": {
+                  "block": "minecraft:crimson_trapdoor[facing=west,open=true,half=bottom]"
+                }
+              },
+              {
+                "right": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_trapdoor[facing=east,open=true,half=bottom]"
+                }
+              },
+              {
+                "out": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "out": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 1,
+                "out": -1
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": -1
+              },
+              {
+                "up": 2,
+                "out": -1,
+                "form": "TRAPDOOR"
+              },
+              {
+                "right": 1,
+                "up": 2,
+                "out": -1,
+                "form": "TRAPDOOR"
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:decorated_pot"
+                }
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:decorated_pot"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "furniture",
+            "blocks": [
+              {
+                "out": -1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": -1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": -1,
+                "fixture": {
+                  "block": "minecraft:crimson_trapdoor[facing=west,open=true,half=bottom]"
+                }
+              },
+              {
+                "right": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_trapdoor[facing=east,open=true,half=bottom]"
+                }
+              },
+              {
+                "out": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "out": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "furniture",
+            "blocks": [
+              {
+                "out": -1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": -1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": -1,
+                "fixture": {
+                  "block": "minecraft:crimson_trapdoor[facing=west,open=true,half=bottom]"
+                }
+              },
+              {
+                "right": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_trapdoor[facing=east,open=true,half=bottom]"
+                }
+              },
+              {
+                "out": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "out": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "up": 2,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "furniture",
+            "blocks": [
+              {
+                "out": -1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": -1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": -1,
+                "fixture": {
+                  "block": "minecraft:crimson_trapdoor[facing=west,open=true,half=bottom]"
+                }
+              },
+              {
+                "right": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_trapdoor[facing=east,open=true,half=bottom]"
+                }
+              },
+              {
+                "out": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "out": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:brown_mushroom_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:chest"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "decay": {
+          "from": 0.3401
+        }
+      },
+      "choose": [
+        {
+          "part": {
+            "role": "furniture",
+            "blocks": [
+              {
+                "out": -1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": -1,
+                "role": "furniture",
+                "form": "SLAB"
+              },
+              {
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "role": "furniture",
+                "form": "SLAB"
+              },
+              {
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": -1,
+                "fixture": {
+                  "block": "minecraft:crimson_trapdoor[facing=west,open=true,half=bottom]"
+                }
+              },
+              {
+                "right": 3,
+                "fixture": {
+                  "block": "minecraft:crimson_trapdoor[facing=north,open=false,half=bottom]"
+                }
+              },
+              {
+                "out": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "furniture",
+            "blocks": [
+              {
+                "out": -1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": -1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB"
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB"
+              },
+              {
+                "right": 2,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:crimson_trapdoor[facing=east,open=true,half=bottom]"
+                }
+              },
+              {
+                "right": -1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_trapdoor[facing=west,open=false,half=bottom]"
+                }
+              },
+              {
+                "right": 1,
+                "out": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:barrel[facing=up]"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 3
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation",
+      "furniture",
+      "fence"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "BELOW",
+        "chance": 0.9,
+        "block": "minecraft:weeping_vines",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation",
+          "frame",
+          "roof"
+        ],
+        "takes": "climber",
+        "length": [
+          1,
+          4
+        ],
+        "pattern": "PATCHES",
+        "scale": 2
+      },
+      {
+        "at": "SIDE",
+        "chance": 0.25,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "lichen",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

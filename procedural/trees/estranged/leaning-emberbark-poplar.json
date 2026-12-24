@@ -1,0 +1,52 @@
+{
+  "variants": 16,
+  "seed": 263202,
+  "params": [
+    {
+      "name": "size",
+      "value": [0.9, 1.12]
+    },
+    {
+      "name": "leaf",
+      "value": [0.96, 1.1]
+    }
+  ],
+  "materials": [
+    {
+      "role": "heartwood",
+      "block": "minecraft:warped_stem"
+    },
+    {
+      "role": "crown",
+      "block": "minecraft:warped_wart_block"
+    }
+  ],
+  "parts": [
+    "snippet/trees/leaning-poplar"
+  ],
+  "rootRole": "heartwood",
+  "canopyRole": "crown",
+  "rootExtension": 3,
+  "leafDecay": true,
+  "joined": true,
+  "decorations": [
+    {
+      "on": [
+        "heartwood"
+      ],
+      "at": "SIDE",
+      "block": "minecraft:shroomlight",
+      "chance": 0.02,
+      "max": 2
+    },
+    {
+      "on": [
+        "crown"
+      ],
+      "at": "BELOW",
+      "block": "minecraft:shroomlight",
+      "chance": 0.045,
+      "max": 5
+    }
+  ]
+}

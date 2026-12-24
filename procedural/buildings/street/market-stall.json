@@ -1,0 +1,1990 @@
+{
+  "variants": 6,
+  "seed": 138,
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "takes": "masonry",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "hung_light",
+      "block": "minecraft:lantern[hanging=true]"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "role": "fence",
+            "blocks": [
+              {
+                "right": -2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "out": 2,
+                "role": "cloth"
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "out": 1,
+                "role": "cloth"
+              },
+              {
+                "right": -2,
+                "up": 4,
+                "role": "cloth"
+              },
+              {
+                "right": -2,
+                "up": 4,
+                "out": -1,
+                "role": "cloth"
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 3,
+                "out": 2,
+                "role": "cloth"
+              },
+              {
+                "up": 3,
+                "out": 1,
+                "role": "cloth"
+              },
+              {
+                "up": 4,
+                "role": "cloth"
+              },
+              {
+                "up": 4,
+                "out": -1,
+                "role": "cloth"
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": 2,
+                "role": "cloth"
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": 1,
+                "role": "cloth"
+              },
+              {
+                "right": 2,
+                "up": 4,
+                "role": "cloth"
+              },
+              {
+                "right": 2,
+                "up": 4,
+                "out": -1,
+                "role": "cloth"
+              },
+              {
+                "right": -1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "out": 1,
+                "role": "plants"
+              },
+              {
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:candle[candles=3]"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": 1,
+                "role": "plants"
+              },
+              {
+                "right": -1,
+                "out": -1,
+                "role": "furniture"
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "out": -1,
+                "role": "furniture",
+                "form": "TRAPDOOR"
+              },
+              {
+                "right": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:decorated_pot"
+                }
+              },
+              {
+                "up": 3,
+                "role": "hung_light"
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "fence",
+            "blocks": [
+              {
+                "right": -2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "out": 1,
+                "role": "cloth"
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "role": "cloth"
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "out": -1,
+                "role": "cloth"
+              },
+              {
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 3,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "out": 1,
+                "role": "cloth"
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "role": "cloth"
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "out": -1,
+                "role": "cloth"
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "out": -1,
+                "role": "furniture"
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "out": -1,
+                "role": "furniture",
+                "form": "TRAPDOOR"
+              },
+              {
+                "right": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:decorated_pot"
+                }
+              },
+              {
+                "up": 2,
+                "role": "hung_light"
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "fence",
+            "blocks": [
+              {
+                "right": -3,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -3,
+                "up": 1,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -3,
+                "up": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -3,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -3,
+                "up": 1,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -3,
+                "up": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -3,
+                "up": 3,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 3,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 3,
+                "up": 1,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 3,
+                "up": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 3,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 3,
+                "up": 1,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 3,
+                "up": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 3,
+                "up": 3,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -3,
+                "up": 3,
+                "out": 2,
+                "role": "cloth"
+              },
+              {
+                "right": -3,
+                "up": 3,
+                "out": 1,
+                "role": "cloth"
+              },
+              {
+                "right": -3,
+                "up": 4,
+                "role": "cloth"
+              },
+              {
+                "right": -3,
+                "up": 4,
+                "out": -1,
+                "role": "cloth"
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "out": 2,
+                "role": "cloth"
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "out": 1,
+                "role": "cloth"
+              },
+              {
+                "right": -2,
+                "up": 4,
+                "role": "cloth"
+              },
+              {
+                "right": -2,
+                "up": 4,
+                "out": -1,
+                "role": "cloth"
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 3,
+                "out": 2,
+                "role": "cloth"
+              },
+              {
+                "up": 3,
+                "out": 1,
+                "role": "cloth"
+              },
+              {
+                "up": 4,
+                "role": "cloth"
+              },
+              {
+                "up": 4,
+                "out": -1,
+                "role": "cloth"
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": 2,
+                "role": "cloth"
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": 1,
+                "role": "cloth"
+              },
+              {
+                "right": 2,
+                "up": 4,
+                "role": "cloth"
+              },
+              {
+                "right": 2,
+                "up": 4,
+                "out": -1,
+                "role": "cloth"
+              },
+              {
+                "right": 3,
+                "up": 3,
+                "out": 2,
+                "role": "cloth"
+              },
+              {
+                "right": 3,
+                "up": 3,
+                "out": 1,
+                "role": "cloth"
+              },
+              {
+                "right": 3,
+                "up": 4,
+                "role": "cloth"
+              },
+              {
+                "right": 3,
+                "up": 4,
+                "out": -1,
+                "role": "cloth"
+              },
+              {
+                "right": -2,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": -1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 2,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:potted_wither_rose"
+                }
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:flower_pot"
+                }
+              },
+              {
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:candle[candles=4]"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": 1,
+                "role": "plants"
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:decorated_pot"
+                }
+              },
+              {
+                "right": -2,
+                "out": -1,
+                "role": "furniture"
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "out": -1,
+                "role": "furniture",
+                "form": "TRAPDOOR"
+              },
+              {
+                "right": 2,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:decorated_pot"
+                }
+              },
+              {
+                "up": 3,
+                "role": "hung_light"
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "fence",
+            "blocks": [
+              {
+                "right": -2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": -2,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": -2,
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": 2,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": 2,
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": -1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:decorated_pot"
+                }
+              },
+              {
+                "right": -1,
+                "out": -1,
+                "role": "furniture"
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "out": -1,
+                "role": "furniture",
+                "form": "TRAPDOOR"
+              },
+              {
+                "right": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:decorated_pot"
+                }
+              },
+              {
+                "up": 3,
+                "role": "hung_light"
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "fence",
+            "blocks": [
+              {
+                "right": -2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "up": 3,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "out": 1,
+                "role": "plants"
+              },
+              {
+                "up": 1,
+                "out": 1,
+                "role": "plants"
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": 1,
+                "role": "plants"
+              },
+              {
+                "right": -1,
+                "out": -1,
+                "role": "furniture"
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "out": -1,
+                "role": "furniture",
+                "form": "TRAPDOOR"
+              },
+              {
+                "right": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:decorated_pot"
+                }
+              },
+              {
+                "up": 2,
+                "role": "hung_light"
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "fence",
+            "blocks": [
+              {
+                "right": -3,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -3,
+                "up": 1,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -3,
+                "up": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -3,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -3,
+                "up": 1,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -3,
+                "up": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -3,
+                "up": 3,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 3,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 3,
+                "up": 1,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 3,
+                "up": 2,
+                "out": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 3,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 3,
+                "up": 1,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 3,
+                "up": 2,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 3,
+                "up": 3,
+                "out": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -3,
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -3,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -3,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -3,
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -2,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": -1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": 2,
+                "out": 1,
+                "role": "furniture",
+                "form": "SLAB",
+                "upper": true
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:decorated_pot"
+                }
+              },
+              {
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:candle[candles=2]"
+                }
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:potted_crimson_fungus"
+                }
+              },
+              {
+                "right": -2,
+                "out": -1,
+                "role": "furniture"
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "out": -1,
+                "role": "furniture",
+                "form": "TRAPDOOR"
+              },
+              {
+                "right": 2,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:decorated_pot"
+                }
+              },
+              {
+                "up": 3,
+                "role": "hung_light"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 3
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "BELOW",
+        "chance": 0.9,
+        "block": "minecraft:weeping_vines",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation",
+          "frame",
+          "roof"
+        ],
+        "takes": "climber",
+        "length": [
+          1,
+          4
+        ],
+        "pattern": "PATCHES",
+        "scale": 2
+      },
+      {
+        "at": "SIDE",
+        "chance": 0.25,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "lichen",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

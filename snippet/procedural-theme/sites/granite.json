@@ -1,0 +1,146 @@
+{
+  "name": "granite",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:basalt"
+          },
+          {
+            "block": "minecraft:smooth_basalt"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:magma_block",
+          "chance": [
+            [
+              0,
+              0.35
+            ],
+            [
+              0.6,
+              0.12
+            ],
+            [
+              1,
+              0.05
+            ]
+          ],
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "ANY"
+        }
+      ]
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "slab",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_slab"
+          },
+          {
+            "block": "minecraft:blackstone_slab"
+          }
+        ]
+      }
+    },
+    {
+      "role": "stairs",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone_stairs[facing=north,half=bottom]"
+          },
+          {
+            "block": "minecraft:polished_blackstone_stairs[facing=north,half=bottom]"
+          }
+        ]
+      }
+    },
+    {
+      "role": "wall",
+      "block": "minecraft:blackstone_wall"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:polished_basalt"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:lantern"
+    },
+    {
+      "role": "fire",
+      "block": "minecraft:campfire[lit=true]"
+    },
+    {
+      "role": "growth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_roots",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:crimson_fungus"
+          }
+        ]
+      }
+    },
+    {
+      "role": "dead_wood",
+      "block": "minecraft:stripped_crimson_hyphae"
+    },
+    {
+      "role": "dead_twig",
+      "block": "minecraft:crimson_fence"
+    }
+  ]
+}

@@ -100,21 +100,6 @@
     "snippet/object-placer/basalt/obelisk-paint-c0-005"
   ],
   "decorators": [
-    {
-      "chance": 1,
-      "variance": {
-        "style": "NOWHERE",
-        "zoom": 0.23
-      },
-      "palette": [
-        {
-          "block": "minecraft:blackstone"
-        },
-        {
-          "block": "minecraft:air"
-        }
-      ]
-    },
     "snippet/decorator/shared/surface-quartz",
     "snippet/decorator/soul/bone-spike-overhang-c0-03"
   ],
@@ -137,5 +122,17 @@
     "slopeFade": 0.36,
     "fluidClearance": 8,
     "fluidFade": 24
-  }
+  },
+  "structures": [
+    {
+      "placementId": "generated-mines",
+      "structures": [
+        "generated/mine/northern-mine"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 40,
+      "separation": 16,
+      "salt": 7307
+    }
+  ]
 }

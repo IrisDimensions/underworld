@@ -1,0 +1,428 @@
+{
+  "variants": 24,
+  "seed": 7213,
+  "materials": [
+    {
+      "role": "sulfur",
+      "block": "minecraft:blackstone",
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -1},
+              {"right": -1},
+              {"up": 0},
+              {"right": -1, "out": 1},
+              {"out": 1, "form": "SLAB"},
+              {"right": -1, "out": 2, "form": "SLAB"},
+              {"up": 1, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 4, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"up": 0},
+              {"right": 1},
+              {"right": 2, "form": "SLAB"},
+              {"right": -2, "out": 1, "form": "SLAB"},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1},
+              {"out": 2, "form": "SLAB"},
+              {"right": 1, "out": 2, "form": "SLAB"},
+              {"right": 2, "out": 2, "form": "SLAB"},
+              {"up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 1, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 1, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 2, "up": 1, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 2, "up": 2, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 2, "up": 3, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 4, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"up": 0},
+              {"right": 1},
+              {"right": 2, "form": "SLAB"},
+              {"out": 1},
+              {"right": 1, "out": 1, "form": "SLAB"},
+              {"out": 2, "form": "SLAB"},
+              {"up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 4, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 5, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -1},
+              {"right": 1, "out": -1},
+              {"right": 2, "out": -1, "form": "SLAB"},
+              {"right": -1, "form": "SLAB"},
+              {"up": 0},
+              {"right": 1},
+              {"right": 2},
+              {"out": 1, "form": "SLAB"},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1},
+              {"up": 1, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 2, "up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 1, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 2, "up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 4, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -1},
+              {"right": 1, "out": -1, "form": "SLAB"},
+              {"up": 0},
+              {"right": 1},
+              {"right": 2},
+              {"out": 1, "form": "SLAB"},
+              {"right": 1, "out": 1},
+              {"right": 1, "out": 2, "form": "SLAB"},
+              {"up": 1, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 2, "up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 2, "up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 4, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -2, "out": -1, "form": "SLAB"},
+              {"right": -1, "out": -1},
+              {"out": -1, "form": "SLAB"},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1, "form": "SLAB"},
+              {"right": -1, "out": 1},
+              {"out": 1, "form": "SLAB"},
+              {"right": -1, "up": 1, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 1, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 2, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 3, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 3, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 4, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -1, "form": "SLAB"},
+              {"out": -1},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1, "form": "SLAB"},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"right": -1, "up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 1, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 1, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 1, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 2, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 3, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 4, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -1},
+              {"right": 1, "out": -1, "form": "SLAB"},
+              {"right": -1, "form": "SLAB"},
+              {"up": 0},
+              {"right": 1},
+              {"right": 2, "form": "SLAB"},
+              {"out": 1, "form": "SLAB"},
+              {"up": 1, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 4, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 5, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"right": 1, "out": -1, "form": "SLAB"},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1},
+              {"right": -2, "out": 1, "form": "SLAB"},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"up": 1, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 1, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 4, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -1},
+              {"right": -2, "form": "SLAB"},
+              {"right": -1, "form": "SLAB"},
+              {"up": 0},
+              {"right": -3, "out": 1, "form": "SLAB"},
+              {"right": -2, "out": 1},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": -2, "out": 2, "form": "SLAB"},
+              {"up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 1, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 1, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 3, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 4, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -1, "form": "SLAB"},
+              {"right": -1},
+              {"up": 0},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": -1, "up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 1, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 4, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -2, "form": "SLAB"},
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1},
+              {"right": -1, "out": 1, "form": "SLAB"},
+              {"right": 1, "out": 1},
+              {"right": -1, "up": 1, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 2, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 4, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -2, "out": -2},
+              {"right": -1, "out": -2},
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"up": 0},
+              {"right": -2, "up": 1, "out": -2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -2, "up": 2, "out": -2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -2, "up": 3, "out": -2, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": 1, "out": -2},
+              {"out": -1},
+              {"right": 1, "out": -1},
+              {"up": 0},
+              {"right": 1, "up": 1, "out": -2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 2, "out": -2, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -3},
+              {"right": -2},
+              {"right": -1},
+              {"up": 0},
+              {"right": -3, "up": 1, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"up": 0},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1},
+              {"right": 3, "out": 1},
+              {"right": 3, "up": 1, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 3, "up": 2, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 3, "up": 3, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -3},
+              {"right": -1, "out": -2},
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"up": 0},
+              {"right": -1, "up": 1, "out": -3},
+              {"right": -1, "up": 2, "out": -3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 3, "out": -3, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"up": 0},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": -1, "out": 2},
+              {"right": -1, "out": 3},
+              {"right": -1, "up": 1, "out": 3},
+              {"right": -1, "up": 2, "out": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 3, "out": 3, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -2, "out": -2},
+              {"right": -1, "out": -2},
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"up": 0},
+              {"right": -2, "up": 1, "out": -2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -2, "up": 2, "out": -2, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ],
+            "mode": "FILL"
+          }
+        },
+        {
+          "part": {}
+        }
+      ]
+    }
+  ]
+}

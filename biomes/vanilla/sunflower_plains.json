@@ -69,5 +69,90 @@
   "decorators": [
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/mountains/amp30-perlin-crack448"
+  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
+  "structures": [
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/stone-circle/frozen-stone-circle",
+        "generated/graveyard/northern-graveyard",
+        "generated/temple/mountain-temple",
+        "generated/camp/plains-camp"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 24,
+      "separation": 10,
+      "salt": 7301
+    },
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/frozen-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 48,
+      "separation": 20,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/ruined-town/ruined-frozen-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 64,
+      "separation": 28,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-ruined-towns",
+      "structures": [
+        "generated/ruined-town/ruined-frozen-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 72,
+      "separation": 32,
+      "salt": 7304
+    },
+    {
+      "placementId": "generated-forts",
+      "structures": [
+        "generated/ruined-fort/ruined-northern-fort"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7305
+    },
+    {
+      "placementId": "generated-walled-towns",
+      "structures": [
+        "generated/ruined-walled-town/ruined-northern-walled-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 48,
+      "separation": 22,
+      "salt": 7308
+    },
+    {
+      "placementId": "generated-castles",
+      "structures": [
+        "generated/castle/frozen-castle"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7309
+    },
+    {
+      "placementId": "generated-ruins",
+      "structures": [
+        "generated/menhir/frozen-menhir"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 16,
+      "separation": 6,
+      "salt": 7311
+    }
+  ]
 }

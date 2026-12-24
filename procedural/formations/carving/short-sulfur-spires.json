@@ -1,0 +1,390 @@
+{
+  "variants": 10,
+  "seed": 260202,
+  "materials": [
+    {
+      "role": "sulfur",
+      "block": "minecraft:blackstone",
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab"
+      }
+    },
+    {
+      "role": "band",
+      "block": "minecraft:red_nether_bricks",
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -2},
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"right": 1, "out": -1},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1},
+              {"right": 2},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"up": 1, "out": -2, "form": "SLAB"},
+              {"right": -1, "up": 1, "out": -1},
+              {"up": 1, "out": -1},
+              {"right": -1, "up": 1},
+              {"up": 1},
+              {"right": 1, "up": 1},
+              {"up": 1, "out": 1},
+              {"right": 1, "up": 1, "out": 1, "form": "SLAB"},
+              {"up": 2, "out": -1, "role": "band"},
+              {"right": -1, "up": 2, "role": "band", "form": "STAIRS", "turn": 90},
+              {"up": 2, "role": "band"},
+              {"right": 1, "up": 2, "role": "band"},
+              {"up": 2, "out": 1, "role": "band", "form": "STAIRS"},
+              {"up": 3},
+              {"right": 1, "up": 3, "form": "STAIRS", "turn": 270},
+              {"up": 4, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 5, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 6, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1},
+              {"right": 2},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1},
+              {"right": 3, "out": 1},
+              {"right": 2, "out": 2},
+              {"up": 1, "out": -1},
+              {"right": -1, "up": 1},
+              {"up": 1},
+              {"right": 1, "up": 1},
+              {"right": 2, "up": 1},
+              {"right": -1, "up": 1, "out": 1, "form": "SLAB"},
+              {"up": 1, "out": 1},
+              {"right": 1, "up": 1, "out": 1},
+              {"right": 2, "up": 1, "out": 1},
+              {"right": 3, "up": 1, "out": 1, "form": "SLAB"},
+              {"up": 2, "out": -1, "form": "STAIRS", "turn": 180},
+              {"right": -1, "up": 2},
+              {"up": 2},
+              {"right": 1, "up": 2},
+              {"right": 2, "up": 2, "form": "STAIRS", "turn": 270},
+              {"right": 2, "up": 2, "out": 1},
+              {"right": -1, "up": 3, "form": "STAIRS", "turn": 90},
+              {"up": 3},
+              {"right": 2, "up": 3, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 4},
+              {"right": 2, "up": 4, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 5, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 6, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -1},
+              {"right": 1, "out": -1},
+              {"right": -2},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1},
+              {"right": 2},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1},
+              {"right": 1, "up": 1, "out": -1},
+              {"right": -2, "up": 1, "form": "SLAB"},
+              {"right": -1, "up": 1},
+              {"up": 1},
+              {"right": 1, "up": 1},
+              {"right": 2, "up": 1},
+              {"up": 1, "out": 1},
+              {"right": 1, "up": 1, "out": 1},
+              {"right": 1, "up": 2, "out": -1, "form": "STAIRS", "turn": 180},
+              {"right": -1, "up": 2, "form": "STAIRS", "turn": 90},
+              {"up": 2},
+              {"right": 1, "up": 2},
+              {"right": 2, "up": 2, "form": "STAIRS", "turn": 270},
+              {"up": 2, "out": 1, "form": "STAIRS", "turn": 90},
+              {"right": 1, "up": 2, "out": 1},
+              {"right": 1, "up": 3, "role": "band"},
+              {"right": 1, "up": 4},
+              {"right": 1, "up": 5, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 1, "up": 6, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"right": 1, "out": -1},
+              {"right": -2},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1},
+              {"right": -2, "out": 1},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"right": -1, "out": 2},
+              {"right": -1, "up": 1, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 1, "out": -1},
+              {"right": -1, "up": 1},
+              {"up": 1},
+              {"right": 1, "up": 1},
+              {"right": -1, "up": 1, "out": 1},
+              {"up": 1, "out": 1},
+              {"right": -1, "up": 1, "out": 2, "form": "SLAB"},
+              {"right": -1, "up": 2, "out": -1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2, "out": -1, "form": "STAIRS", "turn": 180},
+              {"up": 2},
+              {"right": 1, "up": 2, "form": "STAIRS", "turn": 270},
+              {"right": -1, "up": 2, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 3, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 4, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 4, "out": 1, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -1},
+              {"right": 1, "out": -1},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1},
+              {"right": 2},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1},
+              {"out": 2},
+              {"right": 1, "out": 2},
+              {"up": 1, "out": -1},
+              {"right": -1, "up": 1},
+              {"up": 1},
+              {"right": 1, "up": 1},
+              {"right": 2, "up": 1},
+              {"right": -1, "up": 1, "out": 1},
+              {"up": 1, "out": 1},
+              {"right": 1, "up": 1, "out": 1},
+              {"right": 1, "up": 1, "out": 2, "form": "SLAB"},
+              {"right": -1, "up": 2, "role": "band", "form": "STAIRS", "turn": 90},
+              {"up": 2, "role": "band"},
+              {"right": 1, "up": 2, "role": "band"},
+              {"right": 2, "up": 2, "role": "band", "form": "STAIRS", "turn": 270},
+              {"up": 2, "out": 1, "role": "band"},
+              {"right": 1, "up": 2, "out": 1, "role": "band"},
+              {"up": 3},
+              {"right": 1, "up": 3},
+              {"up": 3, "out": 1},
+              {"up": 4},
+              {"up": 4, "out": 1, "form": "SLAB"},
+              {"up": 5, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 6, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -1},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"out": 2},
+              {"right": -1, "up": 1},
+              {"up": 1},
+              {"right": 1, "up": 1},
+              {"up": 1, "out": 1},
+              {"right": 1, "up": 1, "out": 1, "form": "SLAB"},
+              {"right": -1, "up": 2},
+              {"up": 2},
+              {"right": 1, "up": 2, "form": "STAIRS", "turn": 270},
+              {"up": 2, "out": 1},
+              {"right": -1, "up": 3, "form": "STAIRS", "turn": 90},
+              {"up": 3},
+              {"up": 4, "role": "band"},
+              {"up": 5, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 6, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 7, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"right": 1, "out": -1},
+              {"right": -2},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1},
+              {"right": 2},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"up": 1, "out": -1},
+              {"right": 1, "up": 1, "out": -1, "form": "SLAB"},
+              {"right": -2, "up": 1, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": -1, "up": 1},
+              {"up": 1},
+              {"right": 1, "up": 1},
+              {"up": 1, "out": 1},
+              {"right": 1, "up": 1, "out": 1},
+              {"up": 2, "out": -1, "form": "STAIRS", "turn": 180},
+              {"right": -2, "up": 2, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 2},
+              {"right": 1, "up": 2},
+              {"up": 2, "out": 1},
+              {"up": 3},
+              {"right": 1, "up": 3, "form": "STAIRS", "turn": 270}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"out": -2},
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"right": 1, "out": -1},
+              {"right": -2},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1},
+              {"right": 2},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1},
+              {"out": 2},
+              {"right": 1, "out": 2},
+              {"up": 1, "out": -1},
+              {"right": 1, "up": 1, "out": -1},
+              {"right": -1, "up": 1},
+              {"up": 1},
+              {"right": 1, "up": 1},
+              {"right": 2, "up": 1},
+              {"right": -1, "up": 1, "out": 1},
+              {"up": 1, "out": 1},
+              {"right": 1, "up": 1, "out": 1},
+              {"right": 1, "up": 1, "out": 2, "form": "SLAB"},
+              {"right": 1, "up": 2, "out": -1, "role": "band", "form": "STAIRS", "turn": 270},
+              {"right": -1, "up": 2, "role": "band"},
+              {"up": 2, "role": "band"},
+              {"right": 1, "up": 2, "role": "band"},
+              {"right": 2, "up": 2, "role": "band", "form": "STAIRS", "turn": 270},
+              {"up": 2, "out": 1, "role": "band"},
+              {"right": -1, "up": 3, "form": "STAIRS", "turn": 90},
+              {"up": 3},
+              {"up": 3, "out": 1, "form": "STAIRS"},
+              {"up": 4, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 5, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 6, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"right": 1, "out": -1},
+              {"right": 2, "out": -1},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1},
+              {"right": 2},
+              {"right": 3},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"right": 2, "out": 1},
+              {"up": 1, "out": -1},
+              {"right": 1, "up": 1, "out": -1, "form": "SLAB"},
+              {"right": -1, "up": 1},
+              {"up": 1},
+              {"right": 1, "up": 1},
+              {"right": 2, "up": 1},
+              {"up": 1, "out": 1},
+              {"right": -1, "up": 2, "form": "STAIRS", "turn": 90},
+              {"up": 2},
+              {"right": 2, "up": 2},
+              {"up": 2, "out": 1, "form": "STAIRS"},
+              {"up": 3},
+              {"right": 2, "up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 4, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 2, "up": 4, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 5, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"right": 2, "up": 5, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "sulfur",
+            "blocks": [
+              {"right": -1, "out": -1},
+              {"out": -1},
+              {"right": -2},
+              {"right": -1},
+              {"up": 0},
+              {"right": 1},
+              {"right": -1, "out": 1},
+              {"out": 1},
+              {"right": 1, "out": 1},
+              {"right": -1, "up": 1, "out": -1, "form": "SLAB"},
+              {"up": 1, "out": -1},
+              {"right": -1, "up": 1},
+              {"up": 1},
+              {"right": 1, "up": 1},
+              {"up": 2, "out": -1, "form": "STAIRS", "turn": 180},
+              {"up": 2},
+              {"right": 1, "up": 2, "form": "STAIRS", "turn": 270},
+              {"up": 3, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 4, "fixture": {"block": "minecraft:blackstone_wall"}},
+              {"up": 5, "fixture": {"block": "minecraft:blackstone_wall"}}
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

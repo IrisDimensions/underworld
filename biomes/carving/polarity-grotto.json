@@ -89,7 +89,6 @@
         "underworld/warped/clutter/shrub6"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.6
       }
@@ -110,7 +109,6 @@
         "underworld/warped/clutter/boulder2"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.6
       }
@@ -119,9 +117,6 @@
   "children": [
     "carving/polarity-grotto-child"
   ],
-  "childStyle": {
-    "style": "CELLULAR_IRIS_DOUBLE",
-    "zoom": 0.83
-  },
-  "childShrinkFactor": 1.44
+  "childStyle": "snippet/style/cave-rooms",
+  "childShrinkFactor": 1
 }

@@ -83,7 +83,6 @@
         "underworld/basalt/clutter/magmaspire3"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.75
       }
@@ -109,7 +108,6 @@
         "underworld/basalt/clutter/boulder4"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.75
       }
@@ -134,25 +132,21 @@
         "underworld/basalt/clutter/boulder9"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.75
       }
     }
   ],
   "caves": [
-    "noise/shared/rifts/ember-volcanic-y520",
+    "noise/shared/volcanic/ember-rifts",
     "shapes/volcanic/magma-tubes"
   ],
   "caveMinDepthBelowSurface": 10,
   "children": [
     "carving/volcanic-child"
   ],
-  "childStyle": {
-    "style": "PERLIN_IRIS",
-    "zoom": 1.34
-  },
-  "childShrinkFactor": 1.42,
+  "childStyle": "snippet/style/cave-rooms",
+  "childShrinkFactor": 1,
   "color": "#564D4B",
   "customDerivitives": [
     {

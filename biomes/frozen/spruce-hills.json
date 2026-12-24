@@ -90,9 +90,6 @@
         },
         "enabled": true
       },
-      "edit": [
-        "snippet/object-block-replacer/soul/warped-wart-to-warped-wart-perlin"
-      ],
       "place": [
         "underworld/soul/trees/spruce/levergreen1",
         "underworld/soul/trees/spruce/levergreen1",
@@ -108,8 +105,19 @@
     }
   ],
   "decorators": [
-    "snippet/decorator/soul/soul-soil-air-c1",
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
+  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
+  "structures": [
+    {
+      "placementId": "generated-mines",
+      "structures": [
+        "generated/mine/northern-mine"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 40,
+      "separation": 16,
+      "salt": 7307
+    }
+  ]
 }

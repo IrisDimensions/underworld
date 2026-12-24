@@ -1,0 +1,360 @@
+{
+  "variants": 3,
+  "seed": 134,
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "takes": "masonry",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "trim",
+      "takes": "masonry-trim",
+      "block": "minecraft:red_nether_bricks"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "role": "fence",
+            "blocks": [
+              {
+                "right": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 1,
+                "role": "furniture"
+              },
+              {
+                "up": 2,
+                "role": "furniture"
+              },
+              {
+                "up": 3,
+                "role": "roof",
+                "form": "SLAB"
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "role": "roof",
+                "form": "SLAB"
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "role": "roof",
+                "form": "SLAB"
+              },
+              {
+                "up": 2,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=south]",
+                  "sign": [
+                    "Notices"
+                  ]
+                }
+              },
+              {
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=south]",
+                  "sign": [
+                    "Wart pickers",
+                    "wanted at",
+                    "the farm"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "frame",
+            "blocks": [
+              {
+                "right": -1,
+                "role": "frame"
+              },
+              {
+                "right": 2,
+                "role": "frame"
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "role": "frame"
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "role": "frame"
+              },
+              {
+                "right": -1,
+                "up": 2,
+                "role": "frame"
+              },
+              {
+                "right": 2,
+                "up": 2,
+                "role": "frame"
+              },
+              {
+                "up": 1,
+                "role": "furniture"
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "role": "furniture"
+              },
+              {
+                "up": 2,
+                "role": "furniture"
+              },
+              {
+                "right": 1,
+                "up": 2,
+                "role": "furniture"
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "out": 1,
+                "role": "roof",
+                "form": "STAIRS"
+              },
+              {
+                "up": 3,
+                "out": 1,
+                "role": "roof",
+                "form": "STAIRS"
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "out": 1,
+                "role": "roof",
+                "form": "STAIRS"
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "out": 1,
+                "role": "roof",
+                "form": "STAIRS"
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "role": "roof",
+                "form": "STAIRS",
+                "turn": 180
+              },
+              {
+                "up": 3,
+                "role": "roof",
+                "form": "STAIRS",
+                "turn": 180
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "role": "roof",
+                "form": "STAIRS",
+                "turn": 180
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "role": "roof",
+                "form": "STAIRS",
+                "turn": 180
+              },
+              {
+                "up": 2,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=south]",
+                  "sign": [
+                    "Market day",
+                    "every week",
+                    "on the square"
+                  ]
+                }
+              },
+              {
+                "right": 1,
+                "up": 2,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=south]",
+                  "sign": [
+                    "Lost:",
+                    "one saddled strider"
+                  ]
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=south]",
+                  "sign": [
+                    "Rooms free",
+                    "at the inn"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "wall",
+            "blocks": [
+              {},
+              {
+                "up": 1
+              },
+              {
+                "up": 3,
+                "role": "trim",
+                "form": "SLAB"
+              },
+              {
+                "up": 2
+              },
+              {
+                "up": 2,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=south]",
+                  "sign": [
+                    "Town rules"
+                  ]
+                }
+              },
+              {
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=south]",
+                  "sign": [
+                    "No carts",
+                    "past the gate"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 2
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "BELOW",
+        "chance": 0.9,
+        "block": "minecraft:weeping_vines",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation",
+          "frame",
+          "roof"
+        ],
+        "takes": "climber",
+        "length": [
+          1,
+          4
+        ],
+        "pattern": "PATCHES",
+        "scale": 2
+      },
+      {
+        "at": "SIDE",
+        "chance": 0.25,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "lichen",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

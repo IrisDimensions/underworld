@@ -1,0 +1,91 @@
+{
+  "variants": 4,
+  "seed": 7142,
+  "themes": [
+    "snippet/procedural-theme/sites/grey-crypt"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "takes": "masonry",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 6
+          },
+          {
+            "block": "minecraft:smooth_basalt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "takes": "masonry-trim",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "window",
+      "block": "minecraft:iron_bars"
+    }
+  ],
+  "parts": [
+    {
+      "building": {
+        "width": 11,
+        "depth": 15,
+        "footprints": [
+          "RECTANGLE"
+        ],
+        "storeys": 1,
+        "storeyHeight": 6,
+        "frames": [
+          "PILASTERS"
+        ],
+        "doors": [
+          {
+            "width": 2,
+            "arched": true
+          }
+        ],
+        "windows": [
+          {
+            "width": 1,
+            "height": 2,
+            "chance": 0.4
+          }
+        ],
+        "openRoof": true,
+        "bay": 3,
+        "roofs": [
+          {
+            "shape": "GABLE",
+            "pitch": 1,
+            "ridge": "FRONT_TO_BACK"
+          }
+        ],
+        "roomSize": 400
+      }
+    }
+  ]
+}

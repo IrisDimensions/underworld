@@ -194,7 +194,6 @@
           "multiplier": 3
         }
       },
-      "zoom": 0.1,
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
@@ -219,7 +218,6 @@
     {
       "chance": 0.25,
       "stackMax": 1,
-      "zoom": 10,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -312,5 +310,17 @@
     "slopeFade": 0.4,
     "fluidClearance": 8,
     "fluidFade": 24
-  }
+  },
+  "structures": [
+    {
+      "placementId": "generated-mines",
+      "structures": [
+        "generated/mine/jungle-mine"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 40,
+      "separation": 16,
+      "salt": 7307
+    }
+  ]
 }

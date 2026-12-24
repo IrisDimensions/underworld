@@ -1,0 +1,159 @@
+{
+  "name": "frost",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:bone_block",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:smooth_quartz"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:soul_soil",
+          "chance": 0.4,
+          "pattern": "RANDOM",
+          "scale": 1,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:quartz_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:smooth_quartz",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:smooth_quartz_stairs",
+        "slab": "minecraft:smooth_quartz_slab",
+        "wall": "minecraft:polished_blackstone_wall"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:smooth_quartz",
+      "forms": {
+        "stairs": "minecraft:smooth_quartz_stairs",
+        "slab": "minecraft:smooth_quartz_slab",
+        "wall": "minecraft:polished_blackstone_wall"
+      }
+    },
+    {
+      "role": "slab",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:smooth_quartz_slab"
+          },
+          {
+            "block": "minecraft:quartz_slab"
+          }
+        ]
+      }
+    },
+    {
+      "role": "stairs",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:smooth_quartz_stairs[facing=north,half=bottom]"
+          },
+          {
+            "block": "minecraft:quartz_stairs[facing=north,half=bottom]"
+          }
+        ]
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_wall"
+          },
+          {
+            "block": "minecraft:blackstone_wall"
+          }
+        ]
+      }
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:quartz_pillar"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "fire",
+      "block": "minecraft:soul_campfire[lit=true]"
+    },
+    {
+      "role": "growth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:warped_roots"
+          },
+          {
+            "block": "minecraft:wither_rose"
+          }
+        ]
+      }
+    },
+    {
+      "role": "dead_wood",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "dead_twig",
+      "block": "minecraft:nether_brick_fence"
+    },
+    {
+      "role": "climber",
+      "block": "minecraft:air"
+    }
+  ]
+}

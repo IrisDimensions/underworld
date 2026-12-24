@@ -1,0 +1,152 @@
+{
+  "name": "marble",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:smooth_quartz",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:quartz_block",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:smooth_quartz",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:quartz_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:quartz_block"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:smooth_quartz_stairs",
+        "slab": "minecraft:smooth_quartz_slab",
+        "wall": "minecraft:red_nether_brick_wall"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:chiseled_quartz_block",
+      "forms": {
+        "stairs": "minecraft:smooth_quartz_stairs",
+        "slab": "minecraft:smooth_quartz_slab",
+        "wall": "minecraft:red_nether_brick_wall"
+      }
+    },
+    {
+      "role": "slab",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:smooth_quartz_slab"
+          },
+          {
+            "block": "minecraft:quartz_slab"
+          }
+        ]
+      }
+    },
+    {
+      "role": "stairs",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:smooth_quartz_stairs[facing=north,half=bottom]"
+          },
+          {
+            "block": "minecraft:quartz_stairs[facing=north,half=bottom]"
+          }
+        ]
+      }
+    },
+    {
+      "role": "wall",
+      "block": "minecraft:red_nether_brick_wall"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:quartz_pillar"
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_bricks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "light",
+      "block": "minecraft:lantern"
+    },
+    {
+      "role": "fire",
+      "block": "minecraft:soul_campfire[lit=true]"
+    },
+    {
+      "role": "growth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_roots",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:wither_rose"
+          }
+        ]
+      }
+    },
+    {
+      "role": "dead_wood",
+      "block": "minecraft:crimson_hyphae"
+    },
+    {
+      "role": "dead_twig",
+      "block": "minecraft:crimson_fence"
+    }
+  ]
+}

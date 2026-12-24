@@ -126,9 +126,6 @@
     {
       "chance": 0.15,
       "density": 2,
-      "edit": [
-        "snippet/object-block-replacer/shared/warped-wart-to-warped-wart"
-      ],
       "rotation": {
         "yAxis": {
           "min": 0,
@@ -192,9 +189,6 @@
     {
       "chance": 0.4,
       "density": 2,
-      "edit": [
-        "snippet/object-block-replacer/shared/warped-wart-to-warped-wart"
-      ],
       "rotation": {
         "yAxis": {
           "min": 0,
@@ -226,9 +220,6 @@
     {
       "chance": 0.02,
       "density": 1,
-      "edit": [
-        "snippet/object-block-replacer/shared/warped-wart-to-warped-wart"
-      ],
       "rotation": {
         "yAxis": {
           "min": 0,
@@ -281,7 +272,6 @@
     "snippet/decorator/shared/blackstone-buttons-c0-009",
     {
       "chance": 0.05,
-      "zoom": 0.3,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -313,5 +303,17 @@
       }
     ]
   },
-  "terrain3D": "snippet/terrain-3d/hills/amp22-nowhere-crack448"
+  "terrain3D": "snippet/terrain-3d/hilly/amp22-nowhere-crack448",
+  "structures": [
+    {
+      "placementId": "generated-ruins",
+      "structures": [
+        "generated/ruin/house-ruins"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 16,
+      "separation": 6,
+      "salt": 7311
+    }
+  ]
 }

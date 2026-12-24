@@ -137,7 +137,6 @@
     "snippet/decorator/basalt/wart-block-fungus-fire-c0-345",
     {
       "chance": 0.325,
-      "zoom": 10,
       "palette": [
         {
           "block": "minecraft:fire",
@@ -170,5 +169,17 @@
     "slopeFade": 0.36,
     "fluidClearance": 8,
     "fluidFade": 24
-  }
+  },
+  "structures": [
+    {
+      "placementId": "generated-mines",
+      "structures": [
+        "generated/mine/jungle-mine"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 40,
+      "separation": 16,
+      "salt": 7307
+    }
+  ]
 }

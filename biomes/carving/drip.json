@@ -95,25 +95,21 @@
         "underworld/soul/clutter/boulder15"
       ],
       "bottom": true,
-      "force": true,
       "scale": {
         "size": 0.75
       }
     }
   ],
   "caves": [
-    "noise/shared/ravines/drip-deep-y700",
+    "noise/shared/stone/ravine-chambers",
     "shapes/stone/dripstone-cathedral"
   ],
   "caveMinDepthBelowSurface": 10,
   "children": [
     "carving/drip-child"
   ],
-  "childStyle": {
-    "style": "SIMPLEX",
-    "zoom": 0.62
-  },
-  "childShrinkFactor": 1.3,
+  "childStyle": "snippet/style/cave-rooms",
+  "childShrinkFactor": 1,
   "color": "#5C6F74",
   "customDerivitives": [
     {

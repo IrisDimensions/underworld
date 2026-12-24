@@ -1,0 +1,1532 @@
+{
+  "variants": 8,
+  "seed": 154,
+  "params": [
+    {
+      "name": "width",
+      "whole": true,
+      "value": [
+        11,
+        15
+      ]
+    },
+    {
+      "name": "depth",
+      "whole": true,
+      "value": [
+        10,
+        13
+      ]
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "takes": "masonry",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "gable",
+      "takes": "boards",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "beam",
+      "block": "minecraft:crimson_stem[axis=z]"
+    },
+    {
+      "role": "crossbar",
+      "block": "minecraft:stripped_crimson_stem[axis=x]"
+    },
+    {
+      "role": "crate",
+      "block": "minecraft:stripped_crimson_hyphae"
+    }
+  ],
+  "parts": [
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": {
+          "param": "depth",
+          "times": 0.5,
+          "plus": 1
+        }
+      }
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "children": [
+              {
+                "role": "wall",
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "height": 9,
+                  "walls": 1,
+                  "floor": true
+                },
+                "offset": {
+                  "y": -9
+                }
+              },
+              {
+                "role": "wall",
+                "blocks": [
+                  {
+                    "up": -1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -2,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -3,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -4,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -5,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -6,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -7,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -8,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  }
+                ],
+                "offset": {
+                  "y": 0
+                }
+              },
+              {
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": 1,
+                    "up": -8,
+                    "fixture": {
+                      "block": "minecraft:chest",
+                      "loot": [
+                        "buildings/mine"
+                      ]
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "up": -8,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:soul_lantern"
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "fence",
+                "blocks": [
+                  {
+                    "right": -2,
+                    "out": -2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "out": -1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "out": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "out": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "out": -2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "out": -1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "out": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "out": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -1,
+                    "out": -2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "out": -2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 1,
+                    "out": -2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -1,
+                    "out": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "out": 2,
+                    "form": "FENCE_GATE"
+                  },
+                  {
+                    "right": 1,
+                    "out": 2,
+                    "form": "FENCE"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "wall",
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "height": 12,
+                  "walls": 1,
+                  "floor": true
+                },
+                "offset": {
+                  "y": -12
+                }
+              },
+              {
+                "role": "wall",
+                "blocks": [
+                  {
+                    "up": -1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -2,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -3,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -4,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -5,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -6,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -7,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -8,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -9,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -10,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  },
+                  {
+                    "up": -11,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:ladder[facing=south]"
+                    }
+                  }
+                ],
+                "offset": {
+                  "y": 0
+                }
+              },
+              {
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "right": 1,
+                    "up": -11,
+                    "fixture": {
+                      "block": "minecraft:chest",
+                      "loot": [
+                        "buildings/mine"
+                      ]
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "up": -11,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:soul_lantern"
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "fence",
+                "blocks": [
+                  {
+                    "right": -2,
+                    "out": -2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "out": -1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "out": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "out": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "out": -2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "out": -1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "out": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "out": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -1,
+                    "out": -2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "out": -2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 1,
+                    "out": -2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -1,
+                    "out": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "out": 2,
+                    "form": "FENCE_GATE"
+                  },
+                  {
+                    "right": 1,
+                    "out": 2,
+                    "form": "FENCE"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "children": [
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 5,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5
+                  }
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 5,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -1
+                  }
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 5,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -1
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5
+                  }
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 5,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -1
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -1
+                  }
+                }
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "y": 5
+                },
+                "roof": {
+                  "width": {
+                    "param": "width"
+                  },
+                  "depth": {
+                    "param": "depth"
+                  },
+                  "overhang": 1,
+                  "shape": "GABLE",
+                  "ridge": "SIDEWAYS"
+                }
+              },
+              {
+                "role": "fence",
+                "blocks": [
+                  {
+                    "right": -2,
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 4,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": -1,
+                    "up": 4,
+                    "role": "crossbar"
+                  },
+                  {
+                    "up": 4,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": 2,
+                    "up": 4,
+                    "role": "crossbar"
+                  },
+                  {
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "form": "FENCE"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 6,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5
+                  }
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 6,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -1
+                  }
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 6,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -1
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5
+                  }
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 6,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -1
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -1
+                  }
+                }
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "y": 6
+                },
+                "roof": {
+                  "width": {
+                    "param": "width"
+                  },
+                  "depth": {
+                    "param": "depth"
+                  },
+                  "overhang": 1,
+                  "shape": "GABLE",
+                  "pitch": 0.5,
+                  "ridge": "FRONT_TO_BACK"
+                }
+              },
+              {
+                "role": "fence",
+                "blocks": [
+                  {
+                    "right": -2,
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 4,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 4,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 5,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": -1,
+                    "up": 5,
+                    "role": "crossbar"
+                  },
+                  {
+                    "up": 5,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": 1,
+                    "up": 5,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": 2,
+                    "up": 5,
+                    "role": "crossbar"
+                  },
+                  {
+                    "up": 4,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 3,
+                    "form": "FENCE"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 6,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": -3,
+                  "z": -3
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 6,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": -3,
+                  "z": 3
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 6,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": 3,
+                  "z": -3
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 6,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": 3,
+                  "z": 3
+                }
+              },
+              {
+                "role": "frame",
+                "box": {
+                  "width": 7,
+                  "depth": 1,
+                  "height": 1
+                },
+                "offset": {
+                  "y": 6,
+                  "z": -3
+                }
+              },
+              {
+                "role": "frame",
+                "box": {
+                  "width": 7,
+                  "depth": 1,
+                  "height": 1
+                },
+                "offset": {
+                  "y": 6,
+                  "z": 3
+                }
+              },
+              {
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "depth": 7,
+                  "height": 1
+                },
+                "offset": {
+                  "y": 6,
+                  "x": -3
+                }
+              },
+              {
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "depth": 7,
+                  "height": 1
+                },
+                "offset": {
+                  "y": 6,
+                  "x": 3
+                }
+              },
+              {
+                "role": "fence",
+                "blocks": [
+                  {
+                    "right": -2,
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 4,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 5,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 4,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 5,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 6,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": -1,
+                    "up": 6,
+                    "role": "crossbar"
+                  },
+                  {
+                    "up": 6,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": 1,
+                    "up": 6,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": 2,
+                    "up": 6,
+                    "role": "crossbar"
+                  },
+                  {
+                    "up": 5,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 4,
+                    "form": "FENCE"
+                  }
+                ]
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "y": 7
+                },
+                "roof": {
+                  "width": 7,
+                  "depth": 7,
+                  "shape": "HIP",
+                  "pitch": 1,
+                  "overhang": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 8,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": -3,
+                  "z": -3
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 8,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": -3,
+                  "z": 3
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 8,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": 3,
+                  "z": -3
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 8,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": 3,
+                  "z": 3
+                }
+              },
+              {
+                "role": "frame",
+                "box": {
+                  "width": 7,
+                  "depth": 1,
+                  "height": 1
+                },
+                "offset": {
+                  "y": 8,
+                  "z": -3
+                }
+              },
+              {
+                "role": "frame",
+                "box": {
+                  "width": 7,
+                  "depth": 1,
+                  "height": 1
+                },
+                "offset": {
+                  "y": 8,
+                  "z": 3
+                }
+              },
+              {
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "depth": 7,
+                  "height": 1
+                },
+                "offset": {
+                  "y": 8,
+                  "x": -3
+                }
+              },
+              {
+                "role": "frame",
+                "box": {
+                  "width": 1,
+                  "depth": 7,
+                  "height": 1
+                },
+                "offset": {
+                  "y": 8,
+                  "x": 3
+                }
+              },
+              {
+                "role": "fence",
+                "blocks": [
+                  {
+                    "right": -2,
+                    "up": 8,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": -1,
+                    "up": 8,
+                    "role": "crossbar"
+                  },
+                  {
+                    "up": 8,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": 1,
+                    "up": 8,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": 2,
+                    "up": 8,
+                    "role": "crossbar"
+                  },
+                  {
+                    "up": 7,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 6,
+                    "form": "FENCE"
+                  }
+                ]
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "y": 9
+                },
+                "roof": {
+                  "width": 7,
+                  "depth": 7,
+                  "shape": "HIP",
+                  "pitch": 1,
+                  "overhang": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 5,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5
+                  }
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 5,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": -0.5
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -1
+                  }
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 5,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -1
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": -0.5
+                  }
+                }
+              },
+              {
+                "role": "frame",
+                "stem": {
+                  "length": 5,
+                  "radius": 0.5,
+                  "section": "SQUARE"
+                },
+                "offset": {
+                  "x": {
+                    "param": "width",
+                    "times": 0.5,
+                    "plus": -1
+                  },
+                  "z": {
+                    "param": "depth",
+                    "times": 0.5,
+                    "plus": -1
+                  }
+                }
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "y": 5
+                },
+                "roof": {
+                  "width": {
+                    "param": "width"
+                  },
+                  "depth": {
+                    "param": "depth"
+                  },
+                  "overhang": 1,
+                  "shape": "GAMBREL",
+                  "ridge": "SIDEWAYS"
+                }
+              },
+              {
+                "role": "fence",
+                "blocks": [
+                  {
+                    "right": -2,
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 1,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 2,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 4,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": -1,
+                    "up": 4,
+                    "role": "crossbar"
+                  },
+                  {
+                    "up": 4,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "crossbar"
+                  },
+                  {
+                    "right": 2,
+                    "up": 4,
+                    "role": "crossbar"
+                  },
+                  {
+                    "up": 3,
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "form": "FENCE"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "role": "furniture",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:smithing_table"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:chest",
+            "loot": [
+              "buildings/mine"
+            ]
+          }
+        },
+        {
+          "right": 2,
+          "role": "crate"
+        },
+        {
+          "right": 2,
+          "up": 1,
+          "role": "crate"
+        },
+        {
+          "right": 2,
+          "up": 2,
+          "role": "crate"
+        },
+        {
+          "right": 4,
+          "fixture": {
+            "block": "minecraft:quartz_block"
+          }
+        },
+        {
+          "right": 5,
+          "fixture": {
+            "block": "minecraft:raw_gold_block"
+          }
+        },
+        {
+          "right": 4,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:quartz_block"
+          }
+        }
+      ],
+      "offset": {
+        "x": {
+          "param": "width",
+          "times": -0.5,
+          "plus": 2
+        },
+        "z": {
+          "param": "depth",
+          "times": -0.5,
+          "plus": 1
+        }
+      }
+    },
+    {
+      "role": "wall",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:blackstone"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:gravel"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:blackstone"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:blackstone"
+          }
+        },
+        {
+          "right": -1,
+          "fixture": {
+            "block": "minecraft:basalt"
+          }
+        },
+        {
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:gravel"
+          }
+        }
+      ],
+      "offset": {
+        "x": {
+          "param": "width",
+          "times": 0.5,
+          "plus": -2
+        }
+      }
+    },
+    {
+      "role": "fence",
+      "blocks": [
+        {
+          "out": 3,
+          "fixture": {
+            "block": "minecraft:rail[shape=north_south]"
+          }
+        },
+        {
+          "out": 4,
+          "fixture": {
+            "block": "minecraft:rail[shape=north_south]"
+          }
+        }
+      ]
+    },
+    {
+      "role": "beam",
+      "box": {
+        "width": 1,
+        "depth": 5,
+        "height": 1
+      },
+      "offset": {
+        "x": {
+          "param": "width",
+          "times": -0.5,
+          "plus": 1
+        },
+        "z": -1
+      },
+      "when": {
+        "decay": {
+          "from": 0.45
+        }
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "wall",
+      "beam"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "BELOW",
+        "chance": 0.3,
+        "block": "minecraft:weeping_vines",
+        "on": [
+          "frame",
+          "roof"
+        ],
+        "pattern": "PATCHES",
+        "scale": 3,
+        "length": [
+          1,
+          3
+        ]
+      },
+      {
+        "at": "SIDE",
+        "chance": 0.1,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall"
+        ],
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.02,
+        "block": "minecraft:chest",
+        "on": [
+          "wall"
+        ],
+        "max": 1,
+        "loot": [
+          "buildings/ruin"
+        ],
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      }
+    ]
+  }
+}
