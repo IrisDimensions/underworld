@@ -1,0 +1,192 @@
+{
+  "name": "glowcap-dungeon",
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 5,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:warped_hyphae"
+          }
+        ]
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 4,
+        "palette": [
+          {
+            "block": "minecraft:warped_nylium",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:soul_soil"
+          }
+        ]
+      }
+    },
+    {
+      "role": "ceiling",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 4,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:stripped_warped_hyphae"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:stripped_warped_hyphae"
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "door",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:warped_stem"
+    },
+    {
+      "role": "path",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:warped_wart_block"
+          }
+        ]
+      },
+      "forms": {
+        "wall": "minecraft:shroomlight"
+      }
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:netherrack"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "stalk",
+      "block": "minecraft:stripped_warped_hyphae"
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:warped_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:shroomlight",
+          "face": "ANY",
+          "chance": 0.13
+        }
+      ]
+    },
+    {
+      "role": "broad",
+      "block": "minecraft:nether_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:shroomlight",
+          "face": "ANY",
+          "chance": 0.08
+        }
+      ]
+    },
+    {
+      "role": "crown",
+      "block": "minecraft:warped_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:shroomlight",
+          "face": "ANY",
+          "chance": 0.16,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "role": "gill",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_hyphae",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:shroomlight"
+          }
+        ]
+      }
+    },
+    {
+      "role": "glow",
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "role": "fluid",
+      "block": "minecraft:lava"
+    }
+  ]
+}

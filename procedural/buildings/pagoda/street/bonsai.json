@@ -1,0 +1,488 @@
+{
+  "variants": 8,
+  "seed": 7105,
+  "themes": [
+    "snippet/procedural-theme/pagoda/red-pagoda",
+    "snippet/procedural-theme/pagoda/slate-pagoda",
+    "snippet/procedural-theme/pagoda/cherry-pagoda"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "role": "stone",
+      "takes": "masonry-trim",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "soil",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "bough",
+      "block": "minecraft:crimson_hyphae"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:nether_wart_block"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "children": [
+              {
+                "role": "stone",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 5
+                }
+              },
+              {
+                "role": "soil",
+                "box": {
+                  "width": 3,
+                  "height": 1,
+                  "depth": 3
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "stone",
+                "box": {
+                  "width": 7,
+                  "height": 1,
+                  "depth": 5
+                }
+              },
+              {
+                "role": "soil",
+                "box": {
+                  "width": 5,
+                  "height": 1,
+                  "depth": 3
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "children": [
+              {
+                "role": "bough",
+                "blocks": [
+                  {
+                    "role": "bough"
+                  },
+                  {
+                    "up": 1,
+                    "role": "bough"
+                  },
+                  {
+                    "right": 1,
+                    "up": 1,
+                    "role": "bough"
+                  },
+                  {
+                    "right": 1,
+                    "up": 2,
+                    "role": "bough"
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "role": "bough"
+                  },
+                  {
+                    "up": 3,
+                    "role": "bough"
+                  },
+                  {
+                    "up": 4,
+                    "role": "bough"
+                  },
+                  {
+                    "right": -1,
+                    "up": 4,
+                    "role": "bough"
+                  },
+                  {
+                    "right": -1,
+                    "up": 5,
+                    "role": "bough"
+                  },
+                  {
+                    "right": 2,
+                    "up": 2,
+                    "role": "bough"
+                  },
+                  {
+                    "right": 3,
+                    "up": 2,
+                    "role": "bough"
+                  }
+                ]
+              },
+              {
+                "role": "leaves",
+                "mode": "FILL",
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "height": 1,
+                  "round": true
+                },
+                "offset": {
+                  "x": -2,
+                  "y": 6,
+                  "z": 0
+                }
+              },
+              {
+                "role": "leaves",
+                "mode": "FILL",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1,
+                  "round": true
+                },
+                "offset": {
+                  "x": -2,
+                  "y": 7,
+                  "z": 0
+                }
+              },
+              {
+                "role": "leaves",
+                "mode": "FILL",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1,
+                  "round": true
+                },
+                "offset": {
+                  "x": 4,
+                  "y": 3,
+                  "z": 0
+                }
+              },
+              {
+                "role": "leaves",
+                "mode": "FILL",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1,
+                  "round": true
+                },
+                "offset": {
+                  "x": 0,
+                  "y": 6,
+                  "z": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "bough",
+                "blocks": [
+                  {
+                    "role": "bough"
+                  },
+                  {
+                    "up": 1,
+                    "role": "bough"
+                  },
+                  {
+                    "up": 1,
+                    "out": 1,
+                    "role": "bough"
+                  },
+                  {
+                    "up": 2,
+                    "out": 1,
+                    "role": "bough"
+                  },
+                  {
+                    "right": 1,
+                    "up": 2,
+                    "out": 1,
+                    "role": "bough"
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "out": 1,
+                    "role": "bough"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "out": 1,
+                    "role": "bough"
+                  },
+                  {
+                    "right": 2,
+                    "up": 4,
+                    "out": 1,
+                    "role": "bough"
+                  },
+                  {
+                    "up": 2,
+                    "role": "bough"
+                  },
+                  {
+                    "up": 3,
+                    "role": "bough"
+                  },
+                  {
+                    "up": 3,
+                    "out": -1,
+                    "role": "bough"
+                  },
+                  {
+                    "up": 4,
+                    "out": -1,
+                    "role": "bough"
+                  }
+                ]
+              },
+              {
+                "role": "leaves",
+                "mode": "FILL",
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "height": 1,
+                  "round": true
+                },
+                "offset": {
+                  "x": 3,
+                  "y": 5,
+                  "z": 1
+                }
+              },
+              {
+                "role": "leaves",
+                "mode": "FILL",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1,
+                  "round": true
+                },
+                "offset": {
+                  "x": 3,
+                  "y": 6,
+                  "z": 1
+                }
+              },
+              {
+                "role": "leaves",
+                "mode": "FILL",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1,
+                  "round": true
+                },
+                "offset": {
+                  "x": -1,
+                  "y": 5,
+                  "z": -1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "bough",
+                "blocks": [
+                  {
+                    "role": "bough"
+                  },
+                  {
+                    "right": -1,
+                    "role": "bough"
+                  },
+                  {
+                    "right": -1,
+                    "up": 1,
+                    "role": "bough"
+                  },
+                  {
+                    "right": -1,
+                    "up": 2,
+                    "role": "bough"
+                  },
+                  {
+                    "up": 2,
+                    "role": "bough"
+                  },
+                  {
+                    "right": 1,
+                    "up": 2,
+                    "role": "bough"
+                  },
+                  {
+                    "right": 1,
+                    "up": 3,
+                    "role": "bough"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "role": "bough"
+                  },
+                  {
+                    "right": -1,
+                    "up": 3,
+                    "role": "bough"
+                  },
+                  {
+                    "right": -2,
+                    "up": 3,
+                    "role": "bough"
+                  },
+                  {
+                    "right": -2,
+                    "up": 4,
+                    "role": "bough"
+                  },
+                  {
+                    "right": -2,
+                    "up": 5,
+                    "role": "bough"
+                  }
+                ]
+              },
+              {
+                "role": "leaves",
+                "mode": "FILL",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1,
+                  "round": true
+                },
+                "offset": {
+                  "x": 3,
+                  "y": 4,
+                  "z": 0
+                }
+              },
+              {
+                "role": "leaves",
+                "mode": "FILL",
+                "box": {
+                  "width": 5,
+                  "depth": 5,
+                  "height": 1,
+                  "round": true
+                },
+                "offset": {
+                  "x": -1,
+                  "y": 6,
+                  "z": 0
+                }
+              },
+              {
+                "role": "leaves",
+                "mode": "FILL",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1,
+                  "round": true
+                },
+                "offset": {
+                  "x": -1,
+                  "y": 7,
+                  "z": 0
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "offset": {
+        "x": 0,
+        "y": 1,
+        "z": 0
+      }
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 3
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "BELOW",
+        "chance": 0.9,
+        "block": "minecraft:weeping_vines",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation",
+          "frame",
+          "roof"
+        ],
+        "takes": "climber",
+        "length": [
+          1,
+          4
+        ],
+        "pattern": "PATCHES",
+        "scale": 2
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

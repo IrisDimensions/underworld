@@ -1,0 +1,1060 @@
+{
+  "variants": 2,
+  "seed": 411,
+  "themes": [
+    "snippet/procedural-theme/storybook/honey",
+    "snippet/procedural-theme/storybook/moss",
+    "snippet/procedural-theme/storybook/blossom"
+  ],
+  "materials": [
+    {
+      "role": "foundation",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "water",
+      "block": "minecraft:lava"
+    },
+    {
+      "role": "bed",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:magma_block"
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          }
+        ]
+      }
+    },
+    {
+      "role": "bank",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:basalt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "span",
+      "takes": "chimney",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "bank",
+      "offset": {
+        "y": -2
+      },
+      "box": {
+        "width": 15,
+        "depth": 13,
+        "height": 2,
+        "round": true
+      }
+    },
+    {
+      "role": "bed",
+      "offset": {
+        "y": -2
+      },
+      "box": {
+        "width": 13,
+        "depth": 11,
+        "height": 1,
+        "round": true
+      }
+    },
+    {
+      "role": "water",
+      "offset": {
+        "y": -1
+      },
+      "box": {
+        "width": 13,
+        "depth": 11,
+        "height": 1,
+        "round": true
+      }
+    },
+    {
+      "role": "span",
+      "blocks": [
+        {
+          "right": -6,
+          "up": -1,
+          "out": -1,
+          "role": "span"
+        },
+        {
+          "right": -6,
+          "out": -1,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 270
+        },
+        {
+          "right": -5,
+          "up": -1,
+          "out": -1,
+          "role": "span"
+        },
+        {
+          "right": -5,
+          "out": -1,
+          "role": "span"
+        },
+        {
+          "right": -5,
+          "up": 1,
+          "out": -1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": -4,
+          "out": -1,
+          "role": "span"
+        },
+        {
+          "right": -4,
+          "up": 1,
+          "out": -1,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 270
+        },
+        {
+          "right": -3,
+          "up": 1,
+          "out": -1,
+          "role": "span"
+        },
+        {
+          "right": -3,
+          "up": 2,
+          "out": -1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": -2,
+          "up": 2,
+          "out": -1,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 270
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "out": -1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "up": 3,
+          "out": -1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "out": -1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": 2,
+          "up": 2,
+          "out": -1,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 90
+        },
+        {
+          "right": 3,
+          "up": 1,
+          "out": -1,
+          "role": "span"
+        },
+        {
+          "right": 3,
+          "up": 2,
+          "out": -1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": 4,
+          "out": -1,
+          "role": "span"
+        },
+        {
+          "right": 4,
+          "up": 1,
+          "out": -1,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 90
+        },
+        {
+          "right": 5,
+          "up": -1,
+          "out": -1,
+          "role": "span"
+        },
+        {
+          "right": 5,
+          "out": -1,
+          "role": "span"
+        },
+        {
+          "right": 5,
+          "up": 1,
+          "out": -1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": 6,
+          "up": -1,
+          "out": -1,
+          "role": "span"
+        },
+        {
+          "right": 6,
+          "out": -1,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 90
+        },
+        {
+          "right": -6,
+          "up": -1,
+          "role": "span"
+        },
+        {
+          "right": -6,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 270
+        },
+        {
+          "right": -5,
+          "up": -1,
+          "role": "span"
+        },
+        {
+          "right": -5,
+          "role": "span"
+        },
+        {
+          "right": -5,
+          "up": 1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": -4,
+          "role": "span"
+        },
+        {
+          "right": -4,
+          "up": 1,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 270
+        },
+        {
+          "right": -3,
+          "up": 1,
+          "role": "span"
+        },
+        {
+          "right": -3,
+          "up": 2,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": -2,
+          "up": 2,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 270
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "up": 3,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": 2,
+          "up": 2,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 90
+        },
+        {
+          "right": 3,
+          "up": 1,
+          "role": "span"
+        },
+        {
+          "right": 3,
+          "up": 2,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": 4,
+          "role": "span"
+        },
+        {
+          "right": 4,
+          "up": 1,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 90
+        },
+        {
+          "right": 5,
+          "up": -1,
+          "role": "span"
+        },
+        {
+          "right": 5,
+          "role": "span"
+        },
+        {
+          "right": 5,
+          "up": 1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": 6,
+          "up": -1,
+          "role": "span"
+        },
+        {
+          "right": 6,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 90
+        },
+        {
+          "right": -6,
+          "up": -1,
+          "out": 1,
+          "role": "span"
+        },
+        {
+          "right": -6,
+          "out": 1,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 270
+        },
+        {
+          "right": -5,
+          "up": -1,
+          "out": 1,
+          "role": "span"
+        },
+        {
+          "right": -5,
+          "out": 1,
+          "role": "span"
+        },
+        {
+          "right": -5,
+          "up": 1,
+          "out": 1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": -4,
+          "out": 1,
+          "role": "span"
+        },
+        {
+          "right": -4,
+          "up": 1,
+          "out": 1,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 270
+        },
+        {
+          "right": -3,
+          "up": 1,
+          "out": 1,
+          "role": "span"
+        },
+        {
+          "right": -3,
+          "up": 2,
+          "out": 1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": -2,
+          "up": 2,
+          "out": 1,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 270
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "out": 1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "up": 3,
+          "out": 1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "out": 1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": 2,
+          "up": 2,
+          "out": 1,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 90
+        },
+        {
+          "right": 3,
+          "up": 1,
+          "out": 1,
+          "role": "span"
+        },
+        {
+          "right": 3,
+          "up": 2,
+          "out": 1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": 4,
+          "out": 1,
+          "role": "span"
+        },
+        {
+          "right": 4,
+          "up": 1,
+          "out": 1,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 90
+        },
+        {
+          "right": 5,
+          "up": -1,
+          "out": 1,
+          "role": "span"
+        },
+        {
+          "right": 5,
+          "out": 1,
+          "role": "span"
+        },
+        {
+          "right": 5,
+          "up": 1,
+          "out": 1,
+          "role": "span",
+          "form": "SLAB"
+        },
+        {
+          "right": 6,
+          "up": -1,
+          "out": 1,
+          "role": "span"
+        },
+        {
+          "right": 6,
+          "out": 1,
+          "role": "span",
+          "form": "STAIRS",
+          "turn": 90
+        },
+        {
+          "right": -6,
+          "up": -1,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": -6,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": -6,
+          "up": 1,
+          "out": -2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -5,
+          "up": -1,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": -5,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": -5,
+          "up": 1,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": -5,
+          "up": 2,
+          "out": -2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -4,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": -4,
+          "up": 1,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": -4,
+          "up": 2,
+          "out": -2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -3,
+          "up": 1,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": -3,
+          "up": 2,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": -3,
+          "up": 3,
+          "out": -2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -2,
+          "up": 2,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": -2,
+          "up": 3,
+          "out": -2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": -1,
+          "up": 4,
+          "out": -2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "up": 3,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "up": 4,
+          "out": -2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": 1,
+          "up": 4,
+          "out": -2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 2,
+          "up": 2,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": 2,
+          "up": 3,
+          "out": -2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 3,
+          "up": 1,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": 3,
+          "up": 2,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": 3,
+          "up": 3,
+          "out": -2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 4,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": 4,
+          "up": 1,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": 4,
+          "up": 2,
+          "out": -2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 5,
+          "up": -1,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": 5,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": 5,
+          "up": 1,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": 5,
+          "up": 2,
+          "out": -2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 6,
+          "up": -1,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": 6,
+          "out": -2,
+          "role": "span"
+        },
+        {
+          "right": 6,
+          "up": 1,
+          "out": -2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -6,
+          "up": 2,
+          "out": -2,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        },
+        {
+          "right": 6,
+          "up": 2,
+          "out": -2,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        },
+        {
+          "right": -6,
+          "up": -1,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": -6,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": -6,
+          "up": 1,
+          "out": 2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -5,
+          "up": -1,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": -5,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": -5,
+          "up": 1,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": -5,
+          "up": 2,
+          "out": 2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -4,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": -4,
+          "up": 1,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": -4,
+          "up": 2,
+          "out": 2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -3,
+          "up": 1,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": -3,
+          "up": 2,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": -3,
+          "up": 3,
+          "out": 2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -2,
+          "up": 2,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": -2,
+          "up": 3,
+          "out": 2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": -1,
+          "up": 4,
+          "out": 2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "up": 3,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "up": 4,
+          "out": 2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": 1,
+          "up": 4,
+          "out": 2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 2,
+          "up": 2,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": 2,
+          "up": 3,
+          "out": 2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 3,
+          "up": 1,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": 3,
+          "up": 2,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": 3,
+          "up": 3,
+          "out": 2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 4,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": 4,
+          "up": 1,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": 4,
+          "up": 2,
+          "out": 2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 5,
+          "up": -1,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": 5,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": 5,
+          "up": 1,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": 5,
+          "up": 2,
+          "out": 2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 6,
+          "up": -1,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": 6,
+          "out": 2,
+          "role": "span"
+        },
+        {
+          "right": 6,
+          "up": 1,
+          "out": 2,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -6,
+          "up": 2,
+          "out": 2,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        },
+        {
+          "right": 6,
+          "up": 2,
+          "out": 2,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 8
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation",
+      "fence",
+      "frame"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.25,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "foundation",
+          "frame",
+          "trim"
+        ],
+        "takes": "lichen",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "foundation",
+          "frame",
+          "trim"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

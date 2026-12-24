@@ -1,0 +1,441 @@
+{
+  "name": "mildew",
+  "weight": 4,
+  "materials": [
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:polished_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "expression": "crooked/boards"
+        },
+        "zoom": 1,
+        "palette": [
+          {
+            "block": "minecraft:warped_planks"
+          },
+          {
+            "block": "minecraft:stripped_warped_hyphae"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:warped_stairs",
+        "slab": "minecraft:warped_slab",
+        "fence": "minecraft:warped_fence"
+      }
+    },
+    {
+      "role": "inner",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:bone_block",
+      "forms": {
+        "stairs": "minecraft:quartz_stairs",
+        "slab": "minecraft:quartz_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "edge",
+      "block": "minecraft:bone_block",
+      "forms": {
+        "stairs": "minecraft:quartz_stairs",
+        "slab": "minecraft:quartz_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:quartz_bricks",
+      "forms": {
+        "stairs": "minecraft:quartz_stairs",
+        "slab": "minecraft:quartz_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 6
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "chimney",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "window",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:glowstone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:ochre_froglight",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:yellow_stained_glass",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "masonry",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "masonry-trim",
+      "block": "minecraft:quartz_bricks",
+      "forms": {
+        "stairs": "minecraft:quartz_stairs",
+        "slab": "minecraft:quartz_slab",
+        "wall": "minecraft:polished_blackstone_wall"
+      }
+    },
+    {
+      "role": "masonry-floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall"
+      }
+    },
+    {
+      "role": "railing",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "role": "railing-trim",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "railing-floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "gable",
+      "palette": {
+        "style": {
+          "expression": "crooked/boards"
+        },
+        "zoom": 1,
+        "palette": [
+          {
+            "block": "minecraft:warped_planks"
+          },
+          {
+            "block": "minecraft:stripped_warped_hyphae"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:warped_stairs",
+        "slab": "minecraft:warped_slab",
+        "fence": "minecraft:warped_fence"
+      }
+    },
+    {
+      "role": "thorn",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "skull",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "role": "pit",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "hung_light",
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "role": "web",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "role": "bars",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "role": "cask",
+      "block": "minecraft:polished_basalt[axis=x]"
+    },
+    {
+      "role": "gear",
+      "block": "minecraft:gilded_blackstone"
+    },
+    {
+      "role": "spike",
+      "block": "minecraft:nether_brick_fence"
+    },
+    {
+      "role": "gourd",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "lit_gourd",
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "role": "finial",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "role": "earth",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:warped_shelf"
+    },
+    {
+      "role": "shutter",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:warped_trapdoor"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "role": "plants",
+      "block": "minecraft:potted_warped_fungus"
+    },
+    {
+      "role": "coffin",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "post",
+      "block": "minecraft:warped_hyphae"
+    },
+    {
+      "role": "snag",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "twig",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "hanger",
+      "block": "minecraft:weeping_vines"
+    },
+    {
+      "role": "tiles",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "climber",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "moss",
+      "block": "minecraft:warped_roots"
+    },
+    {
+      "role": "spot",
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "role": "gill",
+      "block": "minecraft:bone_block"
+    }
+  ]
+}

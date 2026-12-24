@@ -1,0 +1,1850 @@
+{
+  "variants": 16,
+  "seed": 321,
+  "materials": [
+    {
+      "role": "wall",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "gable",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "inner",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:bone_block",
+      "forms": {
+        "stairs": "minecraft:smooth_quartz_stairs",
+        "slab": "minecraft:smooth_quartz_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:bone_block",
+      "forms": {
+        "stairs": "minecraft:smooth_quartz_stairs",
+        "slab": "minecraft:smooth_quartz_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "ceiling",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 14
+          },
+          {
+            "block": "minecraft:gold_block"
+          },
+          {
+            "block": "minecraft:shroomlight"
+          },
+          {
+            "block": "minecraft:nether_wart_block"
+          },
+          {
+            "block": "minecraft:warped_wart_block"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:smooth_quartz_stairs",
+        "slab": "minecraft:smooth_quartz_slab"
+      }
+    },
+    {
+      "role": "chimney",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_wart_block"
+          },
+          {
+            "block": "minecraft:bone_block"
+          }
+        ]
+      },
+      "bands": 1,
+      "forms": {
+        "stairs": "minecraft:smooth_quartz_stairs",
+        "slab": "minecraft:smooth_quartz_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "window",
+      "block": "minecraft:orange_stained_glass"
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "shutter",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "plants",
+      "block": "minecraft:potted_crimson_fungus"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:red_nether_brick_slab"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:chiseled_nether_bricks"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:nether_wart_block"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "role": "trim",
+            "blocks": [
+              {
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": 2,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -3,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -2,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": -1,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": 3,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -3,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": -2,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 1,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 2,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": 3,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": -3,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": -2,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 1,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 2,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": -3,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": -2,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 1,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 2,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": -3,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -2,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": -1,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": 3,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -2,
+                "up": 10,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -1,
+                "up": 10,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "up": 10,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": 1,
+                "up": 10,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "right": 2,
+                "up": 10,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "trim",
+            "blocks": [
+              {
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "right": -3,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "right": -3,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -3,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -3,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -3,
+                "up": 10,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 10,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 10,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 10,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 10,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 10,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 10,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 11,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 11,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "up": 11,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 11,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 11,
+                "fixture": {
+                  "block": "minecraft:gold_block"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "trim",
+            "blocks": [
+              {
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": -3,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": -3,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -3,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -3,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -3,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 3,
+                "up": 8,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 9,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "trim",
+            "blocks": [
+              {
+                "right": -1,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "trim",
+            "blocks": [
+              {
+                "right": 1,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 6,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 7,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -2,
+                "up": 5,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "trim",
+            "blocks": [
+              {
+                "right": -1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              },
+              {
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:warped_wart_block"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "trim",
+            "blocks": [
+              {
+                "right": -1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "trim",
+            "blocks": [
+              {
+                "right": -1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:polished_blackstone"
+                }
+              },
+              {
+                "right": -1,
+                "fixture": {
+                  "block": "minecraft:polished_blackstone"
+                }
+              },
+              {
+                "right": -1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:polished_blackstone"
+                }
+              },
+              {
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:polished_blackstone"
+                }
+              },
+              {
+                "fixture": {
+                  "block": "minecraft:polished_blackstone"
+                }
+              },
+              {
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:polished_blackstone"
+                }
+              },
+              {
+                "right": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:polished_blackstone"
+                }
+              },
+              {
+                "right": 1,
+                "fixture": {
+                  "block": "minecraft:polished_blackstone"
+                }
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:polished_blackstone"
+                }
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -2,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "out": -2,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "up": 1,
+                "out": -2,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "up": 1,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": -2,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:red_nether_bricks"
+                }
+              },
+              {
+                "right": -1,
+                "up": 2,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": -1,
+                "up": 2,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 2,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 2,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 2,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "right": 1,
+                "up": 2,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:nether_wart_block"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 3
+      }
+    }
+  ]
+}

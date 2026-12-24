@@ -1,0 +1,1882 @@
+{
+  "variants": 8,
+  "seed": 5208,
+  "themes": [
+    "snippet/procedural-theme/toadstool/red-toadstool",
+    "snippet/procedural-theme/toadstool/brown-toadstool"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "block": "minecraft:bone_block",
+      "forms": {
+        "stairs": "minecraft:quartz_stairs",
+        "slab": "minecraft:quartz_slab",
+        "wall": "minecraft:diorite_wall"
+      }
+    },
+    {
+      "role": "inner",
+      "block": "minecraft:stripped_crimson_hyphae"
+    },
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:nether_wart_block",
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab"
+      }
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:nether_wart_block",
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab"
+      },
+      "rules": [
+        {
+          "block": "minecraft:shroomlight",
+          "face": "ANY",
+          "chance": 0.11,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "role": "spot",
+      "block": "minecraft:shroomlight",
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab"
+      }
+    },
+    {
+      "role": "gill",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:shroomlight"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab"
+      }
+    },
+    {
+      "role": "finial",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "table-cap",
+      "block": "minecraft:warped_wart_block",
+      "forms": {
+        "stairs": "minecraft:warped_stairs",
+        "slab": "minecraft:warped_slab"
+      }
+    },
+    {
+      "role": "spire-cap",
+      "block": "minecraft:red_nether_bricks",
+      "rules": [
+        {
+          "block": "minecraft:polished_blackstone",
+          "along": {
+            "from": 0,
+            "to": 0.07
+          }
+        },
+        {
+          "block": "minecraft:polished_blackstone",
+          "chance": 0.45,
+          "along": {
+            "from": 0.07,
+            "to": 0.13
+          }
+        }
+      ]
+    },
+    {
+      "role": "ink",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "chimney",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "shutter",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "window",
+      "block": "minecraft:yellow_stained_glass",
+      "forms": {
+        "pane": "minecraft:yellow_stained_glass_pane"
+      }
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "hanging-light",
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "role": "plants",
+      "block": "minecraft:potted_crimson_fungus"
+    },
+    {
+      "role": "glow",
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:warped_shelf"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:warped_trapdoor"
+    },
+    {
+      "role": "climber",
+      "block": "minecraft:weeping_vines"
+    },
+    {
+      "role": "moss",
+      "block": "minecraft:glow_lichen"
+    },
+    {
+      "role": "masonry",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "masonry-trim",
+      "block": "minecraft:bone_block",
+      "forms": {
+        "stairs": "minecraft:quartz_stairs",
+        "slab": "minecraft:quartz_slab",
+        "wall": "minecraft:diorite_wall"
+      }
+    },
+    {
+      "role": "masonry-floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "soil",
+      "block": "minecraft:warped_nylium"
+    },
+    {
+      "role": "other-soil",
+      "block": "minecraft:crimson_nylium"
+    },
+    {
+      "role": "crop",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_fungus",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:crimson_fungus"
+          }
+        ]
+      }
+    },
+    {
+      "role": "second",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_fungus",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:warped_fungus"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 1,
+          "part": {
+            "children": [
+              {
+                "role": "table-cap",
+                "offset": {
+                  "x": 2.38,
+                  "y": 6.01
+                },
+                "stem": {
+                  "length": 6,
+                  "radius": 14.4,
+                  "taper": [
+                    [
+                      0.0,
+                      0.9
+                    ],
+                    [
+                      0.2,
+                      0.9
+                    ],
+                    [
+                      0.4,
+                      1.0
+                    ],
+                    [
+                      0.6,
+                      0.95
+                    ],
+                    [
+                      0.8,
+                      0.72
+                    ],
+                    [
+                      1.0,
+                      0.4
+                    ]
+                  ],
+                  "pitch": 83,
+                  "azimuth": 90
+                }
+              },
+              {
+                "offset": {
+                  "x": 2.38,
+                  "y": 6.01
+                },
+                "mode": "CARVE",
+                "stem": {
+                  "length": 1,
+                  "radius": 11.71,
+                  "pitch": 83,
+                  "azimuth": 90
+                }
+              },
+              {
+                "role": "gill",
+                "offset": {
+                  "x": 2.5,
+                  "y": 7
+                },
+                "stem": {
+                  "length": 1,
+                  "radius": 11.86,
+                  "pitch": 83,
+                  "azimuth": 90
+                }
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": 6.72,
+                  "z": 6.72
+                },
+                "stem": {
+                  "length": 9,
+                  "radius": 0.75,
+                  "taper": [
+                    [
+                      0,
+                      2.6
+                    ],
+                    [
+                      0.125,
+                      1.7
+                    ],
+                    [
+                      0.25,
+                      1.0
+                    ],
+                    [
+                      0.8,
+                      1.0
+                    ],
+                    [
+                      1,
+                      2.2
+                    ]
+                  ],
+                  "facing": 45,
+                  "lean": 17.35,
+                  "leanCurve": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.4,
+                      0.15
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "joined": true
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": 6.72,
+                  "z": -6.72
+                },
+                "stem": {
+                  "length": 9,
+                  "radius": 0.75,
+                  "taper": [
+                    [
+                      0,
+                      2.6
+                    ],
+                    [
+                      0.125,
+                      1.7
+                    ],
+                    [
+                      0.25,
+                      1.0
+                    ],
+                    [
+                      0.8,
+                      1.0
+                    ],
+                    [
+                      1,
+                      2.2
+                    ]
+                  ],
+                  "facing": 135,
+                  "lean": 17.35,
+                  "leanCurve": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.4,
+                      0.15
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "joined": true
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": -6.72,
+                  "z": -6.72
+                },
+                "stem": {
+                  "length": 9,
+                  "radius": 0.75,
+                  "taper": [
+                    [
+                      0,
+                      2.6
+                    ],
+                    [
+                      0.125,
+                      1.7
+                    ],
+                    [
+                      0.25,
+                      1.0
+                    ],
+                    [
+                      0.8,
+                      1.0
+                    ],
+                    [
+                      1,
+                      2.2
+                    ]
+                  ],
+                  "facing": 225,
+                  "lean": 17.35,
+                  "leanCurve": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.4,
+                      0.15
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "joined": true
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": -6.72,
+                  "z": 6.72
+                },
+                "stem": {
+                  "length": 9,
+                  "radius": 0.75,
+                  "taper": [
+                    [
+                      0,
+                      2.6
+                    ],
+                    [
+                      0.125,
+                      1.7
+                    ],
+                    [
+                      0.25,
+                      1.0
+                    ],
+                    [
+                      0.8,
+                      1.0
+                    ],
+                    [
+                      1,
+                      2.2
+                    ]
+                  ],
+                  "facing": 315,
+                  "lean": 17.35,
+                  "leanCurve": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.4,
+                      0.15
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "joined": true
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": -1.0
+                },
+                "stem": {
+                  "length": 8,
+                  "radius": 4.7,
+                  "taper": [
+                    [
+                      0,
+                      1.32
+                    ],
+                    [
+                      0.143,
+                      1.2
+                    ],
+                    [
+                      0.429,
+                      1.05
+                    ],
+                    [
+                      0.45,
+                      0.97
+                    ],
+                    [
+                      1,
+                      1.04
+                    ]
+                  ],
+                  "facing": 90,
+                  "lean": 19.65,
+                  "leanCurve": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.12,
+                      0
+                    ],
+                    [
+                      0.5,
+                      0.35
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "y": 1,
+                  "z": -6.0
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 3,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "role": "window",
+                "offset": {
+                  "y": 1,
+                  "z": -5
+                },
+                "drawing": "snippet/procedural-drawing/toadstool/round-window"
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "y": 1,
+                  "z": -5
+                },
+                "drawing": "snippet/procedural-drawing/toadstool/round-window-corners"
+              },
+              {
+                "offset": {
+                  "x": -6.5,
+                  "y": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 4,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "role": "window",
+                "offset": {
+                  "x": -6,
+                  "y": 1
+                },
+                "drawing": "snippet/procedural-drawing/toadstool/round-window",
+                "turn": 90
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": -6,
+                  "y": 1
+                },
+                "drawing": "snippet/procedural-drawing/toadstool/round-window-corners-side"
+              },
+              {
+                "offset": {
+                  "z": 6.5
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 3,
+                  "height": 3,
+                  "depth": 4
+                }
+              },
+              {
+                "offset": {
+                  "y": 3,
+                  "z": 6.5
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 4
+                }
+              },
+              {
+                "role": "masonry-floor",
+                "offset": {
+                  "y": -1,
+                  "z": 5.0
+                },
+                "box": {
+                  "width": 3,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "y": 4,
+                  "z": 5
+                },
+                "blob": {
+                  "radius": 2.4,
+                  "height": 0
+                }
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "y": 5,
+                  "z": 5
+                },
+                "blob": {
+                  "radius": 1.0,
+                  "height": 0
+                }
+              },
+              {
+                "role": "hanging-light",
+                "offset": {
+                  "x": 2,
+                  "y": 3,
+                  "z": 6
+                },
+                "blocks": [
+                  {}
+                ]
+              },
+              {
+                "building": {
+                  "width": 11,
+                  "depth": 11,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeys": 1,
+                  "storeyHeight": 8,
+                  "frames": [
+                    "NONE"
+                  ],
+                  "bay": 3,
+                  "roomSize": 400,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 1
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE",
+                      "light": false
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "parapet": 0
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/toadstool/mushroom-beds",
+                    "snippet/procedural-room/toadstool/spore-cellar",
+                    "snippet/procedural-room/toadstool/stew-kitchen"
+                  ],
+                  "basement": 1
+                }
+              },
+              {
+                "role": "trim",
+                "offset": {
+                  "x": -10
+                },
+                "box": {
+                  "width": 4,
+                  "depth": 9,
+                  "height": 1
+                }
+              },
+              {
+                "role": "soil",
+                "offset": {
+                  "x": -10
+                },
+                "box": {
+                  "width": 2,
+                  "depth": 7,
+                  "height": 1
+                }
+              },
+              {
+                "role": "crop",
+                "offset": {
+                  "x": -10,
+                  "y": 1
+                },
+                "density": 0.8,
+                "box": {
+                  "width": 2,
+                  "depth": 7,
+                  "height": 1
+                }
+              },
+              {
+                "role": "trim",
+                "offset": {
+                  "x": 10
+                },
+                "box": {
+                  "width": 4,
+                  "depth": 9,
+                  "height": 1
+                }
+              },
+              {
+                "role": "other-soil",
+                "offset": {
+                  "x": 10
+                },
+                "box": {
+                  "width": 2,
+                  "depth": 7,
+                  "height": 1
+                }
+              },
+              {
+                "role": "second",
+                "offset": {
+                  "x": 10,
+                  "y": 1
+                },
+                "density": 0.8,
+                "box": {
+                  "width": 2,
+                  "depth": 7,
+                  "height": 1
+                }
+              },
+              {
+                "role": "trim",
+                "offset": {
+                  "z": -10
+                },
+                "box": {
+                  "width": 9,
+                  "depth": 4,
+                  "height": 1
+                }
+              },
+              {
+                "role": "soil",
+                "offset": {
+                  "z": -10
+                },
+                "box": {
+                  "width": 7,
+                  "depth": 2,
+                  "height": 1
+                }
+              },
+              {
+                "role": "crop",
+                "offset": {
+                  "y": 1,
+                  "z": -10
+                },
+                "density": 0.8,
+                "box": {
+                  "width": 7,
+                  "depth": 2,
+                  "height": 1
+                }
+              },
+              {
+                "role": "glow",
+                "offset": {
+                  "x": -9,
+                  "y": 8,
+                  "z": 2
+                },
+                "blob": {
+                  "radius": 1.0,
+                  "height": 0
+                }
+              },
+              {
+                "role": "glow",
+                "offset": {
+                  "x": 9,
+                  "y": 6,
+                  "z": -2
+                },
+                "blob": {
+                  "radius": 1.0,
+                  "height": 0
+                }
+              },
+              {
+                "role": "glow",
+                "offset": {
+                  "x": -2,
+                  "y": 7,
+                  "z": -9
+                },
+                "blob": {
+                  "radius": 1.0,
+                  "height": 0
+                }
+              },
+              {
+                "role": "glow",
+                "offset": {
+                  "x": 3,
+                  "y": 7,
+                  "z": 9
+                },
+                "blob": {
+                  "radius": 1.0,
+                  "height": 0
+                }
+              },
+              {
+                "role": "furniture",
+                "offset": {
+                  "x": 6,
+                  "z": 8
+                },
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:composter"
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "furniture",
+                "offset": {
+                  "x": -6,
+                  "z": 8
+                },
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "toadstool/spores"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": 8,
+                  "y": 10,
+                  "z": 6
+                },
+                "stem": {
+                  "length": 5,
+                  "radius": 0.5,
+                  "facing": 60,
+                  "lean": 22
+                },
+                "joined": true
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "x": 9,
+                  "y": 15,
+                  "z": 7
+                },
+                "blob": {
+                  "radius": 2.2,
+                  "height": 0
+                }
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "x": 9,
+                  "y": 16,
+                  "z": 7
+                },
+                "blob": {
+                  "radius": 1.2,
+                  "height": 0
+                }
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": -8,
+                  "y": 11,
+                  "z": 3
+                },
+                "stem": {
+                  "length": 3,
+                  "radius": 0.5,
+                  "facing": 280,
+                  "lean": 22
+                },
+                "joined": true
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "x": -9,
+                  "y": 14,
+                  "z": 3
+                },
+                "blob": {
+                  "radius": 1.5,
+                  "height": 0
+                }
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "x": -9,
+                  "y": 15,
+                  "z": 3
+                },
+                "blob": {
+                  "radius": 0.6,
+                  "height": 0
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "children": [
+              {
+                "role": "table-cap",
+                "offset": {
+                  "x": -2.38,
+                  "y": 6.01
+                },
+                "stem": {
+                  "length": 6,
+                  "radius": 14.4,
+                  "taper": [
+                    [
+                      0.0,
+                      0.9
+                    ],
+                    [
+                      0.2,
+                      0.9
+                    ],
+                    [
+                      0.4,
+                      1.0
+                    ],
+                    [
+                      0.6,
+                      0.95
+                    ],
+                    [
+                      0.8,
+                      0.72
+                    ],
+                    [
+                      1.0,
+                      0.4
+                    ]
+                  ],
+                  "pitch": 83,
+                  "azimuth": 270
+                }
+              },
+              {
+                "offset": {
+                  "x": -2.38,
+                  "y": 6.01
+                },
+                "mode": "CARVE",
+                "stem": {
+                  "length": 1,
+                  "radius": 11.71,
+                  "pitch": 83,
+                  "azimuth": 270
+                }
+              },
+              {
+                "role": "gill",
+                "offset": {
+                  "x": -2.5,
+                  "y": 7
+                },
+                "stem": {
+                  "length": 1,
+                  "radius": 11.86,
+                  "pitch": 83,
+                  "azimuth": 270
+                }
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": 6.72,
+                  "z": 6.72
+                },
+                "stem": {
+                  "length": 9,
+                  "radius": 0.75,
+                  "taper": [
+                    [
+                      0,
+                      2.6
+                    ],
+                    [
+                      0.125,
+                      1.7
+                    ],
+                    [
+                      0.25,
+                      1.0
+                    ],
+                    [
+                      0.8,
+                      1.0
+                    ],
+                    [
+                      1,
+                      2.2
+                    ]
+                  ],
+                  "facing": 45,
+                  "lean": 17.35,
+                  "leanCurve": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.4,
+                      0.15
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "joined": true
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": 6.72,
+                  "z": -6.72
+                },
+                "stem": {
+                  "length": 9,
+                  "radius": 0.75,
+                  "taper": [
+                    [
+                      0,
+                      2.6
+                    ],
+                    [
+                      0.125,
+                      1.7
+                    ],
+                    [
+                      0.25,
+                      1.0
+                    ],
+                    [
+                      0.8,
+                      1.0
+                    ],
+                    [
+                      1,
+                      2.2
+                    ]
+                  ],
+                  "facing": 135,
+                  "lean": 17.35,
+                  "leanCurve": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.4,
+                      0.15
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "joined": true
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": -6.72,
+                  "z": -6.72
+                },
+                "stem": {
+                  "length": 9,
+                  "radius": 0.75,
+                  "taper": [
+                    [
+                      0,
+                      2.6
+                    ],
+                    [
+                      0.125,
+                      1.7
+                    ],
+                    [
+                      0.25,
+                      1.0
+                    ],
+                    [
+                      0.8,
+                      1.0
+                    ],
+                    [
+                      1,
+                      2.2
+                    ]
+                  ],
+                  "facing": 225,
+                  "lean": 17.35,
+                  "leanCurve": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.4,
+                      0.15
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "joined": true
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": -6.72,
+                  "z": 6.72
+                },
+                "stem": {
+                  "length": 9,
+                  "radius": 0.75,
+                  "taper": [
+                    [
+                      0,
+                      2.6
+                    ],
+                    [
+                      0.125,
+                      1.7
+                    ],
+                    [
+                      0.25,
+                      1.0
+                    ],
+                    [
+                      0.8,
+                      1.0
+                    ],
+                    [
+                      1,
+                      2.2
+                    ]
+                  ],
+                  "facing": 315,
+                  "lean": 17.35,
+                  "leanCurve": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.4,
+                      0.15
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                },
+                "joined": true
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": 1.0
+                },
+                "stem": {
+                  "length": 8,
+                  "radius": 4.7,
+                  "taper": [
+                    [
+                      0,
+                      1.32
+                    ],
+                    [
+                      0.143,
+                      1.2
+                    ],
+                    [
+                      0.429,
+                      1.05
+                    ],
+                    [
+                      0.45,
+                      0.97
+                    ],
+                    [
+                      1,
+                      1.04
+                    ]
+                  ],
+                  "facing": 270,
+                  "lean": 19.65,
+                  "leanCurve": [
+                    [
+                      0,
+                      0
+                    ],
+                    [
+                      0.12,
+                      0
+                    ],
+                    [
+                      0.5,
+                      0.35
+                    ],
+                    [
+                      1,
+                      1
+                    ]
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": 6.5,
+                  "y": 1
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 4,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "role": "window",
+                "offset": {
+                  "x": 6,
+                  "y": 1
+                },
+                "drawing": "snippet/procedural-drawing/toadstool/round-window",
+                "turn": 90
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": 6,
+                  "y": 1
+                },
+                "drawing": "snippet/procedural-drawing/toadstool/round-window-corners-side"
+              },
+              {
+                "offset": {
+                  "y": 1,
+                  "z": -6.0
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 3,
+                  "height": 3,
+                  "depth": 3
+                }
+              },
+              {
+                "role": "window",
+                "offset": {
+                  "y": 1,
+                  "z": -5
+                },
+                "drawing": "snippet/procedural-drawing/toadstool/round-window"
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "y": 1,
+                  "z": -5
+                },
+                "drawing": "snippet/procedural-drawing/toadstool/round-window-corners"
+              },
+              {
+                "offset": {
+                  "z": 6.5
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 3,
+                  "height": 3,
+                  "depth": 4
+                }
+              },
+              {
+                "offset": {
+                  "y": 3,
+                  "z": 6.5
+                },
+                "mode": "CARVE",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 4
+                }
+              },
+              {
+                "role": "masonry-floor",
+                "offset": {
+                  "y": -1,
+                  "z": 5.0
+                },
+                "box": {
+                  "width": 3,
+                  "height": 1,
+                  "depth": 1
+                }
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "y": 4,
+                  "z": 5
+                },
+                "blob": {
+                  "radius": 2.4,
+                  "height": 0
+                }
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "y": 5,
+                  "z": 5
+                },
+                "blob": {
+                  "radius": 1.0,
+                  "height": 0
+                }
+              },
+              {
+                "role": "hanging-light",
+                "offset": {
+                  "x": 2,
+                  "y": 3,
+                  "z": 6
+                },
+                "blocks": [
+                  {}
+                ]
+              },
+              {
+                "building": {
+                  "width": 11,
+                  "depth": 11,
+                  "footprints": [
+                    "ROUND"
+                  ],
+                  "storeys": 1,
+                  "storeyHeight": 8,
+                  "frames": [
+                    "NONE"
+                  ],
+                  "bay": 3,
+                  "roomSize": 400,
+                  "windows": [
+                    {
+                      "width": 1,
+                      "height": 2,
+                      "chance": 1
+                    }
+                  ],
+                  "doors": [
+                    {
+                      "porch": "NONE",
+                      "light": false
+                    }
+                  ],
+                  "roofs": [
+                    {
+                      "shape": "FLAT",
+                      "parapet": 0
+                    }
+                  ],
+                  "rooms": [
+                    "snippet/procedural-room/toadstool/mushroom-beds",
+                    "snippet/procedural-room/toadstool/spore-cellar",
+                    "snippet/procedural-room/toadstool/stew-kitchen"
+                  ],
+                  "basement": 1
+                }
+              },
+              {
+                "role": "trim",
+                "offset": {
+                  "x": -10
+                },
+                "box": {
+                  "width": 4,
+                  "depth": 9,
+                  "height": 1
+                }
+              },
+              {
+                "role": "soil",
+                "offset": {
+                  "x": -10
+                },
+                "box": {
+                  "width": 2,
+                  "depth": 7,
+                  "height": 1
+                }
+              },
+              {
+                "role": "crop",
+                "offset": {
+                  "x": -10,
+                  "y": 1
+                },
+                "density": 0.8,
+                "box": {
+                  "width": 2,
+                  "depth": 7,
+                  "height": 1
+                }
+              },
+              {
+                "role": "trim",
+                "offset": {
+                  "x": 10
+                },
+                "box": {
+                  "width": 4,
+                  "depth": 9,
+                  "height": 1
+                }
+              },
+              {
+                "role": "other-soil",
+                "offset": {
+                  "x": 10
+                },
+                "box": {
+                  "width": 2,
+                  "depth": 7,
+                  "height": 1
+                }
+              },
+              {
+                "role": "second",
+                "offset": {
+                  "x": 10,
+                  "y": 1
+                },
+                "density": 0.8,
+                "box": {
+                  "width": 2,
+                  "depth": 7,
+                  "height": 1
+                }
+              },
+              {
+                "role": "trim",
+                "offset": {
+                  "z": -10
+                },
+                "box": {
+                  "width": 9,
+                  "depth": 4,
+                  "height": 1
+                }
+              },
+              {
+                "role": "soil",
+                "offset": {
+                  "z": -10
+                },
+                "box": {
+                  "width": 7,
+                  "depth": 2,
+                  "height": 1
+                }
+              },
+              {
+                "role": "crop",
+                "offset": {
+                  "y": 1,
+                  "z": -10
+                },
+                "density": 0.8,
+                "box": {
+                  "width": 7,
+                  "depth": 2,
+                  "height": 1
+                }
+              },
+              {
+                "role": "glow",
+                "offset": {
+                  "x": -9,
+                  "y": 6,
+                  "z": 2
+                },
+                "blob": {
+                  "radius": 1.0,
+                  "height": 0
+                }
+              },
+              {
+                "role": "glow",
+                "offset": {
+                  "x": 9,
+                  "y": 8,
+                  "z": -2
+                },
+                "blob": {
+                  "radius": 1.0,
+                  "height": 0
+                }
+              },
+              {
+                "role": "glow",
+                "offset": {
+                  "x": -2,
+                  "y": 7,
+                  "z": -9
+                },
+                "blob": {
+                  "radius": 1.0,
+                  "height": 0
+                }
+              },
+              {
+                "role": "glow",
+                "offset": {
+                  "x": 3,
+                  "y": 8,
+                  "z": 9
+                },
+                "blob": {
+                  "radius": 1.0,
+                  "height": 0
+                }
+              },
+              {
+                "role": "furniture",
+                "offset": {
+                  "x": 6,
+                  "z": 8
+                },
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:composter"
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "furniture",
+                "offset": {
+                  "x": -6,
+                  "z": 8
+                },
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "toadstool/spores"
+                      ]
+                    }
+                  }
+                ]
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": -8,
+                  "y": 10,
+                  "z": 5
+                },
+                "stem": {
+                  "length": 6,
+                  "radius": 0.5,
+                  "facing": 300,
+                  "lean": 22
+                },
+                "joined": true
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "x": -10,
+                  "y": 16,
+                  "z": 6
+                },
+                "blob": {
+                  "radius": 2.4,
+                  "height": 0
+                }
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "x": -10,
+                  "y": 17,
+                  "z": 6
+                },
+                "blob": {
+                  "radius": 1.4,
+                  "height": 0
+                }
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": 3,
+                  "y": 11,
+                  "z": -8
+                },
+                "stem": {
+                  "length": 3,
+                  "radius": 0.5,
+                  "facing": 160,
+                  "lean": 22
+                },
+                "joined": true
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "x": 3,
+                  "y": 14,
+                  "z": -9
+                },
+                "blob": {
+                  "radius": 1.5,
+                  "height": 0
+                }
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "x": 3,
+                  "y": 15,
+                  "z": -9
+                },
+                "blob": {
+                  "radius": 0.6,
+                  "height": 0
+                }
+              },
+              {
+                "role": "wall",
+                "offset": {
+                  "x": 9,
+                  "y": 11,
+                  "z": -3
+                },
+                "stem": {
+                  "length": 4,
+                  "radius": 0.5,
+                  "facing": 100,
+                  "lean": 22
+                },
+                "joined": true
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "x": 10,
+                  "y": 15,
+                  "z": -3
+                },
+                "blob": {
+                  "radius": 1.5,
+                  "height": 0
+                }
+              },
+              {
+                "role": "roof",
+                "offset": {
+                  "x": 10,
+                  "y": 16,
+                  "z": -3
+                },
+                "blob": {
+                  "radius": 0.6,
+                  "height": 0
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3
+  }
+}

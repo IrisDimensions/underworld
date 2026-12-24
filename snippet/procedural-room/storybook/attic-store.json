@@ -1,0 +1,188 @@
+{
+  "name": "attic",
+  "levels": [
+    "UPPER"
+  ],
+  "weight": 1,
+  "entrance": false,
+  "smallest": 4,
+  "furniture": [
+    {
+      "at": "WALL",
+      "chance": 0.7,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chest",
+            "loot": [
+              "buildings/home"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "count": [
+        1,
+        2
+      ],
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chiseled_nether_bricks"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:chiseled_nether_bricks"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "form": "SLAB"
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "count": [
+        1,
+        3
+      ],
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chiseled_nether_bricks"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:potted_warped_roots"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:nether_wart_block"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:candle[candles=2,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "MIDDLE",
+      "blocks": [
+        {
+          "form": "STAIRS"
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": -1,
+          "fixture": {
+            "block": "minecraft:bone_block"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "row": [
+        1,
+        3
+      ],
+      "chance": 0.7,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:bone_block"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "row": [
+        1,
+        2
+      ],
+      "count": [
+        1,
+        2
+      ],
+      "blocks": [
+        {
+          "role": "shelf"
+        },
+        {
+          "up": 1,
+          "form": "SLAB"
+        }
+      ]
+    },
+    {
+      "at": "CEILING",
+      "blocks": [
+        {
+          "role": "light"
+        }
+      ]
+    },
+    {
+      "at": "FLOOR",
+      "chance": 0.9,
+      "blocks": [
+        {
+          "role": "rug"
+        },
+        {
+          "out": 1,
+          "role": "rug"
+        },
+        {
+          "right": 1,
+          "role": "rug"
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "role": "rug"
+        }
+      ]
+    }
+  ]
+}

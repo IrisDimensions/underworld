@@ -1,0 +1,712 @@
+{
+  "variants": 4,
+  "seed": 8205,
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 5,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:crimson_hyphae"
+          }
+        ]
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 4,
+        "palette": [
+          {
+            "block": "minecraft:crimson_nylium",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:soul_soil"
+          }
+        ]
+      }
+    },
+    {
+      "role": "ceiling",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 4,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "stalk",
+      "block": "minecraft:stripped_crimson_hyphae"
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:nether_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:shroomlight",
+          "face": "ANY",
+          "chance": 0.13
+        }
+      ]
+    },
+    {
+      "role": "broad",
+      "block": "minecraft:warped_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:shroomlight",
+          "face": "ANY",
+          "chance": 0.08
+        }
+      ]
+    },
+    {
+      "role": "crown",
+      "block": "minecraft:nether_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:shroomlight",
+          "face": "ANY",
+          "chance": 0.16,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "role": "gill",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_hyphae",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:shroomlight"
+          }
+        ]
+      }
+    },
+    {
+      "role": "glow",
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:stripped_crimson_hyphae"
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:netherrack"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "fluid",
+      "block": "minecraft:lava"
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "wall",
+      "floor",
+      "ceiling",
+      "stalk",
+      "cap",
+      "broad",
+      "crown",
+      "gill",
+      "glow",
+      "trim",
+      "foundation",
+      "furniture",
+      "fence",
+      "cloth",
+      "steps",
+      "light",
+      "fluid"
+    ],
+    "rubble": 0
+  },
+  "decorations": [
+    {
+      "block": "minecraft:weeping_vines",
+      "at": "BELOW",
+      "on": [
+        "wall",
+        "ceiling"
+      ],
+      "chance": 0.13,
+      "pattern": "PATCHES",
+      "scale": 3
+    }
+  ],
+  "parts": [
+    {
+      "role": "wall",
+      "offset": {
+        "y": -1
+      },
+      "box": {
+        "width": 19,
+        "height": 9,
+        "depth": 19
+      }
+    },
+    {
+      "blob": {
+        "radius": 8.6,
+        "height": 6.4,
+        "depth": 1,
+        "roughness": 0.06
+      },
+      "mode": "CARVE"
+    },
+    {
+      "offset": {
+        "x": 5,
+        "z": 5
+      },
+      "blob": {
+        "radius": 4.6,
+        "height": 5,
+        "depth": 2
+      },
+      "mode": "CARVE"
+    },
+    {
+      "offset": {
+        "x": -5,
+        "z": -5
+      },
+      "blob": {
+        "radius": 4.6,
+        "height": 5,
+        "depth": 2
+      },
+      "mode": "CARVE"
+    },
+    {
+      "offset": {
+        "x": 5,
+        "z": -5
+      },
+      "blob": {
+        "radius": 4.6,
+        "height": 5,
+        "depth": 2
+      },
+      "mode": "CARVE"
+    },
+    {
+      "offset": {
+        "x": -5,
+        "z": 5
+      },
+      "blob": {
+        "radius": 4.6,
+        "height": 5,
+        "depth": 2
+      },
+      "mode": "CARVE"
+    },
+    {
+      "children": [
+        {
+          "role": "wall",
+          "offset": {
+            "x": -9,
+            "y": -1
+          },
+          "box": {
+            "width": 1,
+            "height": 9,
+            "depth": 19
+          },
+          "mode": "FILL"
+        },
+        {
+          "role": "wall",
+          "offset": {
+            "x": 9,
+            "y": -1
+          },
+          "box": {
+            "width": 1,
+            "height": 9,
+            "depth": 19
+          },
+          "mode": "FILL"
+        },
+        {
+          "role": "wall",
+          "offset": {
+            "y": -1,
+            "z": -9
+          },
+          "box": {
+            "width": 19,
+            "height": 9,
+            "depth": 1
+          },
+          "mode": "FILL"
+        },
+        {
+          "role": "wall",
+          "offset": {
+            "y": -1,
+            "z": 9
+          },
+          "box": {
+            "width": 19,
+            "height": 9,
+            "depth": 1
+          },
+          "mode": "FILL"
+        },
+        {
+          "role": "wall",
+          "offset": {
+            "y": 7
+          },
+          "box": {
+            "width": 19,
+            "height": 1,
+            "depth": 19
+          },
+          "mode": "FILL"
+        }
+      ]
+    },
+    {
+      "role": "floor",
+      "offset": {
+        "y": -1
+      },
+      "box": {
+        "width": 17,
+        "height": 1,
+        "depth": 17
+      }
+    },
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "role": "furniture",
+              "offset": {
+                "x": -5,
+                "z": -5
+              },
+              "box": {
+                "width": 5,
+                "height": 1,
+                "depth": 4
+              }
+            },
+            {
+              "role": "floor",
+              "offset": {
+                "x": -5,
+                "z": -5
+              },
+              "box": {
+                "width": 3,
+                "height": 1,
+                "depth": 2
+              }
+            },
+            {
+              "role": "stalk",
+              "blocks": [
+                {
+                  "right": -6,
+                  "up": 1,
+                  "out": -5,
+                  "fixture": {
+                    "block": "minecraft:warped_fungus"
+                  }
+                },
+                {
+                  "right": -5,
+                  "up": 1,
+                  "out": -6,
+                  "fixture": {
+                    "block": "minecraft:warped_fungus"
+                  }
+                },
+                {
+                  "right": -5,
+                  "up": 1,
+                  "out": -5,
+                  "fixture": {
+                    "block": "minecraft:crimson_fungus"
+                  }
+                },
+                {
+                  "right": -4,
+                  "up": 1,
+                  "out": -6,
+                  "fixture": {
+                    "block": "minecraft:crimson_fungus"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "children": [
+            {
+              "role": "furniture",
+              "offset": {
+                "x": -5,
+                "z": 4
+              },
+              "box": {
+                "width": 5,
+                "height": 1,
+                "depth": 4
+              }
+            },
+            {
+              "role": "floor",
+              "offset": {
+                "x": -5,
+                "z": 4
+              },
+              "box": {
+                "width": 3,
+                "height": 1,
+                "depth": 2
+              }
+            },
+            {
+              "role": "stalk",
+              "blocks": [
+                {
+                  "right": -6,
+                  "up": 1,
+                  "out": 4,
+                  "fixture": {
+                    "block": "minecraft:crimson_fungus"
+                  }
+                },
+                {
+                  "right": -5,
+                  "up": 1,
+                  "out": 3,
+                  "fixture": {
+                    "block": "minecraft:crimson_fungus"
+                  }
+                },
+                {
+                  "right": -5,
+                  "up": 1,
+                  "out": 4,
+                  "fixture": {
+                    "block": "minecraft:warped_fungus"
+                  }
+                },
+                {
+                  "right": -4,
+                  "up": 1,
+                  "out": 3,
+                  "fixture": {
+                    "block": "minecraft:warped_fungus"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "children": [
+            {
+              "role": "furniture",
+              "offset": {
+                "x": 5,
+                "z": -5
+              },
+              "box": {
+                "width": 5,
+                "height": 1,
+                "depth": 4
+              }
+            },
+            {
+              "role": "floor",
+              "offset": {
+                "x": 5,
+                "z": -5
+              },
+              "box": {
+                "width": 3,
+                "height": 1,
+                "depth": 2
+              }
+            },
+            {
+              "role": "stalk",
+              "blocks": [
+                {
+                  "right": 4,
+                  "up": 1,
+                  "out": -5,
+                  "fixture": {
+                    "block": "minecraft:warped_fungus"
+                  }
+                },
+                {
+                  "right": 5,
+                  "up": 1,
+                  "out": -6,
+                  "fixture": {
+                    "block": "minecraft:warped_fungus"
+                  }
+                },
+                {
+                  "right": 5,
+                  "up": 1,
+                  "out": -5,
+                  "fixture": {
+                    "block": "minecraft:crimson_fungus"
+                  }
+                },
+                {
+                  "right": 6,
+                  "up": 1,
+                  "out": -6,
+                  "fixture": {
+                    "block": "minecraft:crimson_fungus"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "children": [
+            {
+              "role": "furniture",
+              "offset": {
+                "x": 5,
+                "z": 4
+              },
+              "box": {
+                "width": 5,
+                "height": 1,
+                "depth": 4
+              }
+            },
+            {
+              "role": "floor",
+              "offset": {
+                "x": 5,
+                "z": 4
+              },
+              "box": {
+                "width": 3,
+                "height": 1,
+                "depth": 2
+              }
+            },
+            {
+              "role": "stalk",
+              "blocks": [
+                {
+                  "right": 4,
+                  "up": 1,
+                  "out": 4,
+                  "fixture": {
+                    "block": "minecraft:crimson_fungus"
+                  }
+                },
+                {
+                  "right": 5,
+                  "up": 1,
+                  "out": 3,
+                  "fixture": {
+                    "block": "minecraft:crimson_fungus"
+                  }
+                },
+                {
+                  "right": 5,
+                  "up": 1,
+                  "out": 4,
+                  "fixture": {
+                    "block": "minecraft:warped_fungus"
+                  }
+                },
+                {
+                  "right": 6,
+                  "up": 1,
+                  "out": 3,
+                  "fixture": {
+                    "block": "minecraft:warped_fungus"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "furniture",
+      "blocks": [
+        {
+          "right": -8,
+          "out": 2,
+          "fixture": {
+            "block": "minecraft:composter[level=7]"
+          }
+        },
+        {
+          "right": 8,
+          "out": -2,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]",
+            "loot": [
+              "deep/spore-burrow"
+            ]
+          }
+        },
+        {
+          "right": 8,
+          "out": 2,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        },
+        {
+          "right": 8,
+          "up": 1,
+          "out": 2,
+          "fixture": {
+            "block": "minecraft:potted_warped_fungus"
+          }
+        },
+        {
+          "right": -8,
+          "out": -2,
+          "fixture": {
+            "block": "minecraft:composter[level=3]"
+          }
+        }
+      ]
+    },
+    {
+      "role": "light",
+      "blocks": [
+        {
+          "right": -3,
+          "up": 5,
+          "fixture": {
+            "block": "minecraft:iron_chain"
+          }
+        },
+        {
+          "right": -3,
+          "up": 6,
+          "fixture": {
+            "block": "minecraft:iron_chain"
+          }
+        },
+        {
+          "right": -3,
+          "up": 7,
+          "fixture": {
+            "block": "minecraft:iron_chain"
+          }
+        },
+        {
+          "right": 3,
+          "up": 5,
+          "fixture": {
+            "block": "minecraft:iron_chain"
+          }
+        },
+        {
+          "right": 3,
+          "up": 6,
+          "fixture": {
+            "block": "minecraft:iron_chain"
+          }
+        },
+        {
+          "right": 3,
+          "up": 7,
+          "fixture": {
+            "block": "minecraft:iron_chain"
+          }
+        },
+        {
+          "right": -3,
+          "up": 4,
+          "fixture": {
+            "block": "minecraft:soul_lantern[hanging=true]"
+          }
+        },
+        {
+          "right": 3,
+          "up": 4,
+          "fixture": {
+            "block": "minecraft:soul_lantern[hanging=true]"
+          }
+        }
+      ],
+      "mode": "FILL"
+    }
+  ]
+}

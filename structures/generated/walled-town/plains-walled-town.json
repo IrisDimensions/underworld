@@ -122,16 +122,13 @@
           "width": 7,
           "rise": 4,
           "spacing": 28,
-          "roof": {
-            "style": {
-              "style": "STATIC"
-            },
-            "palette": [
-              {
-                "block": "minecraft:polished_blackstone_bricks"
-              }
-            ]
-          }
+          "roofs": [
+            {
+              "shape": "CONE",
+              "pitch": 1.6,
+              "overhang": 1
+            }
+          ]
         },
         "gates": {
           "width": 5

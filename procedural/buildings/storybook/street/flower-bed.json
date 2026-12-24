@@ -1,0 +1,202 @@
+{
+  "variants": 1,
+  "seed": 406,
+  "themes": [
+    "snippet/procedural-theme/storybook/honey",
+    "snippet/procedural-theme/storybook/moss",
+    "snippet/procedural-theme/storybook/blossom"
+  ],
+  "materials": [
+    {
+      "role": "foundation",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "bed",
+      "block": "minecraft:soul_soil"
+    }
+  ],
+  "parts": [
+    {
+      "role": "bed",
+      "offset": {
+        "x": 0,
+        "y": -1,
+        "z": -1
+      },
+      "box": {
+        "width": 9,
+        "depth": 1,
+        "height": 1
+      }
+    },
+    {
+      "role": "fence",
+      "blocks": [
+        {
+          "right": -4,
+          "out": 1,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -3,
+          "out": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": -2,
+          "out": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": -1,
+          "out": 1,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "out": 1,
+          "role": "fence",
+          "form": "FENCE_GATE"
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": 2,
+          "out": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": 3,
+          "out": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": 4,
+          "out": 1,
+          "role": "foundation",
+          "form": "WALL"
+        },
+        {
+          "right": -4,
+          "up": 1,
+          "out": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        },
+        {
+          "right": 4,
+          "up": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:potted_crimson_fungus"
+          }
+        },
+        {
+          "right": -3,
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:crimson_fungus"
+          }
+        },
+        {
+          "right": -2,
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:crimson_roots"
+          }
+        },
+        {
+          "right": -1,
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:warped_fungus"
+          }
+        },
+        {
+          "right": 1,
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:crimson_fungus"
+          }
+        },
+        {
+          "right": 2,
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:warped_roots"
+          }
+        },
+        {
+          "right": 3,
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:nether_sprouts"
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 2
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation",
+      "fence",
+      "frame"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.25,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "foundation",
+          "frame",
+          "trim"
+        ],
+        "takes": "lichen",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "foundation",
+          "frame",
+          "trim"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

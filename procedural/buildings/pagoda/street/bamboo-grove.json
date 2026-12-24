@@ -1,0 +1,150 @@
+{
+  "variants": 8,
+  "seed": 7106,
+  "themes": [
+    "snippet/procedural-theme/pagoda/red-pagoda",
+    "snippet/procedural-theme/pagoda/slate-pagoda",
+    "snippet/procedural-theme/pagoda/cherry-pagoda"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "role": "soil",
+      "block": "minecraft:warped_nylium"
+    },
+    {
+      "role": "cane",
+      "block": "minecraft:twisting_vines_plant",
+      "rules": [
+        {
+          "block": "minecraft:twisting_vines[age=25]",
+          "along": {
+            "from": 0.88,
+            "to": 1
+          }
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "soil",
+      "blob": {
+        "radius": [
+          2.4,
+          3.6
+        ],
+        "height": 0,
+        "depth": 0,
+        "roughness": 0.4
+      },
+      "offset": {
+        "y": -1
+      }
+    },
+    {
+      "role": "cane",
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [
+          9,
+          16
+        ],
+        "radius": 2,
+        "part": {
+          "stem": {
+            "length": [
+              6,
+              13
+            ],
+            "radius": 0.5,
+            "lean": 0
+          }
+        }
+      }
+    },
+    {
+      "role": "soil",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:warped_nylium",
+            "marker": "pagoda/panda",
+            "when": {
+              "decay": {
+                "to": 0.2
+              }
+            }
+          }
+        }
+      ],
+      "offset": {
+        "x": 2,
+        "y": -1
+      },
+      "chance": 0.6
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 4
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:warped_roots",
+      "on": [
+        "soil"
+      ],
+      "at": "ABOVE",
+      "chance": 0.4
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "BELOW",
+        "chance": 0.9,
+        "block": "minecraft:weeping_vines",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation",
+          "frame",
+          "roof"
+        ],
+        "takes": "climber",
+        "length": [
+          1,
+          4
+        ],
+        "pattern": "PATCHES",
+        "scale": 2
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

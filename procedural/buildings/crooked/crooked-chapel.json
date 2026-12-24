@@ -1,0 +1,475 @@
+{
+  "variants": 8,
+  "seed": 7107,
+  "params": [
+    {
+      "name": "width",
+      "whole": true,
+      "value": [
+        17,
+        21
+      ]
+    },
+    {
+      "name": "depth",
+      "whole": true,
+      "value": [
+        23,
+        29
+      ]
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/crooked/mildew",
+    "snippet/procedural-theme/crooked/soot",
+    "snippet/procedural-theme/crooked/gloom",
+    "snippet/procedural-theme/crooked/striped",
+    "snippet/procedural-theme/crooked/rot"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "takes": "masonry",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "gable",
+      "takes": "masonry",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "inner",
+      "takes": "masonry",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "trim",
+      "takes": "masonry-trim",
+      "block": "minecraft:quartz_bricks",
+      "forms": {
+        "stairs": "minecraft:quartz_stairs",
+        "slab": "minecraft:quartz_slab",
+        "wall": "minecraft:polished_blackstone_wall"
+      }
+    },
+    {
+      "role": "roof",
+      "takes": "tiles",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:polished_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:bone_block",
+      "forms": {
+        "stairs": "minecraft:quartz_stairs",
+        "slab": "minecraft:quartz_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "chimney",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "shutter",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "window",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:glowstone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:ochre_froglight",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:yellow_stained_glass",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "plants",
+      "block": "minecraft:potted_warped_fungus"
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:warped_shelf"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:warped_trapdoor"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "role": "cask",
+      "block": "minecraft:polished_basalt[axis=x]"
+    },
+    {
+      "role": "coffin",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "gear",
+      "block": "minecraft:gilded_blackstone"
+    },
+    {
+      "role": "finial",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "role": "climber",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "moss",
+      "block": "minecraft:warped_roots"
+    },
+    {
+      "role": "web",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "role": "post",
+      "block": "minecraft:warped_hyphae"
+    },
+    {
+      "role": "hung_light",
+      "block": "minecraft:soul_lantern[hanging=true]"
+    }
+  ],
+  "parts": [
+    {
+      "building": {
+        "width": {
+          "param": "width"
+        },
+        "depth": {
+          "param": "depth"
+        },
+        "bay": [
+          3,
+          4
+        ],
+        "footprints": [
+          "T",
+          "L"
+        ],
+        "storeys": 1,
+        "wingStoreys": [
+          3,
+          4
+        ],
+        "storeyHeight": [
+          6,
+          7
+        ],
+        "frames": [
+          "BUTTRESSES",
+          "PILASTERS"
+        ],
+        "openRoof": true,
+        "roomSize": 400,
+        "windows": [
+          {
+            "width": 1,
+            "height": 4,
+            "chance": 1,
+            "sills": false,
+            "surrounds": true
+          },
+          {
+            "width": 2,
+            "height": 4,
+            "chance": 0.8,
+            "sills": true,
+            "surrounds": true
+          }
+        ],
+        "doors": [
+          {
+            "width": 2,
+            "shape": "ARCHED"
+          }
+        ],
+        "roofs": [
+          {
+            "shape": "GABLE",
+            "pitch": [
+              2.5,
+              3
+            ],
+            "ridge": "FRONT_TO_BACK",
+            "overhang": 1,
+            "sag": [
+              1,
+              2
+            ]
+          }
+        ],
+        "wingRoofs": [
+          {
+            "shape": "WITCH_HAT",
+            "pitch": 4,
+            "bend": [
+              7,
+              11
+            ],
+            "overhang": 2,
+            "finial": [
+              0,
+              2
+            ]
+          }
+        ],
+        "rooms": [
+          "snippet/procedural-room/crooked/dark-nave",
+          "snippet/procedural-room/crooked/organ-room"
+        ]
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.35,
+        "block": "minecraft:weeping_vines",
+        "on": [
+          "wall",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.01,
+        "block": "minecraft:bone_block",
+        "on": [
+          "floor"
+        ],
+        "max": 2,
+        "marker": "crooked/cellar",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "BELOW",
+        "chance": 0.08,
+        "block": "minecraft:cobweb",
+        "on": [
+          "floor",
+          "roof",
+          "frame",
+          "trim"
+        ],
+        "max": 8,
+        "when": {
+          "decay": {
+            "from": 0.2
+          }
+        }
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.01,
+        "block": "minecraft:chest",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "loot": [
+          "crooked/grave"
+        ],
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      }
+    ]
+  },
+  "decorations": [
+    {
+      "at": "BELOW",
+      "chance": 0.05,
+      "takes": "web",
+      "block": "minecraft:cobweb",
+      "on": [
+        "trim",
+        "roof"
+      ],
+      "max": 6
+    }
+  ]
+}

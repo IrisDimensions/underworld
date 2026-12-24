@@ -1,0 +1,210 @@
+{
+  "variants": 3,
+  "seed": 7110,
+  "themes": [
+    "snippet/procedural-theme/pagoda/red-pagoda",
+    "snippet/procedural-theme/pagoda/slate-pagoda",
+    "snippet/procedural-theme/pagoda/cherry-pagoda"
+  ],
+  "materials": [
+    {
+      "role": "stone",
+      "takes": "masonry-trim",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "lacquer",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "lamp",
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "role": "wall",
+      "takes": "masonry",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "water",
+      "block": "minecraft:lava"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wall",
+      "box": {
+        "width": 5,
+        "depth": 5,
+        "height": 6,
+        "walls": 1,
+        "floor": false
+      },
+      "offset": {
+        "y": -5
+      }
+    },
+    {
+      "role": "water",
+      "box": {
+        "width": 3,
+        "depth": 3,
+        "height": 4
+      },
+      "offset": {
+        "y": -5
+      }
+    },
+    {
+      "role": "frame",
+      "stem": {
+        "length": 4,
+        "radius": 0.5,
+        "section": "SQUARE",
+        "lean": 0
+      },
+      "offset": {
+        "x": -2,
+        "y": 1,
+        "z": -2
+      }
+    },
+    {
+      "role": "frame",
+      "stem": {
+        "length": 4,
+        "radius": 0.5,
+        "section": "SQUARE",
+        "lean": 0
+      },
+      "offset": {
+        "x": -2,
+        "y": 1,
+        "z": 2
+      }
+    },
+    {
+      "role": "frame",
+      "stem": {
+        "length": 4,
+        "radius": 0.5,
+        "section": "SQUARE",
+        "lean": 0
+      },
+      "offset": {
+        "x": 2,
+        "y": 1,
+        "z": -2
+      }
+    },
+    {
+      "role": "frame",
+      "stem": {
+        "length": 4,
+        "radius": 0.5,
+        "section": "SQUARE",
+        "lean": 0
+      },
+      "offset": {
+        "x": 2,
+        "y": 1,
+        "z": 2
+      }
+    },
+    {
+      "role": "frame",
+      "box": {
+        "width": 5,
+        "height": 1,
+        "depth": 5
+      },
+      "children": [
+        {
+          "role": "roof",
+          "roof": {
+            "shape": "HIP",
+            "pitch": 1,
+            "overhang": 2,
+            "flare": 2,
+            "sweep": 2,
+            "finial": 1,
+            "lanterns": true
+          }
+        }
+      ],
+      "offset": {
+        "y": 5
+      }
+    },
+    {
+      "role": "fence",
+      "blocks": [
+        {
+          "up": 4,
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        },
+        {
+          "up": 3,
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        },
+        {
+          "up": 2,
+          "role": "lamp"
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 4
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "BELOW",
+        "chance": 0.9,
+        "block": "minecraft:weeping_vines",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation",
+          "frame",
+          "roof"
+        ],
+        "takes": "climber",
+        "length": [
+          1,
+          4
+        ],
+        "pattern": "PATCHES",
+        "scale": 2
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

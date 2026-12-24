@@ -1,0 +1,314 @@
+{
+  "variants": 3,
+  "seed": 407,
+  "themes": [
+    "snippet/procedural-theme/storybook/honey",
+    "snippet/procedural-theme/storybook/moss",
+    "snippet/procedural-theme/storybook/blossom"
+  ],
+  "materials": [
+    {
+      "role": "foundation",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:nether_wart_block"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "role": "fence",
+            "blocks": [
+              {
+                "role": "foundation"
+              },
+              {
+                "up": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 3,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 4,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:soul_lantern[hanging=true]"
+                }
+              },
+              {
+                "up": 5,
+                "role": "roof",
+                "form": "SLAB"
+              },
+              {
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=south]",
+                  "sign": [
+                    "",
+                    "Bone Lane"
+                  ]
+                }
+              },
+              {
+                "right": -1,
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=west]",
+                  "sign": [
+                    "",
+                    "Ovens"
+                  ]
+                }
+              },
+              {
+                "up": 3,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=north]",
+                  "sign": [
+                    "",
+                    "Gold Mill"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "fence",
+            "blocks": [
+              {
+                "role": "foundation"
+              },
+              {
+                "up": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 3,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 4,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:soul_lantern[hanging=true]"
+                }
+              },
+              {
+                "up": 5,
+                "role": "roof",
+                "form": "SLAB"
+              },
+              {
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=south]",
+                  "sign": [
+                    "",
+                    "To the Pit"
+                  ]
+                }
+              },
+              {
+                "right": 1,
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=east]",
+                  "sign": [
+                    "",
+                    "Ash Well"
+                  ]
+                }
+              },
+              {
+                "up": 3,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=north]",
+                  "sign": [
+                    "",
+                    "The Wastes"
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "fence",
+            "blocks": [
+              {
+                "role": "foundation"
+              },
+              {
+                "up": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 3,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 4,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:soul_lantern[hanging=true]"
+                }
+              },
+              {
+                "up": 5,
+                "role": "roof",
+                "form": "SLAB"
+              },
+              {
+                "up": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=south]",
+                  "sign": [
+                    "",
+                    "Bones",
+                    "for gold"
+                  ]
+                }
+              },
+              {
+                "right": -1,
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=west]",
+                  "sign": [
+                    "",
+                    "Fire Pond"
+                  ]
+                }
+              },
+              {
+                "up": 3,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:crimson_wall_sign[facing=north]",
+                  "sign": [
+                    "",
+                    "Inn"
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 2
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation",
+      "fence",
+      "frame"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.25,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "foundation",
+          "frame",
+          "trim"
+        ],
+        "takes": "lichen",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "foundation",
+          "frame",
+          "trim"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "variants": 6,
+  "seed": 6138,
+  "joined": true,
+  "themes": [
+    "snippet/procedural-theme/crooked/mildew",
+    "snippet/procedural-theme/crooked/soot",
+    "snippet/procedural-theme/crooked/gloom",
+    "snippet/procedural-theme/crooked/striped",
+    "snippet/procedural-theme/crooked/rot"
+  ],
+  "materials": [
+    {
+      "role": "stone",
+      "takes": "masonry",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "post",
+      "block": "minecraft:warped_hyphae"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 6
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:quartz_bricks",
+      "forms": {
+        "stairs": "minecraft:quartz_stairs",
+        "slab": "minecraft:quartz_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "hung_light",
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "role": "fluid",
+      "block": "minecraft:lava"
+    }
+  ],
+  "parts": [
+    {
+      "role": "stone",
+      "box": {
+        "width": 5,
+        "height": 1,
+        "depth": 5,
+        "round": true
+      }
+    },
+    {
+      "role": "stone",
+      "offset": {
+        "y": 1
+      },
+      "box": {
+        "width": 3,
+        "height": 1,
+        "depth": 3,
+        "walls": 1,
+        "floor": false
+      }
+    },
+    {
+      "role": "fluid",
+      "blocks": [
+        {}
+      ]
+    },
+    {
+      "role": "fence",
+      "offset": {
+        "y": 2
+      },
+      "blocks": [
+        {
+          "right": -1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": -2,
+          "up": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": -2,
+          "up": 2,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": -2,
+          "up": 3,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": 2,
+          "up": 2,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": 2,
+          "up": 3,
+          "role": "fence",
+          "form": "FENCE"
+        }
+      ]
+    },
+    {
+      "role": "roof",
+      "offset": {
+        "y": 5
+      },
+      "stem": {
+        "length": [
+          6,
+          8
+        ],
+        "radius": 2.4,
+        "section": "ROUND",
+        "taper": [
+          [
+            0,
+            1.15
+          ],
+          [
+            0.15,
+            0.85
+          ],
+          [
+            0.4,
+            0.45
+          ],
+          [
+            1,
+            0.2
+          ]
+        ],
+        "bend": [
+          50,
+          100
+        ],
+        "bendCurve": [
+          [
+            0,
+            0
+          ],
+          [
+            0.4,
+            0.05
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "facing": [
+          0,
+          360
+        ]
+      }
+    },
+    {
+      "blocks": [
+        {
+          "up": 4,
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        },
+        {
+          "up": 3,
+          "role": "hung_light"
+        }
+      ]
+    }
+  ]
+}

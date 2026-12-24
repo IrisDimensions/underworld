@@ -1,0 +1,177 @@
+{
+  "name": "bone-pit",
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:soul_soil"
+          }
+        ]
+      }
+    },
+    {
+      "role": "inner",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:soul_sand",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_bricks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:soul_sand"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:bone_block[axis=y]",
+      "forms": {
+        "stairs": "minecraft:smooth_quartz_stairs",
+        "slab": "minecraft:smooth_quartz_slab"
+      }
+    },
+    {
+      "role": "bone",
+      "block": "minecraft:bone_block[axis=y]",
+      "forms": {
+        "stairs": "minecraft:smooth_quartz_stairs",
+        "slab": "minecraft:smooth_quartz_slab"
+      }
+    },
+    {
+      "role": "rib",
+      "block": "minecraft:bone_block[axis=x]"
+    },
+    {
+      "role": "spine",
+      "block": "minecraft:bone_block[axis=z]"
+    },
+    {
+      "role": "tooth",
+      "block": "minecraft:smooth_quartz",
+      "forms": {
+        "stairs": "minecraft:smooth_quartz_stairs",
+        "slab": "minecraft:smooth_quartz_slab"
+      }
+    },
+    {
+      "role": "ceiling",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "stone",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "glow",
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "window",
+      "block": "minecraft:bone_block"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:bone_block"
+    },
+    {
+      "role": "door",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "boards",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:nether_bricks",
+      "forms": {
+        "fence": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "path",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "rubble",
+      "block": "minecraft:soul_soil"
+    }
+  ]
+}

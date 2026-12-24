@@ -1,0 +1,336 @@
+{
+  "variants": 8,
+  "seed": 8501,
+  "materials": [
+    {
+      "role": "clay",
+      "block": "minecraft:smooth_basalt"
+    },
+    {
+      "role": "robe",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:polished_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "armour",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "hat",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "lacquer",
+      "block": "minecraft:crimson_planks"
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "clay",
+      "robe",
+      "armour",
+      "hat",
+      "fence",
+      "lacquer"
+    ],
+    "rubble": 0
+  },
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "role": "clay",
+            "blocks": [
+              {
+                "role": "robe"
+              },
+              {
+                "up": 1,
+                "role": "armour"
+              },
+              {
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:blackstone_wall"
+                }
+              },
+              {
+                "up": 3,
+                "role": "hat",
+                "form": "SLAB"
+              },
+              {
+                "right": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:iron_bars"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "clay",
+            "blocks": [
+              {
+                "role": "robe"
+              },
+              {
+                "up": 1,
+                "role": "armour"
+              },
+              {
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:blackstone_wall"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "role": "clay",
+            "blocks": [
+              {
+                "role": "robe"
+              },
+              {
+                "up": 1,
+                "role": "armour"
+              },
+              {
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:blackstone_wall"
+                }
+              },
+              {
+                "up": 3,
+                "role": "hat",
+                "form": "SLAB"
+              },
+              {
+                "right": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:iron_bars"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "clay",
+            "blocks": [
+              {
+                "role": "robe"
+              },
+              {
+                "up": 1,
+                "role": "armour"
+              },
+              {
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:blackstone_wall"
+                }
+              },
+              {
+                "up": 3,
+                "role": "hat",
+                "form": "SLAB"
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "role": "clay",
+            "blocks": [
+              {
+                "role": "robe"
+              },
+              {
+                "up": 1,
+                "role": "armour"
+              },
+              {
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:blackstone_wall"
+                }
+              },
+              {
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:crimson_slab[type=bottom]"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "role": "clay",
+            "blocks": [
+              {
+                "role": "robe"
+              },
+              {
+                "up": 1,
+                "role": "armour"
+              },
+              {
+                "up": 2,
+                "fixture": {
+                  "block": "minecraft:blackstone_wall"
+                }
+              },
+              {
+                "right": -1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:iron_bars"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "role": "clay",
+            "blocks": [
+              {
+                "role": "robe"
+              },
+              {
+                "up": 1,
+                "role": "hat",
+                "form": "SLAB"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

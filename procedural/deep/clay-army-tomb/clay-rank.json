@@ -1,0 +1,137 @@
+{
+  "variants": 6,
+  "seed": 8504,
+  "materials": [
+    {
+      "role": "clay",
+      "block": "minecraft:smooth_basalt"
+    },
+    {
+      "role": "robe",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:polished_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "armour",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "lacquer",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "clay",
+      "robe",
+      "armour",
+      "fence",
+      "lacquer",
+      "rubble",
+      "object"
+    ],
+    "rubble": 0
+  },
+  "parts": [
+    {
+      "chance": 0.93,
+      "object": {
+        "place": [
+          "procedural/deep/clay-army-tomb/clay-warrior"
+        ]
+      },
+      "offset": {
+        "x": -4
+      }
+    },
+    {
+      "chance": 0.93,
+      "object": {
+        "place": [
+          "procedural/deep/clay-army-tomb/clay-warrior"
+        ]
+      },
+      "offset": {
+        "x": -1
+      }
+    },
+    {
+      "chance": 0.93,
+      "object": {
+        "place": [
+          "procedural/deep/clay-army-tomb/clay-warrior"
+        ]
+      },
+      "offset": {
+        "x": 2
+      }
+    },
+    {
+      "chance": 0.93,
+      "object": {
+        "place": [
+          "procedural/deep/clay-army-tomb/clay-warrior"
+        ]
+      },
+      "offset": {
+        "x": 5
+      }
+    }
+  ]
+}

@@ -1,0 +1,552 @@
+{
+  "variants": 8,
+  "seed": 309,
+  "params": [
+    {
+      "name": "storeys",
+      "whole": true,
+      "value": [
+        3,
+        4
+      ]
+    },
+    {
+      "name": "width",
+      "whole": true,
+      "value": [
+        17,
+        19
+      ]
+    },
+    {
+      "name": "depth",
+      "whole": true,
+      "value": {
+        "param": "width"
+      }
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/storybook/honey",
+    "snippet/procedural-theme/storybook/moss",
+    "snippet/procedural-theme/storybook/blossom"
+  ],
+  "materials": [
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "axle",
+      "block": "minecraft:stripped_crimson_stem[axis=z]"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:crimson_trapdoor"
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:crimson_shelf"
+    }
+  ],
+  "parts": [
+    {
+      "building": {
+        "width": {
+          "param": "width"
+        },
+        "depth": {
+          "param": "depth"
+        },
+        "footprints": [
+          "ROUND",
+          "OCTAGON"
+        ],
+        "storeys": {
+          "param": "storeys"
+        },
+        "storeyHeight": 4,
+        "frames": [
+          "COURSES",
+          "NONE"
+        ],
+        "bay": 3,
+        "swell": 0.5,
+        "slantedWindows": 0.5,
+        "galleries": 0.7,
+        "roomSize": 200,
+        "windows": [
+          {
+            "width": 1,
+            "height": 1,
+            "boxes": 1
+          },
+          {
+            "width": 2,
+            "height": 1,
+            "boxes": 1
+          },
+          {
+            "width": 3,
+            "height": 3,
+            "shape": "ROUND",
+            "sills": false
+          },
+          {
+            "width": 1,
+            "height": 2,
+            "boxes": 1
+          }
+        ],
+        "doors": [
+          {
+            "shape": "ROUND",
+            "surround": true
+          },
+          {
+            "width": 2,
+            "shape": "ROUND",
+            "surround": true
+          }
+        ],
+        "mixedWindows": true,
+        "roofs": [
+          {
+            "shape": "WITCH_HAT",
+            "pitch": 2,
+            "overhang": 2,
+            "bend": 5,
+            "finial": 2
+          },
+          {
+            "shape": "WITCH_HAT",
+            "pitch": 2.5,
+            "overhang": 2,
+            "bend": 7,
+            "finial": 2
+          },
+          {
+            "shape": "WITCH_HAT",
+            "pitch": 1.5,
+            "overhang": 3,
+            "bend": 4,
+            "finial": 2
+          }
+        ],
+        "rooms": [
+          "snippet/procedural-room/storybook/grinding-floor",
+          "snippet/procedural-room/storybook/nook-bedroom",
+          "snippet/procedural-room/storybook/pantry",
+          "snippet/procedural-room/storybook/reading-nook"
+        ]
+      }
+    },
+    {
+      "role": "axle",
+      "box": {
+        "width": 1,
+        "depth": 7,
+        "height": 1
+      },
+      "offset": {
+        "y": {
+          "param": "storeys",
+          "times": 4,
+          "plus": -2
+        },
+        "z": {
+          "param": "depth",
+          "times": 0.5,
+          "plus": -2
+        }
+      },
+      "when": {
+        "decay": {
+          "to": 0.6
+        }
+      }
+    },
+    {
+      "role": "fence",
+      "blocks": [
+        {
+          "up": 1,
+          "form": "FENCE"
+        },
+        {
+          "right": 1,
+          "form": "FENCE"
+        },
+        {
+          "up": -1,
+          "form": "FENCE"
+        },
+        {
+          "right": -1,
+          "form": "FENCE"
+        },
+        {
+          "up": 2,
+          "form": "FENCE"
+        },
+        {
+          "right": 2,
+          "form": "FENCE"
+        },
+        {
+          "up": -2,
+          "form": "FENCE"
+        },
+        {
+          "right": -2,
+          "form": "FENCE"
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "role": "cloth"
+        },
+        {
+          "right": 2,
+          "up": -1,
+          "role": "cloth"
+        },
+        {
+          "right": -1,
+          "up": -2,
+          "role": "cloth"
+        },
+        {
+          "right": -2,
+          "up": 1,
+          "role": "cloth"
+        },
+        {
+          "up": 3,
+          "form": "FENCE"
+        },
+        {
+          "right": 3,
+          "form": "FENCE"
+        },
+        {
+          "up": -3,
+          "form": "FENCE"
+        },
+        {
+          "right": -3,
+          "form": "FENCE"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "role": "cloth"
+        },
+        {
+          "right": 3,
+          "up": -1,
+          "role": "cloth"
+        },
+        {
+          "right": -1,
+          "up": -3,
+          "role": "cloth"
+        },
+        {
+          "right": -3,
+          "up": 1,
+          "role": "cloth"
+        },
+        {
+          "up": 4,
+          "form": "FENCE"
+        },
+        {
+          "right": 4,
+          "form": "FENCE"
+        },
+        {
+          "up": -4,
+          "form": "FENCE"
+        },
+        {
+          "right": -4,
+          "form": "FENCE"
+        },
+        {
+          "right": 1,
+          "up": 4,
+          "role": "cloth"
+        },
+        {
+          "right": 4,
+          "up": -1,
+          "role": "cloth"
+        },
+        {
+          "right": -1,
+          "up": -4,
+          "role": "cloth"
+        },
+        {
+          "right": -4,
+          "up": 1,
+          "role": "cloth"
+        },
+        {
+          "up": 5,
+          "form": "FENCE"
+        },
+        {
+          "right": 5,
+          "form": "FENCE"
+        },
+        {
+          "up": -5,
+          "form": "FENCE"
+        },
+        {
+          "right": -5,
+          "form": "FENCE"
+        },
+        {
+          "right": 1,
+          "up": 5,
+          "role": "cloth"
+        },
+        {
+          "right": 5,
+          "up": -1,
+          "role": "cloth"
+        },
+        {
+          "right": -1,
+          "up": -5,
+          "role": "cloth"
+        },
+        {
+          "right": -5,
+          "up": 1,
+          "role": "cloth"
+        },
+        {
+          "up": 6,
+          "form": "FENCE"
+        },
+        {
+          "right": 6,
+          "form": "FENCE"
+        },
+        {
+          "up": -6,
+          "form": "FENCE"
+        },
+        {
+          "right": -6,
+          "form": "FENCE"
+        },
+        {
+          "right": 1,
+          "up": 6,
+          "role": "cloth"
+        },
+        {
+          "right": 6,
+          "up": -1,
+          "role": "cloth"
+        },
+        {
+          "right": -1,
+          "up": -6,
+          "role": "cloth"
+        },
+        {
+          "right": -6,
+          "up": 1,
+          "role": "cloth"
+        },
+        {
+          "up": 7,
+          "form": "FENCE"
+        },
+        {
+          "right": 7,
+          "form": "FENCE"
+        },
+        {
+          "up": -7,
+          "form": "FENCE"
+        },
+        {
+          "right": -7,
+          "form": "FENCE"
+        },
+        {
+          "right": 1,
+          "up": 7,
+          "role": "cloth"
+        },
+        {
+          "right": 7,
+          "up": -1,
+          "role": "cloth"
+        },
+        {
+          "right": -1,
+          "up": -7,
+          "role": "cloth"
+        },
+        {
+          "right": -7,
+          "up": 1,
+          "role": "cloth"
+        }
+      ],
+      "offset": {
+        "y": {
+          "param": "storeys",
+          "times": 4,
+          "plus": -2
+        },
+        "z": {
+          "param": "depth",
+          "times": 0.5,
+          "plus": 1
+        }
+      },
+      "when": {
+        "decay": {
+          "to": 0.5
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "at": "BELOW",
+      "chance": 0.1,
+      "length": 2,
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "roof"
+      ],
+      "max": 10
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "BELOW",
+        "chance": 0.9,
+        "block": "minecraft:weeping_vines",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation",
+          "frame",
+          "roof"
+        ],
+        "takes": "climber",
+        "length": [
+          1,
+          4
+        ],
+        "pattern": "PATCHES",
+        "scale": 2
+      },
+      {
+        "at": "SIDE",
+        "chance": 0.25,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation"
+        ],
+        "takes": "lichen",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.02,
+        "block": "minecraft:bone_block",
+        "on": [
+          "floor"
+        ],
+        "max": 2,
+        "marker": "buildings/undead",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.006,
+        "block": "minecraft:spawner",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "spawner": "minecraft:skeleton",
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      },
+      {
+        "at": "BELOW",
+        "chance": 0.05,
+        "block": "minecraft:cobweb",
+        "on": [
+          "floor",
+          "roof",
+          "frame"
+        ],
+        "max": 6
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.02,
+        "block": "minecraft:chest",
+        "on": [
+          "floor"
+        ],
+        "max": 1,
+        "loot": [
+          "buildings/ruin"
+        ],
+        "when": {
+          "decay": {
+            "from": 0.35
+          }
+        }
+      }
+    ]
+  }
+}

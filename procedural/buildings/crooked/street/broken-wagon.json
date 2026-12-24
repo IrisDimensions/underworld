@@ -1,0 +1,854 @@
+{
+  "variants": 9,
+  "seed": 6154,
+  "themes": [
+    "snippet/procedural-theme/crooked/mildew",
+    "snippet/procedural-theme/crooked/soot",
+    "snippet/procedural-theme/crooked/gloom",
+    "snippet/procedural-theme/crooked/striped",
+    "snippet/procedural-theme/crooked/rot"
+  ],
+  "materials": [
+    {
+      "role": "bars",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "role": "edge",
+      "block": "minecraft:bone_block",
+      "forms": {
+        "stairs": "minecraft:quartz_stairs",
+        "slab": "minecraft:quartz_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "finial",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "gourd",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "hanger",
+      "block": "minecraft:weeping_vines"
+    },
+    {
+      "role": "hung_light",
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "masonry",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "pit",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "skull",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "role": "snag",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "thorn",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:quartz_bricks",
+      "forms": {
+        "stairs": "minecraft:quartz_stairs",
+        "slab": "minecraft:quartz_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "twig",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "web",
+      "block": "minecraft:cobweb"
+    },
+    {
+      "role": "window",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:glowstone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:ochre_froglight",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:yellow_stained_glass",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "coffin",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "cask",
+      "block": "minecraft:polished_basalt[axis=x]"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "role": "post2",
+      "block": "minecraft:crimson_hyphae"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "x": -1,
+                  "z": 1
+                },
+                "drawing": {
+                  "legend": [
+                    {
+                      "symbol": "c",
+                      "fixture": {
+                        "block": "minecraft:crimson_trapdoor[facing=east,open=true]"
+                      }
+                    },
+                    {
+                      "symbol": "f",
+                      "role": "fence",
+                      "form": "FENCE"
+                    },
+                    {
+                      "symbol": "l",
+                      "role": "floor",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "o",
+                      "role": "floor",
+                      "form": "SLAB",
+                      "upper": true
+                    },
+                    {
+                      "symbol": "r",
+                      "fixture": {
+                        "block": "minecraft:crimson_trapdoor[half=bottom,open=false]"
+                      }
+                    },
+                    {
+                      "symbol": "p",
+                      "role": "post2"
+                    },
+                    {
+                      "symbol": "g",
+                      "role": "gourd"
+                    },
+                    {
+                      "symbol": "h",
+                      "fixture": {
+                        "block": "minecraft:chest[facing=south]",
+                        "loot": [
+                          "crooked/attic"
+                        ]
+                      }
+                    },
+                    {
+                      "symbol": "s",
+                      "fixture": {
+                        "block": "minecraft:shroomlight"
+                      }
+                    }
+                  ],
+                  "layers": [
+                    {
+                      "rows": [
+                        "   c   c",
+                        "   c   c",
+                        "   c   c",
+                        "    ooo",
+                        "  g lllc",
+                        "rrr lllc",
+                        "rpr lllc",
+                        "rrr  f",
+                        "     ff"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "rows": [
+                        "coooc",
+                        "pooop",
+                        "clllc",
+                        " f f",
+                        " f fc",
+                        " fg p",
+                        "   fc"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "rows": [
+                        "cfhfc",
+                        "cfsfc",
+                        "cfgfc",
+                        "",
+                        "    c",
+                        "    c",
+                        "    c"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "x": 2,
+                  "z": 1
+                },
+                "drawing": {
+                  "legend": [
+                    {
+                      "symbol": "c",
+                      "fixture": {
+                        "block": "minecraft:crimson_trapdoor[facing=west,open=true]"
+                      }
+                    },
+                    {
+                      "symbol": "f",
+                      "role": "fence",
+                      "form": "FENCE"
+                    },
+                    {
+                      "symbol": "l",
+                      "role": "floor",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "o",
+                      "role": "floor",
+                      "form": "SLAB",
+                      "upper": true
+                    },
+                    {
+                      "symbol": "r",
+                      "fixture": {
+                        "block": "minecraft:crimson_trapdoor[half=bottom,open=false]"
+                      }
+                    },
+                    {
+                      "symbol": "p",
+                      "role": "post2"
+                    },
+                    {
+                      "symbol": "g",
+                      "role": "gourd"
+                    },
+                    {
+                      "symbol": "h",
+                      "fixture": {
+                        "block": "minecraft:chest[facing=south]",
+                        "loot": [
+                          "crooked/attic"
+                        ]
+                      }
+                    },
+                    {
+                      "symbol": "s",
+                      "fixture": {
+                        "block": "minecraft:shroomlight"
+                      }
+                    }
+                  ],
+                  "layers": [
+                    {
+                      "rows": [
+                        "c   c",
+                        "c   c",
+                        "c   c",
+                        " ooo",
+                        "clll g",
+                        "clll rrr",
+                        "clll rpr",
+                        "  f  rrr",
+                        " ff"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        "coooc",
+                        "pooop",
+                        "clllc",
+                        " f f",
+                        "cf f",
+                        "p gf",
+                        "cf"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        "cfhfc",
+                        "cfsfc",
+                        "cfgfc",
+                        "",
+                        "c",
+                        "c",
+                        "c"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "x": -1,
+                  "z": 1
+                },
+                "drawing": {
+                  "legend": [
+                    {
+                      "symbol": "c",
+                      "fixture": {
+                        "block": "minecraft:crimson_trapdoor[facing=east,open=true]"
+                      }
+                    },
+                    {
+                      "symbol": "f",
+                      "role": "fence",
+                      "form": "FENCE"
+                    },
+                    {
+                      "symbol": "l",
+                      "role": "cloth"
+                    },
+                    {
+                      "symbol": "o",
+                      "role": "floor",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "r",
+                      "role": "floor",
+                      "form": "SLAB",
+                      "upper": true
+                    },
+                    {
+                      "symbol": "i",
+                      "fixture": {
+                        "block": "minecraft:crimson_trapdoor[half=bottom,open=false]"
+                      }
+                    },
+                    {
+                      "symbol": "p",
+                      "role": "post2"
+                    },
+                    {
+                      "symbol": "n",
+                      "role": "coffin",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "h",
+                      "fixture": {
+                        "block": "minecraft:chest[facing=south]",
+                        "loot": [
+                          "crooked/home"
+                        ]
+                      }
+                    },
+                    {
+                      "symbol": "u",
+                      "role": "hung_light"
+                    }
+                  ],
+                  "layers": [
+                    {
+                      "rows": [
+                        "   c   c",
+                        "   c   c",
+                        "   c   c",
+                        "    rrr",
+                        "    oooc",
+                        "iii oooc",
+                        "ipi oooc",
+                        "iii  f",
+                        "     ff"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "rows": [
+                        "crrrc",
+                        "prrrp",
+                        "coooc",
+                        " f f",
+                        " f fc",
+                        " f  p",
+                        "   fc"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "rows": [
+                        "cfhfc",
+                        "cfnfc",
+                        "cfnfc",
+                        "",
+                        "    c",
+                        "    c",
+                        "    c"
+                      ]
+                    },
+                    {
+                      "right": 4,
+                      "rows": [
+                        "f f",
+                        "",
+                        "f f"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "rows": [
+                        "lfufl",
+                        "ll ll",
+                        "lf fl"
+                      ]
+                    },
+                    {
+                      "right": 4,
+                      "rows": [
+                        "lll",
+                        "lll",
+                        "lll"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "x": 2,
+                  "z": 1
+                },
+                "drawing": {
+                  "legend": [
+                    {
+                      "symbol": "c",
+                      "fixture": {
+                        "block": "minecraft:crimson_trapdoor[facing=west,open=true]"
+                      }
+                    },
+                    {
+                      "symbol": "f",
+                      "role": "fence",
+                      "form": "FENCE"
+                    },
+                    {
+                      "symbol": "l",
+                      "role": "cloth"
+                    },
+                    {
+                      "symbol": "o",
+                      "role": "floor",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "r",
+                      "role": "floor",
+                      "form": "SLAB",
+                      "upper": true
+                    },
+                    {
+                      "symbol": "i",
+                      "fixture": {
+                        "block": "minecraft:crimson_trapdoor[half=bottom,open=false]"
+                      }
+                    },
+                    {
+                      "symbol": "p",
+                      "role": "post2"
+                    },
+                    {
+                      "symbol": "n",
+                      "role": "coffin",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "h",
+                      "fixture": {
+                        "block": "minecraft:chest[facing=south]",
+                        "loot": [
+                          "crooked/home"
+                        ]
+                      }
+                    },
+                    {
+                      "symbol": "u",
+                      "role": "hung_light"
+                    }
+                  ],
+                  "layers": [
+                    {
+                      "rows": [
+                        "c   c",
+                        "c   c",
+                        "c   c",
+                        " rrr",
+                        "cooo",
+                        "cooo iii",
+                        "cooo ipi",
+                        "  f  iii",
+                        " ff"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        "crrrc",
+                        "prrrp",
+                        "coooc",
+                        " f f",
+                        "cf f",
+                        "p  f",
+                        "cf"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        "cfhfc",
+                        "cfnfc",
+                        "cfnfc",
+                        "",
+                        "c",
+                        "c",
+                        "c"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "rows": [
+                        "f f",
+                        "",
+                        "f f"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        "lfufl",
+                        "ll ll",
+                        "lf fl"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "rows": [
+                        "lll",
+                        "lll",
+                        "lll"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "x": -1,
+                  "z": 1
+                },
+                "drawing": {
+                  "legend": [
+                    {
+                      "symbol": "c",
+                      "fixture": {
+                        "block": "minecraft:crimson_trapdoor[facing=east,open=true]"
+                      }
+                    },
+                    {
+                      "symbol": "f",
+                      "role": "fence",
+                      "form": "FENCE"
+                    },
+                    {
+                      "symbol": "l",
+                      "role": "floor",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "o",
+                      "role": "floor",
+                      "form": "SLAB",
+                      "upper": true
+                    },
+                    {
+                      "symbol": "r",
+                      "fixture": {
+                        "block": "minecraft:crimson_trapdoor[half=bottom,open=false]"
+                      }
+                    },
+                    {
+                      "symbol": "p",
+                      "role": "post2"
+                    },
+                    {
+                      "symbol": "i",
+                      "role": "coffin"
+                    },
+                    {
+                      "symbol": "s",
+                      "fixture": {
+                        "block": "minecraft:skeleton_skull[rotation=1]"
+                      }
+                    },
+                    {
+                      "symbol": "a",
+                      "role": "cask"
+                    }
+                  ],
+                  "layers": [
+                    {
+                      "rows": [
+                        "   c   c",
+                        "   c   c",
+                        "   c   c",
+                        "    ooo",
+                        "    lllc",
+                        "rrr lllc",
+                        "rpr lllc",
+                        "rrr  f",
+                        "     ff"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "rows": [
+                        "coooc",
+                        "pooop",
+                        "clllc",
+                        " f f",
+                        " f fc",
+                        " fa p",
+                        "   fc"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "rows": [
+                        "cfifc",
+                        "cfifc",
+                        "cfifc",
+                        "",
+                        "    c",
+                        "    c",
+                        "    c"
+                      ]
+                    },
+                    {
+                      "right": 5,
+                      "out": 2,
+                      "rows": [
+                        "s"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "x": 2,
+                  "z": 1
+                },
+                "drawing": {
+                  "legend": [
+                    {
+                      "symbol": "c",
+                      "fixture": {
+                        "block": "minecraft:crimson_trapdoor[facing=west,open=true]"
+                      }
+                    },
+                    {
+                      "symbol": "f",
+                      "role": "fence",
+                      "form": "FENCE"
+                    },
+                    {
+                      "symbol": "l",
+                      "role": "floor",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "o",
+                      "role": "floor",
+                      "form": "SLAB",
+                      "upper": true
+                    },
+                    {
+                      "symbol": "r",
+                      "fixture": {
+                        "block": "minecraft:crimson_trapdoor[half=bottom,open=false]"
+                      }
+                    },
+                    {
+                      "symbol": "p",
+                      "role": "post2"
+                    },
+                    {
+                      "symbol": "i",
+                      "role": "coffin"
+                    },
+                    {
+                      "symbol": "s",
+                      "fixture": {
+                        "block": "minecraft:skeleton_skull[rotation=1]"
+                      }
+                    },
+                    {
+                      "symbol": "a",
+                      "role": "cask"
+                    }
+                  ],
+                  "layers": [
+                    {
+                      "rows": [
+                        "c   c",
+                        "c   c",
+                        "c   c",
+                        " ooo",
+                        "clll",
+                        "clll rrr",
+                        "clll rpr",
+                        "  f  rrr",
+                        " ff"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        "coooc",
+                        "pooop",
+                        "clllc",
+                        " f f",
+                        "cf f",
+                        "p af",
+                        "cf"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        "cfifc",
+                        "cfifc",
+                        "cfifc",
+                        "",
+                        "c",
+                        "c",
+                        "c"
+                      ]
+                    },
+                    {
+                      "right": 2,
+                      "out": 2,
+                      "rows": [
+                        "s"
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

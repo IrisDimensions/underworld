@@ -1,0 +1,1218 @@
+{
+  "variants": 2,
+  "seed": 8507,
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 1.4,
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "ceiling",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "lacquer",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "beam",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "tiles",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "clay",
+      "block": "minecraft:smooth_basalt"
+    },
+    {
+      "role": "robe",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:polished_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "armour",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "hat",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "bronze",
+      "block": "minecraft:gilded_blackstone"
+    },
+    {
+      "role": "dragon",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "gold",
+      "block": "minecraft:gold_block"
+    },
+    {
+      "role": "gilt",
+      "block": "minecraft:honeycomb_block"
+    },
+    {
+      "role": "jade",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "role": "snow",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "role": "land",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "silver",
+      "block": "minecraft:light_gray_stained_glass"
+    },
+    {
+      "role": "under",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "role": "night",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "star",
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "lamp",
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:crimson_trapdoor"
+    },
+    {
+      "role": "kiln",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "mud",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:basalt"
+          }
+        ]
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "wall",
+      "floor",
+      "ceiling",
+      "trim",
+      "lacquer",
+      "pillar",
+      "beam",
+      "tiles",
+      "steps",
+      "clay",
+      "robe",
+      "armour",
+      "hat",
+      "bronze",
+      "dragon",
+      "gold",
+      "gilt",
+      "jade",
+      "snow",
+      "land",
+      "silver",
+      "under",
+      "night",
+      "star",
+      "light",
+      "lamp",
+      "rubble",
+      "foundation",
+      "furniture",
+      "fence",
+      "cloth",
+      "rug",
+      "kiln",
+      "mud"
+    ],
+    "rubble": 0
+  },
+  "parts": [
+    {
+      "role": "wall",
+      "offset": {
+        "y": -1
+      },
+      "box": {
+        "width": 37,
+        "height": 15,
+        "depth": 37,
+        "walls": 1
+      }
+    },
+    {
+      "role": "foundation",
+      "offset": {
+        "y": -3
+      },
+      "box": {
+        "width": 37,
+        "height": 3,
+        "depth": 37
+      }
+    },
+    {
+      "role": "floor",
+      "offset": {
+        "y": -1
+      },
+      "box": {
+        "width": 35,
+        "height": 1,
+        "depth": 35
+      }
+    },
+    {
+      "role": "land",
+      "offset": {
+        "y": -1
+      },
+      "box": {
+        "width": 33,
+        "height": 1,
+        "depth": 33
+      }
+    },
+    {
+      "role": "silver",
+      "offset": {
+        "y": -2,
+        "z": 3
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "s",
+            "role": "silver",
+            "turn": 0
+          },
+          {
+            "symbol": "u",
+            "role": "under",
+            "turn": 0
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "uu          uuu   u uuu",
+              "uuu        uuuu   uuuuu",
+              " uuu     uuuuu    uuuu",
+              " uuuuu  uuuuu     uuu",
+              "   uuuuuuuu  uu    uuu",
+              "    uuuuuu  uuu    uuu",
+              "           uuuu     uuu",
+              "          uuuu       uuu",
+              "          uuu        uuu",
+              "",
+              "",
+              "",
+              "          uuu           uuu",
+              "          uuu           uuuu",
+              "           uuu           uuuu",
+              "           uuuu           uuuuuuu",
+              "            uuu             uuuuu",
+              "             uu                uu",
+              "             uu               uuu",
+              "              u              uuuu",
+              "             uu          uuuuuuuu",
+              "            uuu          uuuuuuuu",
+              "          uuuuu          uuuuuuuu",
+              "         uuuuu           uuuuuuuu",
+              "       uuuuu             uuuuuuuu",
+              "    uuuuuuu              uuuuuuuu",
+              "   uuuuu                 uuuuuuuu"
+            ]
+          },
+          {
+            "rows": [
+              "ss          sss   s sss",
+              "sss        ssss   sssss",
+              " sss     sssss    ssss",
+              " sssss  sssss     sss",
+              "   ssssssss  ss    sss",
+              "    ssssss  sss    sss",
+              "           ssss     sss",
+              "          ssss       sss",
+              "          sss        sss",
+              "",
+              "",
+              "",
+              "          sss           sss",
+              "          sss           ssss",
+              "           sss           ssss",
+              "           ssss           sssssss",
+              "            sss             sssss",
+              "             ss                ss",
+              "             ss               sss",
+              "              s              ssss",
+              "             ss          ssssssss",
+              "            sss          ssssssss",
+              "          sssss          ssssssss",
+              "         sssss           ssssssss",
+              "       sssss             ssssssss",
+              "    sssssss              ssssssss",
+              "   sssss                 ssssssss"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "role": "steps",
+      "offset": {
+        "y": -1
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "s",
+            "role": "steps",
+            "turn": 0
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "sssssssssssssssssssssssssssssssss",
+              "sssssssssssssssssssssssssssssssss",
+              "sssssssssssssssssssssssssssssssss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss",
+              "               sss"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "role": "jade",
+              "offset": {
+                "x": -11,
+                "y": -1,
+                "z": -5
+              },
+              "blob": {
+                "radius": 2.8,
+                "height": 4.2,
+                "depth": 0.4,
+                "roughness": 0.16
+              }
+            },
+            {
+              "role": "snow",
+              "offset": {
+                "x": -11,
+                "y": 2.6,
+                "z": -5
+              },
+              "blob": {
+                "radius": 1.008,
+                "height": 1.4,
+                "depth": 1
+              }
+            }
+          ]
+        },
+        {
+          "children": [
+            {
+              "role": "jade",
+              "offset": {
+                "x": -14,
+                "y": -1,
+                "z": -14
+              },
+              "blob": {
+                "radius": 2.6,
+                "height": 3.0,
+                "depth": 0.4,
+                "roughness": 0.16
+              }
+            }
+          ]
+        },
+        {
+          "children": [
+            {
+              "role": "jade",
+              "offset": {
+                "x": -7,
+                "y": -1,
+                "z": -14
+              },
+              "blob": {
+                "radius": 2.4,
+                "height": 3.6,
+                "depth": 0.4,
+                "roughness": 0.16
+              }
+            },
+            {
+              "role": "snow",
+              "offset": {
+                "x": -7,
+                "y": 2.0,
+                "z": -14
+              },
+              "blob": {
+                "radius": 0.864,
+                "height": 1.4,
+                "depth": 1
+              }
+            }
+          ]
+        },
+        {
+          "children": [
+            {
+              "role": "jade",
+              "offset": {
+                "x": -14,
+                "y": -1,
+                "z": 4
+              },
+              "blob": {
+                "radius": 1.9,
+                "height": 2.4,
+                "depth": 0.4,
+                "roughness": 0.16
+              }
+            }
+          ]
+        },
+        {
+          "children": [
+            {
+              "role": "jade",
+              "offset": {
+                "x": 6,
+                "y": -1,
+                "z": -13
+              },
+              "blob": {
+                "radius": 2.8,
+                "height": 4.6,
+                "depth": 0.4,
+                "roughness": 0.16
+              }
+            },
+            {
+              "role": "snow",
+              "offset": {
+                "x": 6,
+                "y": 2.9999999999999996,
+                "z": -13
+              },
+              "blob": {
+                "radius": 1.008,
+                "height": 1.4,
+                "depth": 1
+              }
+            }
+          ]
+        },
+        {
+          "children": [
+            {
+              "role": "jade",
+              "offset": {
+                "x": 12,
+                "y": -1,
+                "z": -12
+              },
+              "blob": {
+                "radius": 2.4,
+                "height": 3.0,
+                "depth": 0.4,
+                "roughness": 0.16
+              }
+            }
+          ]
+        },
+        {
+          "children": [
+            {
+              "role": "jade",
+              "offset": {
+                "x": -5,
+                "y": -1,
+                "z": 6
+              },
+              "blob": {
+                "radius": 1.7,
+                "height": 2.0,
+                "depth": 0.4,
+                "roughness": 0.16
+              }
+            }
+          ]
+        },
+        {
+          "children": [
+            {
+              "role": "jade",
+              "offset": {
+                "x": 14,
+                "y": -1,
+                "z": -4
+              },
+              "blob": {
+                "radius": 1.8,
+                "height": 2.6,
+                "depth": 0.4,
+                "roughness": 0.16
+              }
+            }
+          ]
+        },
+        {
+          "children": [
+            {
+              "role": "jade",
+              "offset": {
+                "x": -13,
+                "y": -1,
+                "z": 13
+              },
+              "blob": {
+                "radius": 2.0,
+                "height": 2.8,
+                "depth": 0.4,
+                "roughness": 0.16
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "tiles",
+      "offset": {
+        "x": 3
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "t",
+            "role": "tiles",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "l",
+            "role": "lacquer",
+            "turn": 0
+          },
+          {
+            "symbol": "g",
+            "role": "gilt",
+            "turn": 0
+          }
+        ],
+        "layers": [
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "                        l",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "              l",
+              "    l",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "                   l",
+              "",
+              "",
+              "",
+              "              l",
+              "",
+              "",
+              "l",
+              "",
+              "",
+              "",
+              "    l"
+            ]
+          },
+          {
+            "rows": [
+              "                        ttt",
+              "                        tlt",
+              "                        ttt",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "              ttt",
+              "    ttt       tlt",
+              "    tlt       ttt",
+              "    ttt",
+              "",
+              "",
+              "",
+              "",
+              "                   ttt",
+              "                   tlt",
+              "                   ttt",
+              "",
+              "              ttt",
+              "              tlt",
+              "              ttt",
+              "ttt",
+              "tlt",
+              "ttt",
+              "",
+              "    ttt",
+              "    tlt",
+              "    ttt"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "                        l",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "              l",
+              "    l",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "                   t",
+              "",
+              "",
+              "",
+              "              t",
+              "",
+              "",
+              "l",
+              "",
+              "",
+              "",
+              "    t"
+            ]
+          },
+          {
+            "rows": [
+              "                        ttt",
+              "                        tlt",
+              "                        ttt",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "              ttt",
+              "    ttt       tlt",
+              "    tlt       ttt",
+              "    ttt",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "ttt",
+              "tlt",
+              "ttt"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "                        g",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "              l",
+              "    g",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "g"
+            ]
+          },
+          {
+            "right": 14,
+            "out": 10,
+            "rows": [
+              "ttt",
+              "tlt",
+              "ttt"
+            ]
+          },
+          {
+            "right": 15,
+            "out": 11,
+            "rows": [
+              "g"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "role": "gold",
+      "blocks": [
+        {
+          "right": 13,
+          "out": 12,
+          "role": "gold"
+        },
+        {
+          "right": 13,
+          "out": 13,
+          "role": "gold"
+        },
+        {
+          "right": 13,
+          "out": 14,
+          "role": "gold"
+        },
+        {
+          "right": 13,
+          "up": 1,
+          "out": 14,
+          "role": "gold"
+        },
+        {
+          "right": 13,
+          "up": 1,
+          "out": 13,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": 13,
+          "up": 2,
+          "out": 13,
+          "role": "cloth"
+        }
+      ]
+    },
+    {
+      "role": "night",
+      "offset": {
+        "y": 13
+      },
+      "box": {
+        "width": 35,
+        "height": 1,
+        "depth": 35
+      }
+    },
+    {
+      "role": "night",
+      "offset": {
+        "y": 12
+      },
+      "box": {
+        "width": 35,
+        "height": 1,
+        "depth": 35,
+        "walls": 3,
+        "floor": false
+      }
+    },
+    {
+      "role": "beam",
+      "offset": {
+        "y": 11
+      },
+      "box": {
+        "width": 35,
+        "height": 1,
+        "depth": 35,
+        "walls": 1,
+        "floor": false
+      }
+    },
+    {
+      "role": "beam",
+      "offset": {
+        "y": 12
+      },
+      "box": {
+        "width": 29,
+        "height": 1,
+        "depth": 29,
+        "walls": 1,
+        "floor": false
+      }
+    },
+    {
+      "role": "star",
+      "offset": {
+        "y": 13
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "s",
+            "role": "star",
+            "turn": 0
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "    s  s",
+              "",
+              "",
+              "",
+              "  s           s",
+              " s   ss     ss   s",
+              "s             s       sss",
+              "               s",
+              "             s    ss",
+              "         s  ss",
+              "       s s s",
+              "s  s                   s",
+              "",
+              "",
+              "",
+              "",
+              "                    s",
+              "      s     s",
+              "   s",
+              "                   s",
+              "       s             s",
+              "",
+              "                         s",
+              "                          s",
+              "     s        s",
+              "                        s",
+              "s"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "children": [
+        {
+          "role": "pillar",
+          "offset": {
+            "x": -17,
+            "z": -17
+          },
+          "box": {
+            "width": 1,
+            "height": 13,
+            "depth": 1
+          }
+        },
+        {
+          "role": "pillar",
+          "offset": {
+            "x": -17,
+            "z": 17
+          },
+          "box": {
+            "width": 1,
+            "height": 13,
+            "depth": 1
+          }
+        },
+        {
+          "role": "pillar",
+          "offset": {
+            "x": -9,
+            "z": -17
+          },
+          "box": {
+            "width": 1,
+            "height": 13,
+            "depth": 1
+          }
+        },
+        {
+          "role": "pillar",
+          "offset": {
+            "x": -9,
+            "z": 17
+          },
+          "box": {
+            "width": 1,
+            "height": 13,
+            "depth": 1
+          }
+        },
+        {
+          "role": "pillar",
+          "offset": {
+            "x": 9,
+            "z": -17
+          },
+          "box": {
+            "width": 1,
+            "height": 13,
+            "depth": 1
+          }
+        },
+        {
+          "role": "pillar",
+          "offset": {
+            "x": 9,
+            "z": 17
+          },
+          "box": {
+            "width": 1,
+            "height": 13,
+            "depth": 1
+          }
+        },
+        {
+          "role": "pillar",
+          "offset": {
+            "x": 17,
+            "z": -17
+          },
+          "box": {
+            "width": 1,
+            "height": 13,
+            "depth": 1
+          }
+        },
+        {
+          "role": "pillar",
+          "offset": {
+            "x": 17,
+            "z": 17
+          },
+          "box": {
+            "width": 1,
+            "height": 13,
+            "depth": 1
+          }
+        },
+        {
+          "role": "pillar",
+          "offset": {
+            "x": -17,
+            "z": -9
+          },
+          "box": {
+            "width": 1,
+            "height": 13,
+            "depth": 1
+          }
+        },
+        {
+          "role": "pillar",
+          "offset": {
+            "x": -17,
+            "z": 9
+          },
+          "box": {
+            "width": 1,
+            "height": 13,
+            "depth": 1
+          }
+        },
+        {
+          "role": "pillar",
+          "offset": {
+            "x": 17,
+            "z": -9
+          },
+          "box": {
+            "width": 1,
+            "height": 13,
+            "depth": 1
+          }
+        },
+        {
+          "role": "pillar",
+          "offset": {
+            "x": 17,
+            "z": 9
+          },
+          "box": {
+            "width": 1,
+            "height": 13,
+            "depth": 1
+          }
+        }
+      ]
+    },
+    {
+      "role": "floor",
+      "blocks": [
+        {
+          "right": -17,
+          "out": 16,
+          "fixture": {
+            "block": "minecraft:chest[facing=east]",
+            "loot": [
+              "deep/clay-army-tomb"
+            ]
+          }
+        },
+        {
+          "right": 17,
+          "out": -16,
+          "fixture": {
+            "block": "minecraft:chest[facing=west]",
+            "loot": [
+              "deep/clay-army-tomb-hoard"
+            ]
+          }
+        },
+        {
+          "right": -16,
+          "out": -17,
+          "fixture": {
+            "block": "minecraft:candle[candles=3,lit=true]"
+          }
+        },
+        {
+          "right": 16,
+          "out": 17,
+          "fixture": {
+            "block": "minecraft:candle[candles=4,lit=true]"
+          }
+        },
+        {
+          "right": 6,
+          "up": -1,
+          "fixture": {
+            "block": "minecraft:polished_blackstone",
+            "marker": "deep/clay-soldier"
+          }
+        },
+        {
+          "up": -1,
+          "out": -6,
+          "fixture": {
+            "block": "minecraft:polished_blackstone",
+            "marker": "deep/clay-soldier"
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,561 @@
+{
+  "variants": 6,
+  "seed": 5108,
+  "params": [
+    {
+      "name": "width",
+      "whole": true,
+      "value": [
+        9,
+        15
+      ]
+    },
+    {
+      "name": "depth",
+      "whole": true,
+      "value": [
+        9,
+        13
+      ]
+    },
+    {
+      "name": "cap",
+      "value": [
+        3.4,
+        4.3
+      ]
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/toadstool/red-toadstool",
+    "snippet/procedural-theme/toadstool/brown-toadstool"
+  ],
+  "materials": [
+    {
+      "role": "roof",
+      "block": "minecraft:nether_wart_block",
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab"
+      }
+    },
+    {
+      "role": "wall",
+      "block": "minecraft:bone_block",
+      "forms": {
+        "stairs": "minecraft:quartz_stairs",
+        "slab": "minecraft:quartz_slab",
+        "wall": "minecraft:diorite_wall"
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:nether_wart_block",
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab"
+      },
+      "rules": [
+        {
+          "block": "minecraft:shroomlight",
+          "face": "ANY",
+          "chance": 0.11,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "role": "table-cap",
+      "block": "minecraft:warped_wart_block",
+      "forms": {
+        "stairs": "minecraft:warped_stairs",
+        "slab": "minecraft:warped_slab"
+      }
+    },
+    {
+      "role": "gill",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:shroomlight"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab"
+      }
+    },
+    {
+      "role": "glow",
+      "block": "minecraft:shroomlight"
+    }
+  ],
+  "parts": [
+    {
+      "role": "fence",
+      "box": {
+        "width": {
+          "param": "width"
+        },
+        "depth": {
+          "param": "depth"
+        },
+        "height": 1,
+        "walls": 1,
+        "floor": false,
+        "form": "FENCE"
+      }
+    },
+    {
+      "role": "wall",
+      "offset": {
+        "x": {
+          "param": "width",
+          "times": -0.5
+        },
+        "z": {
+          "param": "depth",
+          "times": -0.5
+        }
+      },
+      "box": {
+        "width": 1,
+        "depth": 1,
+        "height": 2
+      }
+    },
+    {
+      "role": "wall",
+      "offset": {
+        "x": {
+          "param": "width",
+          "times": -0.5
+        },
+        "z": {
+          "param": "depth",
+          "times": 0.5,
+          "plus": -1
+        }
+      },
+      "box": {
+        "width": 1,
+        "depth": 1,
+        "height": 2
+      }
+    },
+    {
+      "role": "wall",
+      "offset": {
+        "x": {
+          "param": "width",
+          "times": 0.5,
+          "plus": -1
+        },
+        "z": {
+          "param": "depth",
+          "times": -0.5
+        }
+      },
+      "box": {
+        "width": 1,
+        "depth": 1,
+        "height": 2
+      }
+    },
+    {
+      "role": "wall",
+      "offset": {
+        "x": {
+          "param": "width",
+          "times": 0.5,
+          "plus": -1
+        },
+        "z": {
+          "param": "depth",
+          "times": 0.5,
+          "plus": -1
+        }
+      },
+      "box": {
+        "width": 1,
+        "depth": 1,
+        "height": 2
+      }
+    },
+    {
+      "role": "cap",
+      "offset": {
+        "x": {
+          "param": "width",
+          "times": -0.5
+        },
+        "y": 2,
+        "z": {
+          "param": "depth",
+          "times": -0.5
+        }
+      },
+      "box": {
+        "width": 1,
+        "depth": 1,
+        "height": 1
+      }
+    },
+    {
+      "role": "cap",
+      "offset": {
+        "x": {
+          "param": "width",
+          "times": -0.5
+        },
+        "y": 2,
+        "z": {
+          "param": "depth",
+          "times": 0.5,
+          "plus": -1
+        }
+      },
+      "box": {
+        "width": 1,
+        "depth": 1,
+        "height": 1
+      }
+    },
+    {
+      "role": "cap",
+      "offset": {
+        "x": {
+          "param": "width",
+          "times": 0.5,
+          "plus": -1
+        },
+        "y": 2,
+        "z": {
+          "param": "depth",
+          "times": -0.5
+        }
+      },
+      "box": {
+        "width": 1,
+        "depth": 1,
+        "height": 1
+      }
+    },
+    {
+      "role": "cap",
+      "offset": {
+        "x": {
+          "param": "width",
+          "times": 0.5,
+          "plus": -1
+        },
+        "y": 2,
+        "z": {
+          "param": "depth",
+          "times": 0.5,
+          "plus": -1
+        }
+      },
+      "box": {
+        "width": 1,
+        "depth": 1,
+        "height": 1
+      }
+    },
+    {
+      "role": "fence",
+      "offset": {
+        "z": {
+          "param": "depth",
+          "times": 0.5,
+          "plus": -1
+        }
+      },
+      "blocks": [
+        {
+          "form": "FENCE_GATE"
+        }
+      ]
+    },
+    {
+      "role": "wall",
+      "offset": {
+        "z": {
+          "param": "depth",
+          "times": -0.5,
+          "plus": 4
+        }
+      },
+      "stem": {
+        "length": 4,
+        "radius": 0.9,
+        "lean": 0,
+        "taper": [
+          [
+            0,
+            1.5
+          ],
+          [
+            0.4,
+            1
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "children": [
+        {
+          "choose": [
+            {
+              "part": {
+                "children": [
+                  {
+                    "role": "cap",
+                    "offset": {
+                      "y": 1
+                    },
+                    "blob": {
+                      "radius": {
+                        "param": "cap",
+                        "times": 1.0,
+                        "plus": 0
+                      },
+                      "height": 0
+                    }
+                  },
+                  {
+                    "role": "cap",
+                    "offset": {
+                      "y": 2
+                    },
+                    "blob": {
+                      "radius": {
+                        "param": "cap",
+                        "times": 0.94,
+                        "plus": 0
+                      },
+                      "height": 0
+                    }
+                  },
+                  {
+                    "role": "cap",
+                    "offset": {
+                      "y": 3
+                    },
+                    "blob": {
+                      "radius": {
+                        "param": "cap",
+                        "times": 0.6,
+                        "plus": 0
+                      },
+                      "height": 0
+                    }
+                  },
+                  {
+                    "role": "gill",
+                    "offset": {
+                      "y": 1
+                    },
+                    "blob": {
+                      "radius": {
+                        "param": "cap",
+                        "times": 1.0,
+                        "plus": -1.0
+                      },
+                      "height": 0
+                    }
+                  },
+                  {
+                    "role": "glow",
+                    "offset": {
+                      "y": 1
+                    },
+                    "blob": {
+                      "radius": 0.9,
+                      "height": 0
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "part": {
+                "children": [
+                  {
+                    "role": "table-cap",
+                    "offset": {
+                      "y": 1
+                    },
+                    "blob": {
+                      "radius": {
+                        "param": "cap",
+                        "times": 1.0,
+                        "plus": 0
+                      },
+                      "height": 0
+                    }
+                  },
+                  {
+                    "role": "table-cap",
+                    "offset": {
+                      "y": 2
+                    },
+                    "blob": {
+                      "radius": {
+                        "param": "cap",
+                        "times": 0.7,
+                        "plus": 0
+                      },
+                      "height": 0
+                    }
+                  },
+                  {
+                    "role": "gill",
+                    "offset": {
+                      "y": 1
+                    },
+                    "blob": {
+                      "radius": {
+                        "param": "cap",
+                        "times": 1.0,
+                        "plus": -1.0
+                      },
+                      "height": 0
+                    }
+                  },
+                  {
+                    "role": "glow",
+                    "offset": {
+                      "y": 1
+                    },
+                    "blob": {
+                      "radius": 0.9,
+                      "height": 0
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "fence",
+      "offset": {
+        "x": {
+          "param": "width",
+          "times": -0.5,
+          "plus": 2
+        },
+        "z": {
+          "param": "depth",
+          "times": -0.5,
+          "plus": 2
+        }
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:nether_wart_block",
+            "marker": "toadstool/herd",
+            "when": {
+              "decay": {
+                "to": 0.2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "fence",
+      "offset": {
+        "x": {
+          "param": "width",
+          "times": 0.5,
+          "plus": -3
+        },
+        "z": {
+          "param": "depth",
+          "times": -0.5,
+          "plus": 3
+        }
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:nether_wart_block",
+            "marker": "toadstool/herd",
+            "when": {
+              "decay": {
+                "to": 0.2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.5,
+      "role": "fence",
+      "offset": {
+        "x": {
+          "param": "width",
+          "times": 0.5,
+          "plus": -3
+        },
+        "z": {
+          "param": "depth",
+          "times": 0.5,
+          "plus": -3
+        }
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:nether_wart_block",
+            "marker": "toadstool/herd",
+            "when": {
+              "decay": {
+                "to": 0.2
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": {
+          "param": "depth",
+          "times": 0.5,
+          "plus": 1
+        }
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3
+  }
+}

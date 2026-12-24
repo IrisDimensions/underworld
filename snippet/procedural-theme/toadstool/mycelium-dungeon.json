@@ -1,0 +1,192 @@
+{
+  "name": "mycelium-dungeon",
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 5,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:crimson_hyphae"
+          }
+        ]
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 4,
+        "palette": [
+          {
+            "block": "minecraft:crimson_nylium",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:soul_soil"
+          }
+        ]
+      }
+    },
+    {
+      "role": "ceiling",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 4,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:stripped_crimson_hyphae"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:stripped_crimson_hyphae"
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "path",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_wart_block"
+          }
+        ]
+      },
+      "forms": {
+        "wall": "minecraft:shroomlight"
+      }
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:netherrack"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "stalk",
+      "block": "minecraft:stripped_crimson_hyphae"
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:nether_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:shroomlight",
+          "face": "ANY",
+          "chance": 0.13
+        }
+      ]
+    },
+    {
+      "role": "broad",
+      "block": "minecraft:warped_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:shroomlight",
+          "face": "ANY",
+          "chance": 0.08
+        }
+      ]
+    },
+    {
+      "role": "crown",
+      "block": "minecraft:nether_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:shroomlight",
+          "face": "ANY",
+          "chance": 0.16,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "role": "gill",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_hyphae",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:shroomlight"
+          }
+        ]
+      }
+    },
+    {
+      "role": "glow",
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "role": "fluid",
+      "block": "minecraft:lava"
+    }
+  ]
+}

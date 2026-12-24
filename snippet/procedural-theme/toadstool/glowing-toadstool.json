@@ -1,0 +1,300 @@
+{
+  "name": "glowing-toadstool",
+  "materials": [
+    {
+      "role": "wall",
+      "block": "minecraft:warped_hyphae",
+      "forms": {
+        "stairs": "minecraft:warped_stairs",
+        "slab": "minecraft:warped_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "inner",
+      "block": "minecraft:stripped_warped_hyphae"
+    },
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crying_obsidian"
+          },
+          {
+            "block": "minecraft:obsidian",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab"
+      }
+    },
+    {
+      "role": "cap",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crying_obsidian"
+          },
+          {
+            "block": "minecraft:obsidian",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab"
+      },
+      "rules": [
+        {
+          "block": "minecraft:glowstone",
+          "face": "ANY",
+          "chance": 0.11,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
+    },
+    {
+      "role": "spot",
+      "block": "minecraft:glowstone",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab"
+      }
+    },
+    {
+      "role": "gill",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crying_obsidian",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:glowstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab"
+      }
+    },
+    {
+      "role": "finial",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "table-cap",
+      "block": "minecraft:nether_wart_block",
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab"
+      }
+    },
+    {
+      "role": "spire-cap",
+      "block": "minecraft:warped_wart_block",
+      "forms": {
+        "stairs": "minecraft:warped_stairs",
+        "slab": "minecraft:warped_slab"
+      },
+      "rules": [
+        {
+          "block": "minecraft:crying_obsidian",
+          "along": {
+            "from": 0,
+            "to": 0.07
+          }
+        },
+        {
+          "block": "minecraft:crying_obsidian",
+          "chance": 0.45,
+          "along": {
+            "from": 0.07,
+            "to": 0.13
+          }
+        }
+      ]
+    },
+    {
+      "role": "chimney",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "shutter",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "window",
+      "block": "minecraft:magenta_stained_glass",
+      "forms": {
+        "pane": "minecraft:magenta_stained_glass_pane"
+      }
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "hanging-light",
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "role": "plants",
+      "block": "minecraft:potted_warped_roots"
+    },
+    {
+      "role": "glow",
+      "block": "minecraft:glowstone"
+    },
+    {
+      "role": "masonry",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "masonry-trim",
+      "block": "minecraft:warped_hyphae",
+      "forms": {
+        "stairs": "minecraft:warped_stairs",
+        "slab": "minecraft:warped_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "masonry-floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "climber",
+      "block": "minecraft:weeping_vines"
+    },
+    {
+      "role": "moss",
+      "block": "minecraft:glow_lichen"
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:warped_shelf"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:warped_trapdoor"
+    },
+    {
+      "role": "ink",
+      "block": "minecraft:crying_obsidian"
+    }
+  ]
+}

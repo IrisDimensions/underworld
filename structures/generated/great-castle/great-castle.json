@@ -74,16 +74,13 @@
             "width": 7,
             "rise": 5,
             "spacing": 24,
-            "roof": {
-              "style": {
-                "style": "STATIC"
-              },
-              "palette": [
-                {
-                  "block": "minecraft:warped_planks"
-                }
-              ]
-            }
+            "roofs": [
+              {
+                "shape": "CONE",
+                "pitch": 1.6,
+                "overhang": 1
+              }
+            ]
           },
           "gates": {
             "width": 3

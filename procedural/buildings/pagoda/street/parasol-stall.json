@@ -1,0 +1,718 @@
+{
+  "variants": 6,
+  "seed": 7109,
+  "themes": [
+    "snippet/procedural-theme/pagoda/red-pagoda",
+    "snippet/procedural-theme/pagoda/slate-pagoda",
+    "snippet/procedural-theme/pagoda/cherry-pagoda"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "block": "minecraft:smooth_quartz"
+    },
+    {
+      "role": "stone",
+      "takes": "masonry-trim",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "lacquer",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "lamp",
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "role": "shade",
+      "takes": "shade",
+      "block": "minecraft:crimson_planks"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "children": [
+              {
+                "role": "lacquer",
+                "blocks": [
+                  {
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 1,
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 3,
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "right": -1,
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "right": 2,
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "right": -2,
+                    "up": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:potted_crimson_fungus"
+                    }
+                  },
+                  {
+                    "right": 2,
+                    "up": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:potted_crimson_fungus"
+                    }
+                  },
+                  {
+                    "right": -2,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:nether_wart_block"
+                    }
+                  },
+                  {
+                    "right": 2,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:nether_wart_block"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:nether_wart_block"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "out": -2,
+                    "role": "furniture",
+                    "form": "STAIRS"
+                  }
+                ]
+              },
+              {
+                "role": "shade",
+                "box": {
+                  "width": 7,
+                  "height": 1,
+                  "depth": 7,
+                  "round": true,
+                  "form": "SLAB"
+                },
+                "offset": {
+                  "y": 4
+                }
+              },
+              {
+                "role": "shade",
+                "box": {
+                  "width": 3,
+                  "height": 1,
+                  "depth": 3,
+                  "round": true,
+                  "form": "SLAB"
+                },
+                "offset": {
+                  "y": 5
+                }
+              },
+              {
+                "role": "shade",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "up": 4,
+                    "out": -1,
+                    "role": "shade"
+                  },
+                  {
+                    "right": -1,
+                    "up": 4,
+                    "role": "shade"
+                  },
+                  {
+                    "right": -1,
+                    "up": 4,
+                    "out": 1,
+                    "role": "shade"
+                  },
+                  {
+                    "up": 4,
+                    "out": -1,
+                    "role": "shade"
+                  },
+                  {
+                    "up": 4,
+                    "role": "shade"
+                  },
+                  {
+                    "up": 4,
+                    "out": 1,
+                    "role": "shade"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "out": -1,
+                    "role": "shade"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "shade"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "out": 1,
+                    "role": "shade"
+                  }
+                ]
+              },
+              {
+                "role": "lacquer",
+                "blocks": [
+                  {
+                    "up": 5,
+                    "role": "lacquer"
+                  },
+                  {
+                    "up": 6,
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 3,
+                    "role": "lamp"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "role": "lamp"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "lacquer",
+                "blocks": [
+                  {
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 1,
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 3,
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "right": -1,
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "right": 2,
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "right": -2,
+                    "up": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:candle[candles=4,lit=true]"
+                    }
+                  },
+                  {
+                    "right": 2,
+                    "up": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:candle[candles=4,lit=true]"
+                    }
+                  },
+                  {
+                    "right": -2,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  },
+                  {
+                    "right": 2,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "out": -2,
+                    "role": "furniture",
+                    "form": "STAIRS"
+                  }
+                ]
+              },
+              {
+                "role": "shade",
+                "box": {
+                  "width": 7,
+                  "height": 1,
+                  "depth": 7,
+                  "round": true,
+                  "form": "SLAB"
+                },
+                "offset": {
+                  "y": 4
+                }
+              },
+              {
+                "role": "shade",
+                "box": {
+                  "width": 3,
+                  "height": 1,
+                  "depth": 3,
+                  "round": true,
+                  "form": "SLAB"
+                },
+                "offset": {
+                  "y": 5
+                }
+              },
+              {
+                "role": "shade",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "up": 4,
+                    "out": -1,
+                    "role": "shade"
+                  },
+                  {
+                    "right": -1,
+                    "up": 4,
+                    "role": "shade"
+                  },
+                  {
+                    "right": -1,
+                    "up": 4,
+                    "out": 1,
+                    "role": "shade"
+                  },
+                  {
+                    "up": 4,
+                    "out": -1,
+                    "role": "shade"
+                  },
+                  {
+                    "up": 4,
+                    "role": "shade"
+                  },
+                  {
+                    "up": 4,
+                    "out": 1,
+                    "role": "shade"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "out": -1,
+                    "role": "shade"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "shade"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "out": 1,
+                    "role": "shade"
+                  }
+                ]
+              },
+              {
+                "role": "lacquer",
+                "blocks": [
+                  {
+                    "up": 5,
+                    "role": "lacquer"
+                  },
+                  {
+                    "up": 6,
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 3,
+                    "role": "lamp"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "role": "lamp"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "role": "lacquer",
+                "blocks": [
+                  {
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 1,
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 2,
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "up": 3,
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "right": -1,
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "right": 2,
+                    "out": 1,
+                    "role": "furniture",
+                    "form": "SLAB",
+                    "upper": true
+                  },
+                  {
+                    "right": -2,
+                    "up": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:potted_warped_fungus"
+                    }
+                  },
+                  {
+                    "right": 2,
+                    "up": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:potted_warped_fungus"
+                    }
+                  },
+                  {
+                    "right": -2,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:gilded_blackstone"
+                    }
+                  },
+                  {
+                    "right": 2,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:gilded_blackstone"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:gilded_blackstone"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "out": -2,
+                    "role": "furniture",
+                    "form": "STAIRS"
+                  }
+                ]
+              },
+              {
+                "role": "shade",
+                "box": {
+                  "width": 7,
+                  "height": 1,
+                  "depth": 7,
+                  "round": true,
+                  "form": "SLAB"
+                },
+                "offset": {
+                  "y": 4
+                }
+              },
+              {
+                "role": "shade",
+                "box": {
+                  "width": 3,
+                  "height": 1,
+                  "depth": 3,
+                  "round": true,
+                  "form": "SLAB"
+                },
+                "offset": {
+                  "y": 5
+                }
+              },
+              {
+                "role": "shade",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "up": 4,
+                    "out": -1,
+                    "role": "shade"
+                  },
+                  {
+                    "right": -1,
+                    "up": 4,
+                    "role": "shade"
+                  },
+                  {
+                    "right": -1,
+                    "up": 4,
+                    "out": 1,
+                    "role": "shade"
+                  },
+                  {
+                    "up": 4,
+                    "out": -1,
+                    "role": "shade"
+                  },
+                  {
+                    "up": 4,
+                    "role": "shade"
+                  },
+                  {
+                    "up": 4,
+                    "out": 1,
+                    "role": "shade"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "out": -1,
+                    "role": "shade"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "role": "shade"
+                  },
+                  {
+                    "right": 1,
+                    "up": 4,
+                    "out": 1,
+                    "role": "shade"
+                  }
+                ]
+              },
+              {
+                "role": "lacquer",
+                "blocks": [
+                  {
+                    "up": 5,
+                    "role": "lacquer"
+                  },
+                  {
+                    "up": 6,
+                    "role": "lacquer",
+                    "form": "FENCE"
+                  },
+                  {
+                    "right": -2,
+                    "up": 3,
+                    "role": "lamp"
+                  },
+                  {
+                    "right": 2,
+                    "up": 3,
+                    "role": "lamp"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 4
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "BELOW",
+        "chance": 0.9,
+        "block": "minecraft:weeping_vines",
+        "on": [
+          "wall",
+          "upper",
+          "gable",
+          "trim",
+          "foundation",
+          "frame",
+          "roof"
+        ],
+        "takes": "climber",
+        "length": [
+          1,
+          4
+        ],
+        "pattern": "PATCHES",
+        "scale": 2
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:glow_lichen",
+        "on": [
+          "floor",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

@@ -1,0 +1,735 @@
+{
+  "variants": 4,
+  "seed": 8306,
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 1.5,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_wart_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "pale",
+      "block": "minecraft:stripped_crimson_hyphae"
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 3,
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "ceiling",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 3,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:basalt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "boards",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_planks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:warped_planks"
+          },
+          {
+            "block": "minecraft:nether_bricks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "iron",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "stew",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "role": "bark",
+      "block": "minecraft:crimson_hyphae"
+    },
+    {
+      "role": "lamp",
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:netherrack"
+          }
+        ]
+      }
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "fluid",
+      "block": "minecraft:lava"
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "wall",
+      "pale",
+      "floor",
+      "ceiling",
+      "trim",
+      "pillar",
+      "foundation",
+      "boards",
+      "furniture",
+      "fence",
+      "cloth",
+      "iron",
+      "stew",
+      "bark",
+      "lamp",
+      "light",
+      "rubble",
+      "steps",
+      "fluid",
+      "object"
+    ],
+    "rubble": 0
+  },
+  "parts": [
+    {
+      "role": "wall",
+      "offset": {
+        "y": -1
+      },
+      "box": {
+        "width": 19,
+        "height": 11,
+        "depth": 19
+      }
+    },
+    {
+      "blob": {
+        "radius": 8.6,
+        "height": 8.6,
+        "depth": 1,
+        "roughness": 0.06
+      },
+      "mode": "CARVE"
+    },
+    {
+      "offset": {
+        "x": 5,
+        "z": 5
+      },
+      "blob": {
+        "radius": 4.4,
+        "height": 7,
+        "depth": 1
+      },
+      "mode": "CARVE"
+    },
+    {
+      "offset": {
+        "x": -5,
+        "z": -5
+      },
+      "blob": {
+        "radius": 4.4,
+        "height": 7,
+        "depth": 1
+      },
+      "mode": "CARVE"
+    },
+    {
+      "offset": {
+        "x": 5,
+        "z": -5
+      },
+      "blob": {
+        "radius": 4.4,
+        "height": 7,
+        "depth": 1
+      },
+      "mode": "CARVE"
+    },
+    {
+      "offset": {
+        "x": -5,
+        "z": 5
+      },
+      "blob": {
+        "radius": 4.4,
+        "height": 7,
+        "depth": 1
+      },
+      "mode": "CARVE"
+    },
+    {
+      "children": [
+        {
+          "role": "wall",
+          "offset": {
+            "x": -9,
+            "y": -1
+          },
+          "box": {
+            "width": 1,
+            "height": 11,
+            "depth": 19
+          },
+          "mode": "FILL"
+        },
+        {
+          "role": "wall",
+          "offset": {
+            "x": 9,
+            "y": -1
+          },
+          "box": {
+            "width": 1,
+            "height": 11,
+            "depth": 19
+          },
+          "mode": "FILL"
+        },
+        {
+          "role": "wall",
+          "offset": {
+            "y": -1,
+            "z": -9
+          },
+          "box": {
+            "width": 19,
+            "height": 11,
+            "depth": 1
+          },
+          "mode": "FILL"
+        },
+        {
+          "role": "wall",
+          "offset": {
+            "y": -1,
+            "z": 9
+          },
+          "box": {
+            "width": 19,
+            "height": 11,
+            "depth": 1
+          },
+          "mode": "FILL"
+        },
+        {
+          "role": "wall",
+          "offset": {
+            "y": 9
+          },
+          "box": {
+            "width": 19,
+            "height": 1,
+            "depth": 19
+          },
+          "mode": "FILL"
+        }
+      ]
+    },
+    {
+      "role": "floor",
+      "offset": {
+        "y": -1
+      },
+      "box": {
+        "width": 17,
+        "height": 1,
+        "depth": 17
+      }
+    },
+    {
+      "role": "bark",
+      "blocks": [
+        {
+          "right": 1,
+          "up": 9,
+          "out": -5,
+          "role": "bark"
+        },
+        {
+          "right": 1,
+          "up": 8,
+          "out": -5,
+          "role": "bark"
+        },
+        {
+          "right": 2,
+          "up": 8,
+          "out": -5,
+          "role": "bark"
+        },
+        {
+          "right": 2,
+          "up": 8,
+          "out": -5,
+          "role": "bark"
+        },
+        {
+          "right": 2,
+          "up": 7,
+          "out": -5,
+          "role": "bark"
+        },
+        {
+          "right": 2,
+          "up": 6,
+          "out": -5,
+          "role": "bark"
+        },
+        {
+          "right": 2,
+          "up": 6,
+          "out": -5,
+          "role": "bark"
+        },
+        {
+          "right": 2,
+          "up": 6,
+          "out": -4,
+          "role": "bark"
+        },
+        {
+          "right": 2,
+          "up": 5,
+          "out": -4,
+          "role": "bark"
+        },
+        {
+          "right": -7,
+          "up": 8,
+          "out": 1,
+          "role": "bark"
+        },
+        {
+          "right": -7,
+          "up": 7,
+          "out": 1,
+          "role": "bark"
+        },
+        {
+          "right": -7,
+          "up": 6,
+          "out": 1,
+          "role": "bark"
+        },
+        {
+          "right": -8,
+          "up": 6,
+          "out": 1,
+          "role": "bark"
+        },
+        {
+          "right": -8,
+          "up": 6,
+          "out": 1,
+          "role": "bark"
+        },
+        {
+          "right": -8,
+          "up": 5,
+          "out": 1,
+          "role": "bark"
+        },
+        {
+          "right": -8,
+          "up": 5,
+          "out": 1,
+          "role": "bark"
+        },
+        {
+          "right": -8,
+          "up": 5,
+          "role": "bark"
+        },
+        {
+          "right": -8,
+          "up": 4,
+          "role": "bark"
+        },
+        {
+          "right": -8,
+          "up": 3,
+          "role": "bark"
+        },
+        {
+          "right": 7,
+          "up": 8,
+          "out": -1,
+          "role": "bark"
+        },
+        {
+          "right": 7,
+          "up": 7,
+          "out": -1,
+          "role": "bark"
+        },
+        {
+          "right": 8,
+          "up": 7,
+          "out": -1,
+          "role": "bark"
+        },
+        {
+          "right": 8,
+          "up": 7,
+          "out": -1,
+          "role": "bark"
+        },
+        {
+          "right": 8,
+          "up": 6,
+          "out": -1,
+          "role": "bark"
+        },
+        {
+          "right": 8,
+          "up": 5,
+          "out": -1,
+          "role": "bark"
+        },
+        {
+          "right": 8,
+          "up": 5,
+          "out": -1,
+          "role": "bark"
+        },
+        {
+          "right": 8,
+          "up": 5,
+          "role": "bark"
+        },
+        {
+          "right": 8,
+          "up": 4,
+          "role": "bark"
+        }
+      ],
+      "mode": "FILL"
+    },
+    {
+      "children": [
+        {
+          "role": "bark",
+          "offset": {
+            "y": 7,
+            "z": -5
+          },
+          "box": {
+            "width": 17,
+            "height": 1,
+            "depth": 1
+          }
+        },
+        {
+          "role": "bark",
+          "offset": {
+            "y": 7,
+            "z": 5
+          },
+          "box": {
+            "width": 17,
+            "height": 1,
+            "depth": 1
+          }
+        }
+      ]
+    },
+    {
+      "role": "bark",
+      "offset": {
+        "y": 8
+      },
+      "box": {
+        "width": 1,
+        "height": 1,
+        "depth": 17
+      }
+    },
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "offset": {
+                "x": -5,
+                "y": 1,
+                "z": -5
+              },
+              "object": {
+                "place": [
+                  "procedural/deep/goblin-den/hanging-cage"
+                ]
+              }
+            },
+            {
+              "role": "boards",
+              "blocks": [
+                {
+                  "right": -5,
+                  "up": 6,
+                  "out": -5,
+                  "fixture": {
+                    "block": "minecraft:iron_chain"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "children": [
+            {
+              "offset": {
+                "x": 5,
+                "y": 2,
+                "z": 5
+              },
+              "object": {
+                "place": [
+                  "procedural/deep/goblin-den/hanging-cage"
+                ]
+              }
+            }
+          ]
+        },
+        {
+          "children": [
+            {
+              "offset": {
+                "x": 5,
+                "y": 1,
+                "z": -5
+              },
+              "object": {
+                "place": [
+                  "procedural/deep/goblin-den/hanging-cage"
+                ]
+              }
+            },
+            {
+              "role": "boards",
+              "blocks": [
+                {
+                  "right": 5,
+                  "up": 6,
+                  "out": -5,
+                  "fixture": {
+                    "block": "minecraft:iron_chain"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "children": [
+            {
+              "offset": {
+                "x": -5,
+                "z": 5
+              },
+              "object": {
+                "place": [
+                  "procedural/deep/goblin-den/hanging-cage"
+                ]
+              }
+            },
+            {
+              "role": "boards",
+              "blocks": [
+                {
+                  "right": -5,
+                  "up": 5,
+                  "out": 5,
+                  "fixture": {
+                    "block": "minecraft:iron_chain"
+                  }
+                },
+                {
+                  "right": -5,
+                  "up": 6,
+                  "out": 5,
+                  "fixture": {
+                    "block": "minecraft:iron_chain"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "role": "floor",
+      "blocks": [
+        {
+          "up": 7,
+          "fixture": {
+            "block": "minecraft:iron_chain"
+          }
+        },
+        {
+          "up": 6,
+          "role": "lamp"
+        },
+        {
+          "right": 7,
+          "out": 2,
+          "fixture": {
+            "block": "minecraft:bone_block[axis=x]"
+          }
+        },
+        {
+          "right": -7,
+          "out": -2,
+          "fixture": {
+            "block": "minecraft:wither_skeleton_skull[rotation=4]"
+          }
+        },
+        {
+          "right": 2,
+          "out": -7,
+          "fixture": {
+            "block": "minecraft:barrel[facing=south]"
+          }
+        },
+        {
+          "right": -2,
+          "out": 7,
+          "fixture": {
+            "block": "minecraft:crimson_nylium"
+          }
+        },
+        {
+          "right": -3,
+          "up": -1,
+          "fixture": {
+            "block": "minecraft:soul_soil",
+            "marker": "deep/goblin"
+          }
+        },
+        {
+          "right": 3,
+          "up": -1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:soul_soil",
+            "marker": "deep/goblin"
+          }
+        }
+      ]
+    }
+  ]
+}

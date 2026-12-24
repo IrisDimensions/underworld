@@ -1,0 +1,126 @@
+{
+  "name": "spore cellar",
+  "levels": [
+    "BASEMENT"
+  ],
+  "weight": 3,
+  "entrance": false,
+  "least": 1,
+  "most": 3,
+  "furniture": [
+    {
+      "at": "WALL",
+      "count": [
+        1,
+        2
+      ],
+      "row": [
+        2,
+        4
+      ],
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:warped_nylium"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:warped_fungus"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "count": [
+        1,
+        2
+      ],
+      "row": [
+        2,
+        3
+      ],
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:crimson_nylium"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:crimson_fungus"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chest",
+            "loot": [
+              "toadstool/spores"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "at": "MIDDLE",
+      "chance": 0.8,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:warped_nylium"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:crimson_fungus"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:warped_nylium"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:warped_fungus"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "row": [
+        1,
+        2
+      ],
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "count": 2,
+      "blocks": [
+        {
+          "role": "glow"
+        }
+      ]
+    }
+  ]
+}

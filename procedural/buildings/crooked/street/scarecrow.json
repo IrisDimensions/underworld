@@ -1,0 +1,235 @@
+{
+  "variants": 4,
+  "seed": 6140,
+  "themes": [
+    "snippet/procedural-theme/crooked/mildew",
+    "snippet/procedural-theme/crooked/soot",
+    "snippet/procedural-theme/crooked/gloom",
+    "snippet/procedural-theme/crooked/striped",
+    "snippet/procedural-theme/crooked/rot"
+  ],
+  "materials": [
+    {
+      "role": "fence",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 6
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "lit_gourd",
+      "block": "minecraft:shroomlight"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "role": "fence",
+            "blocks": [
+              {
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 2,
+                "role": "cloth"
+              },
+              {
+                "right": -1,
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 3,
+                "fixture": {
+                  "block": "minecraft:bone_block"
+                }
+              },
+              {
+                "up": 4,
+                "role": "roof",
+                "form": "SLAB"
+              },
+              {
+                "right": 1,
+                "up": 4,
+                "role": "roof",
+                "form": "SLAB"
+              },
+              {
+                "right": -1,
+                "up": 4,
+                "role": "roof",
+                "form": "SLAB"
+              },
+              {
+                "up": 4,
+                "role": "roof",
+                "form": "FULL"
+              },
+              {
+                "up": 5,
+                "role": "roof",
+                "form": "SLAB"
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "role": "fence",
+            "blocks": [
+              {
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 1,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 3,
+                "role": "cloth"
+              },
+              {
+                "right": -1,
+                "up": 3,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 3,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": -2,
+                "up": 2,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 1,
+                "up": 3,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 3,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "right": 2,
+                "up": 4,
+                "role": "fence",
+                "form": "FENCE"
+              },
+              {
+                "up": 4,
+                "fixture": {
+                  "block": "minecraft:shroomlight"
+                }
+              },
+              {
+                "up": 5,
+                "role": "roof",
+                "form": "FULL"
+              },
+              {
+                "right": 1,
+                "up": 5,
+                "role": "roof",
+                "form": "SLAB"
+              },
+              {
+                "right": -1,
+                "up": 5,
+                "role": "roof",
+                "form": "SLAB"
+              },
+              {
+                "up": 6,
+                "role": "roof",
+                "form": "SLAB"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

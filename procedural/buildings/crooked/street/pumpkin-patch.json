@@ -1,0 +1,145 @@
+{
+  "variants": 8,
+  "seed": 6136,
+  "themes": [
+    "snippet/procedural-theme/crooked/mildew",
+    "snippet/procedural-theme/crooked/soot",
+    "snippet/procedural-theme/crooked/gloom",
+    "snippet/procedural-theme/crooked/striped",
+    "snippet/procedural-theme/crooked/rot"
+  ],
+  "materials": [
+    {
+      "role": "gourd",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "lit_gourd",
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "role": "earth",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:warped_wart_block"
+    }
+  ],
+  "parts": [
+    {
+      "role": "earth",
+      "offset": {
+        "y": -1
+      },
+      "density": 0.8,
+      "pattern": "PATCHES",
+      "blob": {
+        "radius": [
+          3,
+          4
+        ],
+        "height": 0,
+        "depth": 0
+      }
+    },
+    {
+      "role": "gourd",
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [
+          5,
+          9
+        ],
+        "radius": [
+          3,
+          4
+        ],
+        "part": {
+          "box": {
+            "width": 1,
+            "height": 1,
+            "depth": 1
+          }
+        }
+      }
+    },
+    {
+      "role": "gourd",
+      "chance": 0.6,
+      "offset": {
+        "x": [
+          -2,
+          2
+        ],
+        "z": [
+          -2,
+          2
+        ]
+      },
+      "blob": {
+        "radius": 1.4,
+        "height": 1.2,
+        "depth": 0,
+        "section": "ROUND"
+      },
+      "children": [
+        {
+          "role": "fence",
+          "box": {
+            "width": 1,
+            "height": 1,
+            "depth": 1,
+            "form": "FENCE"
+          }
+        }
+      ]
+    },
+    {
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [
+          2,
+          4
+        ],
+        "radius": 3,
+        "part": {
+          "mode": "FILL",
+          "blocks": [
+            {
+              "fixture": {
+                "block": "minecraft:shroomlight"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "on": [
+        "earth"
+      ],
+      "at": "ABOVE",
+      "chance": 0.15
+    },
+    {
+      "block": "minecraft:crimson_fungus",
+      "on": [
+        "earth"
+      ],
+      "at": "ABOVE",
+      "chance": 0.08
+    }
+  ]
+}
