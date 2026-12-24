@@ -10,9 +10,14 @@
   "vanillaDerivative": "minecraft:nether_wastes",
   "generators": [
     {
-      "min": 10,
-      "max": 30,
-      "generator": "highplains"
+      "min": 7,
+      "max": 29,
+      "generator": "woodland"
+    },
+    {
+      "generator": "rare-hills",
+      "min": 0,
+      "max": 30
     }
   ],
   "biomeStyle": {
@@ -104,8 +109,13 @@
     "snippet/decorator/shared/surface-quartz"
   ],
   "childStyle": {
-    "style": "NOWHERE_SIMPLEX",
-    "zoom": 5
+    "style": "SIMPLEX",
+    "fracture": {
+      "style": "SIMPLEX",
+      "zoom": 1.75,
+      "multiplier": 250
+    },
+    "zoom": 7
   },
   "customDerivitives": [
     {

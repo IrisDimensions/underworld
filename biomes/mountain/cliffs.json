@@ -13,9 +13,9 @@
   ],
   "generators": [
     {
-      "min": 26,
-      "max": 90,
-      "generator": "cracked-cliffs"
+      "min": 20,
+      "max": 160,
+      "generator": "cliffs"
     }
   ],
   "wall": "snippet/biome-palette/basalt/wall-blackstone-basalt-gravel-nylium",
@@ -67,7 +67,7 @@
     "horizontalScale": 144,
     "verticalScale": 48,
     "densityStyle": {
-      "style": "IRIS_HALF"
+      "style": "SIMPLEX"
     },
     "crackDepth": 4,
     "crackWidth": 2.25,
@@ -76,7 +76,7 @@
       "style": "SIMPLEX"
     },
     "minimumSlope": 0.2,
-    "slopeFade": 0.34,
+    "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24
   },

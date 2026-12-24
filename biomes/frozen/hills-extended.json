@@ -29,9 +29,14 @@
   ],
   "generators": [
     {
-      "generator": "mountain",
-      "max": 103,
-      "min": 48
+      "generator": "steppe",
+      "max": 46,
+      "min": 24
+    },
+    {
+      "generator": "old-hills",
+      "min": 0,
+      "max": 104
     }
   ],
   "wall": {
@@ -57,5 +62,5 @@
   "decorators": [
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp36-simplex-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp24-simplex-crack448"
 }

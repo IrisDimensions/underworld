@@ -10,9 +10,14 @@
   "vanillaDerivative": "minecraft:crimson_forest",
   "generators": [
     {
-      "min": 32,
-      "max": 65,
-      "generator": "plain-cliffs"
+      "min": 18,
+      "max": 40,
+      "generator": "jungle"
+    },
+    {
+      "generator": "old-hills",
+      "min": 0,
+      "max": 60
     }
   ],
   "wall": "snippet/biome-palette/basalt/wall-crimson-hyphae-wart-block",
@@ -306,8 +311,8 @@
     "crackStyle": {
       "style": "SIMPLEX"
     },
-    "minimumSlope": 0.32,
-    "slopeFade": 0.4,
+    "minimumSlope": 1.0,
+    "slopeFade": 0.6,
     "fluidClearance": 8,
     "fluidFade": 24
   },

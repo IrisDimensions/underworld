@@ -10,9 +10,9 @@
   "vanillaDerivative": "minecraft:basalt_deltas",
   "generators": [
     {
-      "max": 185,
-      "min": 106,
-      "generator": "cracked-cliffs"
+      "max": 240,
+      "min": 20,
+      "generator": "cliffs"
     }
   ],
   "wall": "snippet/biome-palette/basalt/wall-blackstone-basalt-gravel-nylium",
@@ -64,7 +64,7 @@
     "horizontalScale": 176,
     "verticalScale": 48,
     "densityStyle": {
-      "style": "IRIS_HALF"
+      "style": "SIMPLEX"
     },
     "crackDepth": 6,
     "crackWidth": 2.25,
@@ -72,8 +72,8 @@
     "crackStyle": {
       "style": "SIMPLEX"
     },
-    "minimumSlope": 0.16,
-    "slopeFade": 0.3,
+    "minimumSlope": 0.2,
+    "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24
   }

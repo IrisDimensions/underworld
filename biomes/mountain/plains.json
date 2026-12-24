@@ -14,9 +14,9 @@
   ],
   "generators": [
     {
-      "generator": "mountain",
+      "generator": "upland",
       "max": 53,
-      "min": 45
+      "min": 25
     }
   ],
   "wall": "snippet/biome-palette/basalt/wall-blackstone-basalt-gravel-nylium",
@@ -79,7 +79,8 @@
         }
       },
       "style": {
-        "style": "TRIOCTAVE_SIMPLEX",
+        "style": "SIMPLEX",
+        "octaves": 3,
         "zoom": 0.3,
         "fracture": {
           "style": "STATIC",
@@ -97,8 +98,8 @@
     "snippet/decorator/shared/surface-quartz"
   ],
   "childStyle": {
-    "style": "IRIS_DOUBLE",
-    "zoom": 10
+    "style": "IRIS",
+    "zoom": 8.2
   },
   "customDerivitives": [
     {

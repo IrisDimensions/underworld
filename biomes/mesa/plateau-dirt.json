@@ -10,9 +10,9 @@
   "vanillaDerivative": "minecraft:basalt_deltas",
   "generators": [
     {
-      "min": 73,
-      "max": 98,
-      "generator": "cracked-cliffs"
+      "min": 12,
+      "max": 90,
+      "generator": "badlands"
     }
   ],
   "biomeStyle": {
@@ -137,16 +137,18 @@
     "horizontalScale": 192,
     "verticalScale": 48,
     "densityStyle": {
-      "style": "PERLIN"
+      "style": "SIMPLEX",
+      "zoom": 1.67
     },
     "crackDepth": 2,
     "crackWidth": 2,
     "crackScale": 392,
     "crackStyle": {
-      "style": "PERLIN"
+      "style": "SIMPLEX",
+      "zoom": 1.67
     },
-    "minimumSlope": 0.34,
-    "slopeFade": 0.42,
+    "minimumSlope": 0.2,
+    "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24
   }
