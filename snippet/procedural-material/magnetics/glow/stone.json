@@ -1,0 +1,23 @@
+{
+  "role": "stone",
+  "block": "minecraft:crying_obsidian",
+  "rules": [
+    {
+      "block": "minecraft:glowstone",
+      "along": {
+        "from": 0.86
+      }
+    },
+    {
+      "block": "minecraft:blackstone",
+      "chance": [
+        [0, 1],
+        [0.12, 0.8],
+        [0.4, 0.15],
+        [0.6, 0]
+      ],
+      "pattern": "PATCHES",
+      "scale": 5
+    }
+  ]
+}

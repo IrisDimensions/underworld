@@ -1,77 +1,59 @@
 {
   "variants": 16,
-  "seed": 5055002,
-  "materials": [
+  "seed": 5058002,
+  "joined": true,
+  "params": [
     {
-      "role": "stone",
-      "block": "minecraft:blackstone",
-      "palette": {
-        "style": {
-          "style": "CELLULAR",
-          "zoom": 0.55
-        },
-        "zoom": 2.5,
-        "palette": [
-          {
-            "block": "minecraft:blackstone",
-            "weight": 5
-          },
-          {
-            "block": "minecraft:basalt",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:crying_obsidian",
-            "weight": 1
-          }
-        ]
-      },
-      "rules": [
-        {
-          "block": "minecraft:crying_obsidian",
-          "chance": 0.75,
-          "face": "UP"
-        }
+      "name": "tall",
+      "value": [12.5, 19]
+    },
+    {
+      "name": "thick",
+      "value": [1.5, 1.75]
+    },
+    {
+      "name": "way",
+      "value": [0, 360]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/frozen/blackstone/stone",
+    "snippet/procedural-material/frozen/blackstone/deep"
+  ],
+  "themes": [
+    {
+      "name": "basalt",
+      "weight": 3,
+      "materials": [
+        "snippet/procedural-material/frozen/blackstone/stone",
+        "snippet/procedural-material/frozen/blackstone/deep"
+      ]
+    },
+    {
+      "name": "ash",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/blackstone-ash/stone",
+        "snippet/procedural-material/frozen/blackstone/deep"
       ]
     }
   ],
   "parts": [
     {
-      "cluster": {
-        "count": 3,
-        "radius": 4.0,
-        "layout": "LINE",
-        "tilt": [
-          3,
-          16
-        ],
-        "part": {
-          "role": "stone",
-          "stem": {
-            "length": [
-              11,
-              20
-            ],
-            "radius": 1.6,
-            "section": "DIAMOND",
-            "taper": [
-              [
-                0,
-                1.33
-              ],
-              [
-                0.74,
-                0.78
-              ],
-              [
-                1,
-                0.32
-              ]
-            ],
-            "roughness": 0.12
-          }
+      "choose": [
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/cleft"
+        },
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/rift"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/chasm"
         }
-      }
+      ]
     }
   ]
 }

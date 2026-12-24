@@ -1,76 +1,32 @@
 {
   "variants": 24,
   "seed": 5055041,
-  "materials": [
+  "joined": true,
+  "params": [
     {
-      "role": "stone",
-      "block": "minecraft:blackstone",
-      "palette": {
-        "style": {
-          "style": "CELLULAR",
-          "zoom": 0.55
-        },
-        "zoom": 2.5,
-        "palette": [
-          {
-            "block": "minecraft:blackstone",
-            "weight": 5
-          },
-          {
-            "block": "minecraft:basalt",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:crying_obsidian",
-            "weight": 1
-          }
-        ]
-      },
-      "rules": [
-        {
-          "block": "minecraft:crying_obsidian",
-          "chance": 0.75,
-          "face": "UP"
-        }
-      ]
+      "name": "size",
+      "value": [0.95, 1.15]
     }
+  ],
+  "materials": [
+    "snippet/procedural-material/frozen/soul-drift/drift"
   ],
   "parts": [
     {
-      "role": "stone",
-      "blob": {
-        "radius": [
-          1.0,
-          2.0
-        ],
-        "height": [
-          3,
-          5
-        ],
-        "depth": 0.5,
-        "roughness": 0.21,
-        "jitter": 0.08
-      }
-    },
-    {
-      "cluster": {
-        "count": 4,
-        "radius": 1.0,
-        "layout": "GOLDEN",
-        "tilt": 0,
-        "part": {
-          "role": "stone",
-          "blob": {
-            "radius": 1,
-            "height": [
-              1,
-              2.0999999999999996
-            ],
-            "depth": 0.25,
-            "roughness": 0.17
-          }
+      "choose": [
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/soul-dune"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/soul-dune-high"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/soul-dune-long"
         }
-      }
+      ]
     }
   ]
 }

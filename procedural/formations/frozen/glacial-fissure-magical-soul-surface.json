@@ -1,77 +1,67 @@
 {
   "variants": 16,
-  "seed": 5055002,
-  "materials": [
+  "seed": 5057002,
+  "joined": true,
+  "params": [
     {
-      "role": "stone",
-      "block": "minecraft:soul_soil",
-      "palette": {
-        "style": {
-          "style": "CELLULAR",
-          "zoom": 0.55
-        },
-        "zoom": 2.5,
-        "palette": [
-          {
-            "block": "minecraft:soul_soil",
-            "weight": 5
-          },
-          {
-            "block": "minecraft:soul_sand",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:bone_block",
-            "weight": 1
-          }
-        ]
-      },
-      "rules": [
-        {
-          "block": "minecraft:bone_block",
-          "chance": 0.75,
-          "face": "UP"
-        }
+      "name": "tall",
+      "value": [12.5, 19]
+    },
+    {
+      "name": "thick",
+      "value": [1.5, 1.75]
+    },
+    {
+      "name": "way",
+      "value": [0, 360]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/frozen/soul/stone",
+    "snippet/procedural-material/frozen/soul/deep"
+  ],
+  "themes": [
+    {
+      "name": "ashen",
+      "weight": 3,
+      "materials": [
+        "snippet/procedural-material/frozen/soul/stone",
+        "snippet/procedural-material/frozen/soul/deep"
+      ]
+    },
+    {
+      "name": "pale",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/soul-pale/stone",
+        "snippet/procedural-material/frozen/soul/deep"
+      ]
+    },
+    {
+      "name": "bare",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/soul-bare/stone",
+        "snippet/procedural-material/frozen/soul/deep"
       ]
     }
   ],
   "parts": [
     {
-      "cluster": {
-        "count": 3,
-        "radius": 4.0,
-        "layout": "LINE",
-        "tilt": [
-          3,
-          16
-        ],
-        "part": {
-          "role": "stone",
-          "stem": {
-            "length": [
-              11,
-              20
-            ],
-            "radius": 1.6,
-            "section": "DIAMOND",
-            "taper": [
-              [
-                0,
-                1.33
-              ],
-              [
-                0.74,
-                0.78
-              ],
-              [
-                1,
-                0.32
-              ]
-            ],
-            "roughness": 0.12
-          }
+      "choose": [
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/cleft"
+        },
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/rift"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/chasm"
         }
-      }
+      ]
     }
   ]
 }

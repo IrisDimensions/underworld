@@ -1,0 +1,29 @@
+{
+  "role": "stone",
+  "block": "minecraft:dead_horn_coral_block",
+  "rules": [
+    {
+      "block": "minecraft:soul_soil",
+      "chance": [
+        [0, 1],
+        [0.12, 0.7],
+        [0.3, 0.1],
+        [0.5, 0]
+      ],
+      "pattern": "PATCHES",
+      "scale": 6
+    },
+    {
+      "block": "minecraft:calcite",
+      "chance": [
+        [0, 0],
+        [0.25, 0.1],
+        [0.5, 0.7],
+        [0.7, 1],
+        [1, 1]
+      ],
+      "pattern": "PATCHES",
+      "scale": 6
+    }
+  ]
+}

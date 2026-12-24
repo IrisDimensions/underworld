@@ -1,108 +1,68 @@
 {
   "variants": 16,
   "seed": 5055005,
-  "materials": [
+  "joined": true,
+  "params": [
     {
-      "role": "stone",
-      "block": "minecraft:blackstone",
-      "palette": {
-        "style": {
-          "style": "CELLULAR",
-          "zoom": 0.55
-        },
-        "zoom": 2.5,
-        "palette": [
-          {
-            "block": "minecraft:blackstone",
-            "weight": 5
-          },
-          {
-            "block": "minecraft:basalt",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:crying_obsidian",
-            "weight": 1
-          }
-        ]
-      },
-      "rules": [
-        {
-          "block": "minecraft:crying_obsidian",
-          "chance": 0.75,
-          "face": "UP"
-        }
+      "name": "tall",
+      "value": [8.5, 13.5]
+    },
+    {
+      "name": "thick",
+      "value": [1.9, 2.2]
+    },
+    {
+      "name": "way",
+      "value": [0, 360]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/frozen/blackstone/stone",
+    "snippet/procedural-material/frozen/blackstone/shard",
+    "snippet/procedural-material/frozen/blackstone/drip"
+  ],
+  "themes": [
+    {
+      "name": "basalt",
+      "weight": 3,
+      "materials": [
+        "snippet/procedural-material/frozen/blackstone/stone",
+        "snippet/procedural-material/frozen/blackstone/shard",
+        "snippet/procedural-material/frozen/blackstone/drip"
+      ]
+    },
+    {
+      "name": "ash",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/blackstone-ash/stone",
+        "snippet/procedural-material/frozen/blackstone-ash/shard",
+        "snippet/procedural-material/frozen/blackstone-ash/drip"
       ]
     }
   ],
   "parts": [
     {
-      "role": "stone",
-      "stem": {
-        "length": [
-          23,
-          42
-        ],
-        "radius": 2.12,
-        "bend": 180,
-        "roughness": 0.14,
-        "taper": [
-          [
-            0,
-            1.48
-          ],
-          [
-            0.4,
-            1
-          ],
-          [
-            0.6,
-            1
-          ],
-          [
-            1,
-            1.48
-          ]
-        ]
-      },
-      "children": [
+      "choose": [
         {
-          "branches": {
-            "count": 6,
-            "along": {
-              "from": 0.2,
-              "to": 0.82
-            },
-            "pitch": [
-              -87,
-              -74
-            ],
-            "azimuth": "GOLDEN",
-            "azimuthOffset": [
-              0,
-              360
-            ],
-            "part": {
-              "role": "stone",
-              "stem": {
-                "length": [
-                  2,
-                  4
-                ],
-                "radius": 0.6,
-                "taper": [
-                  [
-                    0,
-                    1.5
-                  ],
-                  [
-                    1,
-                    0.45
-                  ]
-                ]
-              }
-            }
-          }
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/arch"
+        },
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/arch-spiked"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/arch-lopsided"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/arch-double"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/arch-fallen"
         }
       ]
     }

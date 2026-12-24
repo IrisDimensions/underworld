@@ -1,0 +1,129 @@
+{
+  "children": [
+    {
+      "role": "stone",
+      "field": {
+        "radius": [4.6, 5],
+        "height": 1,
+        "stretch": [1, 1.15],
+        "erosion": [0.1, 0.2],
+        "scale": 3,
+        "facing": 90,
+        "profile": 1
+      }
+    },
+    {
+      "role": "stone",
+      "stem": {
+        "length": {
+          "param": "tall",
+          "times": [0.94, 1]
+        },
+        "radius": {
+          "param": "thick"
+        },
+        "taper": [
+          [0, 1.5],
+          [0.1, 1.45],
+          [0.14, 1.12],
+          [0.46, 1.05],
+          [0.5, 0.5],
+          [1, 0.4]
+        ]
+      },
+      "offset": {
+        "x": 0,
+        "z": 0
+      }
+    },
+    {
+      "role": "stone",
+      "stem": {
+        "length": {
+          "param": "tall",
+          "times": [0.56, 0.7]
+        },
+        "radius": {
+          "param": "thick"
+        },
+        "taper": [
+          [0, 1.1],
+          [0.36, 1.05],
+          [0.4, 0.5],
+          [1, 0.4]
+        ]
+      },
+      "offset": {
+        "x": 4,
+        "z": [-1, 1]
+      }
+    },
+    {
+      "role": "stone",
+      "stem": {
+        "length": {
+          "param": "tall",
+          "times": [0.36, 0.46]
+        },
+        "radius": {
+          "param": "thick"
+        },
+        "taper": [
+          [0, 1.1],
+          [0.36, 1.05],
+          [0.4, 0.5],
+          [1, 0.4]
+        ]
+      },
+      "offset": {
+        "x": -4,
+        "z": [0, 1]
+      }
+    },
+    {
+      "role": "stone",
+      "stem": {
+        "length": {
+          "param": "tall",
+          "times": [0.24, 0.36]
+        },
+        "radius": 0.5,
+        "taper": 1
+      },
+      "offset": {
+        "x": [-1, 0],
+        "z": 4
+      }
+    },
+    {
+      "role": "stone",
+      "stem": {
+        "length": {
+          "param": "tall",
+          "times": [0.3, 0.5]
+        },
+        "radius": 0.5,
+        "taper": 1
+      },
+      "offset": {
+        "x": [1, 2],
+        "z": -4
+      }
+    },
+    {
+      "role": "stone",
+      "stem": {
+        "length": {
+          "param": "tall",
+          "times": [0.18, 0.26]
+        },
+        "radius": 0.5,
+        "taper": 1
+      },
+      "offset": {
+        "x": -3,
+        "z": -3
+      }
+    }
+  ]
+}

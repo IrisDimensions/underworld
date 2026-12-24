@@ -1,87 +1,59 @@
 {
   "variants": 16,
   "seed": 2640101,
-  "materials": [
+  "joined": true,
+  "params": [
     {
-      "role": "stone",
-      "block": "minecraft:soul_soil",
-      "rules": [
-        {
-          "block": "minecraft:bone_block",
-          "chance": 0.75,
-          "face": "UP"
-        }
+      "name": "tall",
+      "value": [6.5, 11.5]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/frozen/soul/stone"
+  ],
+  "themes": [
+    {
+      "name": "ashen",
+      "weight": 3,
+      "materials": [
+        "snippet/procedural-material/frozen/soul/stone"
+      ]
+    },
+    {
+      "name": "pale",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/soul-pale/stone"
+      ]
+    },
+    {
+      "name": "bare",
+      "weight": 2,
+      "materials": [
+        "snippet/procedural-material/frozen/soul-bare/stone"
       ]
     }
   ],
   "parts": [
     {
-      "role": "stone",
-      "stem": {
-        "length": [
-          4,
-          9
-        ],
-        "radius": [
-          0.5,
-          1.5
-        ],
-        "lean": [
-          0,
-          4
-        ],
-        "taper": [
-          [
-            0,
-            1.26
-          ],
-          [
-            0.34,
-            0.8
-          ],
-          [
-            0.81,
-            0.48
-          ],
-          [
-            1,
-            0.14
-          ]
-        ],
-        "section": "HEX",
-        "roughness": 0.14
-      }
-    },
-    {
-      "cluster": {
-        "count": 4,
-        "radius": 0.455,
-        "layout": "GOLDEN",
-        "tilt": [
-          5,
-          26
-        ],
-        "part": {
-          "role": "stone",
-          "stem": {
-            "length": [
-              2,
-              3
-            ],
-            "radius": 0.78,
-            "taper": [
-              [
-                0,
-                1.42
-              ],
-              [
-                1,
-                0.22
-              ]
-            ]
-          }
+      "choose": [
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/curtain"
+        },
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/ice/curtain-arc"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/curtain-long"
+        },
+        {
+          "weight": 2,
+          "part": "snippet/procedural-part/ice/curtain-short"
         }
-      }
+      ]
     }
   ]
 }

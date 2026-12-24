@@ -1,0 +1,21 @@
+{
+  "role": "shard",
+  "block": "minecraft:dead_horn_coral_block",
+  "rules": [
+    {
+      "block": "minecraft:soul_soil",
+      "along": {
+        "to": 0.4
+      },
+      "pattern": "PATCHES",
+      "chance": 0.8,
+      "scale": 5
+    },
+    {
+      "block": "minecraft:calcite",
+      "along": {
+        "from": 0.6
+      }
+    }
+  ]
+}

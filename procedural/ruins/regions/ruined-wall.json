@@ -1,162 +1,190 @@
 {
-  "variants": 5,
+  "variants": 16,
   "seed": 9102,
   "materials": [
     {
-      "role": "masonry",
-      "block": "minecraft:blackstone",
-      "palette": {
-        "style": {
-          "style": "STATIC"
-        },
-        "palette": [
-          {
-            "block": "minecraft:blackstone",
-            "weight": 4
-          },
-          {
-            "block": "minecraft:polished_blackstone_bricks",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:blackstone",
-            "weight": 2
-          }
-        ]
-      },
+      "role": "wall",
+      "block": "minecraft:polished_blackstone_bricks",
       "rules": [
         {
-          "block": "minecraft:gilded_blackstone",
-          "chance": 0.5,
-          "face": "ANY",
+          "block": "minecraft:blackstone",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": [
+            [0, 0.7],
+            [0.3, 0.4],
+            [0.7, 0.1],
+            [1, 0]
+          ]
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
           "pattern": "PATCHES",
           "scale": 2,
-          "palette": {
-            "style": {
-              "style": "STATIC"
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:polished_blackstone_bricks",
+      "rules": [
+        {
+          "block": "minecraft:blackstone",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.4
+        }
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "name": "blackstone",
+      "weight": 3,
+      "materials": [
+        {
+          "role": "wall",
+          "block": "minecraft:polished_blackstone_bricks",
+          "rules": [
+            {
+              "block": "minecraft:blackstone",
+              "pattern": "PATCHES",
+              "scale": 3,
+              "chance": [
+                [0, 0.7],
+                [0.3, 0.4],
+                [0.7, 0.1],
+                [1, 0]
+              ]
             },
-            "palette": [
-              {
-                "block": "minecraft:blackstone"
-              },
-              {
-                "block": "minecraft:polished_blackstone_bricks"
-              }
-            ]
-          }
+            {
+              "block": "minecraft:cracked_polished_blackstone_bricks",
+              "pattern": "PATCHES",
+              "scale": 2,
+              "chance": 0.3
+            }
+          ]
+        },
+        {
+          "role": "foundation",
+          "block": "minecraft:blackstone"
+        },
+        {
+          "role": "trim",
+          "block": "minecraft:polished_blackstone"
+        },
+        {
+          "role": "floor",
+          "block": "minecraft:polished_blackstone_bricks",
+          "rules": [
+            {
+              "block": "minecraft:blackstone",
+              "pattern": "PATCHES",
+              "scale": 3,
+              "chance": 0.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "nether-brick",
+      "weight": 2,
+      "materials": [
+        {
+          "role": "wall",
+          "block": "minecraft:nether_bricks",
+          "rules": [
+            {
+              "block": "minecraft:netherrack",
+              "pattern": "PATCHES",
+              "scale": 3,
+              "chance": [
+                [0, 0.6],
+                [0.3, 0.3],
+                [0.6, 0]
+              ]
+            },
+            {
+              "block": "minecraft:cracked_nether_bricks",
+              "pattern": "PATCHES",
+              "scale": 2,
+              "chance": 0.3
+            }
+          ]
+        },
+        {
+          "role": "foundation",
+          "block": "minecraft:blackstone",
+          "rules": [
+            {
+              "block": "minecraft:netherrack",
+              "pattern": "PATCHES",
+              "scale": 3,
+              "chance": 0.4
+            }
+          ]
+        },
+        {
+          "role": "trim",
+          "block": "minecraft:polished_blackstone_bricks"
+        },
+        {
+          "role": "floor",
+          "block": "minecraft:nether_bricks",
+          "rules": [
+            {
+              "block": "minecraft:netherrack",
+              "pattern": "PATCHES",
+              "scale": 3,
+              "chance": 0.4
+            }
+          ]
         }
       ]
     }
   ],
   "parts": [
     {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          4,
-          6
-        ],
-        "radius": 0.5
-      },
-      "offset": {
-        "x": -3
-      }
-    },
-    {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          2,
-          5
-        ],
-        "radius": 0.5
-      },
-      "offset": {
-        "x": -2
-      }
-    },
-    {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          2,
-          5
-        ],
-        "radius": 0.5
-      },
-      "offset": {
-        "x": -1
-      }
-    },
-    {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          2,
-          5
-        ],
-        "radius": 0.5
-      },
-      "offset": {
-        "x": 0
-      }
-    },
-    {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          2,
-          5
-        ],
-        "radius": 0.5
-      },
-      "offset": {
-        "x": 1
-      }
-    },
-    {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          2,
-          5
-        ],
-        "radius": 0.5
-      },
-      "offset": {
-        "x": 2
-      }
-    },
-    {
-      "role": "masonry",
-      "stem": {
-        "length": [
-          4,
-          6
-        ],
-        "radius": 0.5
-      },
-      "offset": {
-        "x": 3
-      }
-    },
-    {
-      "cluster": {
-        "count": 6,
-        "radius": 2.4,
-        "layout": "GOLDEN",
-        "tilt": 0,
-        "part": {
-          "role": "masonry",
-          "blob": {
-            "radius": 1,
-            "height": 1,
-            "depth": 0.5,
-            "roughness": 0.23
-          }
+      "choose": [
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/buildings/ruin-wall"
+        },
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/buildings/ruin-corner"
         }
-      }
+      ]
     }
   ],
-  "sink": 0.25
+  "wear": {
+    "decay": [0.25, 0.45],
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.45,
+    "overgrowth": [
+      {
+        "at": "BELOW",
+        "chance": 0.5,
+        "block": "minecraft:weeping_vines",
+        "on": [
+          "wall",
+          "trim"
+        ],
+        "pattern": "PATCHES",
+        "scale": 2
+      }
+    ]
+  }
 }

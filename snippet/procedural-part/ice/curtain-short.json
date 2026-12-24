@@ -1,0 +1,93 @@
+{
+  "children": [
+    {
+      "offset": {
+        "x": 0,
+        "z": 0
+      },
+      "cluster": {
+        "layout": "LINE",
+        "count": 3,
+        "radius": 2.0,
+        "facing": 90,
+        "part": {
+          "role": "stone",
+          "stem": {
+            "length": {
+              "param": "tall",
+              "times": [0.36, 0.7]
+            },
+            "radius": 0.5,
+            "taper": 1
+          }
+        }
+      }
+    },
+    {
+      "offset": {
+        "x": 0,
+        "z": 0
+      },
+      "cluster": {
+        "layout": "LINE",
+        "count": 2,
+        "radius": 1.0,
+        "facing": 90,
+        "part": {
+          "role": "stone",
+          "stem": {
+            "length": {
+              "param": "tall",
+              "times": [0.16, 0.36]
+            },
+            "radius": 0.5,
+            "taper": 1
+          }
+        }
+      }
+    },
+    {
+      "offset": {
+        "x": 0,
+        "z": 1
+      },
+      "cluster": {
+        "layout": "LINE",
+        "count": 3,
+        "radius": 1.0,
+        "facing": 90,
+        "part": {
+          "role": "stone",
+          "stem": {
+            "length": {
+              "param": "tall",
+              "times": [0.12, 0.36]
+            },
+            "radius": 0.5,
+            "taper": 1
+          }
+        }
+      }
+    },
+    {
+      "role": "stone",
+      "stem": {
+        "length": {
+          "param": "tall",
+          "times": [0.85, 1]
+        },
+        "radius": 0.5,
+        "taper": [
+          [0, 2.2],
+          [0.3, 2.05],
+          [0.34, 1],
+          [1, 1]
+        ]
+      },
+      "offset": {
+        "x": [-1, 1],
+        "z": 0
+      }
+    }
+  ]
+}
