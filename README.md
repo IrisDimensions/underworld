@@ -17,7 +17,7 @@ Underworld is an Iris pack that preserves the shipping Overworld pack's terrain 
 - All lower biomes have unique custom biome IDs, exact derivative fog colors, Nether ambience, no precipitation, and one of the five vanilla Nether derivatives. Native derivative spawn tables remain the baseline ecology. A compact Iris ambient layer supplements them with derivative-themed Piglins, Zombified Piglins, Hoglins, Magma Cubes, Skeletons, Endermen, and lava-surface Striders; aerial Ghasts remain native-only so their vanilla placement rules are preserved. Global and per-chunk cooldowns keep the supplemental population bounded, and every spawn entry uses equal rarity for Bukkit/modded parity. Arbitrary fire and soul-fire surface decorators run at 30% of their former fire-placement rate without reducing the non-fire entries in mixed palettes.
 - Fortress, Bastion Remnant, Nether Fossil, and Nether Ruined Portal generation remains native, preserving registered content, weights, biome eligibility, start logic, processors, entities, spawners, loot, structure-specific mobs, and locate behavior. The `1.1` structure-set overrides reduce Nether Complex spacing from 27 to 26 (about 8% more candidates) and Ruined Portal spacing from 40 to 38 (about 11% more); Nether Fossils remain at spacing 2 because legal integer spacing cannot represent a 10% increase. Non-Nether vanilla structure families are denied as a second guard against Overworld template blocks, and `disabledExact` denies only `minecraft:ruined_portal` while leaving `minecraft:ruined_portal_nether` native.
 - Hamlets, towns, castles, forts, monasteries, stockades, camps, temples, stone circles, graveyards, crypts, dungeons, mines and ruins have the same names, layouts, sizes and places as in the Overworld. They are built from quartz, basalt, blackstone, nether brick, crimson and warped wood. Piglins live in the towns, piglin brutes guard them, young hoglins and striders fill the pens, and moats hold lava.
-- Entities, spawners and loot are Nether-only. External datapacks and the Overworld mobs are left out.
+- Entities, spawners and loot are Nether-only. The Overworld mobs are left out.
 
 The lower terrain layout is designed to be coordinate-for-coordinate compatible with the source Overworld graph when both worlds use the same seed. Palette changes alter blocks but not the lower generator links, noise fields, biome lists, height ranges, or coordinate transforms.
 
@@ -33,7 +33,6 @@ On Bukkit-family servers, validate with:
 ```text
 /iris pack validate pack=underworld
 /iris pack status pack=underworld
-/iris pack package dimension=underworld obfuscate=false minify=true
 ```
 
 Before marking terrain or generation changes with `V+`, use Java 25 from a current Iris checkout for the offline generation and bounded hydrology coverage gates:
