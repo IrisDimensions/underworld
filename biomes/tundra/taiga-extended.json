@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#121A20",
-      "fogColor": "#1B4745",
+      "fogColor": "#224E52",
       "waterColor": "#567F89",
       "waterFogColor": "#2A4148",
       "grassColor": "#697C83",
@@ -51,87 +51,155 @@
     "snippet/biome-palette/soul/soul-soil-2-4",
     "snippet/biome-palette/soul/basalt-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.00256,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/clutter/grave1"
-      ]
-    },
-    "snippet/object-placer/soul/stoneclutt-c0-2",
-    "snippet/object-placer/soul/tredwoodsmol-c0-25",
-    "snippet/object-placer/soul/pine-c0-05",
-    "snippet/object-placer/soul/stump-paint-c0-01",
-    "snippet/object-placer/soul/pumpkins-paint-c0-008"
-  ],
   "decorators": [
     {
-      "chance": 0.00195,
+      "chance": 0.1,
       "palette": [
         {
-          "block": "minecraft:soul_fire",
-          "weight": 3
+          "block": "minecraft:nether_sprouts"
+        }
+      ]
+    },
+    {
+      "chance": 0.34,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "forceBlock": {
+        "block": "minecraft:warped_nylium"
+      },
+      "palette": [
+        {
+          "block": "minecraft:warped_roots",
+          "weight": 2
         },
         {
-          "block": "minecraft:crimson_roots",
-          "weight": 10
+          "block": "minecraft:air",
+          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.0069,
+      "chance": 0.006,
+      "stackMin": 1,
+      "stackMax": 2,
       "palette": [
         {
-          "block": "minecraft:soul_fire"
+          "block": "minecraft:bone_block"
         }
       ]
     },
     {
-      "chance": 0.001,
+      "chance": 0.2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
       "palette": [
         {
           "block": "minecraft:crimson_roots"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
         }
       ]
     },
-    "snippet/decorator/soul/soul-fire-c0-0003",
-    "snippet/decorator/soul/sprouts-soul-fire-c0-00053",
     {
-      "chance": 0.05,
-      "palette": [
+      "chance": 0.008,
+      "whitelist": [
         {
-          "block": "minecraft:nether_sprouts"
+          "block": "minecraft:soul_soil"
         },
         {
-          "block": "minecraft:nether_sprouts"
+          "block": "minecraft:soul_sand"
         }
       ],
-      "style": {
-        "style": "FRACTAL_SMOKE"
-      }
-    },
-    {
-      "chance": 0.063,
       "palette": [
-        {
-          "block": "minecraft:soul_fire"
-        },
         {
           "block": "minecraft:soul_fire"
         }
       ]
     },
-    "snippet/decorator/soul/bush",
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448"
+  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/skirted-fir"
+        ],
+        "chance": 0.08,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/weeping-birch"
+        ],
+        "chance": 0.2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/taiga-snag"
+        ],
+        "chance": 0.06,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/outcrop"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/jagged-stump"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-bar"
+        ],
+        "chance": 0.05,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/cairn"
+        ],
+        "chance": 0.004
+      }
+    ]
+  }
 }

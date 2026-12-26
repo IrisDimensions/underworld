@@ -57,7 +57,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#161313",
-      "fogColor": "#685F70",
+      "fogColor": "#53666E",
       "waterColor": "#CE5723",
       "waterFogColor": "#581810",
       "grassColor": "#5D524E",
@@ -69,6 +69,64 @@
     }
   ],
   "decorators": [
+    {
+      "chance": 0.24,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "forceBlock": {
+        "block": "minecraft:crimson_nylium"
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
+      "stackMin": 1,
+      "stackMax": 2,
+      "palette": [
+        {
+          "block": "minecraft:bone_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "palette": [
+        {
+          "block": "minecraft:fire"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": {
@@ -103,5 +161,33 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/chalk/limestone-pavement"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/chalk/needles"
+        ],
+        "chance": 0.02
+      },
+      {
+        "place": [
+          "procedural/rocks/chalk/outcrop"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/chalk/boulder-nest"
+        ],
+        "chance": 0.03
+      }
+    ]
+  }
 }

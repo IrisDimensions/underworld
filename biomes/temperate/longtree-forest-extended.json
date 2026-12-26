@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#290A07",
-      "fogColor": "#330808",
+      "fogColor": "#361114",
       "waterColor": "#D46304",
       "waterFogColor": "#781A08",
       "grassColor": "#722D1C",
@@ -39,22 +39,7 @@
     }
   ],
   "layers": [
-    {
-      "zoom": 0.656,
-      "palette": [
-        {
-          "weight": 19,
-          "block": "minecraft:netherrack"
-        },
-        {
-          "block": "minecraft:gravel"
-        },
-        {
-          "weight": 59,
-          "block": "minecraft:netherrack"
-        }
-      ]
-    },
+    "snippet/biome-palette/wastes/nether-wart-block-crimson-nylium-patches",
     {
       "palette": [
         {
@@ -64,130 +49,79 @@
     },
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/wastes/stoneclutt-boulder-c0-5",
-    {
-      "mode": "PAINT",
-      "chance": 0.00995,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/wastes/clutter/camp1"
-      ]
-    },
-    "snippet/object-placer/wastes/log-c0-3",
-    {
-      "place": [
-        "underworld/wastes/clutter/sbush1",
-        "underworld/wastes/clutter/sbush2"
-      ],
-      "chance": 0.3,
-      "density": 2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/long-tree"
+        ],
+        "chance": 0.55,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
           "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/young-long-tree"
+        ],
+        "chance": 0.8,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/split-boulder"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/outcrop"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/coppice-stool"
+        ],
+        "chance": 0.2
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/windthrown-oak"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/remains/tent-camp"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 1
         }
       }
-    },
-    "snippet/object-placer/wastes/toak-c0-55",
-    "snippet/object-placer/wastes/pumpkins-paint-c0-008"
-  ],
+    ]
+  },
   "decorators": [
-    {
-      "chance": 0.0015,
-      "stackMax": 6,
-      "palette": [
-        {
-          "block": "minecraft:crimson_stem"
-        }
-      ],
-      "stackMin": 1
-    },
-    "snippet/decorator/shared/blackstone-buttons-c0-003",
-    {
-      "chance": 0.006,
-      "stackMax": 6,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ],
-      "stackMin": 3
-    },
-    "snippet/decorator/wastes/crimson-stem-column-c0-0049",
-    {
-      "chance": 0.12,
-      "palette": [
-        {
-          "weight": 1,
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:nether_wart_block"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "weight": 2,
-          "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.015333333333,
-      "palette": [
-        {
-          "block": "minecraft:nether_sprouts",
-          "weight": 10
-        },
-        {
-          "block": "minecraft:crimson_fungus",
-          "weight": 10
-        },
-        {
-          "block": "minecraft:fire",
-          "weight": 3
-        }
-      ]
-    },
-    "snippet/decorator/shared/leaf-litter",
-    "snippet/decorator/shared/bush",
+    "snippet/decorator/roots/crimson-roots-mix-scatter-c0-45",
+    "snippet/decorator/plants/crimson-stem-scatter-c0-012",
+    "snippet/decorator/fire/fire-patches-c0-057",
     "snippet/decorator/shared/surface-quartz"
   ],
   "effects": [

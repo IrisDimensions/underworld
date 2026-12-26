@@ -1,0 +1,175 @@
+{
+  "name": "sleeping-hides",
+  "weight": 3,
+  "furniture": [
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:red_wool"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:red_wool"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:yellow_carpet"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "chance": 0.8,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:orange_wool"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:orange_wool"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:red_carpet"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:red_wool"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:red_wool"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:yellow_carpet"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "chance": 0.8,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:orange_wool"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:orange_wool"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:red_carpet"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "chance": 0.6,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chest",
+            "loot": [
+              "minecraft:chests/bastion_other"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        }
+      ]
+    },
+    {
+      "at": "FLOOR",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:red_carpet"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:red_carpet"
+          }
+        }
+      ]
+    },
+    {
+      "at": "HIGH_ON_WALL",
+      "chance": 0.6,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:red_wall_banner"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CEILING",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern[hanging=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "HIGH_ON_WALL",
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_wall_torch"
+          }
+        }
+      ]
+    }
+  ]
+}

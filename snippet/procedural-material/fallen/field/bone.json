@@ -1,0 +1,41 @@
+{
+  "role": "bone",
+  "palette": {
+    "style": {
+      "style": "SIMPLEX"
+    },
+    "zoom": 0.16,
+    "palette": [
+      {
+        "block": "minecraft:blackstone"
+      },
+      {
+        "block": "minecraft:basalt",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:tuff"
+      }
+    ]
+  },
+  "rules": [
+    {
+      "block": "minecraft:crimson_nylium",
+      "face": "UP",
+      "chance": 0.24,
+      "pattern": "PATCHES",
+      "scale": 5
+    },
+    {
+      "block": "minecraft:blackstone",
+      "face": "DOWN",
+      "chance": 0.7
+    },
+    {
+      "block": "minecraft:deepslate",
+      "chance": 0.2,
+      "pattern": "PATCHES",
+      "scale": 5
+    }
+  ]
+}

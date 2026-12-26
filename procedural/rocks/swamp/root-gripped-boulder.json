@@ -1,0 +1,83 @@
+{
+  "variants": 10,
+  "seed": 31378,
+  "joined": true,
+  "materials": [
+    {
+      "role": "rock",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "rubble",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "soil",
+      "block": "minecraft:gravel"
+    },
+    {
+      "role": "root",
+      "block": "minecraft:warped_hyphae",
+      "rules": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "face": "UP",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.35
+        },
+        {
+          "block": "minecraft:nether_wart_block",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.15
+        }
+      ]
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/rocks/bog-stone"
+  ],
+  "parts": [
+    "snippet/procedural-part/rocks/root-gripped-boulder"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "ABOVE",
+      "chance": 0.15,
+      "on": [
+        "rock"
+      ],
+      "takes": "sprig",
+      "pattern": "PATCHES",
+      "scale": 3
+    },
+    {
+      "block": "minecraft:twisting_vines",
+      "at": "SIDE",
+      "chance": 0.06,
+      "on": [
+        "rock"
+      ],
+      "takes": "trail",
+      "length": [
+        2,
+        4
+      ],
+      "pattern": "PATCHES",
+      "scale": 3
+    },
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "chance": 0.25,
+      "takes": "tuft",
+      "radius": 3
+    }
+  ]
+}

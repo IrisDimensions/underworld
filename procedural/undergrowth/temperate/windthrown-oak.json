@@ -1,0 +1,84 @@
+{
+  "variants": 8,
+  "seed": 4141,
+  "joined": true,
+  "params": [
+    {
+      "name": "long",
+      "value": [
+        10,
+        15
+      ]
+    },
+    {
+      "name": "thick",
+      "value": [
+        0.95,
+        1.4
+      ]
+    },
+    {
+      "name": "plate",
+      "value": [
+        2.4,
+        3.4
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "log",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:crimson_hyphae",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "root",
+      "block": "minecraft:crimson_hyphae"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:nether_wart_block"
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/windthrown-tree"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "soil",
+        "root"
+      ],
+      "at": "BELOW",
+      "chance": 0.3
+    },
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.16
+    }
+  ]
+}

@@ -16,7 +16,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#121A20",
-      "fogColor": "#1B4745",
+      "fogColor": "#224554",
       "waterColor": "#608C96",
       "waterFogColor": "#263D40",
       "grassColor": "#728589",
@@ -79,32 +79,59 @@
   ],
   "objects": [
     {
-      "chance": 0.5,
-      "density": 1,
+      "place": [
+        "procedural/trees/frozen/bell-fir"
+      ],
+      "chance": 0.7,
       "rotation": {
+        "enabled": true,
         "yAxis": {
+          "enabled": true,
           "min": 0,
           "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+          "interval": 90
+        }
       },
+      "mirror": "RANDOM"
+    },
+    {
       "place": [
-        "underworld/soul/trees/spruce/levergreen1",
-        "underworld/soul/trees/spruce/levergreen1",
-        "underworld/soul/trees/spruce/mevergreen1",
-        "underworld/soul/trees/spruce/mevergreen2",
-        "underworld/soul/trees/spruce/mevergreen3"
+        "procedural/rocks/frost/outcrop"
       ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
+      "chance": 0.04
+    },
+    {
+      "place": [
+        "procedural/undergrowth/frozen/rime-brush"
+      ],
+      "chance": 0.1
     }
   ],
   "decorators": [
+    {
+      "chance": 0.08,
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:crimson_fungus"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:bone_block"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "childShrinkFactor": 20,

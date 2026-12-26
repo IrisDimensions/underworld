@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2D0704",
-      "fogColor": "#330808",
+      "fogColor": "#340F14",
       "waterColor": "#EB5E0E",
       "waterFogColor": "#691F03",
       "grassColor": "#783525",
@@ -37,22 +37,7 @@
     }
   ],
   "layers": [
-    {
-      "zoom": 0.656,
-      "palette": [
-        {
-          "weight": 19,
-          "block": "minecraft:netherrack"
-        },
-        {
-          "block": "minecraft:gravel"
-        },
-        {
-          "weight": 59,
-          "block": "minecraft:netherrack"
-        }
-      ]
-    },
+    "snippet/biome-palette/wastes/nether-wart-block-crimson-nylium-patches",
     {
       "palette": [
         {
@@ -62,130 +47,10 @@
     },
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/wastes/stoneclutt-boulder-c0-5",
-    {
-      "mode": "PAINT",
-      "chance": 0.00995,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/wastes/clutter/camp1"
-      ]
-    },
-    "snippet/object-placer/wastes/log-c0-3",
-    {
-      "place": [
-        "underworld/wastes/clutter/sbush1",
-        "underworld/wastes/clutter/sbush2"
-      ],
-      "chance": 0.3,
-      "density": 2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      }
-    },
-    "snippet/object-placer/wastes/toak-c0-55",
-    "snippet/object-placer/wastes/pumpkins-paint-c0-008"
-  ],
   "decorators": [
-    {
-      "chance": 0.0015,
-      "stackMax": 6,
-      "palette": [
-        {
-          "block": "minecraft:crimson_stem"
-        }
-      ],
-      "stackMin": 1
-    },
-    "snippet/decorator/shared/blackstone-buttons-c0-003",
-    {
-      "chance": 0.006,
-      "stackMax": 6,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ],
-      "stackMin": 3
-    },
-    "snippet/decorator/wastes/crimson-stem-column-c0-0049",
-    {
-      "chance": 0.12,
-      "palette": [
-        {
-          "weight": 1,
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:nether_wart_block"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "weight": 2,
-          "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.015333333333,
-      "palette": [
-        {
-          "block": "minecraft:nether_sprouts",
-          "weight": 10
-        },
-        {
-          "block": "minecraft:crimson_fungus",
-          "weight": 10
-        },
-        {
-          "block": "minecraft:fire",
-          "weight": 3
-        }
-      ]
-    },
-    "snippet/decorator/shared/leaf-litter",
-    "snippet/decorator/shared/bush",
+    "snippet/decorator/roots/crimson-roots-mix-scatter-c0-45",
+    "snippet/decorator/plants/crimson-stem-scatter-c0-012",
+    "snippet/decorator/fire/fire-patches-c0-057",
     "snippet/decorator/shared/surface-quartz"
   ],
   "effects": [
@@ -221,13 +86,81 @@
         "generated/henge/plains-henge",
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
-        "generated/camp/plains-camp",
-        "generated/cottage/gingerbread-house"
+        "generated/camp/plains-camp"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/long-tree"
+        ],
+        "chance": 0.55,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/young-long-tree"
+        ],
+        "chance": 0.8,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/boulder-nest"
+        ],
+        "chance": 0.09
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/fieldstones"
+        ],
+        "chance": 0.1
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.18
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bramble-thicket"
+        ],
+        "chance": 0.2
+      },
+      {
+        "place": [
+          "procedural/remains/woodland-lean-to"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

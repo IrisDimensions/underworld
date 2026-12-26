@@ -42,51 +42,49 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "chance": 0.34,
-      "density": 2,
-      "edit": [
-        "snippet/object-block-replacer/basalt/wither-skull-to-air"
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/basalt/trees/jungle/palm1",
-        "underworld/basalt/trees/jungle/palm2",
-        "underworld/basalt/trees/jungle/palm3",
-        "underworld/basalt/trees/jungle/palm12",
-        "underworld/basalt/trees/jungle/palm11",
-        "underworld/basalt/trees/jungle/palm10",
-        "underworld/basalt/trees/jungle/palm9"
-      ]
-    }
-  ],
   "decorators": [
-    "snippet/decorator/shared/crimson-buttons-air-c0-01",
     {
-      "partOf": "SHORE_LINE",
       "chance": 0.21,
-      "variance": {
-        "style": "SIMPLEX"
-      },
+      "partOf": "SHORE_LINE",
+      "stackMin": 1,
       "stackMax": 6,
       "palette": [
         {
           "block": "minecraft:basalt"
         }
-      ],
-      "heightVariance": {
-        "style": "NOWHERE"
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:crimson_button[face=floor]"
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button[face=floor]"
+        }
+      ]
+    },
+    {
+      "chance": 0.25,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
       },
-      "stackMin": 1
+      "palette": [
+        {
+          "block": "minecraft:fire"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 14
+        }
+      ]
     },
     "snippet/decorator/shared/surface-quartz"
   ],
@@ -109,7 +107,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#191515",
-      "fogColor": "#685F70",
+      "fogColor": "#436A6E",
       "waterColor": "#B34527",
       "waterFogColor": "#582B1B",
       "grassColor": "#574B48",
@@ -119,5 +117,128 @@
         "rarity": 45
       }
     }
-  ]
+  ],
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/warm-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-junk",
+        "generated/shipwreck/stranded-galleon",
+        "generated/shipwreck/stranded-cog"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/coconut-palm"
+        ],
+        "chance": 0.34,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/beach-stones"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/tide-pool"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/shore/driftwood"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/shell-bar"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/washed-up-cargo"
+        ],
+        "chance": 0.002,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

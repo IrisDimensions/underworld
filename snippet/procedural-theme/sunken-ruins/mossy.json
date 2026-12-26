@@ -1,0 +1,265 @@
+{
+  "name": "mossy",
+  "materials": [
+    {
+      "role": "base",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:crimson_nylium"
+          }
+        ]
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:nether_bricks"
+          },
+          {
+            "block": "minecraft:nether_wart_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "plaster",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:resin_bricks"
+          },
+          {
+            "block": "minecraft:packed_mud",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "beam",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stripped_crimson_hyphae",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:crimson_hyphae"
+          }
+        ]
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_planks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:netherrack"
+          }
+        ]
+      }
+    },
+    {
+      "role": "roof",
+      "rules": [
+        {
+          "block": "minecraft:warped_wart_block",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.2
+        }
+      ],
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:waxed_weathered_cut_copper",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:waxed_oxidized_cut_copper",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "brick",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 3
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:chiseled_nether_bricks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "accent",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:resin_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:yellow_terracotta"
+          }
+        ]
+      }
+    },
+    {
+      "role": "column",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "paving",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:soul_soil"
+          }
+        ]
+      }
+    },
+    {
+      "role": "glass",
+      "block": "minecraft:yellow_stained_glass"
+    },
+    {
+      "role": "bars",
+      "block": "minecraft:nether_brick_fence"
+    },
+    {
+      "role": "statue",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "metal",
+      "block": "minecraft:waxed_exposed_cut_copper"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "ember",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "role": "growth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_fire"
+          },
+          {
+            "block": "minecraft:brown_mushroom",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:red_mushroom",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "crust",
+      "block": "minecraft:glow_lichen"
+    }
+  ]
+}

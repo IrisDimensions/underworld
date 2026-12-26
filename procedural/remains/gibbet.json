@@ -1,0 +1,72 @@
+{
+  "variants": 10,
+  "seed": 6501,
+  "materials": [
+    {
+      "role": "post",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "cage",
+      "block": "minecraft:iron_bars"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/gibbet-cage"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/breaking-wheel"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/skull-stakes"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/gallows"
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:warped_fungus",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.08
+    },
+    {
+      "block": "minecraft:cobweb",
+      "at": "BELOW",
+      "chance": 0.03,
+      "max": 2
+    }
+  ]
+}

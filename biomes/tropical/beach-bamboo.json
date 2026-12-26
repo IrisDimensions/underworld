@@ -44,73 +44,50 @@
   ],
   "decorators": [
     {
-      "chance": 0.03,
+      "chance": 0.09,
+      "stackMin": 1,
+      "stackMax": 8,
       "palette": [
         {
-          "data": {
-            "face": "floor",
-            "powered": false,
-            "facing": "east"
-          },
-          "block": "minecraft:crimson_button"
-        },
-        {
-          "block": "minecraft:air"
-        },
-        {
-          "data": {
-            "face": "floor",
-            "powered": false,
-            "facing": "south"
-          },
-          "block": "minecraft:crimson_button"
+          "block": "minecraft:basalt"
         }
       ]
     },
     {
-      "stackMin": 1,
-      "stackMax": 7,
-      "chance": 0.09,
+      "chance": 0.05,
       "palette": [
         {
-          "block": "minecraft:basalt"
+          "block": "minecraft:crimson_button[face=floor]"
+        }
+      ]
+    },
+    {
+      "chance": 0.25,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button[face=floor]"
         },
         {
-          "block": "minecraft:basalt"
-        },
-        {
-          "block": "minecraft:basalt"
-        },
-        {
-          "block": "minecraft:basalt"
-        },
-        {
-          "block": "minecraft:basalt"
-        },
-        {
-          "block": "minecraft:basalt"
-        },
-        {
-          "block": "minecraft:basalt"
-        },
-        {
-          "block": "minecraft:basalt"
-        },
-        {
-          "block": "minecraft:basalt"
-        },
-        {
-          "block": "minecraft:basalt"
-        },
-        {
-          "block": "minecraft:basalt"
-        },
+          "block": "minecraft:air",
+          "weight": 8
+        }
+      ]
+    },
+    {
+      "chance": 0.18,
+      "partOf": "SHORE_LINE",
+      "stackMin": 1,
+      "stackMax": 4,
+      "palette": [
         {
           "block": "minecraft:basalt"
         }
       ]
     },
-    "snippet/decorator/shared/basalt-shoreline-c0-18",
     "snippet/decorator/shared/surface-quartz"
   ],
   "effects": [
@@ -132,7 +109,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#171313",
-      "fogColor": "#685F70",
+      "fogColor": "#446967",
       "waterColor": "#CC5219",
       "waterFogColor": "#5B1F18",
       "grassColor": "#5A4F4A",
@@ -142,5 +119,84 @@
         "rarity": 45
       }
     }
-  ]
+  ],
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/warm-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-junk",
+        "generated/shipwreck/stranded-galleon",
+        "generated/shipwreck/stranded-cog"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/coast/sea-stack"
+        ],
+        "chance": 0.012,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/beach-stones"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/shell-bar"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

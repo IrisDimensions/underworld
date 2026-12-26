@@ -1,0 +1,184 @@
+{
+  "variants": 14,
+  "seed": 73401,
+  "materials": [
+    {
+      "role": "stalk",
+      "block": "minecraft:bone_block"
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:warped_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:bone_block",
+          "face": "UP",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 2.5
+        }
+      ]
+    },
+    {
+      "role": "gills",
+      "block": "minecraft:soul_soil"
+    }
+  ],
+  "parts": [
+    {
+      "role": "stalk",
+      "stem": {
+        "length": [
+          7,
+          17
+        ],
+        "radius": [
+          0.7,
+          1
+        ],
+        "taper": [
+          [
+            0,
+            1.5
+          ],
+          [
+            0.2,
+            1
+          ],
+          [
+            1,
+            0.8
+          ]
+        ],
+        "lean": [
+          0,
+          6
+        ],
+        "sway": 0.6
+      },
+      "children": [
+        {
+          "role": "cap",
+          "blob": {
+            "radius": [
+              4,
+              6.4
+            ],
+            "height": [
+              2.4,
+              3.4
+            ],
+            "depth": 0.2,
+            "shell": 1,
+            "open": true,
+            "profile": [
+              [
+                0,
+                1
+              ],
+              [
+                0.4,
+                0.86
+              ],
+              [
+                1,
+                0.25
+              ]
+            ],
+            "roughness": 0.1
+          }
+        },
+        {
+          "role": "gills",
+          "mode": "FILL",
+          "at": 0.97,
+          "branches": {
+            "count": [
+              7,
+              9
+            ],
+            "along": {
+              "from": 0.9,
+              "to": 1
+            },
+            "azimuth": "EVEN",
+            "pitch": 4,
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "gills",
+              "mode": "FILL",
+              "stem": {
+                "length": [
+                  3.4,
+                  5
+                ],
+                "radius": 0.5
+              }
+            }
+          }
+        },
+        {
+          "role": "stalk",
+          "at": 0.5,
+          "chance": 0.4,
+          "stem": {
+            "length": [
+              3,
+              5
+            ],
+            "radius": 0.5,
+            "pitch": 45
+          },
+          "children": [
+            {
+              "role": "cap",
+              "blob": {
+                "radius": [
+                  1.8,
+                  2.6
+                ],
+                "height": 1.6,
+                "depth": 0.2,
+                "shell": 1,
+                "open": true,
+                "profile": [
+                  [
+                    0,
+                    1
+                  ],
+                  [
+                    0.4,
+                    0.86
+                  ],
+                  [
+                    1,
+                    0.25
+                  ]
+                ],
+                "roughness": 0.1
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "cap"
+      ],
+      "at": "BELOW",
+      "chance": 0.2,
+      "length": [
+        1,
+        3
+      ]
+    }
+  ]
+}

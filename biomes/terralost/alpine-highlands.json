@@ -19,7 +19,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#0F171A",
-      "fogColor": "#1B4745",
+      "fogColor": "#204C49",
       "waterColor": "#598185",
       "waterFogColor": "#293E45",
       "grassColor": "#5C7072",
@@ -103,166 +103,28 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "mode": "PAINT",
-      "place": [
-        "underworld/soul/clutter/boulder1",
-        "underworld/soul/clutter/boulder2",
-        "underworld/soul/clutter/boulder3",
-        "underworld/soul/clutter/boulder4",
-        "underworld/soul/clutter/boulder5",
-        "underworld/soul/clutter/boulder6",
-        "underworld/soul/clutter/boulder7",
-        "underworld/soul/clutter/boulder8",
-        "underworld/soul/clutter/boulder9",
-        "underworld/soul/clutter/boulder10"
-      ],
-      "edit": [
-        {
-          "chance": 0.25,
-          "find": [
-            {
-              "block": "minecraft:basalt"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:nether_quartz_ore"
-              },
-              {
-                "block": "minecraft:basalt",
-                "weight": 10
-              }
-            ]
-          }
-        },
-        {
-          "chance": 0.25,
-          "find": [
-            {
-              "block": "minecraft:basalt"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:nether_quartz_ore"
-              },
-              {
-                "block": "minecraft:basalt",
-                "weight": 10
-              }
-            ]
-          }
-        }
-      ],
-      "chance": 0.1,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 30,
-          "min": 0,
-          "max": 360
-        }
-      }
-    },
-    {
-      "mode": "CENTER_HEIGHT",
-      "place": [
-        "underworld/soul/clutter/sbush1",
-        "underworld/soul/clutter/sbush2",
-        "underworld/soul/clutter/sbush3"
-      ],
-      "edit": [
-        {
-          "chance": 0.25,
-          "find": [
-            {
-              "block": "minecraft:warped_wart_block"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:warped_wart_block"
-              }
-            ]
-          }
-        }
-      ],
-      "chance": 0.6,
-      "density": 2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 45,
-          "min": 0,
-          "max": 360
-        }
-      }
-    },
-    {
-      "mode": "CENTER_HEIGHT",
-      "place": [
-        "underworld/soul/trees/mixed/pollup1",
-        "underworld/soul/trees/mixed/pollup2",
-        "underworld/soul/trees/mixed/pollup3",
-        "underworld/soul/trees/mixed/pollup4",
-        "underworld/soul/trees/mixed/pollup5",
-        "underworld/soul/trees/mixed/pollup6",
-        "underworld/soul/trees/mixed/pollup7",
-        "underworld/soul/trees/mixed/pollup8",
-        "underworld/soul/trees/mixed/pollup9",
-        "underworld/soul/trees/mixed/pollup10",
-        "underworld/soul/trees/mixed/pollup11",
-        "underworld/soul/trees/mixed/pollup12",
-        "underworld/soul/trees/mixed/pollup13"
-      ],
-      "chance": 0.6,
-      "density": 2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 45,
-          "min": 0,
-          "max": 360
-        }
-      }
-    },
-    "snippet/object-placer/soul/stump-paint-c0-075",
-    {
-      "chance": 0.008,
-      "mode": "PAINT",
-      "place": [
-        "underworld/soul/clutter/pumpkins1",
-        "underworld/soul/clutter/pumpkins2",
-        "underworld/soul/clutter/pumpkins3",
-        "underworld/soul/clutter/pumpkins4",
-        "underworld/soul/clutter/pumpkins5",
-        "underworld/soul/clutter/pumpkins6"
-      ],
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "max": 360,
-          "min": 0,
-          "interval": 30
-        }
-      },
-      "translate": {
-        "y": 1
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 3e-05,
+      "chance": 0.24,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.8
+      },
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts"
+        },
+        {
+          "block": "minecraft:warped_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.05,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.3
+      },
       "palette": [
         {
           "block": "minecraft:soul_fire"
@@ -270,23 +132,14 @@
       ]
     },
     {
-      "chance": 0.36,
+      "chance": 0.02,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      },
       "palette": [
         {
-          "block": "minecraft:nether_sprouts",
-          "weight": 50
-        },
-        {
-          "block": "minecraft:soul_fire",
-          "weight": 9
-        },
-        {
-          "block": "minecraft:soul_fire",
-          "weight": 3
-        },
-        {
-          "block": "minecraft:nether_sprouts",
-          "weight": 10
+          "block": "minecraft:wither_rose"
         }
       ]
     },
@@ -323,5 +176,142 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/terralost/upturned-fir"
+        ],
+        "chance": 0.62,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/terralost/young-upturned-fir"
+        ],
+        "chance": 0.42,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/terralost/silver-snag"
+        ],
+        "chance": 0.09,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/gorse"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/tor"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/jagged-stump"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/pumpkin-patch"
+        ],
+        "chance": 0.005,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

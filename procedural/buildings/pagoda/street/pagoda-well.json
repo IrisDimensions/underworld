@@ -1,5 +1,5 @@
 {
-  "variants": 3,
+  "variants": 6,
   "seed": 7110,
   "themes": [
     "snippet/procedural-theme/pagoda/red-pagoda",
@@ -28,6 +28,10 @@
     {
       "role": "water",
       "block": "minecraft:lava"
+    },
+    {
+      "role": "plants",
+      "block": "minecraft:potted_crimson_fungus"
     }
   ],
   "parts": [
@@ -154,6 +158,152 @@
         {
           "up": 2,
           "role": "lamp"
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "role": "fence",
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:flower_pot"
+                  }
+                },
+                {
+                  "symbol": "%",
+                  "fixture": {
+                    "block": "minecraft:cauldron"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "    #",
+                    "    #"
+                  ]
+                },
+                {
+                  "rows": [
+                    "",
+                    "",
+                    "=%"
+                  ]
+                }
+              ]
+            },
+            "offset": {
+              "x": 1,
+              "z": 1
+            }
+          }
+        },
+        {
+          "part": {
+            "role": "fence",
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "fence",
+                  "form": "STAIRS",
+                  "turn": 270
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:cauldron"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "      #",
+                    "      #",
+                    "+     #"
+                  ]
+                },
+                {
+                  "rows": [
+                    "",
+                    "     ="
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "role": "fence",
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:waxed_exposed_copper_chest[facing=south]",
+                    "loot": [
+                      "buildings/kitchen"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:candle[candles=2,lit=true]"
+                  }
+                },
+                {
+                  "symbol": "%",
+                  "role": "plants"
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "#",
+                    "+",
+                    "+",
+                    "      +",
+                    ""
+                  ]
+                },
+                {
+                  "rows": [
+                    "",
+                    "=%"
+                  ]
+                }
+              ]
+            },
+            "offset": {
+              "z": 1
+            }
+          }
         }
       ]
     },

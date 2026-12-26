@@ -66,6 +66,97 @@
       }
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/cavern/sandstone-slab"
+        ],
+        "chance": 0.35,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/sandstone-rubble"
+        ],
+        "chance": 0.45,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/sand-pillars"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      }
+    ]
+  },
   "caveCeilingLayers": [
     {
       "maxHeight": 2,
@@ -77,12 +168,6 @@
         }
       ]
     }
-  ],
-  "objects": [
-    "snippet/object-placer/soul/desertpost-landstone-carve-c0-21",
-    "snippet/object-placer/soul/desertpost-rock-carve-c0-165",
-    "snippet/object-placer/soul/rock-boulder-carve-c0-0972-x0-75",
-    "snippet/object-placer/soul/desertpost-rock-carve-c0-0972"
   ],
   "caves": [
     "noise/shared/sand/veined-caverns",
@@ -105,7 +190,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10181A",
-      "fogColor": "#1B4745",
+      "fogColor": "#285046",
       "waterColor": "#5A8B91",
       "waterFogColor": "#243B3D",
       "grassColor": "#718387",

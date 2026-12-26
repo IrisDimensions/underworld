@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#072526",
-      "fogColor": "#1A051A",
+      "fogColor": "#18061D",
       "waterColor": "#2B8D7E",
       "waterFogColor": "#0B5C5A",
       "grassColor": "#258D84",
@@ -51,22 +51,25 @@
   },
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.45
+        "style": "SIMPLEX",
+        "zoom": 0.6
       },
+      "zoom": 0.8,
       "palette": [
         {
           "block": "minecraft:warped_wart_block",
-          "weight": 8
+          "weight": 5
+        },
+        {
+          "block": "minecraft:warped_nylium",
+          "weight": 6
         },
         {
           "block": "minecraft:netherrack",
-          "weight": 2
-        },
-        {
-          "block": "minecraft:netherrack",
-          "weight": 1
+          "weight": 3
         }
       ]
     },
@@ -107,159 +110,76 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "chance": 0.72,
-      "density": 2,
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:warped_stem"
-            },
-            {
-              "block": "minecraft:warped_hyphae"
-            },
-            {
-              "block": "minecraft:stripped_warped_stem"
-            },
-            {
-              "block": "minecraft:stripped_warped_hyphae"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:warped_hyphae"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:warped_planks"
-            },
-            {
-              "block": "minecraft:warped_planks"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:warped_planks"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:warped_fence"
-            },
-            {
-              "block": "minecraft:warped_fence"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:warped_fence"
-              }
-            ]
-          }
-        }
-      ],
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "place": [
-        "underworld/warped/trees/darkoak/denmyre1",
-        "underworld/warped/trees/darkoak/denmyre2",
-        "underworld/warped/trees/darkoak/denmyre3",
-        "underworld/warped/trees/darkoak/denmyre4",
-        "underworld/warped/trees/darkoak/denmyre5",
-        "underworld/warped/trees/darkoak/denmyre6",
-        "underworld/warped/trees/darkoak/denmyre7",
-        "underworld/warped/trees/darkoak/denmyre8",
-        "underworld/warped/trees/darkoak/denmyre9",
-        "underworld/warped/trees/darkoak/denmyre10",
-        "underworld/warped/trees/darkoak/denmyre11",
-        "underworld/warped/trees/darkoak/denmyre12",
-        "underworld/warped/trees/darkoak/denmyre13",
-        "underworld/warped/trees/darkoak/denmyre14",
-        "underworld/warped/trees/darkoak/denmyre15",
-        "underworld/warped/trees/darkoak/denmyre16"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    {
-      "chance": 0.14,
-      "density": 1,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "place": [
-        "underworld/warped/vanilla/trees/pale_oak",
-        "underworld/warped/vanilla/trees/pale_oak_2",
-        "underworld/warped/vanilla/trees/pale_oak_3",
-        "underworld/warped/vanilla/trees/pale_oak_creaking",
-        "underworld/warped/vanilla/trees/pale_oak_creaking_2",
-        "underworld/warped/vanilla/trees/pale_oak_creaking_3"
-      ]
-    }
-  ],
   "decorators": [
     {
       "chance": 0.42,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
+        {
+          "block": "minecraft:warped_roots",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:warped_fungus"
+        },
         {
           "block": "minecraft:nether_sprouts",
           "weight": 7
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.035,
-      "palette": [
+      "chance": 0.12,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "whitelist": [
         {
-          "block": "minecraft:nether_sprouts",
-          "weight": 3
+          "block": "minecraft:crimson_nylium"
         },
         {
-          "block": "minecraft:warped_roots",
-          "weight": 1
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:warped_roots"
+        },
+        {
+          "block": "minecraft:air"
         }
       ]
     },
     {
       "chance": 0.02,
-      "palette": [
+      "whitelist": [
         {
-          "block": "minecraft:warped_fungus"
+          "block": "minecraft:crimson_nylium"
         },
         {
-          "block": "minecraft:warped_fungus"
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom"
         }
       ]
     },
@@ -308,6 +228,92 @@
       "spacing": 80,
       "separation": 34,
       "salt": 7310
+    },
+    {
+      "placementId": "generated-mansions",
+      "structures": [
+        "generated/mansion/ash-mansion",
+        "generated/mansion/wine-mansion",
+        "generated/mansion/moss-mansion"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7334
+    },
+    {
+      "placementId": "generated-buried-keeps",
+      "structures": [
+        "generated/buried-keep/raven-buried-keep"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 84,
+      "separation": 37,
+      "salt": 7353
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/hollow-pale-oak"
+        ],
+        "chance": 0.85,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/pale-stump-tower"
+        ],
+        "chance": 0.22,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/pale/split-boulder"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/pale/boulder-nest"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/ground/pale-moss-bed"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/pallid-grave"
+        ],
+        "chance": 0.004,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

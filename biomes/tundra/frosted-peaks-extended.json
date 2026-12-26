@@ -14,7 +14,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10181C",
-      "fogColor": "#1B4745",
+      "fogColor": "#295459",
       "waterColor": "#528287",
       "waterFogColor": "#243E41",
       "grassColor": "#66787C",
@@ -130,7 +130,7 @@
   ],
   "decorators": [
     {
-      "chance": 0.01,
+      "chance": 0.04,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -138,23 +138,25 @@
       ]
     },
     {
-      "chance": 0.15,
+      "chance": 0.02,
+      "stackMin": 1,
+      "stackMax": 3,
       "palette": [
         {
-          "block": "minecraft:soul_fire"
+          "block": "minecraft:bone_block"
         }
       ]
     },
     {
-      "chance": 0.045,
-      "palette": [
+      "chance": 0.02,
+      "whitelist": [
         {
-          "block": "minecraft:soul_fire"
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
         }
-      ]
-    },
-    {
-      "chance": 0.045,
+      ],
       "palette": [
         {
           "block": "minecraft:soul_fire"
@@ -293,6 +295,49 @@
       "spacing": 18,
       "separation": 7,
       "salt": 7311
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/snow-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
+    },
+    {
+      "placementId": "generated-snow-houses",
+      "structures": [
+        "generated/snow-house/snow-house"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 36,
+      "separation": 15,
+      "salt": 7321
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/frost/erratic"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/pressure-ridge"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.15,
+        "mode": "PAINT"
+      }
+    ]
+  }
 }

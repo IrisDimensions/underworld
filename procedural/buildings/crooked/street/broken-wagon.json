@@ -91,7 +91,25 @@
     },
     {
       "role": "skull",
-      "block": "minecraft:quartz_block"
+      "block": "minecraft:tuff",
+      "rules": [
+        {
+          "block": "minecraft:smooth_basalt",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 4
+        },
+        {
+          "block": "minecraft:dead_brain_coral_block",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 3
+        },
+        {
+          "block": "minecraft:bone_block",
+          "chance": 0.08
+        }
+      ]
     },
     {
       "role": "snag",
@@ -127,16 +145,15 @@
         },
         "palette": [
           {
-            "block": "minecraft:glowstone",
+            "block": "minecraft:yellow_stained_glass",
             "weight": 5
           },
           {
-            "block": "minecraft:ochre_froglight",
+            "block": "minecraft:orange_stained_glass",
             "weight": 3
           },
           {
-            "block": "minecraft:yellow_stained_glass",
-            "weight": 2
+            "block": "minecraft:white_stained_glass"
           }
         ]
       }
@@ -156,6 +173,10 @@
     {
       "role": "post2",
       "block": "minecraft:crimson_hyphae"
+    },
+    {
+      "role": "sconce",
+      "block": "minecraft:soul_wall_torch"
     }
   ],
   "parts": [
@@ -219,7 +240,7 @@
                     {
                       "symbol": "s",
                       "fixture": {
-                        "block": "minecraft:shroomlight"
+                        "block": "minecraft:carved_pumpkin[facing=south]"
                       }
                     }
                   ],
@@ -325,7 +346,7 @@
                     {
                       "symbol": "s",
                       "fixture": {
-                        "block": "minecraft:shroomlight"
+                        "block": "minecraft:carved_pumpkin[facing=south]"
                       }
                     }
                   ],

@@ -66,6 +66,64 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/undergrowth/cave/oasis-palm"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/sandstone-rubble"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  },
   "caveCeilingLayers": [
     {
       "style": {
@@ -119,9 +177,6 @@
     },
     "snippet/decorator/soul/soul-fire-sprouts-c0-018"
   ],
-  "objects": [
-    "snippet/object-placer/soul/jungle-rubble-carve-c0-21-d4"
-  ],
   "caves": [
     "noise/shared/sand/open-hollows",
     "shapes/sand/wind-hollows"
@@ -140,7 +195,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10181D",
-      "fogColor": "#1B4745",
+      "fogColor": "#27524E",
       "waterColor": "#507883",
       "waterFogColor": "#233B3E",
       "grassColor": "#6F8587",

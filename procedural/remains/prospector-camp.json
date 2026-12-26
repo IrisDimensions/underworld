@@ -1,0 +1,115 @@
+{
+  "variants": 8,
+  "seed": 6741,
+  "materials": [
+    {
+      "role": "cloth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:crimson_planks",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "wood",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "log",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:netherrack",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "hay",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "ore",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_quartz_ore",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_gold_ore",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "cushion",
+      "block": "minecraft:crimson_planks"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "offset": {
+              "y": -6
+            },
+            "drawing": "snippet/procedural-drawing/remains/diggings"
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/torn-tent"
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/ridge-tent"
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.07
+    }
+  ]
+}

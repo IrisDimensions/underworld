@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#29080B",
-      "fogColor": "#330808",
+      "fogColor": "#2F0B12",
       "waterColor": "#D7541F",
       "waterFogColor": "#69250F",
       "grassColor": "#774121",
@@ -75,31 +75,77 @@
       ]
     },
     {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:netherrack"
+          "block": "minecraft:soul_soil",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:netherrack",
+          "weight": 6
         }
       ]
     },
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/wastes/gravelsplotch-paint-c0-35",
-    "snippet/object-placer/wastes/dotree-c0-8",
-    "snippet/object-placer/wastes/obelisk-c0-01-sunk4"
-  ],
   "decorators": [
-    "snippet/decorator/shared/fire-sprouts-c0-0077",
-    "snippet/decorator/shared/fire-ages-c0-0003",
     {
-      "chance": 0.06,
+      "chance": 0.35,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:fire"
+          "block": "minecraft:warped_roots",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:warped_fungus"
         }
       ]
     },
-    "snippet/decorator/shared/bush",
+    {
+      "chance": 0.086,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:soul_fire"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    "snippet/decorator/fire/fire-patches-c0-051",
     "snippet/decorator/shared/surface-quartz"
   ],
   "childShrinkFactor": 8,
@@ -112,13 +158,58 @@
         "generated/henge/plains-henge",
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
-        "generated/camp/plains-camp",
-        "generated/cottage/gingerbread-house"
+        "generated/camp/plains-camp"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/reaching-hand-tree"
+        ],
+        "chance": 0.62,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-patch"
+        ],
+        "chance": 0.25,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/split-boulder"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/needles"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/menhir"
+        ],
+        "chance": 0.006
+      }
+    ]
+  }
 }

@@ -1,0 +1,138 @@
+{
+  "name": "gold-room",
+  "weight": 1,
+  "most": 1,
+  "least": 1,
+  "levels": [
+    "UPPER"
+  ],
+  "furniture": [
+    {
+      "at": "FAR_WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:gold_block"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:piglin_head"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:raw_gold_block"
+          }
+        },
+        {
+          "right": -1,
+          "role": "gold",
+          "form": "SLAB"
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "chance": 0.45,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chest",
+            "loot": [
+              "minecraft:chests/bastion_treasure"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chest",
+            "loot": [
+              "bastion/hoard"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "chance": 0.7,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:raw_gold_block"
+          }
+        },
+        {
+          "right": 1,
+          "role": "gold",
+          "form": "SLAB"
+        }
+      ]
+    },
+    {
+      "at": "MIDDLE",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:polished_blackstone"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:yellow_candle[candles=4,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "row": [
+        1,
+        3
+      ],
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CEILING",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern[hanging=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "HIGH_ON_WALL",
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_wall_torch"
+          }
+        }
+      ]
+    }
+  ]
+}

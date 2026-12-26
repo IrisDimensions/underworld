@@ -41,11 +41,21 @@
             "block": "minecraft:gilded_blackstone"
           }
         ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
       }
     },
     {
       "role": "trim",
-      "block": "minecraft:red_nether_bricks"
+      "block": "minecraft:red_nether_bricks",
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab",
+        "wall": "minecraft:red_nether_brick_wall"
+      }
     },
     {
       "role": "slab",
@@ -106,11 +116,11 @@
     },
     {
       "role": "light",
-      "block": "minecraft:lantern"
+      "block": "minecraft:soul_lantern"
     },
     {
       "role": "fire",
-      "block": "minecraft:campfire[lit=true]"
+      "block": "minecraft:soul_campfire[lit=true]"
     },
     {
       "role": "growth",

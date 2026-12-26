@@ -1,0 +1,152 @@
+{
+  "name": "lichen-stone",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.19,
+        "palette": [
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:soul_soil",
+          "face": "UP",
+          "pattern": "PATCHES",
+          "scale": 4,
+          "chance": [
+            [
+              0,
+              0
+            ],
+            [
+              0.4,
+              0.27999999999999997
+            ],
+            [
+              0.75,
+              0.4
+            ],
+            [
+              1,
+              0.7
+            ]
+          ]
+        },
+        {
+          "block": "minecraft:blackstone",
+          "pattern": "PATCHES",
+          "scale": 4,
+          "chance": [
+            [
+              0,
+              0.7
+            ],
+            [
+              0.225,
+              0.42
+            ],
+            [
+              0.45,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "block": "minecraft:bone_block",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.06
+        }
+      ]
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:soul_sand",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:soul_soil"
+          },
+          {
+            "block": "minecraft:gravel"
+          }
+        ]
+      }
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:nether_sprouts"
+    },
+    {
+      "role": "trail",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "tuft",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:warped_roots"
+          }
+        ]
+      }
+    }
+  ]
+}

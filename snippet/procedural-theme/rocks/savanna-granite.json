@@ -1,0 +1,179 @@
+{
+  "name": "savanna-granite",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:nether_bricks"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:magma_block",
+          "pattern": "PATCHES",
+          "scale": 4,
+          "chance": [
+            [
+              0,
+              0.3
+            ],
+            [
+              0.15,
+              0.18
+            ],
+            [
+              0.3,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "role": "seam",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:netherrack",
+          "face": "UP",
+          "pattern": "PATCHES",
+          "scale": 4,
+          "chance": [
+            [
+              0,
+              0
+            ],
+            [
+              0.4,
+              0.27999999999999997
+            ],
+            [
+              0.75,
+              0.4
+            ],
+            [
+              1,
+              0.4
+            ]
+          ]
+        },
+        {
+          "block": "minecraft:magma_block",
+          "pattern": "PATCHES",
+          "scale": 4,
+          "chance": [
+            [
+              0,
+              0.3
+            ],
+            [
+              0.15,
+              0.18
+            ],
+            [
+              0.3,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_basalt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:gravel",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:magma_block"
+          },
+          {
+            "block": "minecraft:netherrack"
+          }
+        ]
+      }
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "trail",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "tuft",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_roots"
+          },
+          {
+            "block": "minecraft:air",
+            "weight": 4
+          }
+        ]
+      }
+    }
+  ]
+}

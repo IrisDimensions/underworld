@@ -1,0 +1,62 @@
+{
+  "variants": 8,
+  "seed": 6031,
+  "joined": true,
+  "sink": 0.06,
+  "params": [
+    {
+      "name": "high",
+      "value": [
+        6,
+        9
+      ]
+    },
+    {
+      "name": "long",
+      "value": [
+        22,
+        34
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "bone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:tuff",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:blackstone",
+          "height": {
+            "from": 0,
+            "to": 0.15
+          },
+          "chance": 0.3,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "chance": 0.2,
+          "pattern": "PATCHES"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/remains/whale"
+  ],
+  "decorations": []
+}

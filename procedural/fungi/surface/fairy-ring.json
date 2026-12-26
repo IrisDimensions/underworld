@@ -1,0 +1,167 @@
+{
+  "variants": 12,
+  "seed": 8111,
+  "joined": true,
+  "params": [
+    {
+      "name": "ring",
+      "value": [
+        4,
+        6.5
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "name": "red",
+      "weight": 2,
+      "materials": [
+        {
+          "role": "cap",
+          "block": "minecraft:nether_wart_block",
+          "rules": [
+            {
+              "block": "minecraft:shroomlight",
+              "face": "UP",
+              "chance": 0.14
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "brown",
+      "materials": [
+        {
+          "role": "cap",
+          "block": "minecraft:warped_wart_block",
+          "rules": [
+            {
+              "block": "minecraft:shroomlight",
+              "face": "UP",
+              "chance": 0.14
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "block": "minecraft:warped_stem"
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:nether_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:shroomlight",
+          "face": "UP",
+          "chance": 0.14
+        }
+      ]
+    },
+    {
+      "role": "moss",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_nylium",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "moss",
+      "offset": {
+        "y": -1
+      },
+      "blob": {
+        "radius": {
+          "param": "ring"
+        },
+        "height": 0,
+        "depth": 0
+      }
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [
+          6,
+          9
+        ],
+        "radius": {
+          "param": "ring"
+        },
+        "part": {
+          "role": "stalk",
+          "stem": {
+            "length": [
+              1.5,
+              4.2
+            ],
+            "lean": [
+              0,
+              14
+            ]
+          },
+          "children": [
+            {
+              "role": "cap",
+              "blob": {
+                "radius": [
+                  1.1,
+                  1.9
+                ],
+                "height": [
+                  0.8,
+                  1.4
+                ],
+                "depth": 0
+              },
+              "mode": "FILL"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_fungus",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:crimson_fungus",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 2
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.14
+    }
+  ]
+}

@@ -16,137 +16,90 @@
     }
   ],
   "wall": {
+    "style": {
+      "style": "MARBLE",
+      "zoom": 0.6
+    },
     "palette": [
       {
         "block": "minecraft:nether_wart_block"
+      },
+      {
+        "block": "minecraft:stripped_crimson_hyphae"
+      },
+      {
+        "block": "minecraft:magenta_terracotta"
+      },
+      {
+        "block": "minecraft:magenta_stained_glass"
       }
     ]
   },
   "layers": [
     {
       "minHeight": 2,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:nether_wart_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:magenta_stained_glass"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:nether_wart_block"
+        },
+        {
+          "block": "minecraft:stripped_crimson_hyphae"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:magenta_glazed_terracotta",
+          "data": {
+            "facing": "north"
+          }
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
       "maxHeight": 3,
       "palette": [
         {
-          "block": "minecraft:nether_wart_block"
+          "block": "minecraft:magenta_terracotta"
         }
       ]
     },
     {
-      "minHeight": 4,
-      "maxHeight": 8,
+      "minHeight": 1,
+      "maxHeight": 2,
       "palette": [
         {
-          "block": "minecraft:nether_wart_block"
+          "block": "minecraft:magenta_stained_glass"
         }
       ]
     }
-  ],
-  "objects": [
-    {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "underworld/basalt/clutter/concretelith1",
-        "underworld/basalt/clutter/concretelith2",
-        "underworld/basalt/clutter/concretelith3",
-        "underworld/basalt/clutter/concretelith4",
-        "underworld/basalt/clutter/concretelith5",
-        "underworld/basalt/clutter/concretelith6",
-        "underworld/basalt/clutter/concretelith7"
-      ],
-      "edit": [
-        "snippet/object-block-replacer/basalt/blackstone-to-nether-wart",
-        "snippet/object-block-replacer/basalt/blackstone-to-nether-wart"
-      ]
-    },
-    {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "underworld/basalt/clutter/concretelith1",
-        "underworld/basalt/clutter/concretelith2",
-        "underworld/basalt/clutter/concretelith3",
-        "underworld/basalt/clutter/concretelith4",
-        "underworld/basalt/clutter/concretelith5",
-        "underworld/basalt/clutter/concretelith6",
-        "underworld/basalt/clutter/concretelith7"
-      ],
-      "edit": [
-        "snippet/object-block-replacer/basalt/blackstone-to-nether-wart",
-        "snippet/object-block-replacer/basalt/blackstone-to-nether-wart"
-      ],
-      "scale": {
-        "minimumScale": 0.5,
-        "maximumScale": 0.75,
-        "variations": 5,
-        "interpolation": "TRILINEAR"
-      }
-    },
-    {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "underworld/basalt/clutter/concretelith1",
-        "underworld/basalt/clutter/concretelith2",
-        "underworld/basalt/clutter/concretelith3",
-        "underworld/basalt/clutter/concretelith4",
-        "underworld/basalt/clutter/concretelith5",
-        "underworld/basalt/clutter/concretelith6",
-        "underworld/basalt/clutter/concretelith7"
-      ],
-      "edit": [
-        "snippet/object-block-replacer/basalt/blackstone-to-nether-wart",
-        "snippet/object-block-replacer/basalt/blackstone-to-nether-wart"
-      ],
-      "scale": {
-        "minimumScale": 2.0,
-        "maximumScale": 4.0,
-        "variations": 7,
-        "interpolation": "TRILINEAR"
-      }
-    },
-    "snippet/object-placer/basalt/bone-c0-006",
-    "snippet/object-placer/basalt/bonespire-c0-003"
   ],
   "lockLayers": true,
   "customDerivitives": [
@@ -156,7 +109,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#161312",
-      "fogColor": "#685F70",
+      "fogColor": "#663660",
       "waterColor": "#B93F0D",
       "waterFogColor": "#501C13",
       "grassColor": "#635550",
@@ -168,7 +121,124 @@
     }
   ],
   "decorators": [
+    {
+      "chance": 0.05,
+      "style": {
+        "style": "VASCULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:magenta_carpet"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:red_mushroom"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:magenta_candle",
+          "data": {
+            "candles": 1,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:magenta_candle",
+          "data": {
+            "candles": 2,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:magenta_candle",
+          "data": {
+            "candles": 3,
+            "lit": true
+          }
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392"
+  "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/prismatics/quill-plume"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/prismatics/quill-shoot"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/magenta-shards"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/scattered-bones"
+        ],
+        "chance": 0.01,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

@@ -56,33 +56,61 @@
     },
     "snippet/biome-palette/soil/blackstone-1-3-w2"
   ],
-  "objects": [
-    "snippet/object-placer/basalt/stonedirtsetter-c0-0025-min-y0",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-005",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-0025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-0025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-0025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-0025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-0025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025",
-    "snippet/object-placer/basalt/stonedirtsetter-c0-025"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/reef/coral-ridge"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/reef/coral-head"
+        ],
+        "chance": 0.15,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/reef/table-coral"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
   "decorators": [
     {
       "chance": 0.005,
@@ -231,7 +259,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#151111",
-      "fogColor": "#685F70",
+      "fogColor": "#436A70",
       "waterColor": "#A84710",
       "waterFogColor": "#5D1E12",
       "grassColor": "#524743",

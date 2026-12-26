@@ -1,0 +1,31 @@
+{
+  "at": "MIDDLE",
+  "chance": 0.6,
+  "blocks": [
+    {
+      "fixture": {
+        "block": "minecraft:stripped_crimson_stem[axis=y]"
+      }
+    },
+    {
+      "up": 1,
+      "fixture": {
+        "block": "minecraft:polished_blackstone_button[face=floor]"
+      }
+    },
+    {
+      "right": 1,
+      "form": "STAIRS",
+      "turn": 90
+    },
+    {
+      "right": -1,
+      "form": "STAIRS",
+      "turn": 270
+    },
+    {
+      "out": -1,
+      "form": "SLAB"
+    }
+  ]
+}

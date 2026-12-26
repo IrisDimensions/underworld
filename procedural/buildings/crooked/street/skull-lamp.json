@@ -91,7 +91,25 @@
     },
     {
       "role": "skull",
-      "block": "minecraft:quartz_block"
+      "block": "minecraft:tuff",
+      "rules": [
+        {
+          "block": "minecraft:smooth_basalt",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 4
+        },
+        {
+          "block": "minecraft:dead_brain_coral_block",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 3
+        },
+        {
+          "block": "minecraft:bone_block",
+          "chance": 0.08
+        }
+      ]
     },
     {
       "role": "snag",
@@ -127,19 +145,26 @@
         },
         "palette": [
           {
-            "block": "minecraft:glowstone",
+            "block": "minecraft:yellow_stained_glass",
             "weight": 5
           },
           {
-            "block": "minecraft:ochre_froglight",
+            "block": "minecraft:orange_stained_glass",
             "weight": 3
           },
           {
-            "block": "minecraft:yellow_stained_glass",
-            "weight": 2
+            "block": "minecraft:white_stained_glass"
           }
         ]
       }
+    },
+    {
+      "role": "sconce",
+      "block": "minecraft:soul_wall_torch"
+    },
+    {
+      "role": "lit_gourd",
+      "block": "minecraft:jack_o_lantern[facing=south]"
     }
   ],
   "parts": [
@@ -1035,6 +1060,10 @@
                     {
                       "symbol": "h",
                       "role": "hung_light"
+                    },
+                    {
+                      "symbol": "L",
+                      "role": "lit_gourd"
                     }
                   ],
                   "layers": [
@@ -1120,7 +1149,7 @@
                         " ggg",
                         "ggggg",
                         "gg gg",
-                        "ggggg",
+                        "gLLLg",
                         " ooo"
                       ]
                     },
@@ -1140,7 +1169,7 @@
                         " ggg",
                         "ggggg",
                         "gg gg",
-                        "ggggg",
+                        "gLgLg",
                         " ogo"
                       ]
                     },
@@ -1202,6 +1231,10 @@
                     {
                       "symbol": "h",
                       "role": "hung_light"
+                    },
+                    {
+                      "symbol": "L",
+                      "role": "lit_gourd"
                     }
                   ],
                   "layers": [
@@ -1288,7 +1321,7 @@
                         " ggg",
                         "ggggg",
                         "gg gg",
-                        "ggggg",
+                        "gLLLg",
                         " ooo"
                       ]
                     },
@@ -1306,7 +1339,7 @@
                         " ggg",
                         "ggggg",
                         "gg gg",
-                        "ggggg",
+                        "gLgLg",
                         " ogo"
                       ]
                     },
@@ -1368,6 +1401,10 @@
                     {
                       "symbol": "h",
                       "role": "hung_light"
+                    },
+                    {
+                      "symbol": "L",
+                      "role": "lit_gourd"
                     }
                   ],
                   "layers": [
@@ -1478,7 +1515,7 @@
                         "ggggg",
                         "ggggg",
                         "gg gg",
-                        "ggggg",
+                        "LLLLL",
                         "ooooo"
                       ]
                     },
@@ -1487,7 +1524,7 @@
                         "  ggg",
                         " ggggg",
                         "gg   gg",
-                        "gg   gg",
+                        "Lg   gL",
                         "og   go",
                         " ggggg",
                         "  ggg"
@@ -1499,8 +1536,8 @@
                         " gg gg",
                         "gg   gg",
                         "g     g",
-                        "gg   gg",
-                        " og go",
+                        "gL   Lg",
+                        " oL Lo",
                         "  ogo"
                       ]
                     },
@@ -1510,8 +1547,8 @@
                         " ggggg",
                         "gg   gg",
                         "gg   gg",
-                        "gg   gg",
-                        " ogggo",
+                        "gL   Lg",
+                        " oLgLo",
                         "  ogo"
                       ]
                     },
@@ -1584,6 +1621,10 @@
                     {
                       "symbol": "h",
                       "role": "hung_light"
+                    },
+                    {
+                      "symbol": "L",
+                      "role": "lit_gourd"
                     }
                   ],
                   "layers": [
@@ -1691,7 +1732,7 @@
                         "ggggg",
                         "ggggg",
                         "gg gg",
-                        "ggggg",
+                        "LLLLL",
                         "ooooo"
                       ]
                     },
@@ -1701,7 +1742,7 @@
                         "  ggg",
                         " ggggg",
                         "gg   gg",
-                        "gg   gg",
+                        "Lg   gL",
                         "og   go",
                         " ggggg",
                         "  ggg"
@@ -1714,8 +1755,8 @@
                         " gg gg",
                         "gg   gg",
                         "g     g",
-                        "gg   gg",
-                        " og go",
+                        "gL   Lg",
+                        " oL Lo",
                         "  ogo"
                       ]
                     },
@@ -1726,8 +1767,8 @@
                         " ggggg",
                         "gg   gg",
                         "gg   gg",
-                        "gg   gg",
-                        " ogggo",
+                        "gL   Lg",
+                        " oLgLo",
                         "  ogo"
                       ]
                     },

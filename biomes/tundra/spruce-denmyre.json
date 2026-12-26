@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10181C",
-      "fogColor": "#1B4745",
+      "fogColor": "#23483B",
       "waterColor": "#578388",
       "waterFogColor": "#2B4247",
       "grassColor": "#5C7073",
@@ -63,127 +63,82 @@
     },
     "snippet/biome-palette/soul/basalt-6-18"
   ],
-  "objects": [
-    {
-      "mode": "PAINT",
-      "chance": 0.0025,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/clutter/bincluster1"
-      ]
-    },
-    {
-      "chance": 0.5,
-      "density": 2,
-      "edit": [
-        "snippet/object-block-replacer/shared/warped-planks-to-stripped-warped-hyphae"
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/trees/acacia/denmyre1",
-        "underworld/soul/trees/acacia/denmyre2",
-        "underworld/soul/trees/acacia/denmyre3",
-        "underworld/soul/trees/acacia/denmyre4",
-        "underworld/soul/trees/acacia/denmyre5",
-        "underworld/soul/trees/acacia/denmyre6",
-        "underworld/soul/trees/acacia/denmyre7"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    {
-      "edit": [
-        "snippet/object-block-replacer/shared/warped-hyphae-to-warped-wart"
-      ],
-      "chance": 0.3,
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/clutter/oakdenclutt1",
-        "underworld/soul/clutter/oakdenclutt2",
-        "underworld/soul/clutter/oakdenclutt3",
-        "underworld/soul/clutter/oakdenclutt4",
-        "underworld/soul/clutter/oakdenclutt5",
-        "underworld/soul/clutter/oakdenclutt6",
-        "underworld/soul/clutter/oakdenclutt7",
-        "underworld/soul/clutter/oakdenclutt8",
-        "underworld/soul/clutter/oakdenclutt9",
-        "underworld/soul/clutter/oakdenclutt10"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    "snippet/object-placer/soul/pumpkins-paint-c0-008"
-  ],
   "decorators": [
-    "snippet/decorator/soul/soul-fire-roots-c0-001425",
-    "snippet/decorator/soul/soul-fire-c0-0003",
     {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:soul_fire"
-        },
-        {
-          "block": "minecraft:soul_fire"
-        }
-      ],
+      "chance": 0.44,
       "style": {
-        "style": "IRIS",
-        "zoom": 0.82
-      }
-    },
-    {
-      "chance": 0.03,
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "forceBlock": {
+        "block": "minecraft:warped_nylium"
+      },
       "palette": [
         {
-          "block": "minecraft:soul_fire"
+          "block": "minecraft:nether_sprouts",
+          "weight": 3
         },
         {
-          "block": "minecraft:soul_fire"
+          "block": "minecraft:warped_roots"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
     },
-    "snippet/decorator/shared/blackstone-buttons-c0-003",
     {
-      "chance": 0.017,
+      "chance": 0.12,
       "palette": [
+        {
+          "block": "minecraft:warped_roots",
+          "weight": 2
+        },
         {
           "block": "minecraft:nether_sprouts"
         }
       ]
     },
-    "snippet/decorator/soul/bush",
+    {
+      "chance": 0.24,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.25
+      },
+      "palette": [
+        {
+          "block": "minecraft:warped_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.006,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:soul_fire"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
@@ -214,6 +169,85 @@
       "spacing": 26,
       "separation": 11,
       "salt": 7301
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/taiga-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/den-spruce"
+        ],
+        "chance": 0.55,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/bog-spruce"
+        ],
+        "chance": 0.8,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/spruce-thicket"
+        ],
+        "chance": 0.2
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/sword-fern"
+        ],
+        "chance": 0.25
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/river-stones"
+        ],
+        "chance": 0.08
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/root-arches"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/remains/supply-cache"
+        ],
+        "chance": 0.0025,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

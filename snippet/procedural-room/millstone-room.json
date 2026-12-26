@@ -3,8 +3,8 @@
   "levels": [
     "UPPER"
   ],
-  "least": 1,
   "weight": 4,
+  "least": 1,
   "furniture": [
     {
       "at": "MIDDLE",
@@ -15,35 +15,15 @@
           }
         },
         {
-          "up": 1,
-          "fixture": {
-            "block": "minecraft:polished_blackstone_slab"
-          }
-        },
-        {
           "right": 1,
           "fixture": {
             "block": "minecraft:polished_blackstone"
           }
         },
         {
-          "right": 1,
-          "up": 1,
-          "fixture": {
-            "block": "minecraft:polished_blackstone_slab"
-          }
-        },
-        {
           "out": 1,
           "fixture": {
             "block": "minecraft:polished_blackstone"
-          }
-        },
-        {
-          "up": 1,
-          "out": 1,
-          "fixture": {
-            "block": "minecraft:polished_blackstone_slab"
           }
         },
         {
@@ -54,6 +34,26 @@
           }
         },
         {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:polished_blackstone_slab"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:polished_blackstone_slab"
+          }
+        },
+        {
+          "up": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:polished_blackstone_slab"
+          }
+        },
+        {
           "right": 1,
           "up": 1,
           "out": 1,
@@ -63,65 +63,12 @@
         }
       ]
     },
-    {
-      "at": "WALL",
-      "row": [
-        1,
-        2
-      ],
-      "count": [
-        1,
-        2
-      ],
-      "blocks": [
-        {
-          "fixture": {
-            "block": "minecraft:nether_wart_block"
-          }
-        },
-        {
-          "up": 1,
-          "fixture": {
-            "block": "minecraft:nether_wart_block"
-          }
-        }
-      ]
-    },
-    {
-      "at": "CORNER",
-      "count": 2,
-      "blocks": [
-        {
-          "fixture": {
-            "block": "minecraft:nether_wart_block"
-          }
-        },
-        {
-          "up": 1,
-          "fixture": {
-            "block": "minecraft:nether_wart_block"
-          }
-        }
-      ]
-    },
-    {
-      "at": "CEILING",
-      "blocks": [
-        {
-          "role": "light"
-        }
-      ]
-    },
-    {
-      "at": "HIGH_ON_WALL",
-      "count": 1,
-      "blocks": [
-        {
-          "fixture": {
-            "block": "minecraft:wall_torch"
-          }
-        }
-      ]
-    }
+    "snippet/procedural-furniture/farm/hay-bales",
+    "snippet/procedural-furniture/store/sacks",
+    "snippet/procedural-furniture/store/crates",
+    "snippet/procedural-furniture/store/pots",
+    "snippet/procedural-furniture/walls/hooks",
+    "snippet/procedural-furniture/lamps/lamp",
+    "snippet/procedural-furniture/lamps/wall-torch"
   ]
 }

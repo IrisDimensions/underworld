@@ -26,17 +26,53 @@
     "snippet/biome-palette/stone/blackstone-basalt-6-18"
   ],
   "decorators": [
-    "snippet/decorator/basalt/fungus-sprouts-fire-c0-13-trioctave-z0-3",
     {
-      "chance": 0.01,
+      "chance": 0.4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "forceBlock": {
+        "block": "minecraft:crimson_nylium"
+      },
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:crimson_roots",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:crimson_fungus",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.15,
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
       "palette": [
         {
           "block": "minecraft:fire"
@@ -53,7 +89,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#191515",
-      "fogColor": "#685F70",
+      "fogColor": "#4C6476",
       "waterColor": "#B54011",
       "waterFogColor": "#5C1C15",
       "grassColor": "#61534E",
@@ -95,5 +131,27 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/highland/bare-rock"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/balanced-rock"
+        ],
+        "chance": 0.015
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.25
+      }
+    ]
+  }
 }

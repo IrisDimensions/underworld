@@ -1,5 +1,5 @@
 {
-  "variants": 6,
+  "variants": 8,
   "seed": 9117,
   "materials": [
     {
@@ -11,10 +11,22 @@
           "pattern": "PATCHES",
           "scale": 3,
           "chance": [
-            [0, 0.7],
-            [0.3, 0.4],
-            [0.7, 0.1],
-            [1, 0]
+            [
+              0,
+              0.7
+            ],
+            [
+              0.3,
+              0.4
+            ],
+            [
+              0.7,
+              0.1
+            ],
+            [
+              1,
+              0
+            ]
           ]
         },
         {
@@ -131,10 +143,22 @@
               "pattern": "PATCHES",
               "scale": 3,
               "chance": [
-                [0, 0.7],
-                [0.3, 0.4],
-                [0.7, 0.1],
-                [1, 0]
+                [
+                  0,
+                  0.7
+                ],
+                [
+                  0.3,
+                  0.4
+                ],
+                [
+                  0.7,
+                  0.1
+                ],
+                [
+                  1,
+                  0
+                ]
               ]
             },
             {
@@ -247,9 +271,18 @@
               "pattern": "PATCHES",
               "scale": 3,
               "chance": [
-                [0, 0.6],
-                [0.3, 0.3],
-                [0.6, 0]
+                [
+                  0,
+                  0.6
+                ],
+                [
+                  0.3,
+                  0.3
+                ],
+                [
+                  0.6,
+                  0
+                ]
               ]
             },
             {
@@ -352,10 +385,87 @@
     }
   ],
   "parts": [
-    "snippet/procedural-part/buildings/ruin-pillars"
+    "snippet/procedural-part/buildings/ruin-pillars",
+    {
+      "offset": {
+        "z": -1
+      },
+      "children": [
+        "snippet/procedural-part/sites/ruin-altar"
+      ]
+    },
+    {
+      "offset": {
+        "x": -1,
+        "z": 2
+      },
+      "chance": 0.4,
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-table"
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-stores"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bones"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-dig"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bed"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-shelves"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "z": 1
+      },
+      "chance": 0.5,
+      "children": [
+        "snippet/procedural-part/sites/ruin-crypt"
+      ]
+    }
   ],
   "wear": {
-    "decay": [0.1, 0.35],
+    "decay": [
+      0.1,
+      0.35
+    ],
     "keep": [
       "foundation",
       "water"
@@ -374,7 +484,10 @@
         ],
         "pattern": "PATCHES",
         "scale": 2,
-        "length": [1, 4]
+        "length": [
+          1,
+          4
+        ]
       },
       {
         "at": "ABOVE",

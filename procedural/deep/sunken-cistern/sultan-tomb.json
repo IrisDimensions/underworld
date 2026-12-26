@@ -73,19 +73,19 @@
     },
     {
       "role": "light",
-      "block": "minecraft:lantern"
+      "block": "minecraft:soul_lantern"
     },
     {
       "role": "lamp",
-      "block": "minecraft:lantern[hanging=true]"
+      "block": "minecraft:soul_lantern[hanging=true]"
     },
     {
       "role": "glow",
-      "block": "minecraft:shroomlight"
+      "block": "minecraft:magma_block"
     },
     {
       "role": "star",
-      "block": "minecraft:shroomlight"
+      "block": "minecraft:waxed_exposed_copper_bulb[lit=true]"
     },
     {
       "role": "foundation",
@@ -2757,7 +2757,7 @@
           "up": 10,
           "out": -19,
           "fixture": {
-            "block": "minecraft:glowstone"
+            "block": "minecraft:gilded_blackstone"
           }
         },
         {
@@ -2941,7 +2941,7 @@
           {
             "symbol": "i",
             "fixture": {
-              "block": "minecraft:iron_chain"
+              "block": "minecraft:iron_chain[axis=y]"
             }
           },
           {
@@ -3014,6 +3014,546 @@
           }
         ]
       }
+    },
+    {
+      "offset": {
+        "x": 15,
+        "z": -24
+      },
+      "blocks": [
+        {
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 1,
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 2,
+          "role": "light"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -12,
+        "z": 24
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 1,
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 2,
+          "role": "light"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -17,
+        "z": -4
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 1,
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 2,
+          "role": "light"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 17,
+        "z": -3
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 1,
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 2,
+          "role": "light"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 17,
+        "z": -24
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "role": "jar"
+        },
+        {
+          "up": 1,
+          "role": "jar"
+        },
+        {
+          "up": 2,
+          "role": "jar",
+          "form": "WALL"
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:candle[candles=1,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 10,
+        "z": 24
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "role": "jar"
+        },
+        {
+          "up": 1,
+          "role": "jar"
+        },
+        {
+          "up": 2,
+          "role": "jar",
+          "form": "WALL"
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:candle[candles=1,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -17,
+        "z": -24
+      },
+      "blocks": [
+        {
+          "role": "jar"
+        },
+        {
+          "up": 1,
+          "role": "jar"
+        },
+        {
+          "up": 2,
+          "role": "jar",
+          "form": "WALL"
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:candle[candles=1,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -17,
+        "z": 24
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "role": "jar"
+        },
+        {
+          "up": 1,
+          "role": "jar"
+        },
+        {
+          "up": 2,
+          "role": "jar",
+          "form": "WALL"
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:candle[candles=1,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 17,
+        "z": 24
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "role": "gold"
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:raw_gold_block"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:light_weighted_pressure_plate"
+          }
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:light_weighted_pressure_plate"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:candle[candles=2,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 15,
+        "z": -16
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:gilded_blackstone"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -5,
+        "z": -5
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:gilded_blackstone"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -5,
+        "z": 15
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:gilded_blackstone"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -11,
+        "z": 13
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:gilded_blackstone"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -16,
+        "z": -20
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:candle[candles=4,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 11,
+        "z": 7
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:candle[candles=4,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 16,
+        "z": -6
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:candle[candles=4,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -7,
+        "z": 9
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:candle[candles=4,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 11,
+        "z": 20
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:candle[candles=4,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 2,
+        "z": 20
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:candle[candles=4,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -5,
+        "z": 18
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:candle[candles=4,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -13,
+        "z": 11
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:candle[candles=4,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 17,
+        "z": -22
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:crimson_shelf[facing=south]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:crimson_shelf[facing=south]"
+          }
+        },
+        {
+          "right": 1,
+          "role": "trim"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "role": "trim"
+        },
+        {
+          "right": 2,
+          "fixture": {
+            "block": "minecraft:crimson_shelf[facing=south]"
+          }
+        },
+        {
+          "right": 2,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:crimson_shelf[facing=south]"
+          }
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:candle[candles=3,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -17,
+        "z": -11
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:crimson_shelf[facing=south]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:crimson_shelf[facing=south]"
+          }
+        },
+        {
+          "right": 1,
+          "role": "trim"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "role": "trim"
+        },
+        {
+          "right": 2,
+          "fixture": {
+            "block": "minecraft:crimson_shelf[facing=south]"
+          }
+        },
+        {
+          "right": 2,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:crimson_shelf[facing=south]"
+          }
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:candle[candles=3,lit=true]"
+          }
+        }
+      ]
     }
   ]
 }

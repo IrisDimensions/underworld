@@ -16,6 +16,24 @@
       "block": "minecraft:crimson_planks"
     },
     {
+      "role": "brickwork",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
       "role": "inner",
       "block": "minecraft:stripped_crimson_hyphae"
     },
@@ -52,7 +70,7 @@
     },
     {
       "role": "floor",
-      "block": "minecraft:crimson_planks"
+      "block": "minecraft:nether_bricks"
     },
     {
       "role": "roof",
@@ -104,7 +122,7 @@
     },
     {
       "role": "furniture",
-      "block": "minecraft:crimson_planks"
+      "block": "minecraft:warped_planks"
     },
     {
       "role": "fence",
@@ -181,6 +199,27 @@
       }
     },
     {
+      "role": "copper",
+      "block": "minecraft:resin_bricks"
+    },
+    {
+      "role": "clay-tiles",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:nether_bricks"
+          }
+        ]
+      }
+    },
+    {
       "role": "boards",
       "block": "minecraft:crimson_planks"
     },
@@ -191,6 +230,10 @@
     {
       "role": "cloth",
       "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
     },
     {
       "role": "climber",
@@ -206,11 +249,15 @@
     },
     {
       "role": "shelf",
-      "block": "minecraft:crimson_shelf"
+      "block": "minecraft:warped_shelf"
     },
     {
       "role": "rug",
-      "block": "minecraft:warped_trapdoor"
+      "block": "minecraft:crimson_trapdoor"
+    },
+    {
+      "role": "mat",
+      "block": "minecraft:crimson_trapdoor"
     }
   ]
 }

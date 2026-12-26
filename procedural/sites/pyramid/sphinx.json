@@ -1,0 +1,240 @@
+{
+  "variants": 6,
+  "seed": 8411,
+  "themes": [
+    "snippet/procedural-theme/pyramids/sand",
+    "snippet/procedural-theme/pyramids/red",
+    "snippet/procedural-theme/pyramids/mud",
+    "snippet/procedural-theme/pyramids/white"
+  ],
+  "materials": [
+    {
+      "role": "core",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "casing",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "band",
+      "block": "minecraft:gilded_blackstone",
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "accent",
+      "block": "minecraft:red_nether_bricks",
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab",
+        "wall": "minecraft:red_nether_brick_wall"
+      }
+    },
+    {
+      "role": "paint",
+      "block": "minecraft:orange_terracotta"
+    },
+    {
+      "role": "inner",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall"
+      }
+    },
+    {
+      "role": "carved",
+      "block": "minecraft:chiseled_polished_blackstone"
+    },
+    {
+      "role": "pave",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "column",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "statue",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab"
+      }
+    },
+    {
+      "role": "drift",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "eye",
+      "block": "minecraft:red_stained_glass"
+    },
+    {
+      "role": "gold",
+      "block": "minecraft:gold_block"
+    },
+    {
+      "role": "gilt",
+      "block": "minecraft:waxed_copper_block"
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:crimson_shelf[facing=south]"
+    },
+    {
+      "role": "wall_light",
+      "block": "minecraft:soul_wall_torch[facing=south]"
+    },
+    {
+      "role": "torch",
+      "block": "minecraft:soul_torch"
+    },
+    {
+      "role": "hung_light",
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "role": "wall_flag",
+      "block": "minecraft:red_wall_banner[facing=south]"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:red_carpet"
+    },
+    {
+      "role": "rug2",
+      "block": "minecraft:white_carpet"
+    },
+    {
+      "role": "web",
+      "block": "minecraft:cobweb"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": "snippet/procedural-part/pyramids/sphinx-1"
+        },
+        {
+          "part": "snippet/procedural-part/pyramids/sphinx-2"
+        },
+        {
+          "part": "snippet/procedural-part/pyramids/sphinx-3"
+        }
+      ]
+    }
+  ]
+}

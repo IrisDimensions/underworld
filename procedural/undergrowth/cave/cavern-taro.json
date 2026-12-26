@@ -1,0 +1,42 @@
+{
+  "variants": 12,
+  "seed": 5031,
+  "joined": true,
+  "params": [
+    {
+      "name": "tall",
+      "value": [
+        2.5,
+        5
+      ]
+    },
+    {
+      "name": "leaf",
+      "value": [
+        3.6,
+        5
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stalk",
+      "block": "minecraft:warped_fence"
+    },
+    {
+      "role": "leaf",
+      "block": "minecraft:warped_wart_block"
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/taro"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:nether_sprouts",
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.22
+    }
+  ]
+}

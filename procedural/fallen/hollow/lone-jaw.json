@@ -1,0 +1,35 @@
+{
+  "variants": 9,
+  "seed": 5171,
+  "params": [
+    {
+      "name": "size",
+      "value": [11, 24]
+    },
+    {
+      "name": "arm",
+      "value": {
+        "param": "size",
+        "times": [0.86, 1.14]
+      }
+    },
+    {
+      "name": "curl",
+      "value": [-1, 1]
+    },
+    {
+      "name": "grip",
+      "value": [-1, 1]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/hollow/skull",
+    "snippet/procedural-material/fallen/hollow/tooth",
+    "snippet/procedural-material/fallen/hollow/soil"
+  ],
+  "parts": [
+    "snippet/procedural-part/fallen/lone-jaw"
+  ],
+  "joined": true,
+  "leafDecay": false
+}

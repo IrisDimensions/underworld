@@ -30,24 +30,58 @@
     "snippet/biome-palette/stone/blackstone-basalt-6-18"
   ],
   "decorators": [
-    "snippet/decorator/basalt/fungus-sprouts-fire-c0-13-trioctave-z0-3",
     {
-      "chance": 0.01,
+      "chance": 0.34,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "forceBlock": {
+        "block": "minecraft:warped_nylium"
+      },
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:nether_sprouts",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:warped_roots"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.15,
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
       "palette": [
         {
           "block": "minecraft:fire"
         }
       ]
     },
-    "snippet/decorator/shared/leaf-litter",
     "snippet/decorator/shared/surface-quartz"
   ],
   "slab": "snippet/biome-palette/slab/brick-blackstone-slab-half",
@@ -58,7 +92,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#1A1515",
-      "fogColor": "#685F70",
+      "fogColor": "#495F6C",
       "waterColor": "#B74120",
       "waterFogColor": "#4E1B12",
       "grassColor": "#59504B",
@@ -101,5 +135,34 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/highland/crag"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.3,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/creeping-pine"
+        ],
+        "chance": 0.12
+      },
+      {
+        "place": [
+          "procedural/remains/cairn"
+        ],
+        "chance": 0.003
+      }
+    ]
+  }
 }

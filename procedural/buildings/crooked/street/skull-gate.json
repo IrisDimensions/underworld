@@ -91,7 +91,25 @@
     },
     {
       "role": "skull",
-      "block": "minecraft:quartz_block"
+      "block": "minecraft:tuff",
+      "rules": [
+        {
+          "block": "minecraft:smooth_basalt",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 4
+        },
+        {
+          "block": "minecraft:dead_brain_coral_block",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 3
+        },
+        {
+          "block": "minecraft:bone_block",
+          "chance": 0.08
+        }
+      ]
     },
     {
       "role": "snag",
@@ -127,19 +145,26 @@
         },
         "palette": [
           {
-            "block": "minecraft:glowstone",
+            "block": "minecraft:yellow_stained_glass",
             "weight": 5
           },
           {
-            "block": "minecraft:ochre_froglight",
+            "block": "minecraft:orange_stained_glass",
             "weight": 3
           },
           {
-            "block": "minecraft:yellow_stained_glass",
-            "weight": 2
+            "block": "minecraft:white_stained_glass"
           }
         ]
       }
+    },
+    {
+      "role": "sconce",
+      "block": "minecraft:soul_wall_torch"
+    },
+    {
+      "role": "lit_gourd",
+      "block": "minecraft:jack_o_lantern[facing=south]"
     }
   ],
   "parts": [
@@ -218,6 +243,10 @@
                       "symbol": "w",
                       "role": "twig",
                       "form": "FENCE"
+                    },
+                    {
+                      "symbol": "L",
+                      "role": "lit_gourd"
                     }
                   ],
                   "layers": [
@@ -297,7 +326,7 @@
                         " sss       ggg",
                         "sssss     ggggg",
                         "ss ssfbbbfgg gg",
-                        "sssss     ggggg",
+                        "sssss     gLLLg",
                         " ppp       ooo"
                       ]
                     },
@@ -315,7 +344,7 @@
                         " sss       ggg",
                         "sssss     ggggg",
                         "ss ss     gg gg",
-                        "sssss     ggggg",
+                        "sssss     gLgLg",
                         " psp       ogo"
                       ]
                     },
@@ -414,6 +443,10 @@
                       "symbol": "w",
                       "role": "twig",
                       "form": "FENCE"
+                    },
+                    {
+                      "symbol": "L",
+                      "role": "lit_gourd"
                     }
                   ],
                   "layers": [
@@ -493,7 +526,7 @@
                         " ggg       sss",
                         "ggggg     sssss",
                         "gg ggfbbbfss ss",
-                        "ggggg     sssss",
+                        "gLLLg     sssss",
                         " ooo       ppp"
                       ]
                     },
@@ -511,7 +544,7 @@
                         " ggg       sss",
                         "ggggg     sssss",
                         "gg gg     ss ss",
-                        "ggggg     sssss",
+                        "gLgLg     sssss",
                         " ogo       psp"
                       ]
                     },
@@ -878,6 +911,10 @@
                       "symbol": "w",
                       "role": "twig",
                       "form": "FENCE"
+                    },
+                    {
+                      "symbol": "L",
+                      "role": "lit_gourd"
                     }
                   ],
                   "layers": [
@@ -950,7 +987,7 @@
                         " sss       ggg",
                         "sssss     ggggg",
                         "ss ss     gg gg",
-                        "sssss     ggggg",
+                        "sssss     gLLLg",
                         " ppp       ooo"
                       ]
                     },
@@ -968,7 +1005,7 @@
                         " sss       ggg",
                         "sssss     ggggg",
                         "ss ss     gg gg",
-                        "sssss     ggggg",
+                        "sssss     gLgLg",
                         " psp       ogo"
                       ]
                     },
@@ -1053,6 +1090,10 @@
                       "symbol": "w",
                       "role": "twig",
                       "form": "FENCE"
+                    },
+                    {
+                      "symbol": "L",
+                      "role": "lit_gourd"
                     }
                   ],
                   "layers": [
@@ -1125,7 +1166,7 @@
                         " ggg       sss",
                         "ggggg     sssss",
                         "gg gg     ss ss",
-                        "ggggg     sssss",
+                        "gLLLg     sssss",
                         " ooo       ppp"
                       ]
                     },
@@ -1143,7 +1184,7 @@
                         " ggg       sss",
                         "ggggg     sssss",
                         "gg gg     ss ss",
-                        "ggggg     sssss",
+                        "gLgLg     sssss",
                         " ogo       psp"
                       ]
                     },

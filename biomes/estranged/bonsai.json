@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#061D1F",
-      "fogColor": "#1A051A",
+      "fogColor": "#250D21",
       "waterColor": "#2F917E",
       "waterFogColor": "#034C44",
       "grassColor": "#2D8172",
@@ -93,20 +93,66 @@
             "interval": 45
           }
         }
+      },
+      {
+        "place": [
+          "procedural/ground/stone-rings"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/fieldstones"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-patch"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.35,
-      "palette": [
-        {
-          "block": "minecraft:nether_sprouts"
-        }
-      ]
-    },
-    {
-      "chance": 0.08,
+      "chance": 0.32,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -114,18 +160,46 @@
       ]
     },
     {
-      "chance": 0.04,
+      "chance": 0.12,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
-        },
+        }
+      ]
+    },
+    {
+      "chance": 0.025,
+      "palette": [
         {
           "block": "minecraft:warped_fungus"
         }
       ]
     },
-    "snippet/decorator/warped/leaf-litter",
-    "snippet/decorator/warped/bush",
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:twisting_vines_plant"
+        }
+      ],
+      "stackMin": 2,
+      "stackMax": 6
+    },
+    {
+      "chance": 0.02,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      },
+      "palette": [
+        {
+          "block": "minecraft:resin_clump",
+          "data": {
+            "down": true
+          }
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"

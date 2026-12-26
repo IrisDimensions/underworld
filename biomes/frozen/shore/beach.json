@@ -16,7 +16,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#181414",
-      "fogColor": "#685F70",
+      "fogColor": "#4C6A7E",
       "waterColor": "#D05A18",
       "waterFogColor": "#4D1B11",
       "grassColor": "#574C48",
@@ -63,8 +63,36 @@
       ]
     }
   ],
-  "objects": [],
   "decorators": [
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:bone_block"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "seaLayers": [
@@ -102,5 +130,48 @@
         "block": "minecraft:blackstone"
       }
     ]
-  }
+  },
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/cold-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-longship",
+        "generated/shipwreck/stranded-whaler",
+        "generated/shipwreck/stranded-cog"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "objects": [
+    {
+      "place": [
+        "procedural/rocks/frost/pressure-ridge"
+      ],
+      "chance": 0.1
+    },
+    {
+      "place": [
+        "procedural/remains/whale-bones"
+      ],
+      "chance": 0.003,
+      "slopeCondition": {
+        "maximumSlope": 1
+      }
+    }
+  ]
 }

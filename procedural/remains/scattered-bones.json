@@ -1,0 +1,47 @@
+{
+  "variants": 14,
+  "seed": 6061,
+  "joined": true,
+  "materials": [
+    {
+      "role": "bone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:tuff",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:smooth_basalt",
+          "chance": 0.2,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "tooth",
+      "block": "minecraft:andesite"
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/remains/loose-bones"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.06
+    }
+  ]
+}

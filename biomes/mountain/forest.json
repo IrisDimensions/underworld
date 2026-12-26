@@ -23,104 +23,59 @@
     "snippet/biome-palette/basalt/basalt-1-1-slope4",
     "snippet/biome-palette/basalt/blackstone-3-3-slope3"
   ],
-  "objects": [
-    "snippet/object-placer/basalt/sbush-paint-c0-1",
-    "snippet/object-placer/basalt/sbush-paint-c0-1",
-    "snippet/object-placer/basalt/sbush-paint-c0-1",
-    {
-      "place": [
-        "underworld/basalt/trees/spruce/vgeneric1",
-        "underworld/basalt/trees/spruce/vgeneric2",
-        "underworld/basalt/trees/spruce/vgeneric3",
-        "underworld/basalt/trees/spruce/vgeneric4",
-        "underworld/basalt/trees/spruce/vgeneric5",
-        "underworld/basalt/trees/spruce/vgeneric6",
-        "underworld/basalt/trees/spruce/vgeneric7",
-        "underworld/basalt/trees/spruce/vgeneric8",
-        "underworld/basalt/trees/spruce/vgeneric9",
-        "underworld/basalt/trees/spruce/vgeneric10",
-        "underworld/basalt/trees/spruce/vgeneric11",
-        "underworld/basalt/trees/spruce/vgeneric12",
-        "underworld/basalt/trees/spruce/vgeneric13",
-        "underworld/basalt/trees/spruce/vgeneric14",
-        "underworld/basalt/trees/spruce/vgeneric15",
-        "underworld/basalt/trees/spruce/vgeneric16",
-        "underworld/basalt/trees/spruce/vgeneric17",
-        "underworld/basalt/trees/spruce/vgeneric18",
-        "underworld/basalt/trees/spruce/vgeneric19",
-        "underworld/basalt/trees/spruce/vgeneric20",
-        "underworld/basalt/trees/spruce/vgeneric21",
-        "underworld/basalt/trees/spruce/vgeneric22",
-        "underworld/basalt/trees/spruce/vgeneric23",
-        "underworld/basalt/trees/spruce/vgeneric24",
-        "underworld/basalt/trees/spruce/vgeneric25",
-        "underworld/basalt/trees/spruce/vgeneric26",
-        "underworld/basalt/trees/spruce/vgeneric27",
-        "underworld/basalt/trees/spruce/vgeneric28",
-        "underworld/basalt/trees/spruce/vgeneric29",
-        "underworld/basalt/trees/spruce/vgeneric30",
-        "underworld/basalt/trees/spruce/vgeneric31",
-        "underworld/basalt/trees/spruce/vgeneric32"
-      ],
-      "edit": [
-        "snippet/object-block-replacer/basalt/crimson-fence-and-gate-to-nether-wart"
-      ],
-      "chance": 0.314,
-      "density": 3,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      }
-    }
-  ],
   "decorators": [
-    "snippet/decorator/shared/fungus-sprouts-fire-c0-13-simplex",
     {
-      "chance": 0.01,
+      "chance": 0.44,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "forceBlock": {
+        "block": "minecraft:crimson_nylium"
+      },
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:crimson_roots",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:nether_sprouts"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.15,
+      "chance": 0.01,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
       "palette": [
         {
           "block": "minecraft:fire"
         }
       ]
     },
-    {
-      "chance": 0.006,
-      "palette": [
-        {
-          "block": "minecraft:fire",
-          "data": {
-            "age": 2
-          }
-        },
-        {
-          "block": "minecraft:fire",
-          "data": {
-            "age": 1
-          }
-        },
-        {
-          "block": "minecraft:fire",
-          "data": {
-            "age": 0
-          }
-        }
-      ]
-    },
-    "snippet/decorator/shared/leaf-litter",
-    "snippet/decorator/shared/bush",
     "snippet/decorator/shared/surface-quartz"
   ],
   "customDerivitives": [
@@ -130,7 +85,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#161212",
-      "fogColor": "#685F70",
+      "fogColor": "#426069",
       "waterColor": "#BA4F12",
       "waterFogColor": "#5C251B",
       "grassColor": "#655853",
@@ -154,5 +109,81 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mountain/nodding-hemlock"
+        ],
+        "chance": 0.85,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/mountain/young-hemlock"
+        ],
+        "chance": 0.6,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/mountain/boulder-spruce"
+        ],
+        "chance": 0.15,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/sword-fern"
+        ],
+        "chance": 0.3
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.25
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/boulder-nest"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/tor"
+        ],
+        "chance": 0.012
+      }
+    ]
+  }
 }

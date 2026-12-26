@@ -1,0 +1,74 @@
+{
+  "variants": 12,
+  "seed": 5101,
+  "joined": true,
+  "sink": 0.12,
+  "params": [
+    {
+      "name": "long",
+      "value": [
+        8,
+        15
+      ]
+    },
+    {
+      "name": "thick",
+      "value": [
+        0.6,
+        1.15
+      ]
+    }
+  ],
+  "themes": [
+    {
+      "name": "bleached",
+      "weight": 2,
+      "materials": [
+        {
+          "role": "log",
+          "block": "minecraft:dead_fire_coral_block",
+          "rules": [
+            {
+              "block": "minecraft:basalt",
+              "chance": 0.3,
+              "pattern": "PATCHES"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "weathered",
+      "materials": [
+        {
+          "role": "log",
+          "block": "minecraft:basalt"
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "log",
+      "block": "minecraft:dead_fire_coral_block",
+      "rules": [
+        {
+          "block": "minecraft:basalt",
+          "chance": 0.3,
+          "pattern": "PATCHES"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/driftwood"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:polished_blackstone_button[face=floor]",
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.06
+    }
+  ]
+}

@@ -368,9 +368,6 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/soul/rock-boulder-carve-c0-0972-x0-375"
-  ],
   "proceduralObjects": {
     "recipes": [
       {
@@ -425,6 +422,33 @@
         },
         "translate": {
           "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/ice-rubble"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
         }
       }
     ]

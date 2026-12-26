@@ -1,0 +1,63 @@
+{
+  "variants": 12,
+  "seed": 5201,
+  "joined": true,
+  "params": [
+    {
+      "name": "high",
+      "value": [
+        3,
+        5.5
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "pole",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:raw_gold_block",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "arc",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_hyphae",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 3
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/filing-arcs"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:nether_sprouts",
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.15
+    }
+  ]
+}

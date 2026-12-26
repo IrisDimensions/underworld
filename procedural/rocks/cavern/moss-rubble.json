@@ -1,0 +1,64 @@
+{
+  "variants": 14,
+  "seed": 84234,
+  "joined": true,
+  "materials": [
+    {
+      "role": "rock",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "rubble",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "soil",
+      "block": "minecraft:gravel"
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/rocks/cave-moss"
+  ],
+  "parts": [
+    "snippet/procedural-part/rocks/cavern/rubble"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "ABOVE",
+      "chance": 0.12,
+      "on": [
+        "rock"
+      ],
+      "takes": "sprig",
+      "pattern": "PATCHES",
+      "scale": 3
+    },
+    {
+      "block": "minecraft:twisting_vines",
+      "at": "SIDE",
+      "chance": 0.06,
+      "on": [
+        "rock"
+      ],
+      "takes": "trail",
+      "length": [
+        2,
+        4
+      ],
+      "pattern": "PATCHES",
+      "scale": 3
+    },
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "chance": 0.1,
+      "takes": "tuft",
+      "radius": 2
+    }
+  ]
+}

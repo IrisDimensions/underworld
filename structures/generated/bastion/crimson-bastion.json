@@ -1,0 +1,141 @@
+{
+  "maxSizeChunks": 10,
+  "layout": {
+    "apart": 400,
+    "themes": [
+      "snippet/procedural-theme/bastion/crimson",
+      "snippet/procedural-theme/bastion/warped"
+    ],
+    "compound": {
+      "outline": "FITTED",
+      "maxSlope": 0.22,
+      "wall": {
+        "role": "masonry",
+        "height": 9,
+        "battlements": "SPIKED",
+        "towers": {
+          "spacing": 44,
+          "objects": [
+            "snippet/layout-piece/bastion/wall-towers"
+          ]
+        },
+        "gates": {
+          "width": 5,
+          "objects": [
+            "snippet/layout-piece/bastion/gate"
+          ]
+        },
+        "moat": {
+          "width": 5,
+          "depth": 5,
+          "wet": true,
+          "fluid": {
+            "style": {
+              "style": "STATIC"
+            },
+            "palette": [
+              {
+                "block": "minecraft:lava"
+              }
+            ]
+          },
+          "bed": {
+            "style": {
+              "style": "STATIC"
+            },
+            "palette": [
+              {
+                "block": "minecraft:blackstone",
+                "weight": 3
+              },
+              {
+                "block": "minecraft:basalt",
+                "weight": 2
+              },
+              {
+                "block": "minecraft:magma_block",
+                "weight": 1
+              }
+            ]
+          },
+          "bridge": {
+            "style": {
+              "style": "STATIC"
+            },
+            "palette": [
+              {
+                "block": "minecraft:polished_blackstone_bricks",
+                "weight": 3
+              },
+              {
+                "block": "minecraft:gilded_blackstone",
+                "weight": 1
+              }
+            ]
+          }
+        }
+      },
+      "main": [
+        "snippet/layout-piece/bastion/horn-keep",
+        "snippet/layout-piece/bastion/hog-hall"
+      ],
+      "mainPlace": "HIGH_GROUND",
+      "buildings": [
+        "snippet/layout-piece/bastion/longhouses",
+        "snippet/layout-piece/bastion/stables",
+        "snippet/layout-piece/bastion/forges",
+        "snippet/layout-piece/bastion/barter-rings",
+        "snippet/layout-piece/bastion/tents"
+      ],
+      "count": [
+        6,
+        8
+      ],
+      "center": [
+        "snippet/layout-piece/bastion/idol"
+      ],
+      "floor": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_nylium",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:netherrack",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gravel",
+            "weight": 1
+          }
+        ]
+      },
+      "path": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "variants": 4,
+  "seed": 6751,
+  "themes": [
+    {
+      "name": "red",
+      "materials": [
+        {
+          "role": "cloth",
+          "block": "minecraft:red_nether_bricks"
+        },
+        {
+          "role": "trim",
+          "block": "minecraft:nether_wart_block"
+        },
+        {
+          "role": "cushion",
+          "block": "minecraft:nether_wart_block"
+        }
+      ]
+    },
+    {
+      "name": "violet",
+      "materials": [
+        {
+          "role": "cloth",
+          "block": "minecraft:crimson_planks"
+        },
+        {
+          "role": "trim",
+          "block": "minecraft:nether_wart_block"
+        },
+        {
+          "role": "cushion",
+          "block": "minecraft:nether_wart_block"
+        }
+      ]
+    },
+    {
+      "name": "pale",
+      "materials": [
+        {
+          "role": "cloth",
+          "block": "minecraft:nether_bricks"
+        },
+        {
+          "role": "trim",
+          "block": "minecraft:red_nether_bricks"
+        },
+        {
+          "role": "cushion",
+          "block": "minecraft:nether_wart_block"
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "cloth",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "wood",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "log",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "hay",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "ore",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_quartz_ore",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_gold_ore",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "cushion",
+      "block": "minecraft:crimson_nylium"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 1,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/parasol"
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.14
+    }
+  ]
+}

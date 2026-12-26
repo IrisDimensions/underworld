@@ -1,0 +1,78 @@
+{
+  "variants": 10,
+  "seed": 6511,
+  "materials": [
+    {
+      "role": "post",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "cage",
+      "block": "minecraft:iron_bars"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/gibbet-cage"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/breaking-wheel"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/skull-stakes"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/gallows"
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "post"
+      ],
+      "at": "BELOW",
+      "length": [
+        1,
+        3
+      ],
+      "chance": 0.2
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 2
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.14
+    }
+  ]
+}

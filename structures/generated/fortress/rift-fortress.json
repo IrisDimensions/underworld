@@ -1,0 +1,47 @@
+{
+  "maxSizeChunks": 12,
+  "layout": {
+    "apart": 400,
+    "themes": [
+      "snippet/procedural-theme/fortress/ember",
+      "snippet/procedural-theme/fortress/soot"
+    ],
+    "site": {
+      "ground": "FOLLOW",
+      "maxSlope": 0.2,
+      "clearance": 0,
+      "pattern": "SCATTER",
+      "facing": "RANDOM",
+      "count": [
+        10,
+        14
+      ],
+      "radius": [
+        72,
+        78
+      ],
+      "spacing": 0,
+      "objects": [
+        {
+          "place": [
+            "procedural/buildings/fortress/cinder-field"
+          ],
+          "weight": 5
+        },
+        {
+          "place": [
+            "procedural/buildings/fortress/cinder-ground"
+          ],
+          "weight": 4
+        }
+      ],
+      "center": [
+        {
+          "place": [
+            "procedural/buildings/fortress/rift-fortress"
+          ]
+        }
+      ]
+    }
+  }
+}

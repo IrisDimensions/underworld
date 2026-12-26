@@ -72,17 +72,101 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/mesa/green-balanced-rock"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/green-hoodoos"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/green-fin"
+        ],
+        "chance": 0.015,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/shared/blackstone-buttons-c0-009",
     {
-      "chance": 0.01,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:warped_roots",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:warped_fungus"
+        },
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 5
         }
       ]
     },
-    "snippet/decorator/shared/dry-grass",
+    {
+      "chance": 0.005,
+      "stackMin": 1,
+      "stackMax": 4,
+      "palette": [
+        {
+          "block": "minecraft:warped_stem"
+        }
+      ]
+    },
+    {
+      "chance": 0.009,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button[face=floor]"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "lockLayers": true,
@@ -93,7 +177,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#191515",
-      "fogColor": "#685F70",
+      "fogColor": "#5C6555",
       "waterColor": "#B5531E",
       "waterFogColor": "#4C1D15",
       "grassColor": "#5D514D",

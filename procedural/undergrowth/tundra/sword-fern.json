@@ -1,0 +1,54 @@
+{
+  "variants": 12,
+  "seed": 4301,
+  "params": [
+    {
+      "name": "size",
+      "value": [
+        7,
+        11
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "frond",
+      "block": "minecraft:warped_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:warped_hyphae",
+          "along": {
+            "from": 0,
+            "to": 0.35
+          },
+          "chance": 0.5
+        }
+      ]
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/sword-fern"
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.16
+    }
+  ]
+}

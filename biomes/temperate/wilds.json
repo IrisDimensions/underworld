@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2E0608",
-      "fogColor": "#330808",
+      "fogColor": "#310D13",
       "waterColor": "#CE4006",
       "waterFogColor": "#722003",
       "grassColor": "#6E4228",
@@ -42,13 +42,7 @@
   },
   "wall": "snippet/biome-palette/wall/netherrack-basalt",
   "layers": [
-    {
-      "palette": [
-        {
-          "block": "minecraft:netherrack"
-        }
-      ]
-    },
+    "snippet/biome-palette/wastes/crimson-nylium-patches-d",
     {
       "palette": [
         {
@@ -59,89 +53,41 @@
     "snippet/biome-palette/soil/netherrack-1-3",
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.125,
-      "place": [
-        "underworld/wastes/clutter/oakshrub1",
-        "underworld/wastes/clutter/oakshrub2",
-        "underworld/wastes/clutter/oakshrub3"
-      ],
-      "translate": {
-        "y": -1
-      }
-    },
-    "snippet/object-placer/wastes/obelisk-c0-001",
-    {
-      "chance": 0.001,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bramble-thicket"
+        ],
+        "chance": 0.1
       },
-      "place": [
-        "underworld/wastes/clutter/camp1",
-        "underworld/wastes/clutter/bincluster1"
-      ]
-    },
-    "snippet/object-placer/wastes/pumpkins-paint-c0-008"
-  ],
+      {
+        "place": [
+          "procedural/undergrowth/temperate/hedgerow"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/meadow/outcrop"
+        ],
+        "chance": 0.02
+      },
+      {
+        "place": [
+          "procedural/remains/broken-cart"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  },
   "decorators": [
-    {
-      "chance": 0.22,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.126,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        },
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.0009,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        },
-        {
-          "block": "minecraft:fire"
-        },
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:nether_sprouts"
-        },
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    "snippet/decorator/shared/fungus-c0-01",
-    "snippet/decorator/shared/fungus-c0-01",
-    "snippet/decorator/shared/fungus-c0-01",
-    "snippet/decorator/shared/bush",
+    "snippet/decorator/roots/crimson-roots-mix-scatter-c0-45-b",
+    "snippet/decorator/roots/nether-wart-patches-c0-057-b",
+    "snippet/decorator/fire/fire-patches-c0-071",
     "snippet/decorator/shared/surface-quartz"
   ],
   "effects": [

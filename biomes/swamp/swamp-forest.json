@@ -14,7 +14,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#081E1F",
-      "fogColor": "#1A051A",
+      "fogColor": "#150821",
       "waterColor": "#2AAE9B",
       "waterFogColor": "#0E5253",
       "grassColor": "#2E8988",
@@ -102,84 +102,9 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "place": [
-        "underworld/warped/trees/mixed/dotree1",
-        "underworld/warped/trees/mixed/dotree2",
-        "underworld/warped/trees/mixed/dotree3",
-        "underworld/warped/trees/mixed/dotree4",
-        "underworld/warped/trees/mixed/dotree5",
-        "underworld/warped/trees/mixed/dotree6",
-        "underworld/warped/trees/mixed/dotree7",
-        "underworld/warped/trees/mixed/dotree8",
-        "underworld/warped/trees/mixed/dotree9",
-        "underworld/warped/trees/mixed/dotree10"
-      ],
-      "chance": 0.65,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      },
-      "translate": {
-        "y": -5
-      }
-    },
-    {
-      "place": [
-        "underworld/warped/trees/acacia/17",
-        "underworld/warped/trees/acacia/18"
-      ],
-      "translate": {
-        "y": -4
-      },
-      "chance": 0.3,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      }
-    },
-    {
-      "mode": "PAINT",
-      "place": [
-        "underworld/warped/clutter/stump1",
-        "underworld/warped/clutter/stump2",
-        "underworld/warped/clutter/stump3",
-        "underworld/warped/clutter/stump4",
-        "underworld/warped/clutter/stump5",
-        "underworld/warped/clutter/stump6",
-        "underworld/warped/clutter/stump7"
-      ],
-      "chance": 0.2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      }
-    }
-  ],
   "decorators": [
     {
       "chance": 0.1,
-      "absoluteMaxStack": 2,
-      "heightVariance": {
-        "style": "SIMPLEX",
-        "zoom": 0.4
-      },
       "style": {
         "style": "NOWHERE",
         "exponent": 1.4,
@@ -192,7 +117,7 @@
       ]
     },
     {
-      "chance": 0.25,
+      "chance": 0.22,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -200,37 +125,53 @@
       ]
     },
     {
-      "chance": 0.065,
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:nether_sprouts"
-        }
-      ]
-    },
-    {
-      "chance": 0.005,
-      "palette": [
-        {
-          "block": "minecraft:warped_roots"
-        }
-      ]
-    },
-    {
-      "chance": 0.005,
-      "palette": [
-        {
-          "block": "minecraft:warped_fungus"
+          "block": "minecraft:warped_roots",
+          "weight": 3
         },
         {
+          "block": "minecraft:nether_sprouts",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
           "block": "minecraft:warped_fungus"
         }
       ]
     },
     {
-      "chance": 0.065,
+      "chance": 0.012,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "stackMin": 1,
+      "stackMax": 2,
+      "palette": [
+        {
+          "block": "minecraft:warped_hyphae[axis=y]"
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
+      "palette": [
+        {
+          "block": "minecraft:shroomlight"
         }
       ]
     },
@@ -244,5 +185,73 @@
   "color": "#2D8F80",
   "terrain3D": {
     "enabled": false
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/swamp/bearded-cypress"
+        ],
+        "chance": 0.9,
+        "mirror": "RANDOM",
+        "density": 1
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/water-tupelo"
+        ],
+        "chance": 0.35,
+        "mirror": "RANDOM",
+        "density": 1
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/cypress-knees"
+        ],
+        "chance": 0.22,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/bog-stones"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/rotten-stump"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
   }
 }

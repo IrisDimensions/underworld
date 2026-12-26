@@ -1,0 +1,173 @@
+{
+  "name": "ritual-room",
+  "weight": 2,
+  "most": 1,
+  "furniture": [
+    {
+      "at": "MIDDLE",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_campfire"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:red_candle[candles=3,lit=true]"
+          }
+        },
+        {
+          "right": -1,
+          "fixture": {
+            "block": "minecraft:red_candle[candles=2,lit=true]"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:black_candle[candles=3,lit=true]"
+          }
+        },
+        {
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:black_candle[candles=4,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "FAR_WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chiseled_nether_bricks"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:wither_skeleton_skull"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:nether_brick_wall"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:red_candle[candles=4,lit=true]"
+          }
+        },
+        {
+          "right": -1,
+          "fixture": {
+            "block": "minecraft:nether_brick_wall"
+          }
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:red_candle[candles=4,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "row": [
+        1,
+        2
+      ],
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:crimson_shelf"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:crimson_shelf"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "chance": 0.6,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chest",
+            "loot": [
+              "minecraft:chests/nether_bridge"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "count": 1,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:dead_brain_coral_block"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:skeleton_skull"
+          }
+        }
+      ]
+    },
+    {
+      "at": "HIGH_ON_WALL",
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:black_wall_banner"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CEILING",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern[hanging=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "HIGH_ON_WALL",
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_wall_torch"
+          }
+        }
+      ]
+    }
+  ]
+}

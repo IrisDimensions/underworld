@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#072122",
-      "fogColor": "#1A051A",
+      "fogColor": "#1C132F",
       "waterColor": "#24A898",
       "waterFogColor": "#0D4D48",
       "grassColor": "#328D7F",
@@ -100,12 +100,60 @@
             "interval": 45
           }
         }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/bare-rock"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/balanced-rock"
+        ],
+        "chance": 0.01,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.4,
+      "chance": 0.24,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -113,21 +161,69 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.12,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5
+      },
       "palette": [
         {
-          "block": "minecraft:nether_sprouts"
+          "block": "minecraft:brown_mushroom"
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.6
+      },
+      "palette": [
+        {
+          "block": "minecraft:white_candle",
+          "data": {
+            "candles": 1,
+            "lit": true
+          }
         },
         {
-          "block": "minecraft:nether_sprouts"
+          "block": "minecraft:white_candle",
+          "data": {
+            "candles": 2,
+            "lit": true
+          }
         },
         {
-          "block": "minecraft:nether_sprouts"
+          "block": "minecraft:white_candle",
+          "data": {
+            "candles": 3,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:light_blue_candle",
+          "data": {
+            "candles": 1,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:light_blue_candle",
+          "data": {
+            "candles": 2,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:light_blue_candle",
+          "data": {
+            "candles": 3,
+            "lit": true
+          }
         }
       ]
     },
     "snippet/decorator/warped/leaf-litter",
-    "snippet/decorator/warped/bush",
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp18-iris-half-crack416"

@@ -1,0 +1,90 @@
+{
+  "name": "banded-rock",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 9,
+        "palette": [
+          {
+            "block": "minecraft:quartz_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:magma_block"
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 5
+          }
+        ]
+      },
+      "bands": 1
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:quartz_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:gravel"
+          },
+          {
+            "block": "minecraft:blackstone"
+          },
+          {
+            "block": "minecraft:basalt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "trail",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "tuft",
+      "block": "minecraft:air"
+    }
+  ]
+}

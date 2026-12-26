@@ -20,29 +20,109 @@
   ],
   "wall": "snippet/biome-palette/wall/blackstone-basalt",
   "layers": [
-    "snippet/biome-palette/basalt/basalt-1-1-slope2-6",
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "slopeCondition": {
+        "minimumSlope": 0,
+        "maximumSlope": 2.6
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
+      "palette": [
+        {
+          "block": "minecraft:basalt",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:warped_nylium",
+          "weight": 5
+        }
+      ]
+    },
     "snippet/biome-palette/basalt/gravel-2-4-steep3-95",
     "snippet/biome-palette/basalt/blackstone-basalt-gravel-2-3",
     "snippet/biome-palette/stone/blackstone-basalt-6-18"
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/vanilla/creeping-spruce"
+        ],
+        "chance": 0.14,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/slate-fins"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/crag"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.25,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-bar"
+        ],
+        "chance": 0.1,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/cairn"
+        ],
+        "chance": 0.003
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/basalt/fungus-sprouts-fire-c0-13-trioctave-z0-3",
     {
-      "chance": 0.01,
+      "chance": 0.34,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:warped_roots",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 3
         }
       ]
     },
-    {
-      "chance": 0.15,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
+    "snippet/decorator/shared/blackstone-buttons-c0-03",
     "snippet/decorator/shared/surface-quartz"
   ],
   "slab": "snippet/biome-palette/slab/brick-blackstone-slab-half",
@@ -53,7 +133,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#171313",
-      "fogColor": "#685F70",
+      "fogColor": "#505E7E",
       "waterColor": "#B23E1B",
       "waterFogColor": "#511511",
       "grassColor": "#645752",

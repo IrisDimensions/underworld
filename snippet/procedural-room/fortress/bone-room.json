@@ -1,0 +1,141 @@
+{
+  "name": "bone-room",
+  "weight": 1,
+  "furniture": [
+    {
+      "at": "CORNER",
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:dead_brain_coral_block"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:skeleton_skull"
+          }
+        }
+      ]
+    },
+    {
+      "at": "MIDDLE",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:dead_bubble_coral_block"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:mud_bricks"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:wither_skeleton_skull"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:mud_bricks"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:dead_brain_coral_block"
+          }
+        },
+        {
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:skeleton_skull"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "chance": 0.6,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_soil"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:wither_rose"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "row": [
+        1,
+        3
+      ],
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "chance": 0.7,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chest",
+            "loot": [
+              "minecraft:chests/nether_bridge",
+              "fortress/keep"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "at": "CEILING",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern[hanging=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "HIGH_ON_WALL",
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_wall_torch"
+          }
+        }
+      ]
+    }
+  ]
+}

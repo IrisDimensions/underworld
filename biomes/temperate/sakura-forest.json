@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#300F0C",
-      "fogColor": "#330808",
+      "fogColor": "#3D1915",
       "waterColor": "#EC5D19",
       "waterFogColor": "#751200",
       "grassColor": "#7A3725",
@@ -39,9 +39,25 @@
   "wall": "snippet/biome-palette/wall/netherrack-basalt",
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:netherrack"
+          "block": "minecraft:nether_wart_block",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:crimson_nylium",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:netherrack",
+          "weight": 2
         }
       ]
     },
@@ -55,123 +71,108 @@
     "snippet/biome-palette/soil/netherrack-1-3",
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/wastes/oak-mix-c0-2",
-    "snippet/object-placer/wastes/camp-1345-min-height-c0-008",
-    {
-      "chance": 0.2,
-      "mode": "MIN_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "edit": [
-        "snippet/object-block-replacer/wastes/nether-and-warped-wart-to-warped-wart-c0-05"
-      ],
-      "place": [
-        "underworld/wastes/trees/sakura/genericsak1",
-        "underworld/wastes/trees/sakura/genericsak2",
-        "underworld/wastes/trees/sakura/genericsak3",
-        "underworld/wastes/trees/sakura/genericsak4",
-        "underworld/wastes/trees/sakura/genericsak5"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    "snippet/object-placer/wastes/obelisk-c0-003",
-    "snippet/object-placer/wastes/literalgarbage-paint-c0-001"
-  ],
   "decorators": [
-    "snippet/decorator/wastes/fire-c0-18",
     {
-      "chance": 0.05,
+      "chance": 0.35,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:polished_blackstone_button",
-          "data": {
-            "face": "floor",
-            "facing": "east"
-          }
+          "block": "minecraft:crimson_roots",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:crimson_fungus",
+          "weight": 1
+        },
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.092,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35,
+        "exponent": 2
+      },
       "palette": [
         {
           "block": "minecraft:polished_blackstone_button",
           "data": {
             "face": "floor",
+            "powered": false,
             "facing": "north"
           }
-        }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
+        },
         {
           "block": "minecraft:polished_blackstone_button",
           "data": {
             "face": "floor",
-            "facing": "west"
-          }
-        }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:polished_blackstone_button",
-          "data": {
-            "face": "floor",
+            "powered": false,
             "facing": "south"
           }
+        },
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "west"
+          }
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.08,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:nether_wart_block"
+          "block": "minecraft:warped_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
         }
       ]
     },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:nether_sprouts"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:blackstone_slab"
-        }
-      ]
-    },
-    "snippet/decorator/shared/bush",
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
@@ -196,13 +197,70 @@
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
         "generated/camp/plains-camp",
-        "generated/temple/pagoda-shrine",
-        "generated/cottage/gingerbread-house"
+        "generated/temple/pagoda-shrine"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/weeping-cherry"
+        ],
+        "chance": 0.75,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/young-weeping-cherry"
+        ],
+        "chance": 0.3,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/split-boulder"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/cloud-azalea"
+        ],
+        "chance": 0.1
+      },
+      {
+        "place": [
+          "procedural/remains/blossom-rest"
+        ],
+        "chance": 0.006,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

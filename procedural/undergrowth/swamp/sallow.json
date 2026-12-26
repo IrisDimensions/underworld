@@ -1,0 +1,135 @@
+{
+  "variants": 10,
+  "seed": 4441,
+  "joined": true,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:warped_hyphae"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:warped_wart_block"
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [
+          3,
+          5
+        ],
+        "radius": [
+          1.1,
+          1.7
+        ],
+        "part": {
+          "role": "wood",
+          "stem": {
+            "length": [
+              5.5,
+              8.5
+            ],
+            "radius": 0.55,
+            "lean": [
+              14,
+              34
+            ],
+            "leanCurve": [
+              [
+                0,
+                0
+              ],
+              [
+                0.45,
+                0.4
+              ],
+              [
+                1,
+                1
+              ]
+            ],
+            "sway": 0.6
+          },
+          "children": [
+            {
+              "role": "leaves",
+              "blob": {
+                "radius": [
+                  1.5,
+                  2.2
+                ],
+                "height": [
+                  0.9,
+                  1.4
+                ],
+                "depth": 0.8,
+                "jitter": 0.35
+              },
+              "mode": "FILL"
+            },
+            {
+              "cluster": {
+                "layout": "RING",
+                "count": [
+                  3,
+                  5
+                ],
+                "radius": [
+                  1.2,
+                  2
+                ],
+                "part": {
+                  "role": "leaves",
+                  "mode": "FILL",
+                  "stem": {
+                    "length": [
+                      2,
+                      5
+                    ],
+                    "pitch": -90
+                  }
+                }
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "leaves"
+      ],
+      "at": "SIDE",
+      "length": [
+        1,
+        3
+      ],
+      "chance": 0.05
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 2
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.18
+    }
+  ]
+}

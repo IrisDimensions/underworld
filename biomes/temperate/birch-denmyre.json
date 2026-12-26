@@ -18,12 +18,25 @@
   "wall": "snippet/biome-palette/wall/netherrack-basalt",
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
       "style": {
-        "style": "FLAT"
+        "style": "SIMPLEX",
+        "zoom": 0.6
       },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:netherrack"
+          "block": "minecraft:warped_wart_block",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:warped_nylium",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:netherrack",
+          "weight": 4
         }
       ]
     },
@@ -45,33 +58,127 @@
     },
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/wastes/bincluster-paint-c0-0025",
-    "snippet/object-placer/wastes/camp-1-paint-c0-00375",
-    "snippet/object-placer/wastes/acacia-denmyre-c0-5",
-    "snippet/object-placer/wastes/oakdenclutt-c0-3"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/bowed-birch"
+        ],
+        "chance": 0.5,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/twin-bowed-birch"
+        ],
+        "chance": 0.7,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/river-stones"
+        ],
+        "chance": 0.07
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/split-boulder"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/birch-stool"
+        ],
+        "chance": 0.3
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.12
+      },
+      {
+        "place": [
+          "procedural/remains/woodland-lean-to"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/wastes/fungus-fire-c0-0044",
     {
-      "chance": 0.105,
+      "chance": 0.4,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:fire"
+          "block": "minecraft:warped_roots",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:warped_fungus",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 3
         }
       ]
     },
-    "snippet/decorator/shared/blackstone-buttons-c0-003",
     {
-      "chance": 0.027,
+      "chance": 0.03,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "stackMin": 1,
+      "stackMax": 2,
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:twisting_vines"
         }
       ]
     },
-    "snippet/decorator/wastes/wildflowers",
-    "snippet/decorator/shared/bush",
+    "snippet/decorator/fire/fire-patches-c0-051",
     "snippet/decorator/shared/surface-quartz"
   ],
   "customDerivitives": [
@@ -81,7 +188,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2A0908",
-      "fogColor": "#330808",
+      "fogColor": "#320E12",
       "waterColor": "#DE4B0A",
       "waterFogColor": "#65160A",
       "grassColor": "#793623",

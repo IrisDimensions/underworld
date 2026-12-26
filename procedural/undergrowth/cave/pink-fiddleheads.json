@@ -1,0 +1,40 @@
+{
+  "variants": 12,
+  "seed": 5021,
+  "joined": true,
+  "materials": [
+    {
+      "role": "stalk",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:crimson_hyphae",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "tip",
+      "block": "minecraft:shroomlight"
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/fiddleheads"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:nether_sprouts",
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.22
+    }
+  ]
+}

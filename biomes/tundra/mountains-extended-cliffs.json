@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#171414",
-      "fogColor": "#685F70",
+      "fogColor": "#52606F",
       "waterColor": "#A95019",
       "waterFogColor": "#5C1811",
       "grassColor": "#60524E",
@@ -100,89 +100,50 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/basalt/gravelsplotch-paint-c0-75",
-    "snippet/object-placer/basalt/evergreen-c0-8",
-    "snippet/object-placer/basalt/obelisk-c0-005",
+  "decorators": [
+    {
+      "chance": 0.26,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "forceBlock": {
+        "block": "minecraft:crimson_nylium"
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
     {
       "chance": 0.035,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/basalt/clutter/boulder1",
-        "underworld/basalt/clutter/boulder2",
-        "underworld/basalt/clutter/boulder3",
-        "underworld/basalt/clutter/boulder4",
-        "underworld/basalt/clutter/boulder5",
-        "underworld/basalt/clutter/boulder6",
-        "underworld/basalt/clutter/boulder7",
-        "underworld/basalt/clutter/boulder8",
-        "underworld/basalt/clutter/boulder9",
-        "underworld/basalt/clutter/boulder10",
-        "underworld/basalt/clutter/boulder11",
-        "underworld/basalt/clutter/boulder12",
-        "underworld/basalt/clutter/boulder13",
-        "underworld/basalt/clutter/boulder14",
-        "underworld/basalt/clutter/boulder15"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
-    },
-    {
-      "chance": 0.075,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/basalt/clutter/stump1",
-        "underworld/basalt/clutter/stump2",
-        "underworld/basalt/clutter/stump3",
-        "underworld/basalt/clutter/stump4",
-        "underworld/basalt/clutter/stump5",
-        "underworld/basalt/clutter/stump6"
-      ],
-      "mode": "PAINT"
-    },
-    {
-      "chance": 0.125,
-      "place": [
-        "underworld/basalt/trees/spruce/pine1",
-        "underworld/basalt/trees/spruce/pine2",
-        "underworld/basalt/trees/spruce/pine3",
-        "underworld/basalt/trees/spruce/pine4",
-        "underworld/basalt/trees/spruce/pine5",
-        "underworld/basalt/trees/spruce/pine6",
-        "underworld/basalt/trees/spruce/pine7",
-        "underworld/basalt/trees/spruce/pine8",
-        "underworld/basalt/trees/spruce/pine9",
-        "underworld/basalt/trees/spruce/pine10",
-        "underworld/basalt/trees/spruce/pine11",
-        "underworld/basalt/trees/spruce/pine12"
-      ]
-    }
-  ],
-  "decorators": [
-    "snippet/decorator/shared/fire-sprouts-c0-0077",
-    "snippet/decorator/shared/fire-sprouts-c0-001425",
-    "snippet/decorator/shared/fire-ages-c0-0003",
-    {
-      "chance": 0.06,
       "palette": [
         {
           "block": "minecraft:fire"
@@ -223,5 +184,82 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/curtain-spruce"
+        ],
+        "chance": 0.4,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/lightning-spruce"
+        ],
+        "chance": 0.18,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/pistolbutt-spruce"
+        ],
+        "chance": 0.75,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/needles"
+        ],
+        "chance": 0.025
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.3,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/jagged-stump"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/slate-shelves"
+        ],
+        "chance": 0.03
+      }
+    ]
+  }
 }

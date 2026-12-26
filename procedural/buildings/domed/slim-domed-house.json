@@ -39,15 +39,33 @@
     },
     {
       "role": "spike",
-      "block": "minecraft:glowstone"
+      "block": "minecraft:waxed_cut_copper"
     },
     {
       "role": "glow",
-      "block": "minecraft:shroomlight"
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:waxed_copper_bulb[lit=true]",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:red_stained_glass",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:orange_stained_glass",
+            "weight": 2
+          }
+        ]
+      }
     },
     {
       "role": "light",
-      "block": "minecraft:lantern"
+      "block": "minecraft:soul_lantern"
     },
     {
       "role": "plants",
@@ -723,7 +741,7 @@
       "box": {
         "width": 1,
         "height": 3,
-        "depth": 3
+        "depth": 5
       },
       "offset": {
         "y": 6,
@@ -735,7 +753,7 @@
       "box": {
         "width": 1,
         "height": 3,
-        "depth": 5
+        "depth": 7
       },
       "offset": {
         "y": 6,
@@ -754,7 +772,7 @@
     {
       "mode": "CARVE",
       "box": {
-        "width": 3,
+        "width": 5,
         "height": 3,
         "depth": 1
       },
@@ -766,7 +784,7 @@
     {
       "mode": "CARVE",
       "box": {
-        "width": 3,
+        "width": 5,
         "height": 3,
         "depth": 1
       },

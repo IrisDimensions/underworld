@@ -1,0 +1,160 @@
+{
+  "name": "cave-moss",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:warped_nylium",
+          "face": "UP",
+          "pattern": "PATCHES",
+          "scale": 4,
+          "chance": [
+            [
+              0,
+              0
+            ],
+            [
+              0.4,
+              0.42
+            ],
+            [
+              0.75,
+              0.6
+            ],
+            [
+              1,
+              0.9
+            ]
+          ]
+        },
+        {
+          "block": "minecraft:soul_soil",
+          "pattern": "PATCHES",
+          "scale": 4,
+          "chance": [
+            [
+              0,
+              0.6
+            ],
+            [
+              0.4,
+              0.36
+            ],
+            [
+              0.8,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:soul_soil"
+          }
+        ]
+      }
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:warped_wart_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "sprig",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:warped_fungus"
+          }
+        ]
+      }
+    },
+    {
+      "role": "trail",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "tuft",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 2
+          }
+        ]
+      }
+    }
+  ]
+}

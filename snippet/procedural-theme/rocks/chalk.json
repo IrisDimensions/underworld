@@ -1,0 +1,151 @@
+{
+  "name": "chalk",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:quartz_block",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:bone_block",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:smooth_quartz",
+            "weight": 2
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:soul_soil",
+          "face": "UP",
+          "pattern": "PATCHES",
+          "scale": 4,
+          "chance": [
+            [
+              0,
+              0
+            ],
+            [
+              0.4,
+              0.13999999999999999
+            ],
+            [
+              0.75,
+              0.2
+            ],
+            [
+              1,
+              0.4
+            ]
+          ]
+        },
+        {
+          "block": "minecraft:blackstone",
+          "pattern": "PATCHES",
+          "scale": 4,
+          "chance": [
+            [
+              0,
+              0.8
+            ],
+            [
+              0.2,
+              0.48
+            ],
+            [
+              0.4,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "block": "minecraft:basalt",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.12
+        }
+      ]
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:quartz_block",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:gravel"
+          },
+          {
+            "block": "minecraft:blackstone"
+          },
+          {
+            "block": "minecraft:quartz_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "trail",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "tuft",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_sprouts"
+          },
+          {
+            "block": "minecraft:air",
+            "weight": 2
+          }
+        ]
+      }
+    }
+  ]
+}

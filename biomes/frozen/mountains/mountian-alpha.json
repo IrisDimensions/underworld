@@ -54,7 +54,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#161313",
-      "fogColor": "#685F70",
+      "fogColor": "#4B6579",
       "waterColor": "#B2491B",
       "waterFogColor": "#571810",
       "grassColor": "#5A504B",
@@ -66,6 +66,37 @@
     }
   ],
   "decorators": [
+    {
+      "chance": 0.01,
+      "stackMin": 1,
+      "stackMax": 3,
+      "palette": [
+        {
+          "block": "minecraft:bone_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz",
     "snippet/decorator/soul/bone-spike-overhang-c0-03"
   ],
@@ -81,5 +112,21 @@
       "salt": 7307
     }
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp36-simplex-crack416"
+  "terrain3D": "snippet/terrain-3d/rugged/amp36-simplex-crack416",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/frost/crag"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/pressure-ridge"
+        ],
+        "chance": 0.04
+      }
+    ]
+  }
 }

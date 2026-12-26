@@ -1,0 +1,51 @@
+{
+  "variants": 12,
+  "seed": 4901,
+  "joined": true,
+  "rootRole": "wood",
+  "canopyRole": "cloud",
+  "params": [
+    {
+      "name": "tall",
+      "value": [
+        4,
+        7.5
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:crimson_hyphae"
+    },
+    {
+      "role": "cloud",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 7
+          },
+          {
+            "block": "minecraft:shroomlight",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/cloud-shrub"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.22
+    }
+  ]
+}

@@ -3,12 +3,11 @@
   "levels": [
     "GROUND"
   ],
+  "weight": 9,
   "least": 1,
   "most": 1,
-  "weight": 9,
   "furniture": [
     {
-      "at": "WALL",
       "blocks": [
         {
           "fixture": {
@@ -24,13 +23,24 @@
         {
           "out": 1,
           "fixture": {
-            "block": "minecraft:polished_blackstone_slab"
+            "block": "minecraft:nether_brick_slab"
+          }
+        },
+        {
+          "right": 1,
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:candle[candles=2,lit=true]"
           }
         }
       ]
     },
     {
-      "at": "WALL",
       "blocks": [
         {
           "fixture": {
@@ -40,48 +50,6 @@
       ]
     },
     {
-      "at": "WALL",
-      "row": [
-        1,
-        2
-      ],
-      "count": [
-        1,
-        2
-      ],
-      "blocks": [
-        {
-          "fixture": {
-            "block": "minecraft:nether_wart_block"
-          }
-        },
-        {
-          "up": 1,
-          "fixture": {
-            "block": "minecraft:nether_wart_block"
-          }
-        }
-      ]
-    },
-    {
-      "at": "CORNER",
-      "count": 2,
-      "blocks": [
-        {
-          "fixture": {
-            "block": "minecraft:nether_wart_block"
-          }
-        },
-        {
-          "up": 1,
-          "fixture": {
-            "block": "minecraft:nether_wart_block"
-          }
-        }
-      ]
-    },
-    {
-      "at": "WALL",
       "blocks": [
         {
           "fixture": {
@@ -93,37 +61,38 @@
         }
       ]
     },
+    "snippet/procedural-furniture/store/sacks",
     {
-      "at": "WALL",
       "blocks": [
-        {},
         {
-          "up": 1
+          "fixture": {
+            "block": "minecraft:bone_block"
+          }
         },
         {
-          "up": 2,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:bone_block"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:bone_block"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
           "form": "TRAPDOOR"
         }
       ]
     },
-    {
-      "at": "CEILING",
-      "blocks": [
-        {
-          "role": "light"
-        }
-      ]
-    },
-    {
-      "at": "HIGH_ON_WALL",
-      "count": 1,
-      "blocks": [
-        {
-          "fixture": {
-            "block": "minecraft:wall_torch"
-          }
-        }
-      ]
-    }
+    "snippet/procedural-furniture/farm/hay-bales",
+    "snippet/procedural-furniture/home/small-table",
+    "snippet/procedural-furniture/store/rack",
+    "snippet/procedural-furniture/walls/hooks",
+    "snippet/procedural-furniture/lamps/lamp",
+    "snippet/procedural-furniture/lamps/wall-torch"
   ]
 }

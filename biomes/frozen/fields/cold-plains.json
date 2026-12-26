@@ -22,7 +22,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10161A",
-      "fogColor": "#1B4745",
+      "fogColor": "#274D59",
       "waterColor": "#6797A0",
       "waterFogColor": "#274149",
       "grassColor": "#5F7174",
@@ -46,14 +46,41 @@
     "snippet/biome-palette/soul/soul-soil-3-3-slope3",
     "snippet/biome-palette/soul/soul-soil-basalt-3-3-slope3"
   ],
-  "objects": [
-    "snippet/object-placer/soul/sbush-paint-c0-025",
-    "snippet/object-placer/soul/stone-boulder-paint-c0-055"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/frost/erratic"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/ground/stone-rings"
+        ],
+        "chance": 0.1,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/rime-brush"
+        ],
+        "chance": 0.12
+      },
+      {
+        "place": [
+          "procedural/remains/iced-ribs"
+        ],
+        "chance": 0.002,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/soul/sprouts-soul-fire-c0-13",
     {
-      "chance": 0.01,
+      "chance": 0.25,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -61,14 +88,45 @@
       ]
     },
     {
-      "chance": 0.15,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "palette": [
+        {
+          "block": "minecraft:warped_roots"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "palette": [
+        {
+          "block": "minecraft:warped_fungus"
+        }
+      ]
+    },
+    {
+      "chance": 0.006,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
       "palette": [
         {
           "block": "minecraft:soul_fire"
         }
       ]
     },
-    "snippet/decorator/soul/soul-fire-c0-006",
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": {

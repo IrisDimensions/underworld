@@ -1,0 +1,105 @@
+{
+  "name": "cave-deepslate",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:warped_wart_block",
+          "face": "UP",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": [
+            [
+              0,
+              0
+            ],
+            [
+              0.4,
+              0.13999999999999999
+            ],
+            [
+              0.75,
+              0.2
+            ],
+            [
+              1,
+              0.35
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:basalt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gravel"
+          },
+          {
+            "block": "minecraft:warped_wart_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "trail",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "tuft",
+      "block": "minecraft:air"
+    }
+  ]
+}

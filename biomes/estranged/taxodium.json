@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#052021",
-      "fogColor": "#1A051A",
+      "fogColor": "#250818",
       "waterColor": "#2E887E",
       "waterFogColor": "#0A504A",
       "grassColor": "#2F8985",
@@ -65,7 +65,7 @@
         "place": [
           "procedural/trees/estranged/taxodium"
         ],
-        "chance": 0.4,
+        "chance": 0.55,
         "density": 1,
         "rotation": {
           "enabled": true,
@@ -76,20 +76,76 @@
             "interval": 45
           }
         }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/cypress-knees"
+        ],
+        "chance": 0.18,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/river-stones"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-patch"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.2,
+      "chance": 0.16,
       "palette": [
         {
-          "block": "minecraft:nether_sprouts",
-          "weight": 3
-        },
+          "block": "minecraft:nether_sprouts"
+        }
+      ]
+    },
+    {
+      "chance": 0.18,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      },
+      "palette": [
         {
-          "block": "minecraft:warped_fungus",
-          "weight": 1
+          "block": "minecraft:crimson_roots"
         }
       ]
     },
@@ -97,14 +153,38 @@
       "chance": 0.03,
       "palette": [
         {
-          "block": "minecraft:warped_fungus"
+          "block": "minecraft:crimson_fungus"
         }
       ]
     },
-    "snippet/decorator/warped/bush",
+    {
+      "chance": 0.03,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": {
     "enabled": false
-  }
+  },
+  "structures": [
+    {
+      "placementId": "generated-bog-huts",
+      "structures": [
+        "generated/bog-hut/bog-hut"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 36,
+      "separation": 15,
+      "salt": 7322,
+      "allowWater": true
+    }
+  ]
 }

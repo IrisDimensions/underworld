@@ -65,6 +65,53 @@
     },
     "snippet/biome-palette/stone/blackstone-basalt-6-18"
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/red-desert/hoodoos"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/red-desert/yardang"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": false
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/remains/overgrown-bones"
+        ],
+        "chance": 0.005,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
   "customDerivitives": [
     {
       "id": "underworld_hot_mountain_cliffs_72b61a3b",
@@ -72,7 +119,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#161212",
-      "fogColor": "#685F70",
+      "fogColor": "#47646F",
       "waterColor": "#CD5E1C",
       "waterFogColor": "#4C2016",
       "grassColor": "#5D504C",
@@ -84,6 +131,38 @@
     }
   ],
   "decorators": [
+    {
+      "chance": 0.015,
+      "palette": [
+        {
+          "block": "minecraft:fire"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button[face=floor]"
+        }
+      ]
+    },
+    {
+      "chance": 0.25,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 20
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": {

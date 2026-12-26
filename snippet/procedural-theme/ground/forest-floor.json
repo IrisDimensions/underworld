@@ -1,0 +1,71 @@
+{
+  "name": "forest-floor",
+  "materials": [
+    {
+      "role": "rock",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:crimson_nylium",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:netherrack"
+          }
+        ]
+      }
+    },
+    {
+      "role": "tuft",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_roots",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:crimson_fungus"
+          }
+        ]
+      }
+    }
+  ]
+}

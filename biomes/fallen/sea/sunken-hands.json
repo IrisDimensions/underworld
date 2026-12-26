@@ -1,0 +1,167 @@
+{
+  "name": "Underworld Sea of Sunken Hands",
+  "color": "#93421C",
+  "rarity": 1,
+  "derivative": "minecraft:basalt_deltas",
+  "vanillaDerivative": "minecraft:basalt_deltas",
+  "customDerivitives": [
+    {
+      "id": "underworld_fallen_sunken_hands",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#1C0C08",
+      "fogColor": "#3A1A12",
+      "waterColor": "#E06A1C",
+      "waterFogColor": "#702408",
+      "grassColor": "#4E3A34",
+      "foliageColor": "#5A443C",
+      "ambientParticle": {
+        "particle": "minecraft:ash",
+        "rarity": 25
+      }
+    }
+  ],
+  "generators": [
+    {
+      "generator": "underwater",
+      "min": -30,
+      "max": -9
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 2,
+      "maxHeight": 3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:blackstone",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:soul_soil",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:basalt",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 3,
+      "maxHeight": 8,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:basalt",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:blackstone",
+          "weight": 3
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/fallen/coast/raised-claw",
+          "procedural/fallen/coast/towering-arm",
+          "procedural/fallen/coast/overhanging-claw",
+          "procedural/fallen/coast/sweeping-arm",
+          "procedural/fallen/coast/closing-claws"
+        ],
+        "chance": 0.07,
+        "separation": 56,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fallen/coast/limp-hand",
+          "procedural/fallen/coast/crooked-arm",
+          "procedural/fallen/coast/maimed-hand",
+          "procedural/fallen/coast/fingertips"
+        ],
+        "chance": 0.08,
+        "separation": 32,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fallen/coast/small-hands"
+        ],
+        "chance": 0.03,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fallen/coast/rib-cage",
+          "procedural/fallen/coast/beast-skull"
+        ],
+        "chance": 0.01,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
+  "entitySpawners": [
+    "nether/lava",
+    "nether/cave"
+  ],
+  "effects": [
+    {
+      "interval": 24000,
+      "sound": "minecraft:ambient.soul_sand_valley.mood",
+      "soundDistance": 8,
+      "volume": 3.0,
+      "minPitch": 0.3,
+      "maxPitch": 0.5,
+      "chance": 4
+    }
+  ]
+}

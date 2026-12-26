@@ -26,7 +26,121 @@
       ]
     }
   ],
-  "objects": [],
+  "objects": [
+    {
+      "place": [
+        "procedural/shipwrecks/sunken-cog",
+        "procedural/shipwrecks/sunken-galleon",
+        "procedural/shipwrecks/sunken-whaler"
+      ],
+      "chance": 0.0018,
+      "separation": 128,
+      "onwater": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 6
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/cold-town"
+      ],
+      "chance": 0.0009,
+      "separation": 128,
+      "onwater": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 4
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/cold-hamlet"
+      ],
+      "chance": 0.0017,
+      "separation": 128,
+      "onwater": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 5
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
   "decorators": [
     {
       "chance": 0.2,
@@ -59,7 +173,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#181414",
-      "fogColor": "#685F70",
+      "fogColor": "#45637A",
       "waterColor": "#BD5F27",
       "waterFogColor": "#4D190F",
       "grassColor": "#635652",
@@ -69,5 +183,60 @@
         "rarity": 45
       }
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/seabed/seabed-stones"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/reef/tube-sponge"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/seabed/black-smoker"
+        ],
+        "chance": 0.02,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

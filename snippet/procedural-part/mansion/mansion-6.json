@@ -1,0 +1,3989 @@
+{
+  "children": [
+    {
+      "density": 0,
+      "offset": {
+        "x": 5,
+        "y": -6,
+        "z": -7
+      },
+      "box": {
+        "width": 25,
+        "height": 5,
+        "depth": 11,
+        "walls": 1,
+        "floor": false
+      }
+    },
+    {
+      "density": 0,
+      "offset": {
+        "x": 5,
+        "y": -6,
+        "z": 6
+      },
+      "box": {
+        "width": 25,
+        "height": 6,
+        "depth": 16,
+        "walls": 1,
+        "floor": false
+      }
+    },
+    {
+      "offset": {
+        "y": -7
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "floor"
+          },
+          {
+            "symbol": "=",
+            "role": "roof"
+          },
+          {
+            "symbol": "+",
+            "role": "foundation"
+          },
+          {
+            "symbol": "%",
+            "role": "wall"
+          },
+          {
+            "symbol": "&",
+            "role": "beam"
+          },
+          {
+            "symbol": "@",
+            "role": "cellar"
+          },
+          {
+            "symbol": "$",
+            "role": "panel"
+          },
+          {
+            "symbol": "*",
+            "role": "frame"
+          },
+          {
+            "symbol": "^>v<",
+            "role": "roof",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "~",
+            "role": "stone"
+          },
+          {
+            "symbol": "|",
+            "role": "cobble"
+          },
+          {
+            "symbol": "/",
+            "role": "paper"
+          },
+          {
+            "symbol": "o",
+            "role": "paper2"
+          },
+          {
+            "symbol": "x",
+            "role": "frieze"
+          },
+          {
+            "symbol": "↑→↓←",
+            "role": "beam",
+            "turn": 0
+          },
+          {
+            "symbol": "n",
+            "role": "floor2"
+          },
+          {
+            "symbol": "m",
+            "role": "paper3"
+          },
+          {
+            "symbol": "w",
+            "role": "paper4"
+          },
+          {
+            "symbol": "b",
+            "role": "brick"
+          },
+          {
+            "symbol": "c",
+            "role": "glass",
+            "form": "PANE"
+          },
+          {
+            "symbol": "d",
+            "role": "trim"
+          },
+          {
+            "symbol": "f",
+            "role": "fence",
+            "form": "FENCE"
+          },
+          {
+            "symbol": "g",
+            "fixture": {
+              "block": "minecraft:bookshelf"
+            }
+          },
+          {
+            "symbol": "h",
+            "role": "rug"
+          },
+          {
+            "symbol": "⇑⇒⇓⇐",
+            "role": "trim",
+            "form": "STAIRS",
+            "upper": true
+          },
+          {
+            "symbol": "i",
+            "role": "parquet"
+          },
+          {
+            "symbol": "j",
+            "role": "glass2",
+            "form": "PANE"
+          },
+          {
+            "symbol": "k",
+            "role": "glass",
+            "form": "WHOLE"
+          },
+          {
+            "symbol": "l",
+            "role": "rug2"
+          },
+          {
+            "symbol": "p",
+            "fixture": {
+              "block": "minecraft:candle[candles=3,lit=true]"
+            }
+          },
+          {
+            "symbol": "q",
+            "role": "roof",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "△▷▽◁",
+            "role": "pave",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "⇧⇨⇩⇦",
+            "role": "wall_light",
+            "turn": 0
+          },
+          {
+            "symbol": "r",
+            "fixture": {
+              "block": "minecraft:iron_chain[axis=y]"
+            }
+          },
+          {
+            "symbol": "s",
+            "fixture": {
+              "block": "minecraft:ladder[facing=south]"
+            }
+          },
+          {
+            "symbol": "t",
+            "fixture": {
+              "block": "minecraft:cobweb"
+            }
+          },
+          {
+            "symbol": "u",
+            "role": "bars",
+            "form": "PANE"
+          },
+          {
+            "symbol": "⇡⇢⇣⇠",
+            "role": "trim",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "y",
+            "role": "pupil"
+          },
+          {
+            "symbol": "z",
+            "role": "hung_light"
+          },
+          {
+            "symbol": "A",
+            "fixture": {
+              "block": "minecraft:soul_soil"
+            }
+          },
+          {
+            "symbol": "B",
+            "fixture": {
+              "block": "minecraft:gray_carpet",
+              "marker": "mansion/vindicator"
+            }
+          },
+          {
+            "symbol": "C",
+            "role": "crest",
+            "form": "PANE"
+          },
+          {
+            "symbol": "D",
+            "role": "pave"
+          },
+          {
+            "symbol": "F",
+            "role": "pipe"
+          },
+          {
+            "symbol": "G",
+            "role": "log_pile"
+          },
+          {
+            "symbol": "↟↠↡↞",
+            "role": "furniture",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "H",
+            "fixture": {
+              "block": "minecraft:candle[candles=2,lit=true]"
+            }
+          },
+          {
+            "symbol": "I",
+            "fixture": {
+              "block": "minecraft:white_carpet"
+            }
+          },
+          {
+            "symbol": "J",
+            "fixture": {
+              "block": "minecraft:white_wool"
+            }
+          },
+          {
+            "symbol": "K",
+            "fixture": {
+              "block": "minecraft:chiseled_bookshelf[facing=south,slot_0_occupied=true,slot_2_occupied=true,slot_4_occupied=true]"
+            }
+          },
+          {
+            "symbol": "▴▸▾◂",
+            "role": "wall_flag",
+            "turn": 0
+          },
+          {
+            "symbol": "L",
+            "role": "horn"
+          },
+          {
+            "symbol": "M",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]"
+            }
+          },
+          {
+            "symbol": "O",
+            "fixture": {
+              "block": "minecraft:crimson_nylium"
+            }
+          },
+          {
+            "symbol": "P",
+            "fixture": {
+              "block": "minecraft:crimson_slab"
+            }
+          },
+          {
+            "symbol": "Q",
+            "fixture": {
+              "block": "minecraft:barrel[facing=south]"
+            }
+          },
+          {
+            "symbol": "R",
+            "role": "gold"
+          },
+          {
+            "symbol": "T",
+            "fixture": {
+              "block": "minecraft:chiseled_bookshelf[facing=south,slot_0_occupied=true,slot_1_occupied=true,slot_3_occupied=true]"
+            }
+          },
+          {
+            "symbol": "U",
+            "fixture": {
+              "block": "minecraft:nether_wart_block"
+            }
+          },
+          {
+            "symbol": "V",
+            "role": "brick",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "X",
+            "role": "frame",
+            "turn": 270
+          },
+          {
+            "symbol": "Y",
+            "role": "glass2",
+            "form": "WHOLE"
+          },
+          {
+            "symbol": "Z",
+            "role": "trim",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "0",
+            "fixture": {
+              "block": "minecraft:barrel[facing=east]"
+            }
+          },
+          {
+            "symbol": "1",
+            "role": "frame",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "2",
+            "role": "trim",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "3",
+            "fixture": {
+              "block": "minecraft:barrel[facing=north]"
+            }
+          },
+          {
+            "symbol": "4",
+            "fixture": {
+              "block": "minecraft:brown_wool"
+            }
+          },
+          {
+            "symbol": "5",
+            "fixture": {
+              "block": "minecraft:crimson_fungus"
+            }
+          },
+          {
+            "symbol": "6",
+            "fixture": {
+              "block": "minecraft:soul_sand"
+            }
+          },
+          {
+            "symbol": "7",
+            "role": "glass"
+          },
+          {
+            "symbol": "8",
+            "fixture": {
+              "block": "minecraft:barrel"
+            }
+          },
+          {
+            "symbol": "9",
+            "fixture": {
+              "block": "minecraft:chiseled_bookshelf[facing=north,slot_0_occupied=true,slot_1_occupied=true,slot_3_occupied=true]"
+            }
+          },
+          {
+            "symbol": "à",
+            "fixture": {
+              "block": "minecraft:lava_cauldron"
+            }
+          },
+          {
+            "symbol": "á",
+            "fixture": {
+              "block": "minecraft:light_gray_wool"
+            }
+          },
+          {
+            "symbol": "â",
+            "fixture": {
+              "block": "minecraft:candle[candles=4,lit=true]"
+            }
+          },
+          {
+            "symbol": "ã",
+            "fixture": {
+              "block": "minecraft:chiseled_bookshelf[facing=east,slot_0_occupied=true,slot_1_occupied=true,slot_3_occupied=true]"
+            }
+          },
+          {
+            "symbol": "ä",
+            "fixture": {
+              "block": "minecraft:chiseled_bookshelf[facing=west,slot_0_occupied=true,slot_1_occupied=true,slot_3_occupied=true]"
+            }
+          },
+          {
+            "symbol": "å",
+            "fixture": {
+              "block": "minecraft:flower_pot"
+            }
+          },
+          {
+            "symbol": "æ",
+            "fixture": {
+              "block": "minecraft:polished_blackstone_stairs[facing=west]"
+            }
+          },
+          {
+            "symbol": "ç",
+            "fixture": {
+              "block": "minecraft:yellow_carpet"
+            }
+          },
+          {
+            "symbol": "▲▶▼◀",
+            "role": "door",
+            "form": "DOOR"
+          },
+          {
+            "symbol": "∧⊳∨⊲",
+            "role": "door",
+            "form": "DOOR",
+            "upper": true
+          },
+          {
+            "symbol": "è",
+            "fixture": {
+              "block": "minecraft:gravel"
+            }
+          },
+          {
+            "symbol": "é",
+            "fixture": {
+              "block": "minecraft:obsidian"
+            }
+          },
+          {
+            "symbol": "ê",
+            "fixture": {
+              "block": "minecraft:polished_blackstone_stairs[facing=south]"
+            }
+          },
+          {
+            "symbol": "ë",
+            "fixture": {
+              "block": "minecraft:potted_warped_roots"
+            }
+          },
+          {
+            "symbol": "ì",
+            "fixture": {
+              "block": "minecraft:target"
+            }
+          },
+          {
+            "symbol": "í",
+            "fixture": {
+              "block": "minecraft:warped_fungus"
+            }
+          },
+          {
+            "symbol": "î",
+            "role": "cloth"
+          },
+          {
+            "symbol": "ï",
+            "role": "frame",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "ð",
+            "role": "shelf",
+            "turn": 180
+          },
+          {
+            "symbol": "ñ",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]",
+              "loot": [
+                "mansion/stores"
+              ]
+            }
+          },
+          {
+            "symbol": "ò",
+            "fixture": {
+              "block": "minecraft:chest[facing=north]",
+              "loot": [
+                "minecraft:chests/bastion_other"
+              ]
+            }
+          },
+          {
+            "symbol": "ó",
+            "fixture": {
+              "block": "minecraft:potted_crimson_fungus"
+            }
+          },
+          {
+            "symbol": "ô",
+            "role": "shelf",
+            "turn": 0
+          },
+          {
+            "symbol": "õ",
+            "fixture": {
+              "block": "minecraft:brewing_stand"
+            }
+          },
+          {
+            "symbol": "ö",
+            "fixture": {
+              "block": "minecraft:gray_carpet"
+            }
+          },
+          {
+            "symbol": "ø",
+            "fixture": {
+              "block": "minecraft:gray_wool"
+            }
+          },
+          {
+            "symbol": "ù",
+            "fixture": {
+              "block": "minecraft:nether_wart[age=2]"
+            }
+          },
+          {
+            "symbol": "ú",
+            "fixture": {
+              "block": "minecraft:nether_wart[age=3]"
+            }
+          },
+          {
+            "symbol": "û",
+            "fixture": {
+              "block": "minecraft:potted_wither_rose"
+            }
+          },
+          {
+            "symbol": "ü",
+            "fixture": {
+              "block": "minecraft:red_wool"
+            }
+          },
+          {
+            "symbol": "ý",
+            "fixture": {
+              "block": "minecraft:soul_campfire[lit=true]"
+            }
+          },
+          {
+            "symbol": "þ",
+            "fixture": {
+              "block": "minecraft:warped_roots"
+            }
+          },
+          {
+            "symbol": "ÿ",
+            "role": "brick",
+            "form": "WALL"
+          },
+          {
+            "symbol": "Ā",
+            "role": "fence",
+            "form": "FENCE_GATE",
+            "turn": 0
+          },
+          {
+            "symbol": "ā",
+            "role": "foundation",
+            "form": "STAIRS",
+            "turn": 180
+          },
+          {
+            "symbol": "Ă",
+            "role": "gilt"
+          },
+          {
+            "symbol": "ă",
+            "role": "shelf",
+            "turn": 90
+          },
+          {
+            "symbol": "Ą",
+            "fixture": {
+              "block": "minecraft:barrel[facing=west]"
+            }
+          },
+          {
+            "symbol": "ą",
+            "fixture": {
+              "block": "minecraft:cake"
+            }
+          },
+          {
+            "symbol": "Ć",
+            "fixture": {
+              "block": "minecraft:candle[candles=1,lit=true]"
+            }
+          },
+          {
+            "symbol": "ć",
+            "fixture": {
+              "block": "minecraft:cauldron"
+            }
+          },
+          {
+            "symbol": "Ĉ",
+            "fixture": {
+              "block": "minecraft:potted_crimson_roots"
+            }
+          },
+          {
+            "symbol": "ĉ",
+            "fixture": {
+              "block": "minecraft:potted_warped_fungus"
+            }
+          },
+          {
+            "symbol": "Ċ",
+            "fixture": {
+              "block": "minecraft:barrel[facing=south]",
+              "loot": [
+                "mansion/stores"
+              ]
+            }
+          },
+          {
+            "symbol": "ċ",
+            "fixture": {
+              "block": "minecraft:brown_carpet"
+            }
+          },
+          {
+            "symbol": "Č",
+            "fixture": {
+              "block": "minecraft:carved_pumpkin[facing=west]"
+            }
+          },
+          {
+            "symbol": "č",
+            "fixture": {
+              "block": "minecraft:gold_block"
+            }
+          },
+          {
+            "symbol": "Ď",
+            "fixture": {
+              "block": "minecraft:gray_carpet",
+              "marker": "mansion/evoker"
+            }
+          },
+          {
+            "symbol": "ď",
+            "fixture": {
+              "block": "minecraft:gray_carpet",
+              "marker": "mansion/witch"
+            }
+          },
+          {
+            "symbol": "Đ",
+            "fixture": {
+              "block": "minecraft:lightning_rod[facing=up]"
+            }
+          },
+          {
+            "symbol": "đ",
+            "fixture": {
+              "block": "minecraft:loom[facing=west]"
+            }
+          },
+          {
+            "symbol": "Ē",
+            "fixture": {
+              "block": "minecraft:orange_wool"
+            }
+          },
+          {
+            "symbol": "ē",
+            "fixture": {
+              "block": "minecraft:potted_dead_bush"
+            }
+          },
+          {
+            "symbol": "Ĕ",
+            "fixture": {
+              "block": "minecraft:purple_carpet"
+            }
+          },
+          {
+            "symbol": "ĕ",
+            "role": "cloth2"
+          },
+          {
+            "symbol": "Ė",
+            "role": "foundation",
+            "form": "STAIRS",
+            "turn": 0
+          },
+          {
+            "symbol": "ė",
+            "role": "foundation",
+            "form": "STAIRS",
+            "turn": 270
+          },
+          {
+            "symbol": "Ę",
+            "role": "foundation",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "ę",
+            "role": "shelf",
+            "turn": 270
+          },
+          {
+            "symbol": "Ě",
+            "fixture": {
+              "block": "minecraft:barrel[facing=east]",
+              "loot": [
+                "mansion/stores"
+              ]
+            }
+          },
+          {
+            "symbol": "ě",
+            "fixture": {
+              "block": "minecraft:bone_block[axis=x]"
+            }
+          },
+          {
+            "symbol": "Ĝ",
+            "fixture": {
+              "block": "minecraft:chest[facing=south]",
+              "loot": [
+                "mansion/hoard"
+              ]
+            }
+          },
+          {
+            "symbol": "ĝ",
+            "fixture": {
+              "block": "minecraft:lectern[facing=north]"
+            }
+          },
+          {
+            "symbol": "Ğ",
+            "fixture": {
+              "block": "minecraft:lectern[facing=south]"
+            }
+          },
+          {
+            "symbol": "ğ",
+            "fixture": {
+              "block": "minecraft:lime_wool"
+            }
+          },
+          {
+            "symbol": "Ġ",
+            "fixture": {
+              "block": "minecraft:note_block"
+            }
+          },
+          {
+            "symbol": "ġ",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=6]"
+            }
+          },
+          {
+            "symbol": "Ģ",
+            "fixture": {
+              "block": "minecraft:yellow_wool"
+            }
+          },
+          {
+            "symbol": "ģ",
+            "fixture": {
+              "block": "minecraft:anvil[facing=east]"
+            }
+          },
+          {
+            "symbol": "Ĥ",
+            "fixture": {
+              "block": "minecraft:black_wool"
+            }
+          },
+          {
+            "symbol": "ĥ",
+            "fixture": {
+              "block": "minecraft:cartography_table"
+            }
+          },
+          {
+            "symbol": "Ħ",
+            "fixture": {
+              "block": "minecraft:chest[facing=south]",
+              "loot": [
+                "mansion/stores"
+              ]
+            }
+          },
+          {
+            "symbol": "ħ",
+            "fixture": {
+              "block": "minecraft:chest[facing=west]",
+              "loot": [
+                "minecraft:chests/bastion_other"
+              ]
+            }
+          },
+          {
+            "symbol": "Ĩ",
+            "fixture": {
+              "block": "minecraft:crafting_table"
+            }
+          },
+          {
+            "symbol": "ĩ",
+            "fixture": {
+              "block": "minecraft:crimson_roots"
+            }
+          },
+          {
+            "symbol": "Ī",
+            "fixture": {
+              "block": "minecraft:crimson_trapdoor[facing=south,half=bottom,open=true]"
+            }
+          },
+          {
+            "symbol": "ī",
+            "fixture": {
+              "block": "minecraft:crimson_trapdoor[facing=south,half=top,open=true]"
+            }
+          },
+          {
+            "symbol": "Ĭ",
+            "fixture": {
+              "block": "minecraft:cyan_wool"
+            }
+          },
+          {
+            "symbol": "ĭ",
+            "fixture": {
+              "block": "minecraft:fletching_table"
+            }
+          },
+          {
+            "symbol": "Į",
+            "fixture": {
+              "block": "minecraft:grindstone[face=floor,facing=south]"
+            }
+          },
+          {
+            "symbol": "į",
+            "fixture": {
+              "block": "minecraft:jukebox"
+            }
+          },
+          {
+            "symbol": "İ",
+            "fixture": {
+              "block": "minecraft:lectern[facing=west]"
+            }
+          },
+          {
+            "symbol": "ı",
+            "fixture": {
+              "block": "minecraft:lightning_rod[facing=east]"
+            }
+          },
+          {
+            "symbol": "Ĳ",
+            "fixture": {
+              "block": "minecraft:lightning_rod[facing=west]"
+            }
+          },
+          {
+            "symbol": "ĳ",
+            "fixture": {
+              "block": "minecraft:loom[facing=south]"
+            }
+          },
+          {
+            "symbol": "Ĵ",
+            "fixture": {
+              "block": "minecraft:magma_block"
+            }
+          },
+          {
+            "symbol": "ĵ",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=11]"
+            }
+          },
+          {
+            "symbol": "Ķ",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=13]"
+            }
+          },
+          {
+            "symbol": "ķ",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=5]"
+            }
+          },
+          {
+            "symbol": "ĸ",
+            "fixture": {
+              "block": "minecraft:pink_wool"
+            }
+          },
+          {
+            "symbol": "Ĺ",
+            "fixture": {
+              "block": "minecraft:polished_blackstone_stairs[facing=east]"
+            }
+          },
+          {
+            "symbol": "ĺ",
+            "fixture": {
+              "block": "minecraft:smithing_table"
+            }
+          },
+          {
+            "symbol": "Ļ",
+            "role": "light"
+          },
+          {
+            "symbol": "ļ",
+            "fixture": {
+              "block": "minecraft:barrel[facing=west]",
+              "loot": [
+                "mansion/stores"
+              ]
+            }
+          },
+          {
+            "symbol": "Ľ",
+            "fixture": {
+              "block": "minecraft:black_carpet",
+              "marker": "mansion/evoker"
+            }
+          },
+          {
+            "symbol": "ľ",
+            "fixture": {
+              "block": "minecraft:black_carpet",
+              "marker": "mansion/master"
+            }
+          },
+          {
+            "symbol": "Ŀ",
+            "fixture": {
+              "block": "minecraft:blast_furnace[facing=east,lit=true]"
+            }
+          },
+          {
+            "symbol": "ŀ",
+            "fixture": {
+              "block": "minecraft:blue_carpet"
+            }
+          },
+          {
+            "symbol": "Ł",
+            "fixture": {
+              "block": "minecraft:blue_wool"
+            }
+          },
+          {
+            "symbol": "ł",
+            "fixture": {
+              "block": "minecraft:bone_block[axis=z]"
+            }
+          },
+          {
+            "symbol": "Ń",
+            "fixture": {
+              "block": "minecraft:brown_carpet",
+              "marker": "mansion/beast"
+            }
+          },
+          {
+            "symbol": "ń",
+            "fixture": {
+              "block": "minecraft:chest[facing=north]",
+              "loot": [
+                "minecraft:chests/stronghold_library",
+                "minecraft:chests/bastion_other"
+              ]
+            }
+          },
+          {
+            "symbol": "Ņ",
+            "fixture": {
+              "block": "minecraft:chest[facing=south]",
+              "loot": [
+                "minecraft:chests/bastion_other"
+              ]
+            }
+          },
+          {
+            "symbol": "ņ",
+            "fixture": {
+              "block": "minecraft:enchanting_table"
+            }
+          },
+          {
+            "symbol": "Ň",
+            "fixture": {
+              "block": "minecraft:furnace[facing=east,lit=true]"
+            }
+          },
+          {
+            "symbol": "ň",
+            "fixture": {
+              "block": "minecraft:furnace[facing=north,lit=true]"
+            }
+          },
+          {
+            "symbol": "ŉ",
+            "fixture": {
+              "block": "minecraft:gray_carpet",
+              "marker": "mansion/illusioner"
+            }
+          },
+          {
+            "symbol": "Ŋ",
+            "fixture": {
+              "block": "minecraft:lectern[facing=east]"
+            }
+          },
+          {
+            "symbol": "ŋ",
+            "fixture": {
+              "block": "minecraft:orange_carpet"
+            }
+          },
+          {
+            "symbol": "Ō",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=10]"
+            }
+          },
+          {
+            "symbol": "ō",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=12]"
+            }
+          },
+          {
+            "symbol": "Ŏ",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=14]"
+            }
+          },
+          {
+            "symbol": "ŏ",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=15]"
+            }
+          },
+          {
+            "symbol": "Ő",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=2]"
+            }
+          },
+          {
+            "symbol": "ő",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=3]"
+            }
+          },
+          {
+            "symbol": "Œ",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=7]"
+            }
+          },
+          {
+            "symbol": "œ",
+            "fixture": {
+              "block": "minecraft:polished_blackstone_stairs[facing=north]"
+            }
+          },
+          {
+            "symbol": "Ŕ",
+            "fixture": {
+              "block": "minecraft:purple_wool"
+            }
+          },
+          {
+            "symbol": "ŕ",
+            "fixture": {
+              "block": "minecraft:red_carpet"
+            }
+          },
+          {
+            "symbol": "Ŗ",
+            "fixture": {
+              "block": "minecraft:smoker[facing=east,lit=true]"
+            }
+          },
+          {
+            "symbol": "ŗ",
+            "fixture": {
+              "block": "minecraft:smoker[facing=north,lit=true]"
+            }
+          },
+          {
+            "symbol": "Ř",
+            "role": "floor",
+            "form": "SLAB"
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "                                                         ",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "                     |||+||||+||||+||||+||||+|",
+              "                     +||||+||||+||||+||||+||||",
+              "                     ||+||||+||||+||||+||||+||",
+              "                     ||||+||||+||||+||||+||||+",
+              "                     |+||||+||||+||||+||||+|||",
+              "                     |||+||||+||||+||||+||||+|",
+              "                     +||||+||||+||||+||||+||||",
+              "                     ||+||||+||||+||||+||||+||",
+              "                     ||||+||||+||||+||||+||||+",
+              "                     |+||||+||||+||||+||||+|||",
+              "                     |||+||||+||||+||||+||||+|",
+              "                     +||||+||||+||||+||||+||||",
+              "                     ||+||||+||||+||||+||||+||",
+              "                     ||||+||||+||||+||||+||||+",
+              "                     |+||||+||||+||||+||||+|||",
+              "                     |||+||||+||||+||||+||||+|",
+              "                     +||||+||||+||||+||||+||||",
+              "                     ||+||||+||||+||||+||||+||",
+              "                     ||||+||||+||||+||||+||||+",
+              "                     |+||||+||||+||||+||||+|||",
+              "                     |||+||||+||||+||||+||||+|",
+              "                     +||||+||||+||||+||||+||||",
+              "                     ||+||||+||||+||||+||||+||",
+              "                     ||||+||||+||||+||||+||||+",
+              "                     |+||||+||||+||||+||||+|||",
+              "                     |||+||||+||||+||||+||||+|",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "right": 21,
+            "out": 9,
+            "rows": [
+              "@@@@@@@@@@@@@@@@@@@@@@@@@",
+              "@ GG GG ĊĊQĊ QQ  ŅUM$⇠ñG@",
+              "@                      G@",
+              "@ć                      @",
+              "@M   *         *    *   @",
+              "@M                     G@",
+              "@U    B                G@",
+              "@                       @",
+              "@0                      @",
+              "@4MU   ć$     3Zá3 GGñ f@",
+              "@@@@@@@@@*▲*@@@@@@@@@@@@@",
+              "@      $ f   $     Ħ  *f@",
+              "@ lllllllllllllllllllll @",
+              "@f    * f               @",
+              "@@@@@@@@@@@$$Ī$$@@@*   *@",
+              "@    4⇠GG Z   @         @",
+              "@            d@         @",
+              "@            M@ ▽▽$     @",
+              "@B            @ $$$     @",
+              "@     éké    á@ $$$     @",
+              "@č    kĜk     @ $$$     @",
+              "@     éĀé     @         @",
+              "@            f@         @",
+              "@            8@         @",
+              "@ f ò B   ⇢$ č@         @",
+              "@@@@@@@@@@@@@@@@@@@@@@@@@"
+            ]
+          },
+          {
+            "right": 21,
+            "out": 9,
+            "rows": [
+              "@@@@@@@@@@@@@@@@@@@@@@@@@",
+              "@  G  G QĊ4Q Q4    QH   @",
+              "@                      G@",
+              "@                       @",
+              "@    *         *    *   @",
+              "@$                      @",
+              "@                      G@",
+              "@                       @",
+              "@0                      @",
+              "@03           áå43 G   ó@",
+              "@@@@@@@@@*∧*@@@@@@@@@@@@@",
+              "@      Q ë   Q        7ë@",
+              "@                       @",
+              "@Ĉ    7 ē               @",
+              "@@@@@@@@@@@$$ī$$@@@*   *@",
+              "@    H  G å   @         @",
+              "@             @         @",
+              "@            Ř@   f     @",
+              "@             @ ▽▽$     @",
+              "@     kkk    Ą@ $$$     @",
+              "@Ć    k k     @ $$$     @",
+              "@     kĀk     @         @",
+              "@            Ĉ@         @",
+              "@             @         @",
+              "@ ë        H Ć@         @",
+              "@@@@@@@@@@@@@@@@@@@@@@@@@"
+            ]
+          },
+          {
+            "right": 21,
+            "out": 9,
+            "rows": [
+              "@@@@@@@@@@@@@@@@@@@@@@@@@",
+              "@    ⇧  4Q$Q QQ⇧       ⇧@",
+              "@                       @",
+              "@⇦                      @",
+              "@    *         *    *   @",
+              "@                       @",
+              "@                       @",
+              "@                       @",
+              "@$                     ⇨@",
+              "@$   ⇩         ⇩        @",
+              "@@@@@@@@@*d*@@@@@@@@@@@@@",
+              "@  ⇧    ⇧    ⇧    ⇧   R⇧@",
+              "@                       @",
+              "@⇦    R ⇩    ⇩    ⇩    ⇨@",
+              "@@@@@@@@@@@@@$@@@@@*   *@",
+              "@   ⇧      ⇧  @         @",
+              "@             @         @",
+              "@             @         @",
+              "@             @   f     @",
+              "@     kkk     @ ▽▽$     @",
+              "@     kkk     @ $$$     @",
+              "@     kkk    ⇨@         @",
+              "@             @         @",
+              "@⇦            @         @",
+              "@         ⇩   @         @",
+              "@@@@@@@@@@@@@@@@@@@@@@@@@"
+            ]
+          },
+          {
+            "right": 21,
+            "out": 9,
+            "rows": [
+              "@@@@@@@@@@@@@@@@@@@@@@@@@",
+              "@                       @",
+              "@                       @",
+              "@         f             @",
+              "@    *   f*f   *f   *   @",
+              "@         f    f*f      @",
+              "@               f       @",
+              "@                       @",
+              "@                      ▸@",
+              "@          ▾          ▾ @",
+              "@@@@@@@@@@@@@@@@@@@@@@@@@",
+              "@▴  ▴z                ⇡ @",
+              "@ z   z     z           @",
+              "@ z   ⇣ z       ▾      ▸@",
+              "@@@@@@@@@@@@@@@@@@@*⇐ ⇒*@",
+              "@   ▴  ▴      @         @",
+              "@             @         @",
+              "@             @         @",
+              "@           f @         @",
+              "@          f*f@   f     @",
+              "@           f @ ▽▽$ 1   @",
+              "@◂            @ ####### @",
+              "@             @ ####### @",
+              "@◂            @         @",
+              "@           ▾ @         @",
+              "@@@@@@@@@@@@@@@@@@@@@@@@@"
+            ]
+          },
+          {
+            "right": 21,
+            "out": 9,
+            "rows": [
+              "@@@@@@@@@@@@@@@@@@@@@@@@@",
+              "@                       @",
+              "@  t                    @",
+              "@      t  p             @",
+              "@    *   prp   *p   *   @",
+              "@      t  p    prp      @",
+              "@               p       @",
+              "@                       @",
+              "@                    t  @",
+              "@                       @",
+              "@@@@@@@@@@@@@@@@@@@@@@@@@",
+              "@    r                  @",
+              "@ r   r     r           @",
+              "@ r     r               @",
+              "@@@@@@@@@@@@@@@@@@@*XXX*@",
+              "@             @         @",
+              "@             @         @",
+              "@             @         @",
+              "@    t      p @         @",
+              "@t         prp@     1⇓⇓ @",
+              "@     t     p @   f f△△ @",
+              "@             @         @",
+              "@             @         @",
+              "@             @         @",
+              "@             @         @",
+              "@@@@@@@@@@@@@@@@@@@@@@@@@"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 7,
+            "rows": [
+              "       ++                      +",
+              "   +++++++++++++++++++++++++++++++++++++++",
+              "  +++++++++++++++@@@@@@@@@@@@@@@@@@@@@@@@@+",
+              " ++++++++++++++++@@&@@@@&@@@@&@@@@&@@@@&@@+",
+              "+++++++++++++++++@&&&&&&&&&&&&&&&&&&&&&&&@+",
+              "+++++++++++++++++@@&@@@@&@@@@&@@@@&@@@@&@@+",
+              "+++++++++++++++++@@&@@@@&@@@@&@@@@&@@@@&@@+",
+              "+++++++++++++++++@@&@@@@&@@@@&@@@@&@@@@&@@+",
+              "+++++++++++++++++@@&@@@@&@@@@&@@@@&@@@@&@@+",
+              " ++++++++++++++++@&&&&&&&&&&&&&&&&&&&&&&&@+",
+              "  +++++++++++++++@@&@@@@&@@@@&@@@@&@@@@&@@+",
+              "   ++++++++++++++@@&@@@@&@@@@&@@@@&@@@@&@@+",
+              "     ++++++++++++@@@@@@@@@@@@@@@@@@@@@@@@@++",
+              "      +++++++++++@@&@@@@&@@@@&@@@@&@@@@&@@+",
+              "      +++++++++++@&&&&&&&&&&&&&&&&&&&&&&&@+",
+              "      +++++++++++@@&@@@@&@@@@&@@@@&@@@@&@@+",
+              "     ++++++++++++@@@@@@@@@@@@@@@@@@@@@@@@@++",
+              "      +++++++++++@@&@@@@&@@@@&@@@@&@@@@&@@+",
+              "      +++++++++++@@&@@@@&@@@@&@@@       @@+",
+              "      +++++++++++@&&&&&&&&&&&&&@&       &@+",
+              "      +++++++++++@@&@@@@&@@@@&@@@    1⇓⇓@@+",
+              "      +++++++++++@@&@@@@&@@@@&@@@    f△△@@+",
+              "      +++++++++++@@&@@@@&@@@@&@@@       @@+",
+              "      +++++++++++@@&@@@@&@@@@&@@@       @@+",
+              "      +++++++++++@&&&&&&&&&&&&&@&       &@+",
+              "      +++++++++++@@&@@@@&@@@@&@@@@&@@@@&@@+",
+              "      +++++++++++@@&@@@@&@@@@&@@@@&@⇩@@&@@+",
+              "      +++++++++++@@@@@@@@@@@@@@@@@@@@@@@@@+",
+              "       +++++++++++++++++++++++++++++++++++",
+              "                 +  +++++++++  +",
+              "                    +++++++++",
+              "                    +++++++++",
+              "                    +++++++++",
+              "                     +++++++",
+              "                     +++++++"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 7,
+            "rows": [
+              "       ++                      +",
+              "   +++++++++++++++++++++++++++++++++++++++",
+              "  +++++++++++++++++++++++++++++++++++++++++",
+              " ++++++++++++++++++++++++++++++++++++++++++",
+              "+++++++++++++++++++++++++++++++++++++++++++",
+              "+++++++++++++++++++++++++++++++++++++++++++",
+              "+++++++++++++++++++++++++++++++++++++++++++",
+              "+++++++++++++++++++++++++++++++++++++++++++",
+              "+++++++++++++++++++++++++++++++++++++++++++",
+              " ++++++++++++++++++++++++++++++++++++++++++",
+              "  +++++++++++++++++++++++++++++++++++++++++",
+              "   ++++++++++++++++++++++++++++++++++++++++",
+              "     +++++++++++++++++++++++++++++++++++++++",
+              "      +++++++++++++++++++++++++++++++++++++",
+              "      +++++++++++++++++++++++++++++++++++++",
+              "      +++++++++++++++++++++++++++++++++++++",
+              "     +++++++++++++++++++++++++++++++++++++++",
+              "      +++++++++++++++++++++++++++++++++++++",
+              "      +++++++++++++++++++++++++++       +++",
+              "      +++++++++++++++++++++++++++    1⇓⇓+++",
+              "      +++++++++++++++++++++++++++    f△△+++",
+              "      +++++++++++++++++++++++++++       +++",
+              "      +++++++++++++++++++++++++++       +++",
+              "      +++++++++++++++++++++++++++       +++",
+              "      +++++++++++++++++++++++++++       +++",
+              "      +++++++++++++++++++++++++++++++++++++",
+              "      +++++++++++++++++++++++++++++++++++++",
+              "      +++++++++++++++++++++++++++++++++++++",
+              "       +++++++++++++++++++++++++++++++++++",
+              "                 +  +++++++++  +",
+              "                    +++++++++",
+              "                    +++++++++",
+              "                    +++++++++",
+              "                     +++++++",
+              "                     +△△△△△+"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 7,
+            "rows": [
+              "       ++                      +",
+              "   +++++++++++++++++++++++++++++++++++++++",
+              "  +←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←+",
+              " +←↑n#n###i#i#i#i#i#i#i#i#i#i#i#n#n#n#n#n↑+",
+              "+←↑n#n#n###i#i#i#i#i#i#i#i#i#i###n#n#n#n#↑+",
+              "+↑n#n#n#n#i#i#i#i#i#i#i#i#i#i#i#n#n#n#n#n↑+",
+              "+↑#n#n#n###i#i#i#i#i#i#i#i#i#i###n#n#n#n#↑+",
+              "+↑n#n#n#n#i#i#i#i#i#i#i#i#i#i#i#n#n#n#n#n↑+",
+              "+←↑n#n#n###i#i#i#i#i#i#i#i#i#i###n#n#n#n#↑+",
+              " +←↑n#n###i#i#i#i#i#i#i#i#i#i#i#n#n#n#n#n↑+",
+              "  +←←←←↑#i#i#i#i#i#i#i#i#i#i#i###n#n#n#n#↑+",
+              "   ++++↑i#i#i#i#i#i#i#i#i#i#i#i#n#n#n#n#n↑+",
+              "     ++↑#################################↑++",
+              "      +↑n###n###n###n###n###n###n###n###n↑+",
+              "      +↑nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn↑+",
+              "      +↑n###n###n###n###n###n###n###n###n↑+",
+              "     ++↑#################################↑++",
+              "      +↑n#n#n#n#n#i#i#i#i#i#i#i#n#n#n#n#n↑+",
+              "      +↑#n#n#n#n##ninininininin##########↑+",
+              "      +↑n#n#n#n#n#i#i#i#i#i#i#i#n#####△△n↑+",
+              "      +↑#n#n#n#n###ini#ini#ini######    #↑+",
+              "      +↑n#n#n#n#n#i#i#i#i#i#i#i#n###    n↑+",
+              "      +↑#n#n#n#n##ninininininin#####    #↑+",
+              "      +↑n#n#n#n#n#i#i#i#i#i#i#i#n       n↑+",
+              "      +↑#n#n#n#n###ini#ini#ini###       #↑+",
+              "      +↑n#n#n#n#n#i#i#i#i#i#i#i#n#n#n#n#n↑+",
+              "      +↑#n#n#n#n##ninininininin##n#n#n#n#↑+",
+              "      +←←←←←←←←←←←←←←←*DDD*←←←←←←←←←←←←←←←+",
+              "       ++++++++++++++DDDDDDD++++++++++++++",
+              "                 +  +DDDDDDD+  +",
+              "                    +DDDDDDD+",
+              "                    +DDDDDDD+",
+              "                    +++++++++",
+              "                     +△△△△△+",
+              "                     Ļ     Ļ"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 7,
+            "rows": [
+              "       ++                      +",
+              "   + +++++ ++ ++ ++ ++ ++ ++ +++++ ++ ++ +",
+              "  ++++++++++++++++++++++++++++++++++++++++",
+              " +++OOO$$f f   $↟↟↟$ 8$↟↟↟$  f$$$ď     Ĩd++",
+              "+++ AOO $$                    $$         ++",
+              " +   OO Ĵ$  B                 $$    $    +d",
+              "++O  *   *  *   B     *    * Ġ$$Ŗ  ↞Z↠  Ĩ++",
+              "++A  s A ▶      ŉ            Ġ$$Ň   Z   d++",
+              " ++à   O$*$                  Ġ$$à  ↞Z↠   +",
+              " +++òAO$$                     $$    $    ++",
+              "  ++++++$                     $$        Ą++",
+              "    ++ +   f +GýG+$↡↡↡$$↡↡↡$  $$ ŗňà    ļ+",
+              "     +++$*▲*$$$$$$$$$$$$$$$$$$$$$$$$*▲*$$+++",
+              "      ++   *       f $   f  f    Ħ       ++",
+              "       + hhhhhhhhBhhhhhhhhhhhhhhhhhhhBhh +",
+              "      ++  $                *     f       ++",
+              "     +++$$$$$$*▼**   *$$$$$$$$$$$*   *$$$+++",
+              "       +* ğĢ ĳĳ  $   $$$$$$$$ $$         +",
+              "      ++$       đ$   $$$$$$$  ↠$         ++",
+              "      ++Ě hhhhh đ$f  $$$$$$$  ↠$ ▽▽$ff   ++",
+              "       +  hIŀlh  $$  $$$$$$$  $$ $$$     +",
+              "      ++  hŋŕlh  $*  $$$$$$$  f$ $$$     ++",
+              "      ++$ hlllh Ĥ$   $$ddd$$   $ $$$     ++",
+              "       +↞ hlllh J$$ B*△△△△△*   $         +",
+              "      ++↞ hhhhh Ē$↞  *lhhhl*   $         ++",
+              "      ++$       ü$↞   lhhhl   $$         ++",
+              "       +  ŁJ  òĒĢ$$   lhhhlf B8$         +",
+              "      ++++++++++++++++*▼▼▼*++++++++++++++++",
+              "        ++ ++ ++ ++ *       *+++++ ++ ++ +",
+              "                 +  f       f  +",
+              "                    f       f",
+              "                    f       f",
+              "                    *       *"
+            ]
+          },
+          {
+            "right": 5,
+            "out": 7,
+            "rows": [
+              "      āā                      ā",
+              "      ++   ⇓⇓⇓    ⇓⇓⇓    ⇓⇓⇓  +   ⇓⇓⇓",
+              "  ~~c~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~",
+              " ~~þ5í/mû ë        ⇧      ⇧ ëFmQ       ą~",
+              "~~ í5þ mm                    Fm         ~**",
+              "~   í5  m                    Fm    â    ~**",
+              "cþ  *   *  *         *    *  Fm    å    ~**",
+              "~5  s þ ⊳                    Fm    Ć   ą~⇐",
+              "~~    ĩm*ą                   Fm         ~⇐",
+              " ~~ 55mm                     Fm         ~",
+              "  ~~c~~ą                     Fm        á~",
+              "      ~   ó +   +            Fm        $~",
+              "    Ę+~m*∧*mmmmmmmmmmmmmmmmmmmmwwww*∧*ww~+ė",
+              "      ~   7       Ĉ Q   Ĉ  û            ~",
+              "     ⇒~⇦                                ~⇐",
+              "      ~  3                7     ë       ~",
+              "    Ę+~oooooo*∨**   *$$$$$$mmmmm*   *mmm~+ė",
+              "      ~7  Ĭ     o   $$$$$$$Q  m         ~",
+              "      ~$        o   $$$$$$$   m         ~",
+              "      ~0        oē  $$$$$$$   m   f     ~",
+              "     ⇒~         o0  $$$$$$$   m ▽▽$     ~⇐",
+              "     ⇒~         o7  $$ddd$$  ëm $$$     ~⇐",
+              "     ⇒~         o   *△△△△△*   m $$$     ~⇐",
+              "      ~        ğo   f     f   m         ~",
+              "      ~         o   *     *   m         ~",
+              "      ~        Jo            Ąm         ~",
+              "      ~  Ģ ⇩  Ĥ o         ó   m         ~",
+              "      ~~~~~~~~~~~~~~~*∨∨∨*~~~~~~~~~~~~~~~",
+              "          ⇑⇑⇑   +  *       *  +",
+              "                Ė             Ė",
+              "",
+              "",
+              "                   *       *"
+            ]
+          },
+          {
+            "right": 5,
+            "out": 8,
+            "rows": [
+              "      ++                      +",
+              "  ~~j~~~~~*cjc*~~*cjc*~~*cjc*~~~~*cjc*~~~",
+              " ~~   /m ⇧                   Fmę       ô~d",
+              "~~     mm                    Fm         ~dd",
+              "~      ⇧m                    Fm        d~ddd",
+              "j   *   *  *         *    *  Fm⇦        cdd",
+              "~   s   d                    Fm         jd",
+              "~~     m*                    Fm         c",
+              " ~~  ⇩mm⇧                    Fm         *",
+              "  ~~j~~                      Fm        ă~",
+              "      ~     +++++ ⇩       ⇩  Fmð  ð ⇩   ~",
+              "     +~m*d*mmmmmmmmmmmmmmmmmmmmwwww*d*ww~+",
+              "      ~  ⇧R     ⇧  ⇧   ⇧  ⇧       ⇧    ⇨~",
+              "      j                                 j",
+              "      ~     ⇩             R⇩    ⇩      ⇨~",
+              "     +~oooooo*d**   *$$$$$$mmmmm*   *mmm~+",
+              "      ~R  4    ⇨o   $$$$$$$⇧  m         ~",
+              "      ~2        o   $$$$$$$   m         ~",
+              "      *2        o   $$$$$$$   m         *",
+              "      c         o⇦  $$ddd$$   m   f     c",
+              "      j         oR  *△△△△△*   m ▽▽$     j",
+              "      c         o   f     f   m $$$     c",
+              "      *        Ŕo            ⇨m         *",
+              "      ~        ⇨o   R     R   m         ~",
+              "      ~        ğo             m         ~",
+              "      ~  Ĭ    ø o    ⇩        m         ~",
+              "      ~~~*cjc*~~~~~~~*ccc*~~~~~~~~~~~~~~~",
+              "                +  *       *  +",
+              "",
+              "",
+              "",
+              "                   *       *"
+            ]
+          },
+          {
+            "right": 5,
+            "out": 8,
+            "rows": [
+              "      ++                      +",
+              "  ~~c~~~~~*jcj*~~*jcj*~~*jcj*~~~~*jcj*~~~",
+              " ~~   /m               ▴      m         ~dd",
+              "~~     mm                    Fm        d~ddd",
+              "~       m                    Fm        d~ddd",
+              "c   *   m◂ *         *    *  Fm⇐       djddd",
+              "~   s   m                    Fm⇐        cdd",
+              "~~     mm                    Fm         j",
+              " ~~   mm                     Fm         *",
+              "  ~~c~~◂                     Fm         ~",
+              "      ~     2p+û2             m ⇓⇓      ~",
+              "     +~mmmmmmmmmmmmmmmmmmmmmmmmwwwwwwwww~+",
+              "      ~   ⇡      ▴▴                     ~",
+              "      c                                 c",
+              "      ~                 ▾ ⇣    ▾        ~",
+              "     +~ooooooooo*⇐ ⇒*$$$$$$mmmmm*⇐ ⇒*mmm~+",
+              "      ~⇠        o   $$$$$$$   m         ~",
+              "      ~         o   $$$$$$$   m         ~",
+              "      *         o   $$ddd$$   m         *",
+              "      j         o   *△△△△△*   m         j",
+              "      c         o⇠  f     f   m   f     c",
+              "      j         o             m ▽▽$ 1   j",
+              "      *         o             m ####### *",
+              "      ~         o   â     â   m ####### ~",
+              "      ~         o             m         ~",
+              "      ~         o             m         ~",
+              "      ~~~*jcj*~~~~~~~*****~~~~~~~~~~~~~~~",
+              "                +  *       *  +",
+              "",
+              "",
+              "",
+              "                   *       *"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 8,
+            "rows": [
+              "     ⇣ āā   ⇣ ⇣    ⇣ ⇣    ⇣ ⇣  ā   ⇣ ⇣",
+              "   ~~~~~~~~~~c~~~~~~c~~~~~~c~~~~~~~~c~~~~~**",
+              "  ~~   /m              ▴     ▴▴m   ⇧    *~***",
+              " ~~     mm                    Fm       **~****",
+              " ~       m                    ▸m       **~****",
+              "⇢~⇦  *   m  *         *    *  Fm       **~****",
+              " ~   s   m                    Fm        *c***",
+              " ~~     mm                    Fm        ⇨~**",
+              "  ~~   mm                      m         ~",
+              "   ~~~~~                      Fm         ~",
+              "     ⇡ ~       +        ▾ ▾    m         ~",
+              "      Ę~mmmmmmmmmmmmmmmmmmmmmmmmwwwwwwwww~ė",
+              "       ~                                 ~",
+              "       c                                 c",
+              "       ~                                 ~",
+              "      Ę~ooooooooo*XXX*$$$$$$mmmmm*XXX*mmm~ė",
+              "       ~         o   $$$$$$$   m         ~",
+              "       ~         o   $$ddd$$   m         ~",
+              "       ~         o   *△△△△△*   m         ~",
+              "      ⇢~⇦        o   f     f   m         ~⇠",
+              "       c         o             m     1⇓⇓ c",
+              "      ⇢~         o◂            m   f f△△ ~⇠",
+              "       ~         o             m         ~",
+              "       ~         o            ▸m         ~",
+              "       ~         o◂            m         ~",
+              "       ~         o◂            m         ~",
+              "       ~~~~~c~~~~~~~~~*~~~*~~~~~~~~~~~~~~~",
+              "           ⇡ ⇡   Ė  *       *  Ė",
+              "",
+              "",
+              "",
+              "                    *       *"
+            ]
+          },
+          {
+            "right": 5,
+            "out": 8,
+            "rows": [
+              "            ⇣      ⇣      ⇣        ⇣",
+              "  ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~ddd",
+              " ~~   /m         f            m       dd~dddd",
+              "~~     mm       f*f           m       dd~dddd",
+              "~     z m        f            m       dd~dddd",
+              "~   *   m  *         *    *   m       dd~dddd",
+              "~   s   m         f           m       dd~dddd",
+              "~~     mm        f*f          m     f  d~ddd",
+              " ~~   mm          f           m    f*f  ~",
+              "  ~~~~~                       m     f   ~",
+              "      ~       +               m         ~",
+              "      ~mmmmmmmmmmmmmmmmmmmmmmmmwwwwwwwww~",
+              "      ~                                 ~",
+              "     ⇢~  z z                    z  z    ~⇠",
+              "      ~                 z       z       ~",
+              "      ~oooooooooommm$$$$$$$mmmmmmmmmmmmm~",
+              "      ~         o   $$ddd$$   m         ~",
+              "      ~         o   *△△△△△*   m         ~",
+              "      ~         o   f     f   m         ~",
+              "      ~         o             m     1⇓⇓ ~",
+              "     ⇢~         o             m     f△△ ~⇠",
+              "      ~  f      o             m         ~",
+              "      ~ f*f     o             m         ~",
+              "      ~  f      o             m         ~",
+              "      ~         o             m         ~",
+              "      ~         o             m    ⇩    ~",
+              "      ~~~~~~~~~~~~~~~*~~~*~~~~~~~~~~~~~~~",
+              "           ⇡       *       *",
+              "",
+              "                     z   z",
+              "",
+              "                   *       *"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 8,
+            "rows": [
+              "     ⇓⇓ ⇓⇓ ⇓⇓ ⇓⇓ ⇓⇓ ⇓⇓ ⇓⇓ ⇓⇓ ⇓⇓ ⇓⇓ ⇓⇓ ⇓⇓ ⇓dd",
+              "  ⇓+++++++++++++++++++++++++++++++++++++++dddd",
+              " ⇓++   xx         p        t   x       dd+⇐ddd",
+              " ++     xxt      prp           x      ddd+⇐dddd",
+              " +     r x        p            x      ddd+ddddd",
+              "⇒+   *   x  *         *    *   x      ddd+⇐dddd",
+              "⇒+   s   x       t p           x       dd+⇐ddd",
+              " ++     xx        prp         tx     p dd+dddd",
+              " ⇑++   xx          p           x    prp  +⇐d",
+              "  ⇑+++++                       x     p   +⇐",
+              "    ⇑⇑ +                       x         +",
+              "      ⇒+xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx+⇐",
+              "      ⇒+                                 +⇐",
+              "       +  r r                    r  r    +",
+              "      ⇒+                 r       r       +⇐",
+              "      ⇒+xxxxxxxxxxxxx$$ddd$$xxxxxxxxxxxxx+⇐",
+              "       +         x   *△△△△△*   x         +",
+              "      ⇒+         x   f     f   x         +⇐",
+              "      ⇒+         x             x     1⇓⇓ +⇐",
+              "       +         x             x     f△△ +",
+              "      ⇒+         x             x         +⇐",
+              "      ⇒+  p      x             x         +⇐",
+              "       + prp     x             x         +",
+              "      ⇒+  p      x             x         +⇐",
+              "      ⇒+         x            tx         +⇐",
+              "       +         x             x         +",
+              "      ⇒+++++++++++++++++++++++++++++++++++⇐",
+              "        ⇑⇑ ⇑⇑ ⇑⇑ ⇑⇑=⇑⇑=⇑⇑=⇑⇑=⇑⇑ ⇑⇑ ⇑⇑ ⇑⇑ ⇑",
+              "                  =============",
+              "                  >===========<",
+              "                  >===========<",
+              "                  >===========<",
+              "                  >===========<",
+              "                  >^^^^^^^^^^^^"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 7,
+            "rows": [
+              "      ←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←",
+              "    ←←↑###################################↑←",
+              "  ←←↑######################################↑←←",
+              " ←↑##########################################↑",
+              " ↑###########################################↑←",
+              "←↑############################################↑",
+              "↑####*#######################################↑←",
+              "←↑###s#######################################↑",
+              " ↑#########################################↑←←",
+              " ←↑########################################↑",
+              "  ←←↑######################################↑",
+              "    ←↑#####################################↑",
+              "     ↑#####################################↑",
+              "     ↑##n###n###n###n###n###n###n###n###n##↑",
+              "     ↑nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn↑",
+              "     ↑##n###n###n###n###n###n###n###n###n##↑",
+              "     ↑###############*#####*###############↑",
+              "     ↑############   f     f   ############↑",
+              "     ↑############             ############↑",
+              "     ↑############             #######△△###↑",
+              "     ↑############             #####    ###↑",
+              "     ↑############             #####    ###↑",
+              "     ↑############             #####    ###↑",
+              "     ↑############             ##       ###↑",
+              "     ↑############             ##       ###↑",
+              "     ↑############             ############↑",
+              "     ↑############             ############↑",
+              "     ↑############             ############↑",
+              "     ←↑###########  vv=====vv  ###########↑←",
+              "      ←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←",
+              "                    >=======<",
+              "                    >=======<",
+              "                    >^^^^^^^^"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 6,
+            "rows": [
+              "           ⇓⇓⇓     ⇓⇓⇓     ⇓⇓⇓  *   ⇓⇓⇓   *",
+              "      ⇓$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$",
+              "     $$$       Ğ   $↟↟$ gTg $↟↟$$f ĞZ$ f$$$$$",
+              "   $$$ħ*▲*    Ď             B  ņ$   ↡  B$$$↟$$$",
+              "  $$   à $$                    g$       $g Ď  $",
+              "  $O     Ĵ$ggggggKllllggKgKgK  g$$  lll$$glll $$",
+              " $$A OOO  $$Ŋhhhhhhhhhhhhhhhl  g$↞  lhh$T fhl ñ$⇐",
+              "⇒$   A*OO  $hhhhhhhhhhhhhhhhl  +$↞  lhh$* lll $$",
+              " $$O  sOO $$hhhhhhhhhhhhhhhhl  G$$  lhhh◀    ĥ$",
+              "  $O    A $KgggggKllllggggggg  ý$*  llll*$$g$$$",
+              "  $$    A$$                    G$      gg $$$",
+              "   $$$ $$$                     +$  PP       $",
+              "     $$$ñ  ĝ   ń99g ggg    ggg  $ $êê$   ò  $",
+              "      $$$$$$$*▲*$$$$$$$$$$$$$$$$$$$$$$$*▲*$$$*",
+              "      $            *$              M        $",
+              "     ⇒$ BhhhhhhhhhhhhhhhBhhhhhhhhhhhhhBhhhh $⇐",
+              "      $      f                 f f    $  * f$",
+              "     *$$$Ī$$$$$$$$$*fff     fff*$*   *$$$$$$$*",
+              "      $M   GG M⇠  $             $           $",
+              "      $         Bč$             $           $",
+              "      $           $     ***     $ ▽▽$ff     $",
+              "      $$          $    * ï *    $ $$$       $",
+              "      $    éké    $   *  ï  *   $ $$$       $⇐",
+              "      $    kĜk    $   *ïïRïï*   $ $$$       $⇐",
+              "      $    éĀé   Z$   *  ï  *   $           $⇐",
+              "      $           $    * ï *    $           $",
+              "      $           $     ***     $           $",
+              "      $f      B   $             $           $",
+              "      $á          $             $           $",
+              "      $$MU3M Z  č $    v===v    $          $$",
+              "       $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$",
+              "                  *    >^^^^    *"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 6,
+            "rows": [
+              "                               *         *",
+              "      %%%*cjc*%%%*cjc*%%%*cjc*%%%%*cjc*%%%%",
+              "    %c%                TgT     /ĉ   p ĉ$3/%%",
+              "  %%% *∧*                      /       /// %%%",
+              " %%     oo                    g/       /g    %",
+              " %í      ogggKggK    gggKggg  g/      //g    %%",
+              "%%í 5ĩþ  oo                   g/      /g Rıı  c",
+              "c   í*55  o                   +/      /*     %%",
+              "%%í  sþí oo                    /       ⊲     %",
+              " %5    5 ogKKgKKg    gggggKg   /7      *//g%%%",
+              " %%    5oo                     /      gg //%",
+              "  %%% ooo                     +/           %",
+              "    %%o        9g9 ggg    9gg  / H  H      %",
+              "     %oooooo*∧*oooooooooooooooo///////*∧*//%*",
+              "     %            7Q                       %",
+              "     j                                     j",
+              "     %      ĉ                 ó ē    3  7 ë%",
+              "    *%$$ī$$///////*           *w*   *wwwwww%*",
+              "     %     G H   /             w           %",
+              "     %          Ć/             w           %",
+              "     %           /      p      w   f       %",
+              "     %á          /             w ▽▽$       *",
+              "     %    kkk    /             w $$$       c",
+              "     %    k k    /   p  r  H   w $$$       j",
+              "     %    kĀk   å/             w           c",
+              "     %           /             w           *",
+              "     %           /      â      w           %",
+              "     %ē          /             w           %",
+              "     %3          /             w           %",
+              "     %%4 3  å  Ć /     v=v     w          %%",
+              "      %%%%%%%%%%%%%%%%*cjc*%%%%%%%%%%%%%%%%",
+              "                 *             *"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 6,
+            "rows": [
+              "                               *         *",
+              "      %%%*jcj*%%%*jcj*%%%*jcj*%%%%*jcj*%%%%",
+              "    %j%⇩         ⇧     TgT     /⇧     ⇧22/%%",
+              "  %%%⇨*d*                      /       /// %%%",
+              " %%     oo                    g/       /g    %",
+              " %       ogggKKgg    KgggKgg  g/      //ã   ⇨%%",
+              "%%⇦     ⇨oo                   ä/      /T      j",
+              "j    *    o⇦                  +/     ⇨/*     %%",
+              "%%   s   oo                   +/       d ⇩   %",
+              " %       ogKKKggg    KKgKggg  +/R      *//g%%%",
+              " %% ⇩   oo                    +/      gg //%",
+              "  %%% ooo                     +/           %",
+              "    %%o     ⇩  ggg ggg⇩   9g9⇩ /⇩ĕîîĕ     ⇩%",
+              "     %oooooo*d*oooooooooooooooo///////*d*//%*",
+              "     % ⇧  ⇧       R ⇧    ⇧    ⇧    ⇧    ⇧ ⇧%",
+              "     c                                     c",
+              "     %⇩      ⇩    ⇩         z ⇩     ⇩   R  %",
+              "    *%//$/////////*           *w*   *wwwwww%*",
+              "     %⇦         ⇨/             w           %",
+              "     %           /             w           %",
+              "     %           /             w           %",
+              "     %           /             w   f       *",
+              "     %    kkk    /             w ▽▽$       j",
+              "     %    kkk    /      r      w $$$       c",
+              "     %    kkk    /             w           j",
+              "     %           /             w           *",
+              "     %           /             w           %",
+              "     %           /             w           %",
+              "     %⇩         ⇨/             w           %",
+              "     %%    ⇩     /      q      w          %%",
+              "      %%%%%%%%%%%%%%%%*jcj*%%%%%%%%%%%%%%%%",
+              "                 *             *"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 6,
+            "rows": [
+              "                               *         *",
+              "      %%%*jcj*%%%*jcj*%%%*jcj*%%%%*jcj*%%%%",
+              "    %c%                ggT     /        ▸/%%",
+              "  %%% ooo                      /       /// %%%",
+              " %%     oo                    g/       /⇐    %",
+              " %       o    H        H HHH  ä/      //⇐    %%",
+              "%%       oo                   g/      /⇑      c",
+              "c    *    o◂                  2/      //     %%",
+              "%%   s   oo                   û/       /     %",
+              " %       o H           H  HH  +/⇠     ▸///⇐%%%",
+              " %%     oo                    p/      ⇑⇑ //%",
+              "  %%% ooo                     2/           %",
+              "    %%o ▾ ▾    ggg 9gg    99g  / ****      %",
+              "     %ooooooooooooooooooooooooo////////////%*",
+              "     %▴           ⇡            ▴           %",
+              "     c                                     c",
+              "     %    ▾                 r           ⇣ ▾%",
+              "    *%////////////*           *w*⇐ ⇒*wwwwww%*",
+              "     % ▴       ▴ /             w           %",
+              "     %◂          /             w           %",
+              "     %          ▸/             w           %",
+              "     %           /             w           *",
+              "     %◂          /             w   f       j",
+              "     %           /      r      w ▽▽$ 1     c",
+              "     %           /             w #######   j",
+              "     %           /             w #######   *",
+              "     %           /             w           %",
+              "     %           /             w           %",
+              "     %           /             w           %",
+              "     %%          /             w          %%",
+              "      %%%%%%%%%%%%%%%%*jcj*%%%%%%%%%%%%%%%%",
+              "                 *             *"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 6,
+            "rows": [
+              "           ⇣ ⇣     ⇣ ⇣     ⇣ ⇣  *   ⇣ ⇣   *",
+              "      ⇣%%%%%c%%%%%%%c%%%%%%%c%%%%%%%%c%%%%%%",
+              "     %%%     f          ⇑⇑⇑⇧    /         /%%",
+              "   %%% ooo  f*f                 /       /// %%%",
+              "  %%     oo  f                 ⇒/       /  z  %",
+              "  %       o                    ⇒/      //     %%",
+              " %%       oo                   ⇒/      /       %⇠",
+              "⇢%    *    o                    /      //     %%",
+              " %%   s   oo                f   /       /     %",
+              "  %       o                f*f +/    f  /// %%%",
+              "  %%    zoo                 f   /   f*f   //%",
+              "   %%% ooo                      /    f      %",
+              "     %%o        ⇓⇓⇓ ⇓⇓⇓    ⇓⇓⇓  /           %",
+              "      %ooooooooooooooooooooooooo////////////%*",
+              "      %   z                           z     %",
+              "      c          z                   z      c",
+              "      %                      z              %",
+              "     *%////////////*           *w*XXX*wwwwww%*",
+              "      %           /             w           %",
+              "      %           /             w           %",
+              "      %           /             w           %",
+              "      %           /             w           %",
+              "      %           /             w     1⇓⇓   %⇠",
+              "      %           /      r      w   f f△△   c",
+              "      %           /             w           %⇠",
+              "      %           /             w           %",
+              "      %           /             w           %",
+              "      %  f        /             w           %",
+              "      % f*f       /             w           %",
+              "      %% f        /             w          %%",
+              "       %%%%%%%%%%%%%%%%%%c%%%%%%%%%%%%%%%%%%",
+              "                  *     ⇡ ⇡     *"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 6,
+            "rows": [
+              "       ⇓⇓ ⇓⇓ ⇓⇓ ⇓⇓ ⇓⇓ ⇓⇓ ⇓⇓⇣⇓⇓ *⇓ ⇓⇓⇣⇓⇓ ⇓*",
+              "    ⇓ &&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&⇐",
+              "   ⇓&&&     p          t       x         x&&⇐⇓",
+              " ⇓&&& xxx  prp                 x       xxx &&&",
+              " &&     xx  p                  x       x  r  &⇐",
+              "⇓&       x                     x      xx     &&",
+              "&&t      xx  t                 xt t   x       &",
+              "&    *    x                    x      xx     &&",
+              "&&   s   xx                p   x       x     &",
+              " &       x     t          prp +x    p  xxx &&&",
+              " &&    rxx                 p   x   prp   xx& ⇑",
+              "  &&& xxx                      x    p  t   &⇐",
+              "    &&x                        x           &⇐",
+              "    ⇑&xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&*",
+              "     &   r                           r     &⇐",
+              "    ⇒&          r                   r      &⇐",
+              "    ⇒&                      r              &",
+              "    *&xxxxxxxxxxxx*ddddddddddd*xxxxxxxxxxxx&*",
+              "    ⇒&    t      x             x           &⇐",
+              "    ⇒&           x             x           &",
+              "     &           x             x           &⇐",
+              "    ⇒&           x             x     1⇓⇓   &⇐",
+              "    ⇒&           x             x     f△△   &",
+              "     &           x      r      x           &⇐",
+              "    ⇒&           x             x           &⇐",
+              "    ⇒&  t        x             x           &",
+              "     &           x             x           &⇐",
+              "    ⇒&  p        x             x           &⇐",
+              "    ⇒& prp       x             x           &",
+              "     && p        x             x    ⇩     &&⇐",
+              "     ⇑&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&⇑",
+              "      ⇑⇑ ⇑⇑ ⇑⇑ ⇑⇑*⇑⇑ ⇑⇑ ⇑⇑ ⇑⇑ ⇑* ⇑⇑ ⇑⇑ ⇑⇑ ⇑"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 5,
+            "rows": [
+              "      ←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←",
+              "    ←←↑###################################↑←←",
+              "    ↑#######################################↑",
+              "   ←↑#######################################↑←",
+              " ←←↑#############AAA#####################n#n#↑",
+              " ↑##############AAAèA###################n#n#n↑←",
+              "←↑#############AAAèAAA#################n#n#n#n↑",
+              "↑##############AAèAAAè##################n#n#n#↑",
+              "↑####*#########AèAAAèA#################n#n#n#n↑",
+              "↑####s##########AAAèA###################n#n#n↑←",
+              "←↑###############AèA#####################n#n#↑",
+              " ↑###########################################↑",
+              " ←←↑#########################################↑",
+              "   ↑#########################################↑",
+              "   ↑n########################################↑",
+              "   ↑n###n###n###n###n###n###n###n###n###n###n↑",
+              "   ↑nnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnnn↑",
+              "   ↑n###n###n###n###n###n###n###n###n###n###n↑",
+              "   ↑#########################################↑",
+              "   ↑#########################################↑",
+              "   ↑#########################################↑",
+              "   ↑#########################################↑",
+              "   ↑################################ f△△#####↑",
+              "   ↑################################    #####↑",
+              "   ↑################################    #####↑",
+              "   ↑#############################       #####↑",
+              "   ↑#############################       #####↑",
+              "   ↑#########################################↑",
+              "   ↑#########################################↑",
+              "   ↑#########################################↑",
+              "   ←↑#######################################↑←",
+              "    ↑#######################################↑",
+              "    ←←↑###################################↑←←",
+              "      ←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 4,
+            "rows": [
+              "           ⇓⇓⇓     ⇓⇓⇓     ⇓⇓⇓  *   ⇓⇓⇓   *",
+              "       $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$",
+              "     $$$ $↟↟↟$   ↟ ì ↟       á $$Įģĺ   ì ħ$$$$",
+              "     $$               ↟     B  ↠$       B  $$$",
+              "    $$$$$      ↟    ì  ↟       ↠$        $$$$$$",
+              "  $$$   $$$   ↞$  uuu   ↠      ↠$   B  3$$6TT$$",
+              "  $$  gggĥ$  ↞ ↠ u* uě   ↠     $$      *$ 6   $$",
+              " $$↞lllll $$   ↠uĵ   uu        $$ĭ     ◀  lll$ć$",
+              " $↞↞lhfĎl ä$   ↠*  Ń  u        ↠$      *d l*d  $⇐",
+              "⇒$ $lh*hl  $$  $u*   *u        ↠$Z    B$à lsàď8$",
+              " $  lhshl  $↞    u* uu  B↠     ↠$ĭ     $$     $$",
+              " $$ lllll $$↞     *Ā*          $*Z     $$$ 66$$",
+              "  $ ò   Zä$ ↞B         ↡        ▶     Įģĺ$$$$$$*",
+              "  $$$f  $$$ $         ↡         *         $ 8 $",
+              "    $*▲*$      $↡↡↡$ ↡         4$Ŀì    M3     $",
+              "    $   $*▲*$$$$$$$$$$$$$$$$$$$$$$$*▲*$$$$$$$$$*",
+              "   ⇒$ h    *    f            *     $        $ $",
+              "    $ hhhhhhhhhhhBhhhhhhhhhhhhhhhhhhhhhhhBhhh $⇐",
+              "    $       f  M        f                 f   $",
+              "   *$$$$$$$$$$$*▼*$$$$$$$$$$$$$$$$$$$*   *$$$$$*",
+              "    $+GýG+8    Ď     B          $             $",
+              "    $          $$$$$$$          $             $",
+              "    $          $$$$$$$         g$ ▽▽$ff       $",
+              "    $     *    ⇡⇡⇡⇡⇡⇡⇡*     *  g$ $$$         $",
+              "   ⇒$            lll         B g$ $$$         $⇐",
+              "   ⇒$         ↟  lhl  ↟         $ $$$         $⇐",
+              "   ⇒$        $Z$ lhl $Z$        $             $⇐",
+              "    $         ↡  lhl  ↡         $             $",
+              "    $g           lhl            $             $",
+              "    $g    *      lhl  *     *   $             $",
+              "    $ã           lhl           g$             $",
+              "    $$ ↟         lhl           g$            $$",
+              "     $$Zĝ      PPlll    ↟      g$            $",
+              "     $$$      $êê$     $Zĝ      $          $$$",
+              "       $$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$$",
+              "           ⇑⇑⇑     ⇑⇑⇑     ⇑⇑⇑  *    ⇑⇑⇑"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 4,
+            "rows": [
+              "                               *         *",
+              "      %%%*cjc*%%%*cjc*%%%*cjc*%%%%*cjc*%%%%",
+              "    %%%           ì            w      ì  w%%%",
+              "    %o                         w          wo%",
+              "   %%ooo           ì           w        wwwm%%",
+              " %%%   ooo       uuu           w      3wwúgTm%",
+              " %   ggT o      u* uu          w      *w ù   %%",
+              "%%       oo    uu   uu         w      ⊲     â %",
+              "%  ĲĲR   go    *     u         w      *õ  *õ  c",
+              "c    *    o    u*   *u         wå     w   s   %",
+              "%    s    o     u* uu          w      ww     %%",
+              "%%       oo      *Ā*           *å     pww úùm%",
+              " %     åäo                     ⊳        wwwww%*",
+              " %%%ĉ  ooo                     *         p   %",
+              "   %*∧*o                       w ì     ñ     %",
+              "   %   o*∧*oooooooooooooooooooowww*∧*wwwwwwww%*",
+              "   j      7    ó            7     Q        Q %",
+              "   %                                         j",
+              "   %       ó           Ĉ                 ĉ   %",
+              "  *%//////////*∨*///////////////////*   *////%*",
+              "   %+   +        î             /             %",
+              "   %          â *↟*Ĝâ          /             %",
+              "   %           ľ              g/   f         %",
+              "   *     *           *     *  g/ ▽▽$         *",
+              "   c                          g/ $$$         c",
+              "   j                           / $$$         j",
+              "   c          H     ąHå        /             c",
+              "   *                           /             *",
+              "   %ã                          /             %",
+              "   %g    *           *     *   /             %",
+              "   %ã                         g/             %",
+              "   %%                         g/            %%",
+              "    %p                        g/            %",
+              "    %%%      H  H     p        /          %%%",
+              "      %%%*cjc*%%%*cjc*%%%*cjc*%%%%%*cjc*%%%",
+              "                               *"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 4,
+            "rows": [
+              "                               *         *",
+              "      %%%*jcj*%%%*jcj*%%%*jcj*%%%%*jcj*%%%%",
+              "    %%%  ⇧                     w  ô    ô w%%%",
+              "    %o                         w         ⇩wo%",
+              "   %%ooo                       w⇦       wwwm%%",
+              " %%%  ⇧ooo       uuu           wę      ww ggm%",
+              " %   gTg o      u* uu         ⇨w      *w     %%",
+              "%%       oo    uu   uu         w      d⇧      %",
+              "%        go    *     u         wę     *   *   j",
+              "j    *   ⇨o    u*   *u         w     ⇨wð  s  ă%",
+              "%⇩   s    o⇦    u* uu          w      ww     %%",
+              "%%       oo      *X*           *       wwð⇩ m%",
+              " %      go                     d        wwwww%*",
+              " %%% ⇩ ooo                     *           ô %",
+              "   %*d*o ⇧       ⇩         ⇩   w⇦         ⇩  %",
+              "   % ⇧⇨o*d*oooooooooooooooooooowww*d*wwwwwwww%*",
+              "   c      R    ⇧    ⇧      ⇧R        ⇧  ⇧    %",
+              "   %                                         c",
+              "   %    ⇩    ⇩         ⇩    ⇩    ⇩ ⇩        ⇩%",
+              "  *%//////////*d*///////////////////*   *////%*",
+              "   %+++++  ⇧     î   ⇧         /             %",
+              "   %⇦           * *           ⇨/             %",
+              "   %                          g/             %",
+              "   *     *           *     *  g/   f         *",
+              "   j                          g/ ▽▽$         j",
+              "   c                           / $$$         c",
+              "   j                           /             j",
+              "   *⇦                          /             *",
+              "   %g                         ⇨/             %",
+              "   %g    *           *     *   /             %",
+              "   %g                         ä/             %",
+              "   %%                         g/            %%",
+              "    %                         ä/            %",
+              "    %%% ⇩    ĕîîĕ              /          %%%",
+              "      %%%*jcj*%%%*jcj*%%%*jcj*%%%%%*jcj*%%%",
+              "                               *"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 4,
+            "rows": [
+              "                               *         *",
+              "      %%%*jcj*%%%*jcj*%%%*jcj*%%%%*jcj*%%%%",
+              "    %%%                        w         w%%%",
+              "    %o                         w          wo%",
+              "   %%ooo                       w◂       wwwm%%",
+              " %%%   ooo                     w       ww ⇑⇑m%",
+              " %   ggT o                     w      ww     %%",
+              "%%       oo                    w      w       %",
+              "%        ⇒o                    w      w   *   c",
+              "c    *    o                   ▸w      w   s   %",
+              "%    s    o                    w      ww     %%",
+              "%%       oo                    w      ▸ww   m%",
+              " %      ⇒o                     w        wwwww%*",
+              " %%%   ooo                     w             %",
+              "   %mmmo             ▾   ▾     w         ▾   %",
+              "   %   oooooooooooooooooooooooowwwwwwwwwwwwww%*",
+              "   c      ⇡           ▴▴    ⇡                %",
+              "   %                                         c",
+              "   %       ▾                        ▾       ⇨%",
+              "  *%////////////////////////////////*⇐ ⇒*////%*",
+              "   %2û+p2        î  ▴          /             %",
+              "   %            * *            /             %",
+              "   %                          g/             %",
+              "   *     *           *     *  g/             *",
+              "   j                          g/   f         j",
+              "   c                           / ▽▽$ 1       c",
+              "   j                           / #######     j",
+              "   *                           / #######     *",
+              "   %ã                          /             %",
+              "   %g    *           *     *   /             %",
+              "   %g                         g/             %",
+              "   %%                         ä/            %%",
+              "    %                         g/            %",
+              "    %%%      ****▾            ▾/          %%%",
+              "      %%%*jcj*%%%*jcj*%%%*jcj*%%%%%*jcj*%%%",
+              "                               *"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 4,
+            "rows": [
+              "           ⇣ ⇣     ⇣ ⇣     ⇣ ⇣  *   ⇣ ⇣   *",
+              "       %%%%%c%%%%%%%c%%%%%%%c%%%%%%%%c%%%%%%",
+              "     %%%           ⇧f      ⇧    w   ⇧   ▴ w%%%",
+              "     %o▾           f*f          w        ▾ wo%",
+              "    %%ooo◂          f       f   w◂       wwwm%%",
+              "  %%%   ooo                f*f  w       ww   m%",
+              "  %   ⇑⇑⇑ o                 f   w      ww     %%",
+              " %%       oo                    w      w       %",
+              " %         o                    w      w   *  ⇨%⇠",
+              "⇢%    *    o           f       ▸w      w   s   %",
+              " %    s    o          f*f       w  f   wwz    %%",
+              " %%       oo           f        w f*f   ww   m%",
+              "  % z     o                    ▸w  f     wwwww%*",
+              "  %%%   ooo                     w             %",
+              "    %mmmo                ▾     ▾w             %",
+              "    %   oooooooooooooooooooooooowwwwwwwwwwwwww%*",
+              "    c                   z   z   z             %",
+              "    %  z             z              z         c",
+              "    %                                         %",
+              "   *%////////////////////////////////*XXX*////%*",
+              "    %▴ + ▴        î       ▴     /             %",
+              "    %            R R            /             %",
+              "    %◂                         ⇒/             %",
+              "    %◂    *           *     *  ⇒/             %",
+              "   ⇢%           f              ⇒/     1⇓⇓     %⇠",
+              "    c          f*f              /   f f△△     c",
+              "   ⇢%           f               /             %⇠",
+              "    %                         f /             %",
+              "    %⇐                       f*f/             %",
+              "    %⇐    *           *     * f /             %",
+              "    %⇐                         ⇒/             %",
+              "    %%      f                  ⇒/            %%",
+              "     %     f*f                 ⇒/            %",
+              "     %%%    f ▾    ⇩         ⇩  /          %%%",
+              "       %%%%%c%%%%%%%c%%%%%%%c%%%%%%%%%c%%%%%",
+              "           ⇡ ⇡     ⇡ ⇡     ⇡ ⇡  *    ⇡ ⇡"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 4,
+            "rows": [
+              "       ⇓⇓⇓⇓⇓⇣⇓⇓⇓⇓⇓⇓⇓⇣⇓⇓⇓⇓⇓⇓⇓⇣⇓⇓⇓*⇓⇓⇓⇓⇣⇓⇓⇓⇓*⇓",
+              "     ⇓⇓&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&⇐⇓",
+              "    ⇒&&&            p           x         x&&&⇐",
+              "    ⇓&x⇓           prp          x        ⇓⇓xx&⇐",
+              "  ⇓⇓&&xxx⇐  t  t    p    t  p   x       ⇓xxxx&&⇐",
+              " ⇒&&&   xxx       t        prp  x      ⇓xx   x&⇐",
+              " ⇓&       x⇐                p   x   t ⇒xx     &&⇐",
+              "⇒&&       xx                    x     ⇒x       &⇐",
+              "⇒&         x⇐                   x     ⇒x   *   &⇐",
+              "⇒&    *    x⇐          p        x     ⇒x   s t &⇐",
+              "⇒&    s    x⇐         prp       x  p  ⇒xxr    &&⇐",
+              "⇒&&       xx           p        x prp  ⇑xx   x&⇑",
+              " ⇑& r     x⇑                  t x  p    ⇑xxxxx&*",
+              " ⇒&&&   xxx                     x        ⇑⇑⇑⇑⇑&⇐",
+              "  ⇑⇑&xxxx⇑          t           x             &⇐",
+              "   ⇒&⇑⇑⇑xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&*",
+              "   ⇢&                   r   r   r             &⇐",
+              "   ⇒&  r             r              r         &⇠",
+              "   ⇒&                                         &⇐",
+              "   *&xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx&*",
+              "   ⇒&  +                     t  x             &⇐",
+              "   ⇒&                           x             &⇐",
+              "   ⇒&t                          x             &⇐",
+              "   ⇒&     *           *     *   x     1⇓⇓     &⇐",
+              "   ⇒&           p               x     f△△     &⇐",
+              "   ⇢&          prp              x             &⇠",
+              "   ⇒&           p             t x             &⇐",
+              "   ⇒&                         p x             &⇐",
+              "   ⇒& t                      prpx             &⇐",
+              "   ⇒&     *           *     * p x             &⇐",
+              "   ⇒&                           x             &⇐",
+              "   ⇒&&      p                   x            &&⇐",
+              "    ⇑&     prp        t         x            &⇑",
+              "    ⇒&&&    p                   x          &&&⇐",
+              "     ⇑⇑&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&&⇑⇑",
+              "       ⇑⇑⇑⇑⇑⇡⇑⇑⇑⇑⇑⇑⇑⇡⇑⇑⇑⇑⇑⇑⇑⇡⇑⇑⇑*⇑⇑⇑⇑⇑⇡⇑⇑⇑⇑⇑"
+            ]
+          },
+          {
+            "right": 2,
+            "out": 3,
+            "rows": [
+              "       vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv",
+              "     vv=======================================vv",
+              "    v===←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←===v",
+              "    >=←←↑###################################↑←←=<",
+              "  vv^=&&&#################################&&&&&==v",
+              " v==&&&#&&&##############################&&###&&=<",
+              " >=&&#####&&############################&&#####&&>v",
+              "v<&&#######&&##########################&&#######&&q",
+              ">=&#########&##########################&#########&q",
+              "q&&#########&&#########################&####*####&q",
+              "q&#####*#####&#########################&####s####&q",
+              "q&&####s####&&#########################&&#######&&q",
+              ">=&#########&###########################&&#####&&v^",
+              "><&&#######&&############################&&###&&=<",
+              " >=&&#####&&##############################&&&&&↑=<",
+              " >=&&&&#&&&####################################↑=<",
+              "  >&&↑&&&######################################↑=<",
+              "   &&↑#########################################↑=<",
+              "   &&↑#########################################↑=<",
+              "   &&↑#########################################↑=<",
+              "   &&↑#########################################↑=<",
+              "   &&↑#########################################↑=<",
+              "   &&↑#########################################↑=<",
+              "   &&↑#########################################↑=<",
+              "   ==↑################################ f△△#####↑=<",
+              "   ==↑################################    #####↑=<",
+              "   >=↑################################    #####↑=<",
+              "   >=↑#############################       #####↑=<",
+              "   >=↑#############################       #####↑=<",
+              "   >=↑#########################################↑=<",
+              "   >=↑#########################################↑=<",
+              "   >=↑#########################################↑=<",
+              "   >=←↑#######################################↑←=<",
+              "   >==↑#######################################↑==^",
+              "    >=←←↑###################################↑←←=<",
+              "    >===←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←←===^",
+              "     >^==========&&&&&&&&&&&&&&&&&&&==========^^",
+              "       >^^^^^^^==&&&&&&&&&&&&&&&&&&&==^^^^^^^^"
+            ]
+          },
+          {
+            "right": 2,
+            "out": 4,
+            "rows": [
+              "        vvvvvvvvvvvvvvvvv⇓vvvvvvvv⇓vvvvvvvvvv",
+              "      v================*%%%*====*%%%*=========v",
+              "     v=⇓                                    ⇓ =v",
+              "     =%%%   &   J  &    $ &      &        *%%%*=",
+              "   q%*% %*%     J  bbb  Ě           IJJJJ%%   %%q",
+              "  q%%   œM%%    JI bbb  0    Ğ        I %%     %%",
+              "  %%æP  P  %%   J  bbb  00  öööp       *%       %*",
+              " q*    P    *   I           gggg       %   àò    %",
+              " %%↞   ê    %%      gö        t      t⇒%   d*   6%⇐",
+              "⇒%$    *     %⇐     göİ                %66  s   6%",
+              " %%    s    %%     &göB   &      &     *%ć$   à %*",
+              " q* PB    PĹ*     t gp            8  æP %%ď  gd%%",
+              "  %%ê    B↡%%   æP          $    bbb 4   %%  g%%q",
+              "  q%%    $%%    $           $    bbb æP   *%%%*=<",
+              "    %*% %*%     æP         áĄ   tbbb M      ⇑  =<",
+              "     %%%%       M           4        æP   ø    =<",
+              "     % ⇑800     æP                       Ĕj    *<",
+              "     *   0 t&      &U   Ľ &     I&      &Ĕü    %<",
+              "     %   $  t       Uçt       t J         đt   %⇐",
+              "     %   $0   çç    Uç         IJ              %<",
+              "     % I     UUUě   ł           J      t       *<",
+              "     * J                        J              =<",
+              "     %IJ            g8$M t        f       f    =<",
+              "   ==% J             tċċ          f       f    =<",
+              "    >= J    &      &      &      &f       f    =<",
+              "    >=         ø ü        g8$$    f       f    *<",
+              "    >=                      ċċ    f       f    %<",
+              "    >=         Ē į ø              f       f    %⇐",
+              "    >=     ü Ē                     fffffff $0  %<",
+              "    >=           ĸ ø  ø        ěUUU        Ěá  *<",
+              "    >=   J į ĸ       Ĕj         çç         $   =<",
+              "    >=      &   t t& Ĕü   &      &      &  04  =^",
+              "     =   ü J          đ                        =",
+              "     >=                      B                =^",
+              "      >=========%%*%%%*%%%*%%%*%%%*%%=========^",
+              "        >^^^^^^^=                   =^^^^^^^^",
+              "                =                   ="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 5,
+            "rows": [
+              "      vvvvvvvvvvvvvvvv*cjc*vvvv*cjc*vvvvvvvvv",
+              "     q================%   %====%   %=========q",
+              "    q%c%   &   I  &    M &      &        *%c%*q",
+              "   %*% %*%     J  bbb               IIJI%%   %%",
+              "  %%     %%    I  bbb                  %%     %%",
+              " %%       %%   I  bbb  $              *%       %*",
+              " *         *               gggg       %         %",
+              "%%         %%      g                  c   õ*   ùc",
+              "c     *     c      g                  %úù  s   ú%",
+              "%%    s    %%     &g     &      &     *% â     %*",
+              " *         *       g                   %%   gõ%%",
+              " %%       %%               $    bbb H   %%  ä%%",
+              "  %%     %%    p                bbb      *%c%*q",
+              "   %*% %*%                 á    bbb H        =<",
+              "    %%c%       H           Ą             Č   =<",
+              "    d                                    j   %*",
+              "    d      &      &U     &      &      & Č    c",
+              "    d              ç           I              j",
+              "    %   ñ                      I              c",
+              "    %       Uç Œ   ĵ           J             %*",
+              "    * I                        I             =<",
+              "    % I            H 2                       =<",
+              "  ==% J                                      =<",
+              "    >=I    &      &      &      &            =<",
+              "    >=        ő ō        H 2                 %*",
+              "    >=                                        c",
+              "    >=        ġ   Ō                           j",
+              "    >=    Ķ Ő                             $   c",
+              "    >=          ġ ķ  Č        ŏ çU        $  %*",
+              "    >=  Ŏ   ġ        j                       =<",
+              "    >=     &      &  Č   &      &      &  $  =<",
+              "    >=  Ķ ķ                                  =^",
+              "     >==========                   ==========^",
+              "      >^^^^^^^^%%*%%%*%ddddd%*%%%*%%^^^^^^^^^",
+              "               ==                 ==",
+              "               ==                 =="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 5,
+            "rows": [
+              "                      *cjc*    *cjc*",
+              "      q===============%  ⇩%====%⇩  %========q",
+              "     %j%  ⇨&     ⇨&    M⇨&     ⇨&        *%j%*",
+              "   %*% %*%     I  bbb                 I %%   %%",
+              "  %%   ⇧ %%       bbb                  %%     %%",
+              " %%      ô%%      bbb                 *%ô     ⇨%*",
+              " *         *                gg        %         %",
+              "%%         %%                         j    *    j",
+              "j     *     j     ⇩g     ⇩      ⇩     %    s    %",
+              "%%⇦   s   ă%%    ⇨&g    ⇨&     ⇨&     *%ð     ă%*",
+              " *        ⇩*                           %%⇦  g %%",
+              " %%       %%                    bbb     %%  g%%",
+              "  %%     %%                     bbb      *%j%*",
+              "   %*%ð%*%                 M    bbb          =",
+              "    d%j%                                     =",
+              "    k      ⇩      ⇩      ⇩      ⇩      ⇩     %*",
+              "    k     ⇨&     ⇨&     ⇨&     ⇨&     ⇨&      c",
+              "    k                                         j",
+              "    d   0                                     c",
+              "    %                          I             %*",
+              "    *                                        =",
+              "  ==%                                        =",
+              "  ==%=I    ⇩      ⇩      ⇩      ⇩            =",
+              "     =    ⇨&     ⇨&     ⇨&     ⇨&            =",
+              "     =                                       %*",
+              "     =                                        c",
+              "     =                                        j",
+              "     =                                    $   c",
+              "     =                                       %*",
+              "     =     ⇩      ⇩      ⇩      ⇩      ⇩     =",
+              "     =    ⇨&     ⇨&     ⇨&     ⇨&     ⇨&     =",
+              "     >=                                     =^",
+              "      >=========                   =========^",
+              "                %*%%%ddkkkkkdd%%%*%",
+              "                =                 =",
+              "                =                 ="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 5,
+            "rows": [
+              "                      *cjc*    *cjc*",
+              "       qvvvvvvvvvvvvvv%   %vvvv%   %vvvvvqqq",
+              "     %c%==============%   %====%   %=====*%c%*",
+              "   %*% %*%         bb                   %%   %%",
+              "  %%     %%        bb                  %%     %%",
+              " %%       %%                          *%       %*",
+              " *         *                          %         %",
+              "%%         %%                         c    *    c",
+              "c     *     c                         %    s    %",
+              "%%    s    %%     &      &      &     *%       %*",
+              " *         *                           %%   ⇒ %%",
+              " %%       %%                     bb     %%  ⇒%%",
+              "  %%     %%                      bb      *%c%*",
+              "   %*% %*%                                  =v",
+              "    k%c%                                    =<",
+              "    k                                       %%*",
+              "    y      &      &      &      &      &      c",
+              "    k                                         j",
+              "    k                                         c",
+              "    d                                       %%*",
+              "    *                                       =<",
+              "  ==%=                                      =<",
+              "     >=                                     =<",
+              "     >=    &      &      &      &           =<",
+              "     >=                                     %%*",
+              "     >=                                       c",
+              "     >=                                       j",
+              "     >=                                       c",
+              "     >=                                     %%*",
+              "     >=                                     =<",
+              "     >=    &      &      &      &      &    =^",
+              "      >==========                 ==========^",
+              "       >^^^^^^^^==               ==^^^^^^^^^",
+              "                %*%%ddkkkykkkdd%%*%",
+              "                ==               ==",
+              "                ==               =="
+            ]
+          },
+          {
+            "right": 2,
+            "out": 5,
+            "rows": [
+              "                       *%%%*    *%%%*",
+              "       ⇣               %   %    %   %       ⇣",
+              "      %%%==============%   %====%   %=====*%%%*",
+              "    %*% %*%         bb                   %%   %%",
+              "   %%     %%        bb                  %%     %%",
+              "  %%       %%                          *%       %*",
+              "  *         *                          %         %",
+              " %%         %%                        ⇢%    *    %⇠",
+              "⇢%     *     %⇠                        %    s    %",
+              " %%    s    %%     &      &      &     *%       %*",
+              "  *         *                           %%     %%",
+              "  %%       %%                     bb     %%   %%",
+              "   %%     %%                      bb      *%%%*",
+              "    %*% %*%                                 ⇡=",
+              "     k%%%                                    =",
+              "     Y ⇡                                     %%*",
+              "     y      &      &      &      &      &      %",
+              "     Y                                         %",
+              "     k                                         %",
+              "     d                                       %%*",
+              "   ==*=                                      =",
+              "   ==%^=                                     =",
+              "       =                                     =",
+              "       =    &      &      &      &           =",
+              "       =                                     %%*",
+              "       =                                       %",
+              "       =                                       %",
+              "       =                                       %",
+              "       =                                     %%*",
+              "       =                                     =",
+              "       >=   &      &      &      &      &   =^",
+              "        >==========               ==========^",
+              "                  >=             =<",
+              "                  *%ddkkkyyykkkdd%*",
+              "                  ==             ==",
+              "                  ==             =="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 4,
+            "rows": [
+              "                     >     <  >     <",
+              "                     >=====<  >=====<",
+              "                     >=====<  >=====<      ⇓",
+              "   ⇓⇓&&&qqvvvvvvvvvvv>=====<vv>=====<vvvq&&&&&⇐",
+              "  ⇓&&& &&&=========bb>=====<==>=====<===&&   &&⇐",
+              " ⇓&&     &&⇐       bb                 ⇓&&     &&⇐",
+              "⇒&&       &&⇐                         &&       &&",
+              "⇓&         &⇐                         &         &",
+              "&&         &&                        ⇒&  z * z  &⇐",
+              "&   z * z   &                         &    s    &",
+              "&&    s    &&     &      &      &     &&       &&",
+              "⇑&         &⇑                         ⇑&&     &&⇑",
+              "⇒&&       &&⇐                    bb    ⇑&&   &&⇑",
+              " ⇑&&     &&⇑                     bb     ⇑&&&&&⇑",
+              "  ⇑&&& &&&⇑                                =v",
+              "   ⇑k&&&⇑⇑                                 vvvvv",
+              "    k                                      ====",
+              "    y      &      &      &      &      &   ====",
+              "    k                                      ====",
+              "    k                                      ====",
+              "    d                                      ====",
+              "  ==*==                                    ^^^^^",
+              "      >=                                   =<",
+              "      >=                                   =<",
+              "      >=   &      &      &      &          vvvvv",
+              "      >=                                   ====",
+              "      >=                                   ====",
+              "      >=                                   ====",
+              "      >=                                   ====",
+              "      >=                                   ====",
+              "      >=                                   ^^^^^",
+              "       ===========&      &      &===========",
+              "        >^^^^^^^^^=             =^^^^^^^^^^",
+              "                  =             =",
+              "                  %dkkkYyyyYkkkd%",
+              "                  =             =",
+              "                  =             ="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 4,
+            "rows": [
+              "                      >   <    >   <",
+              "                      >===<    >===<",
+              "                      >===<    >===<       &",
+              "   &&&&&&&            >===<    >===<    &&&&&&&",
+              "  &&#####&&vvvvvvvvbbv>===<vvvv>===<vvv&&#####&&",
+              " &&#######&&=======bb=>===<====>===<==&&#######&&",
+              "&&#########&&                         &#########&",
+              "&###########&                         &#########&",
+              "&###########&                        &&####*####&&",
+              "&#####*#####&                         &####s####&",
+              "&#####s#####&     &      &      &     &#########&",
+              "&###########&                         &&#######&&",
+              "&&#########&&                    bb    &&#####&&",
+              " &&#######&&                     bb     &&&&&&&",
+              "  &&#####&&                               =&",
+              "   &&&&&&&                                =<",
+              "    k                                     vvvvvv",
+              "    k      &      &      &      &      &  =====",
+              "    k                                     =====",
+              "    d                                     =====",
+              "    %                                     ^^^^^^",
+              "  ==*===                                  =<",
+              "       >=                                 =<",
+              "       >=                                 =<",
+              "       >=  &      &      &      &         =<",
+              "       >=                                 vvvvvv",
+              "       >=                                 =====",
+              "       >=                                 =====",
+              "       >=                                 =====",
+              "       >=                                 ^^^^^^",
+              "       >===========             ===========<",
+              "       >^^^^^^^^^^==     &     ==^^^^^^^^^^^",
+              "                  >=           =<",
+              "                  >=           =<",
+              "                  dkkkYyyyyyYkkkd",
+              "                  ==           ==",
+              "                  ==           =="
+            ]
+          },
+          {
+            "right": 2,
+            "out": 4,
+            "rows": [
+              "                        > <      > <",
+              "                        >=<      >=<        ⇓",
+              "       ⇓                >=<      >=<        %",
+              "    *%%%%%*             >=<      >=<     %*%%%*%",
+              "   %%æPMñ %%        bb  >=<      >=<    %%fB*  %%",
+              "  %%↟      %%=======bb==>=<======>=<===%%     gT%%",
+              " *%         %%                         *  lllll  *",
+              " %↟          *                         %  lhhhl İ%",
+              " %        BPĹ%                       ⇒%%ã lh hl↞Z%%⇐",
+              "⇒%     *     %⇐                        %g lhhhl $%",
+              " %     s     %     &      &      &     *  lllll  *",
+              " %æP        B%                         %%       %%",
+              " *%         %*                    bb    %%+GýG+%%",
+              "  %%   PP 8%%                     bb     %*%%%*%",
+              "   %%  êê %%                               =%",
+              "    *%%%%*%                                =⇑",
+              "     d ⇑                                   =",
+              "     d      &      &      &      &      &  vvvvvv",
+              "     d                                     =====",
+              "     %                                     ^^^^^^",
+              "   ==%====                                 =",
+              "   ==*^^^==                                =",
+              "         >=                                =",
+              "         >=                                =",
+              "         >= &      &      &      &         =",
+              "         >=                                =",
+              "         >=                                vvvvvv",
+              "         >=                                =====",
+              "         >=                                ^^^^^^",
+              "         >=                                =",
+              "         >==========             ===========",
+              "                    =     &     =",
+              "                    =           =",
+              "                    =           =",
+              "                    kkkYyyyyyYkkk",
+              "                    =           =",
+              "                    =           ="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 4,
+            "rows": [
+              "                        q        q",
+              "                        q        q",
+              "                        q        q         c",
+              "   *%%c%%*              q        q      %*%%%*%",
+              "  %%     %%        bb   q        q     %%ó 7  %%",
+              " %%       %%vvvvvvvbbvvvvvvvvvvvvvvvvv%%     Tg%%",
+              "*%         %%=========================*         *",
+              "%           *                         %         %",
+              "%           %                        c%g        %c",
+              "c     *     c                         %ã       p%",
+              "%     s     %     &      &      &     *         *",
+              "%           %                         %%       %%",
+              "*%         %*                    bb    %%+   +%%",
+              " %%       %%                     bb     %*%%%*%",
+              "  %%     %%                               =c",
+              "   *%%c%*%                                =<",
+              "    %                                     =<",
+              "    *      &      &      &      &      &  =<",
+              "    %                                     =<qqqq",
+              "    %                                     =<",
+              "  ==%=====                                =<",
+              "         >=                               =<",
+              "         >=                               =<",
+              "         >=                               =<",
+              "         >=&      &      &      &         =<",
+              "         >=                               =<",
+              "         >=                               =<",
+              "         >=                               =<qqqq",
+              "         >=                               =<",
+              "         >==========           ============<",
+              "         >^^^^^^^^^==         ==^^^^^^^^^^^^",
+              "                   >=    &    =<",
+              "                   >=         =<",
+              "                   >=         =<",
+              "                   kkkYyyyyyYkkk",
+              "                   ==         ==",
+              "                   ==         =="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 6,
+            "rows": [
+              "                                           j",
+              "   *%%j%%*                              %*%%%*%",
+              "  %%    ⇨%%        bb                  %%  R ⇨%%",
+              " %%       %%       bb                 %%     gg%%",
+              "*%         %%=========================*         *",
+              "%          ă*                         %         %",
+              "%          ⇨%                        j%g        %j",
+              "j    ă*     j                         %g        %",
+              "%     s     %     &      &      &     *⇦        *",
+              "%⇩          %                         %%      ⇩%%",
+              "*%         %*                    bb    %%+++++%%",
+              " %%      ⇨%%                     bb     %*%%%*%",
+              "  %%  ð  %%                               =j",
+              "   *%%j%*%                                =",
+              "    %                                     =",
+              "    *      &      &      &      &      &  =",
+              "    %                                     =",
+              "    %                                     =",
+              "  ==%=====                                =",
+              "          =                               =",
+              "          =                               =",
+              "          =                               =",
+              "          =&      &      &      &         =",
+              "          =                               =",
+              "          =                               =",
+              "          =                               =",
+              "          =                               =",
+              "          ==========           ============",
+              "                    =         q",
+              "                    =    &    q",
+              "                    =         q",
+              "                    =         q",
+              "                    kkYyyyyyYkk",
+              "                    =         =",
+              "                    =         ="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 6,
+            "rows": [
+              "                                           c",
+              "   *%%c%%*                              %*%%%*%",
+              "  %%     %%        bb                  %%  ⇡  %%",
+              " %%       %%       bb                 %%▴    gg%%",
+              "*%         %%vvvvvvvvvvvvvvvvvvvvvvvvv*         *",
+              "%           *=========================%         %",
+              "%           %                        c%ã        %c",
+              "c     *     c                         %ã        %",
+              "%     s     %     &      &      &     *         *",
+              "%           %                         %%       %%",
+              "*%         %*                    bb    %%2p+û2%%",
+              " %%       %%                     bb     %*%%%*%",
+              "  %%     %%                              =vc",
+              "  =*%%c%*%                               =<",
+              "    %                                    =<",
+              "    *      &      &      &      &      & =<",
+              "    %                                    =<",
+              "  ==%======                              =<",
+              "  ==%^^^^^==                             =<",
+              "          >=                             =<",
+              "          >=                             =<",
+              "          >=                             =<",
+              "          >=      &      &      &        =<",
+              "          >=                             =<",
+              "          >=                             =<",
+              "          >=                             =<",
+              "          >==========           ==========<",
+              "          >^^^^^^^^^==         =^^^^^^^^^^^",
+              "                    >=         =",
+              "                    >=   &     =",
+              "                    >=         =",
+              "                    >=         =",
+              "                    kkkYyyyyyYkk",
+              "                    ==         =",
+              "                    ==         ="
+            ]
+          },
+          {
+            "right": 2,
+            "out": 5,
+            "rows": [
+              "                                            ⇣",
+              "       ⇣                                    %",
+              "    *%%%%%*                              %*%%%*%",
+              "   %%     %%        bb                  %%     %%",
+              "  %%       %%       bb                 %%     ⇑⇑%%",
+              " *%         %%                         *         *",
+              " %           *=========================%         %",
+              " %           %                       ⇢%%⇐        %%⇠",
+              "⇢%     *     %⇠                        %⇐        %",
+              " %     s     %     &      &      &     *         *",
+              " %           %                         %%       %%",
+              " *%         %*                    bb    %%  +  %%",
+              "  %%       %%                     bb     %*%%%*%",
+              "   %%     %%                              = %",
+              "   =*%%%%*%                               = ⇡",
+              "     % ⇡                                  =",
+              "     *      &      &      &      &      & =",
+              "     %                                    =",
+              "   ==%======                              =",
+              "            =                             =",
+              "            =                             =",
+              "            =                             =",
+              "            =                             =",
+              "            =      &      &      &        =",
+              "            =                             =",
+              "            =                             =",
+              "            =                             =",
+              "            ===========         ===========",
+              "                      >=       =<",
+              "                      >=       =<",
+              "                      >=  &    =<",
+              "                      >=       =<",
+              "                      >=       =<",
+              "                      kkkYyyyYkkk",
+              "                      ==       ==",
+              "                      ==       =="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 6,
+            "rows": [
+              "                                           &",
+              "   &&&&&&&                              &&&&&&&",
+              "  &&     &&        bb                  &&     &&",
+              " &&       &&       bb                 &&       &&",
+              "&&         &&                         &         &",
+              "&           &vvvvvvvvvvvvvvvvvvvvvvvvv&         &",
+              "&           &========================&&  z   z  &&",
+              "&   z * z   &                         &         &",
+              "&     s     &     &      &      &     &         &",
+              "&           &                         &&       &&",
+              "&&         &&                    bb    &&  +  &&",
+              " &&       &&                     bb     &&&&&&&",
+              "  &&     &&=                            =v &",
+              "  =&&&&&&&==                            =<",
+              "  ==%======                             =<",
+              "    *      &      &      &      &      &=<",
+              "  ==%=======                            =<",
+              "  ==%^^^^^^==                           =<",
+              "           >=                           =<",
+              "           >=                           =<",
+              "           >=                           =<",
+              "           >=                           =<",
+              "           >=     &      &      &       =<",
+              "           >=                           =<",
+              "           >=                           =<",
+              "           >==========         ==========<",
+              "           >^^^^^^^^^^=       =^^^^^^^^^^^",
+              "                      =       =",
+              "                      =       =",
+              "                      =  &    =",
+              "                      =       =",
+              "                      =       =",
+              "                      kkkyyykkk",
+              "                      =       =",
+              "                      =       ="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 4,
+            "rows": [
+              "                                        vv===vv",
+              "                                      v=========v",
+              "                                     v=====&=====v",
+              "   &&&&&&&                          v===&&&&&&&===v",
+              "  &&#####&&       bb                ===&&  ↑  &&===",
+              " &&#######&&      bb               v==&&   ↑   &&==v",
+              "&&#########&&                      >==&    ↑    &==<",
+              "&###########&                      >==&    ↑    &===",
+              "&###########&========================&&←←←←←←←←←&&==",
+              "&#####*#####&                      ===&    ↑    &===",
+              "&#####s#####&     &      &      &  >==&    ↑    &==<",
+              "&###########&                      >==&&   ↑   &&==^",
+              "&&#########&&                    bb >==&&  ↑  &&===",
+              " &&#######&&=                    bb >===&&&&&&&===^",
+              "  &&#####&&>==                       >=====&=====^",
+              "   &&&&&&& >==                        >=========^",
+              "  ==%========                           =====^^",
+              "    *      &      &      &      &      &=",
+              "  ==%========                           =",
+              "            >=                          =",
+              "            >=                          =",
+              "            >=                          =",
+              "            >=                          =",
+              "            >=                          =",
+              "            >=    &      &      &       =",
+              "            >=                          =",
+              "            >=                          =",
+              "            >==========       ===========",
+              "                      >=     =<",
+              "                      >=     =<",
+              "                      >=     =<",
+              "                      >= &   =<",
+              "                      >=     =<",
+              "                      >=     =<",
+              "                      dkkkykkkd",
+              "                      ==     ==",
+              "                      ==     =="
+            ]
+          },
+          {
+            "right": 2,
+            "out": 4,
+            "rows": [
+              "                                           vvv",
+              "                                        vv=====vv",
+              "       ⇓                               v==     ==v",
+              "    *%%%%%*                           v=         =v",
+              "   %%6ď$ć %%       bb                v=           =v",
+              "  %% 6     %%      bb                >=           =<",
+              " *%         %%                       =             =",
+              " %         gg*                       =             =v",
+              " %           %vvvvvvvvvvvvvvvvvvvvvvv=v            =<",
+              "⇒%6          %=========================            =^",
+              " %6          %     &      &      &   =             =",
+              " %ò          %                       >=           =<",
+              " *%         %*                    bb  =           =^",
+              "  %%dà     %%>=                   bb  >= =       =^",
+              "   %%dà   %%  =                        >==v    ==^",
+              "    *%%%%*%   =                         >======^^",
+              "   ==%========                           =<^^^",
+              "     *      &      &      &      &      &=<",
+              "   ==%=========                          =<",
+              "              >=                         =<",
+              "              >=                         =<",
+              "              >=                         =<",
+              "              >=                         =<",
+              "              >=                         =<",
+              "              >=   &      &      &       =<",
+              "              >=                         =<",
+              "              >=========       ===========<",
+              "              >^^^^^^^^^=     =^^^^^^^^^^^^",
+              "                        =     =",
+              "                        =     =",
+              "                        =     =",
+              "                        = &   =",
+              "                        =     =",
+              "                        =     =",
+              "                        dkkkkkd",
+              "                        =     =",
+              "                        =     ="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 5,
+            "rows": [
+              "                                         vvvvv",
+              "                                       v=======v",
+              "   *%%c%%*                            v=       ==",
+              "  %%ú â  %%       bb                 v=         =v",
+              " %% ù     %%      bb                 =           =",
+              "*%         %%                       v=           =v",
+              "%         gg*                       >=            =",
+              "%           %                       >=            =",
+              "cú          c=========================            =",
+              "%ù          %     &      &      &   ==           =^",
+              "%           %                        =           =",
+              "*%         %*=                   bb  >=         =^",
+              " %%õ      %% =                   bb   >==      =^",
+              "  %%õ    %%  =                         ========^",
+              "   *%%c%*%   >=                         =^^^^^",
+              "  ==%vvvvvvvv==                         =",
+              "  ==*=========    &      &      &      &=",
+              "  ==%^^^^^^^^^=                         =",
+              "              =                         =",
+              "              =                         =",
+              "              =                         =",
+              "              =                         =",
+              "              =                         =",
+              "              =   &      &      &       =",
+              "              =                         =",
+              "              =========       ===========",
+              "                       =     =",
+              "                       =     =",
+              "                       =     =",
+              "                       =     =",
+              "                       = &   =",
+              "                       =     =",
+              "                       =     =",
+              "                       %ddddd*",
+              "                       =     =",
+              "                       =     ="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 6,
+            "rows": [
+              "                                        v=====v",
+              "   *%%j%%*                             v=     ==v",
+              "  %%ô   ⇧%%       bb                  v=        =",
+              " %%ę      %%      bb                 v=         =v",
+              "*%         %%                        >=          =",
+              "%         Tg*                        =           =v",
+              "%           %                        =           =<",
+              "j           jvvvvvvvvvvvvvvvvvvvvvvvv=           =^",
+              "%           %==========================          =",
+              "%⇦         ⇨%=                       ==         =^",
+              "*%        ð%*=                   bb   >=        =",
+              " %%       %% >=                  bb    ===    ==",
+              "  %% ⇩   %%  >=                        ==^====^",
+              "   *%%j%*%    =                        =<",
+              "              >=                       =<",
+              "  ==*==========   &      &      &      =<",
+              "              >=                       =<",
+              "              >=                       =<",
+              "              >=                       =<",
+              "              >=                       =<",
+              "              >=                       =<",
+              "              >=                       =<",
+              "              >=  &      &      &      =<",
+              "              >=========     ===========<",
+              "              >^^^^^^^^==   ==^^^^^^^^^^^",
+              "                       >=   =<",
+              "                       >=   =<",
+              "                       >=   =<",
+              "                       >=   =<",
+              "                       >=&  =<",
+              "                       >=   =<",
+              "                       >=   =<",
+              "                       %%*%%%*",
+              "                       ==   ==",
+              "                       ==   =="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 6,
+            "rows": [
+              "                                         vv=vv",
+              "   *%%c%%*        VV                    v== ===v",
+              "  %%     %%      VbbV                  ==      =v",
+              " %%       %%     VbbV                 v=        =",
+              "*%         %%     VV                  =         =v",
+              "%         ⇑⇑*                        v=          =",
+              "%           %                        >=          =",
+              "c           c                        >=          =",
+              "%           %vvvvvvvvvvvvvvvvvvvvvvvvv=         =^",
+              "%           %>==========================        =",
+              "*%         %*>=                  bb    ==      =^",
+              " %%       %%  >=                 bb    ========^",
+              "  %%     %%   >=                       =  >^^^",
+              "   *%%c%*%    >=                       =",
+              "               >=                      =",
+              "  ==*============ &      &      &      =",
+              "               >=                      =",
+              "               >=                      =",
+              "               >=                      =",
+              "               >=                      =",
+              "               >=                      =",
+              "               >=                      =",
+              "               >= &      &      &      =",
+              "               >========     q==========",
+              "                        =   q",
+              "                        =   q",
+              "                        =   q",
+              "                        =   q",
+              "                        =   q",
+              "                        =&  q",
+              "                        =   q",
+              "                        =   q",
+              "                        %*%%%",
+              "                        =   =",
+              "                        =   ="
+            ]
+          },
+          {
+            "right": 2,
+            "out": 6,
+            "rows": [
+              "       ⇣                                    q",
+              "    *%%%%%*                               v====v",
+              "   %%     %%       ÿý                   v==    ==",
+              "  %%       %%      ÿÿ                   =        =",
+              " *%         %%                         v=        =",
+              " %           *                         >=        =v",
+              " %           %                         >=        =<",
+              "⇢%           %⇠                        >=        =^",
+              " %           %                         >=        =",
+              " %           % vvvvvvvvvvvvvvvvvvvvvvvvv==      =^",
+              " *%         %* >==================bb=======    ==",
+              "  %%       %%   =                 bb    =v^====^",
+              "   %%     %%    >=                      =<",
+              "    *%%%%*%     >=                      =<",
+              "       ⇡         =                      =<",
+              "   LLCCCCCCCCCCL >=&      &      &      =<",
+              "                 >=                     =<",
+              "                 >=                     =<",
+              "                 >=                     =<",
+              "                 >=                     =<",
+              "                 >=                     =<",
+              "                 >=                     =<",
+              "                 >=&      &      &      =<",
+              "                 >========     ==========<",
+              "                 >^^^^^^^==   =^^^^^^^^^^^",
+              "                         >=   =",
+              "                         >=   =",
+              "                         >=   =",
+              "                         >=   =",
+              "                         >=   =",
+              "                         >=   =",
+              "                         >=   =",
+              "                         %*%%%*",
+              "                         ==   =",
+              "                         ==   ="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 7,
+            "rows": [
+              "   &&&&&&&                                v===",
+              "  &&     &&                             v==   =v",
+              " &&       &&                           v=      =v",
+              "&&         &&                          >=       =",
+              "&           &                          =        =",
+              "&           &                          =        =",
+              "&   z   z   &                          =        =",
+              "&           &                          >=       =",
+              "&           &                           ==     =",
+              "&&         &&  ==================bb===== >=====^",
+              " &&       &&   >=                bb    =  >^^^",
+              "  &&     &&     =                      =",
+              "   &&&&&&&      =                      =",
+              "                >=                     =",
+              " LL           L  =&      &      &      =",
+              "                 =                     =",
+              "                 =                     =",
+              "                 =                     =",
+              "                 =                     =",
+              "                 =                     =",
+              "                 =                     =",
+              "                 =&      &      &      =",
+              "                 =========   ===========",
+              "                         >= =<",
+              "                         >= =<",
+              "                         >= =<",
+              "                         >= =<",
+              "                         >= =<",
+              "                         >= =<",
+              "                         >= =<",
+              "                         >= =<",
+              "                         *%%%*",
+              "                         == ==",
+              "                         == =="
+            ]
+          },
+          {
+            "out": 4,
+            "rows": [
+              "       vvvvv",
+              "    vv=======vv",
+              "   v===========v",
+              "  v===&&&&&&&===v                             vvv",
+              " v===&&  ↑  &&===v                          v=====",
+              " >==&&   ↑   &&==<                         v=     =",
+              " ==&&    ↑    &&==                         =       =",
+              "v==&     ↑     &==v                       v=       =",
+              ">==&     ↑     &==<                       >=       =",
+              ">==&←←←←←←←←←←←&==<                       >=       =",
+              ">==&     ↑     &==<                        >=     =^",
+              ">==&     ↑     &==<                        >==   ==",
+              " ==&&    ↑    &&==qvvvvvvvvvvvvvvvvvbbvvvvv  >===^",
+              " >==&&   ↑   &&==< =================bb====<",
+              " >===&&  ↑  &&===^ =                     =<",
+              "  >===&&&&&&&===^  >=                    =<",
+              "   >===========^    =                    =<",
+              "   L^========^^  f  >=      &      &     =<",
+              "       >^^^^        >=                   =<",
+              "                    >=                   =<",
+              "                    >=                   =<",
+              "                    >=                   =<",
+              "                    >=                   =<",
+              "                    >=                   =<",
+              "                    >========   ==========<",
+              "                    >^^^^^^^^= =^^^^^^^^^^^",
+              "                             = =",
+              "                             = =",
+              "                             = =",
+              "                             = =",
+              "                             = =",
+              "                             = =",
+              "                             = =",
+              "                             = =",
+              "                             %%%",
+              "                             = =",
+              "                             = ="
+            ]
+          },
+          {
+            "right": 1,
+            "out": 5,
+            "rows": [
+              "     v=====v",
+              "   v==     ==v",
+              "  v=         =v",
+              " v=           =v                            v====",
+              " =             =                           v=    =",
+              "v=             =v                         v=     =v",
+              "=               =                         >=      =",
+              "=               =                         >=      =",
+              "=               =                         >=      =",
+              "=               =                          =     =",
+              "=               =                          >=====^",
+              ">=             =^                  bb        >^^",
+              " =             =  =v===============bb====",
+              " >=           =^  ===                   =",
+              "  >=         =^    >=                   =",
+              "   >==     ==^     >==                  =",
+              "    f^=====^    f   >=     &      &     =",
+              "                    >=                  =",
+              "                    >=                  =",
+              "                    >=                  =",
+              "                    >=                  =",
+              "                    >=                  =",
+              "                    >=                  =",
+              "                    >=======   ==========",
+              "                            = =",
+              "                            = =",
+              "                            = =",
+              "                            = =",
+              "                            = =",
+              "                            = =",
+              "                            = =",
+              "                            = =",
+              "                            = =",
+              "                            %%%",
+              "                            = =",
+              "                            = ="
+            ]
+          },
+          {
+            "right": 1,
+            "out": 5,
+            "rows": [
+              "      vvvvv",
+              "    v=======v",
+              "   ==       ==",
+              "  =          =v                              v==v",
+              " v=           =v                            ==  ==",
+              " =             =                           v=    =",
+              "v=             =v                          =      =",
+              ">=             =<                          =      =",
+              ">=             =<                          >=    =^",
+              ">=             =<                          >=   ==",
+              ">=             =^                           >===^",
+              " =             =                   bb",
+              " >=           =^  C vvvvvvvvvvvvvvvbbvvvvv",
+              "  =          =^   C =====================<",
+              "   ==       =^      >=                  =<",
+              "    >=======^        =                  =<",
+              "    Ă >^^^^     Đ    >=    &      &     =<",
+              "                     >=                 =<",
+              "                     >=                 =<",
+              "                     >=                 =<",
+              "                     >=                 =<",
+              "                     >=                 =<",
+              "                     >======    =========<",
+              "                     >^^^^^^=  =^^^^^^^^^^",
+              "                            = =",
+              "                            = =",
+              "                            = =",
+              "                            = =",
+              "                            = =",
+              "                            = =",
+              "                            = =",
+              "                            = =",
+              "                            = =",
+              "                            %%%",
+              "                            = =",
+              "                            = ="
+            ]
+          },
+          {
+            "right": 2,
+            "out": 6,
+            "rows": [
+              "    v=====v",
+              "  v==     ==v",
+              " v=         =                                vv",
+              " =           =                             v====v",
+              "v=           =v                            =    =",
+              "=            =<                           v=     =",
+              "=             =                           >=     =",
+              "=             =                            =    =",
+              "=             =                            >====^",
+              "=            =<                             >^^",
+              ">=           =^                   bb",
+              " =          =^                    bb",
+              " >=        ==      q====================",
+              "  >==    ==^        =                  =",
+              "    >====^^         >=                 =",
+              "                     =    &      &     =",
+              "                     =                 =",
+              "                     =                 =",
+              "                     =                 =",
+              "                     =                 =",
+              "                     =                 =",
+              "                     ======== ==========",
+              "                           >==<",
+              "                           >==<",
+              "                           >==<",
+              "                           >==<",
+              "                           >==<",
+              "                           >==<",
+              "                           >==<",
+              "                           >==<",
+              "                           >==<",
+              "                           >==<",
+              "                           %%%*",
+              "                           ====",
+              "                           ===="
+            ]
+          },
+          {
+            "right": 2,
+            "out": 6,
+            "rows": [
+              "     vvvvv",
+              "   v=======v",
+              "  ==       =v",
+              " v=         =v                              v===",
+              " =          =<                             v=   =",
+              "v=           =                             >=    =",
+              "=            =v                            >=   =^",
+              "=            =<                            >=   =",
+              "=            =^                             >===",
+              ">=           =",
+              " =          =^                    bb",
+              " >=         =                     bb",
+              "  >=      ==^       =vvvvvvvvvvvvvvvvvvv",
+              "   >======^         ====================",
+              "     >^^^            >=                =",
+              "                     >==  &      &     =",
+              "                     >==               =",
+              "                     >==               =",
+              "                     >==               =",
+              "                     >==               =",
+              "                     >======= ==========",
+              "                     =^^^^^^^=^^^^^^^^^^",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             %",
+              "                             =",
+              "                           C ="
+            ]
+          },
+          {
+            "right": 2,
+            "out": 7,
+            "rows": [
+              "    ======v",
+              "  v=      =v",
+              "  =        =v                                v==",
+              " =          =                               v=  =",
+              " =          =v                              =    =",
+              "v=          =<                              =   =",
+              ">=          =<                              >====",
+              ">=          =<                               >^^",
+              " =          =^",
+              " >=         =                     bb",
+              "  =        =^                     bb",
+              "   ==    ==^        L",
+              "    >====^          C ==================",
+              "                      >=               =",
+              "                       =  &      &     =",
+              "                       =               =",
+              "                       =               =",
+              "                       =               =",
+              "                       =               =",
+              "                       ====== ==========",
+              "                     C       =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             %",
+              "                             =",
+              "                             ="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 7,
+            "rows": [
+              "   vv==vv",
+              "  ===  ==v",
+              " =       ==                                  v=",
+              "v=        =v                                == =",
+              "=          =                               v=   =",
+              "=          =                               >=  =",
+              "=          =                                >===",
+              "=          =",
+              "=         =<",
+              " =        =^                      bb",
+              " >=      =^                       bb",
+              "  >======^         L",
+              "    >^^^             q=================",
+              "                      =               =",
+              "                      =  &      &     =",
+              "                      =               =",
+              "                      =               =",
+              "                      =               =",
+              "                      =               =",
+              "                      ====== ==========",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            %",
+              "                            =",
+              "                            ="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 7,
+            "rows": [
+              "     vv",
+              "  v======",
+              " v=      =v                                   q",
+              " =        =                                 v===",
+              "v=        =v                                >=  =",
+              "=         =<                                >= ==",
+              "=         =<                                 >=^",
+              "=         =^",
+              ">=        =",
+              " =       =^                       bb",
+              "  ==   ==^                        bb",
+              "   >===^^          f",
+              "                      vvvvvvvvvvvvvvvvv",
+              "                      >================",
+              "                      >==&      &     =",
+              "                      >==             =",
+              "                      >==             =",
+              "                      >==             =",
+              "                      >=====  =========",
+              "                      =^^^^^==^^^^^^^^^",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            =",
+              "                            %",
+              "                            =",
+              "                            ="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 8,
+            "rows": [
+              "   =====v",
+              "  =     =v",
+              " =       =v                                  v===",
+              " =       =<                                  =  =",
+              "=         =                                  >===",
+              "=         =                                   q",
+              ">=       =<",
+              " =       =^",
+              " >=     =^                        bb",
+              "  >=====^                         bb",
+              "    >^^            f",
+              "",
+              "                       q===============",
+              "                        =&      &     =",
+              "                        =             =",
+              "                        =             =",
+              "                        =             =",
+              "                        ===== =========",
+              "                      L     >=",
+              "                            >=",
+              "                            >=",
+              "                            >=",
+              "                            >=",
+              "                            >=",
+              "                            >=",
+              "                            >=",
+              "                            >=",
+              "                            >=",
+              "                            >=",
+              "                            >=",
+              "                            %*",
+              "                            ==",
+              "                            =="
+            ]
+          },
+          {
+            "right": 3,
+            "out": 8,
+            "rows": [
+              "   v==vv",
+              "  ==  ==v",
+              " =      =v                                    ===",
+              " =       =                                   q= =",
+              "v=       =v                                   >==",
+              ">=       =^",
+              " =       =",
+              " =      =^",
+              "  ==   =^                         bb",
+              "   >===^                          bb",
+              "                   Đ",
+              "",
+              "                        =vvvvvvvvvvvvvv",
+              "                        >==============",
+              "                        >==           =",
+              "                        >==           =",
+              "                        >==============",
+              "                        =^^^^=^^^^^^^^^",
+              "                      L      q",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             =",
+              "                             *",
+              "                             =",
+              "                             ="
+            ]
+          },
+          {
+            "right": 4,
+            "out": 8,
+            "rows": [
+              "   vv",
+              " v=====",
+              "v=     =                                     v==",
+              "=      =v                                    >==",
+              "=      =<                                     >=",
+              "=      =<",
+              "=      =^",
+              ">=     =                         VV",
+              " >=====                         VbbV",
+              "   >^^                          VbbV",
+              "                                 VV",
+              "",
+              "                       L",
+              "                         vvvvvvvvvvvvv",
+              "                         =============",
+              "                         =           =",
+              "                         =============",
+              "                       C",
+              "                     f",
+              "                            C",
+              "                            C",
+              "                            C",
+              "                            C",
+              "                            C",
+              "                            C",
+              "                            C",
+              "                            C",
+              "                            C",
+              "                            C",
+              "                            C",
+              "                            C",
+              "                            L",
+              "                            L"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 9,
+            "rows": [
+              "  ====v",
+              " =    =v                                      ==",
+              "=     =<                                      ===",
+              "=      =                                       q",
+              "=      =",
+              "=     =<",
+              " =   ==^",
+              "  ===^^                          ÿý",
+              "                                 ÿÿ",
+              "",
+              "",
+              "                       L",
+              "",
+              "                         =vvvvvvvvvvvv",
+              "                         >============",
+              "                         >============",
+              "                         =^^^^^^^^^^^^",
+              "                     f",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "                            L",
+              "                            L"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 9,
+            "rows": [
+              "  ===v",
+              " =   =v                                       v==",
+              "=     =                                       >==",
+              "=     =v",
+              "=     =^",
+              "=     =",
+              " =====^",
+              "  >^^",
+              "",
+              "",
+              "",
+              "                       f",
+              "",
+              "                         C",
+              "                           ===========",
+              "                           ===========",
+              "                         C",
+              "                     Ă",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "                            f",
+              "                            L",
+              "                            L"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 9,
+            "rows": [
+              "  ==v",
+              " =  ==                                         ==",
+              "=    =v                                        >=",
+              "=    =<",
+              "=    =<",
+              ">=   =^",
+              " >===^",
+              "",
+              "",
+              "",
+              "",
+              "                       f",
+              "",
+              "",
+              "                           v==========",
+              "                           >==========",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "                            f"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 9,
+            "rows": [
+              "  vv",
+              " ====v                                         q==",
+              "=    =                                          =",
+              "=    =",
+              "=    =",
+              " ====^",
+              "  >^^",
+              "",
+              "",
+              "",
+              "",
+              "                       Đ",
+              "",
+              "",
+              "                            =vvvvvvvvv=",
+              "                            =^^^^^^^^^=",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "                            Ă"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 10,
+            "rows": [
+              " ===v                                           vf",
+              "=   =v                                          q",
+              "=   =<",
+              "=   =^",
+              " ===^",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "                            L         C",
+              "                            C         L"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 10,
+            "rows": [
+              " ===                                             f",
+              "=  =v",
+              "=  =<",
+              "=  =^",
+              " ==^",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "                            L",
+              "                                      L"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 10,
+            "rows": [
+              "===v                                             f",
+              "=  =",
+              "=  =",
+              "===^",
+              " >^",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "                            f",
+              "                                      f"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 10,
+            "rows": [
+              "==v                                              Ă",
+              "q =v",
+              "= =^",
+              "==^",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "                            f",
+              "                                      f"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 10,
+            "rows": [
+              " ==",
+              "= =v",
+              "===^",
+              " >^",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "                             Đ",
+              "                                       Ă"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 10,
+            "rows": [
+              " =v",
+              "= =",
+              "==^"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 10,
+            "rows": [
+              "==",
+              "==q",
+              "=^"
+            ]
+          },
+          {
+            "right": 2,
+            "out": 10,
+            "rows": [
+              " =v",
+              "===",
+              " q"
+            ]
+          },
+          {
+            "right": 2,
+            "out": 10,
+            "rows": [
+              "==",
+              "==q"
+            ]
+          },
+          {
+            "right": 2,
+            "out": 10,
+            "rows": [
+              "==",
+              "=^"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 10,
+            "rows": [
+              "==q",
+              ">="
+            ]
+          },
+          {
+            "right": 1,
+            "out": 10,
+            "rows": [
+              "fv",
+              " q"
+            ]
+          },
+          {
+            "height": 2,
+            "right": 1,
+            "out": 10,
+            "rows": [
+              "f"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 10,
+            "rows": [
+              "Ă"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

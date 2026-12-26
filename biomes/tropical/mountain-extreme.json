@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#171313",
-      "fogColor": "#685F70",
+      "fogColor": "#43646C",
       "waterColor": "#B5461B",
       "waterFogColor": "#542A1B",
       "grassColor": "#5F504C",
@@ -62,88 +62,49 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "place": [
-        "underworld/basalt/clutter/sbush1",
-        "underworld/basalt/clutter/sbush2",
-        "underworld/basalt/clutter/sbush3"
-      ],
-      "chance": 0.87,
-      "density": 5
-    },
-    {
-      "place": [
-        "underworld/basalt/trees/jungle/lgeneric1",
-        "underworld/basalt/trees/jungle/lgeneric2",
-        "underworld/basalt/trees/jungle/lgeneric3",
-        "underworld/basalt/trees/jungle/lgeneric4",
-        "underworld/basalt/trees/jungle/lgeneric5",
-        "underworld/basalt/trees/jungle/lgeneric6",
-        "underworld/basalt/trees/jungle/lgeneric7",
-        "underworld/basalt/trees/jungle/lgeneric8",
-        "underworld/basalt/trees/jungle/lgeneric9"
-      ],
-      "chance": 0.85,
-      "density": 2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      },
-      "translate": {
-        "y": -2
-      }
-    },
-    {
-      "chance": 0.004,
-      "mode": "PAINT",
-      "place": [
-        "underworld/basalt/clutter/pumpkins1",
-        "underworld/basalt/clutter/pumpkins2",
-        "underworld/basalt/clutter/pumpkins3",
-        "underworld/basalt/clutter/pumpkins4",
-        "underworld/basalt/clutter/pumpkins5",
-        "underworld/basalt/clutter/pumpkins6",
-        "underworld/basalt/clutter/melons1",
-        "underworld/basalt/clutter/melons2",
-        "underworld/basalt/clutter/melons3",
-        "underworld/basalt/clutter/melons4",
-        "underworld/basalt/clutter/melons5",
-        "underworld/basalt/clutter/melons6"
-      ],
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "max": 360,
-          "min": 0,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": 1
-      }
-    }
-  ],
   "decorators": [
-    "snippet/decorator/basalt/fire-fungus-c0-373",
-    "snippet/decorator/basalt/fungus-sprouts-fire-c0-13-trioctave-z0-3",
-    "snippet/decorator/basalt/wart-block-fungus-fire-c0-345",
     {
-      "chance": 0.325,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "forceBlock": {
+        "block": "minecraft:crimson_nylium"
+      },
       "palette": [
         {
-          "block": "minecraft:fire",
-          "weight": 3
+          "block": "minecraft:nether_wart_block",
+          "weight": 2
         },
         {
-          "block": "minecraft:crimson_fungus",
-          "weight": 10
+          "block": "minecraft:crimson_roots",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:crimson_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.04,
+      "palette": [
+        {
+          "block": "minecraft:fire"
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
+      "stackMin": 1,
+      "stackMax": 4,
+      "palette": [
+        {
+          "block": "minecraft:basalt"
         }
       ]
     },
@@ -180,5 +141,114 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/giant-groundsel"
+        ],
+        "chance": 0.7,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tropical/giant-lobelia"
+        ],
+        "chance": 0.6,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.8,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/needles"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/bare-rock"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/pumpkin-patch"
+        ],
+        "chance": 0.002,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/melon-patch"
+        ],
+        "chance": 0.002,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

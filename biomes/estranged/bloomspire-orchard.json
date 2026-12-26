@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#061A1E",
-      "fogColor": "#1A051A",
+      "fogColor": "#270D21",
       "waterColor": "#34988A",
       "waterFogColor": "#08504C",
       "grassColor": "#309181",
@@ -79,12 +79,76 @@
             "interval": 90
           }
         }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/cloud-azalea"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/boulder-nest"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/blossom-rest"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 1
+        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.45,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.2,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -92,21 +156,20 @@
       ]
     },
     {
-      "chance": 0.08,
+      "chance": 0.06,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:nether_sprouts"
+          "block": "minecraft:crimson_fungus"
         },
         {
-          "block": "minecraft:warped_roots"
-        },
-        {
-          "block": "minecraft:warped_fungus"
+          "block": "minecraft:red_mushroom"
         }
       ]
     },
-    "snippet/decorator/warped/leaf-litter",
-    "snippet/decorator/warped/bush",
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp18-iris-half-crack416"

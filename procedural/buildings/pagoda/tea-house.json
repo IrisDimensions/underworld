@@ -35,7 +35,7 @@
     },
     {
       "role": "glow",
-      "block": "minecraft:shroomlight"
+      "block": "minecraft:waxed_exposed_copper_bulb[lit=true]"
     },
     {
       "role": "horn",
@@ -77,6 +77,33 @@
     {
       "role": "shelf",
       "block": "minecraft:crimson_shelf"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "bough",
+      "block": "minecraft:crimson_hyphae",
+      "forms": {
+        "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "cushion",
+      "block": "minecraft:resin_bricks"
+    },
+    {
+      "role": "banner",
+      "block": "minecraft:black_wall_banner"
+    },
+    {
+      "role": "lattice",
+      "block": "minecraft:crimson_trapdoor[open=true]"
     }
   ],
   "parts": [
@@ -653,6 +680,19 @@
       }
     },
     {
+      "role": "upper",
+      "box": {
+        "width": 9,
+        "height": 8,
+        "depth": 9,
+        "walls": 1,
+        "floor": false
+      },
+      "offset": {
+        "y": 8
+      }
+    },
+    {
       "building": {
         "width": 11,
         "depth": 11,
@@ -683,24 +723,16 @@
             "parapet": 0
           }
         ],
-        "storeys": 1,
+        "storeys": 2,
         "rooms": [
-          "snippet/procedural-room/pagoda/tea-room"
-        ]
+          "snippet/procedural-room/pagoda/tea-room",
+          "snippet/procedural-room/pagoda/music-room",
+          "snippet/procedural-room/pagoda/attic-store"
+        ],
+        "taper": 1
       },
       "offset": {
         "y": 3
-      }
-    },
-    {
-      "role": "upper",
-      "box": {
-        "width": 9,
-        "height": 8,
-        "depth": 9
-      },
-      "offset": {
-        "y": 8
       }
     },
     {
@@ -1046,6 +1078,57 @@
       "anchor": "entrance",
       "offset": {
         "z": 14
+      }
+    },
+    {
+      "role": "frame",
+      "drawing": {
+        "legend": [
+          {
+            "symbol": ".",
+            "clear": true
+          },
+          {
+            "symbol": "#",
+            "role": "lamp"
+          },
+          {
+            "symbol": "+",
+            "role": "frame",
+            "turn": 0
+          },
+          {
+            "symbol": "=",
+            "role": "frame",
+            "turn": 90
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "",
+              " ..#..",
+              " .....",
+              " #...#",
+              " .....",
+              " ..#.."
+            ]
+          },
+          {
+            "rows": [
+              "...+...",
+              "...+...",
+              "...+...",
+              "=======",
+              "...+...",
+              "...+...",
+              "...+..."
+            ]
+          }
+        ]
+      },
+      "offset": {
+        "y": 11
       }
     }
   ],

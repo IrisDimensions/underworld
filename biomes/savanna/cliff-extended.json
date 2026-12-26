@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2C0D0C",
-      "fogColor": "#330808",
+      "fogColor": "#3D1A0F",
       "waterColor": "#E54608",
       "waterFogColor": "#5F0E00",
       "grassColor": "#7F3A23",
@@ -74,14 +74,7 @@
         }
       ]
     },
-    {
-      "zoom": 0.75,
-      "palette": [
-        {
-          "block": "minecraft:netherrack"
-        }
-      ]
-    },
+    "snippet/biome-palette/wastes/crimson-nylium-patches",
     {
       "minHeight": 2,
       "maxHeight": 4,
@@ -93,49 +86,64 @@
     },
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/wastes/savannad-c0-07",
-    "snippet/object-placer/wastes/savannaf-c0-2",
-    "snippet/object-placer/wastes/savannas-c0-04",
-    "snippet/object-placer/wastes/savrock-c0-1"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/savanna/cliff-fig"
+        ],
+        "chance": 0.12,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/savanna/leaning-cliff-fig"
+        ],
+        "chance": 0.16,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/desert/window-arch"
+        ],
+        "chance": 0.008
+      },
+      {
+        "place": [
+          "procedural/rocks/desert/mushroom-rock"
+        ],
+        "chance": 0.02
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/tumbleweed"
+        ],
+        "chance": 0.06
+      }
+    ]
+  },
   "decorators": [
-    {
-      "chance": 0.001,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.0005,
-      "stackMax": 2,
-      "palette": [
-        {
-          "block": "minecraft:crimson_stem"
-        }
-      ],
-      "stackMin": 1
-    },
+    "snippet/decorator/roots/crimson-roots-mix-scatter-c0-3",
+    "snippet/decorator/fire/fire-patches-c0-071",
     "snippet/decorator/wastes/crimson-stem-fungus-c0-0005",
-    {
-      "chance": 0.09,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    "snippet/decorator/shared/dry-grass",
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": {

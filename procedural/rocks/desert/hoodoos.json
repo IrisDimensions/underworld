@@ -1,0 +1,46 @@
+{
+  "variants": 8,
+  "seed": 69778,
+  "joined": true,
+  "materials": [
+    {
+      "role": "rock",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "rubble",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "soil",
+      "block": "minecraft:gravel"
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:crimson_roots"
+    },
+    {
+      "role": "trail",
+      "block": "minecraft:twisting_vines"
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/rocks/sandstone"
+  ],
+  "parts": [
+    "snippet/procedural-part/rocks/hoodoos"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "chance": 0.06,
+      "takes": "tuft",
+      "radius": 3
+    }
+  ]
+}

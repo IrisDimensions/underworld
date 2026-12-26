@@ -1,0 +1,77 @@
+{
+  "variants": 12,
+  "seed": 4461,
+  "joined": true,
+  "params": [
+    {
+      "name": "girth",
+      "value": [
+        1.5,
+        2.4
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "log",
+      "block": "minecraft:warped_hyphae",
+      "rules": [
+        {
+          "block": "minecraft:warped_wart_block",
+          "face": "UP",
+          "chance": 0.25,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:warped_nylium"
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/jagged-stump"
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_fungus",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 1
+          }
+        ]
+      },
+      "on": [
+        "floor"
+      ],
+      "at": "ABOVE",
+      "chance": 0.45
+    },
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "log"
+      ],
+      "at": "SIDE",
+      "length": [
+        1,
+        2
+      ],
+      "chance": 0.08
+    },
+    {
+      "block": "minecraft:nether_sprouts",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.12
+    }
+  ]
+}

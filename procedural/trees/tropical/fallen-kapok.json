@@ -1,0 +1,117 @@
+{
+  "variants": 6,
+  "seed": 6764,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:crimson_hyphae",
+      "rules": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "chance": 0.4,
+          "face": "UP",
+          "pattern": "PATCHES",
+          "scale": 3
+        },
+        {
+          "block": "minecraft:stripped_crimson_hyphae",
+          "chance": 0.2,
+          "pattern": "PATCHES"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "offset": {
+        "x": -9,
+        "y": 1.4
+      },
+      "stem": {
+        "length": [17, 24],
+        "radius": 2.2,
+        "pitch": 0,
+        "azimuth": 90,
+        "bend": [-3, 3],
+        "taper": [
+          [0, 1.1],
+          [1, 0.85]
+        ],
+        "roughness": 0.15
+      },
+      "children": [
+        {
+          "mode": "CARVE",
+          "stem": {
+            "length": 40,
+            "radius": 1.25,
+            "pitch": 0,
+            "azimuth": 90,
+            "roughness": 0.2
+          }
+        },
+        {
+          "branches": {
+            "count": [2, 4],
+            "along": {
+              "from": 0.45,
+              "to": 0.95
+            },
+            "azimuth": "GOLDEN",
+            "azimuthOffset": [0, 360],
+            "pitch": [10, 70],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [2, 4],
+                "radius": 0.6
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "role": "wood",
+      "offset": {
+        "x": -10,
+        "y": 2
+      },
+      "cluster": {
+        "layout": "RANDOM",
+        "count": 9,
+        "radius": 1.2,
+        "part": {
+          "role": "wood",
+          "stem": {
+            "length": [3, 5],
+            "radius": 0.55,
+            "pitch": [-20, 85],
+            "azimuth": [230, 310]
+          }
+        }
+      }
+    }
+  ],
+  "joined": true,
+  "decorations": [
+    {
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:crimson_roots"
+          },
+          {
+            "block": "minecraft:crimson_fungus"
+          }
+        ]
+      },
+      "on": [
+        "wood"
+      ],
+      "at": "ABOVE",
+      "chance": 0.12
+    }
+  ]
+}

@@ -100,7 +100,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#181414",
-      "fogColor": "#685F70",
+      "fogColor": "#475F65",
       "waterColor": "#B25318",
       "waterFogColor": "#5A1C12",
       "grassColor": "#574C49",
@@ -112,6 +112,154 @@
     }
   ],
   "decorators": [
+    {
+      "chance": 0.012,
+      "stackMin": 1,
+      "stackMax": 5,
+      "palette": [
+        {
+          "block": "minecraft:basalt"
+        }
+      ],
+      "topPalette": [
+        {
+          "block": "minecraft:magma_block"
+        }
+      ],
+      "topThreshold": 0.75
+    },
+    {
+      "chance": 0.25,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:magma_block"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 6
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
-  ]
+  ],
+  "objects": [
+    {
+      "place": [
+        "procedural/shipwrecks/sunken-junk",
+        "procedural/shipwrecks/sunken-galleon",
+        "procedural/shipwrecks/sunken-cog"
+      ],
+      "chance": 0.0018,
+      "separation": 128,
+      "onwater": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 6
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/warm-hamlet"
+      ],
+      "chance": 0.0017,
+      "separation": 128,
+      "onwater": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 5
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/seabed/black-smoker"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/volcanic/basalt-columns"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

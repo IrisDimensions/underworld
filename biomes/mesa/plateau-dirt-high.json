@@ -96,15 +96,45 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/basalt/acacia-vexed-c0-2"
-  ],
   "decorators": [
     {
-      "chance": 0.05,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "forceBlock": {
+        "block": "minecraft:crimson_nylium"
+      },
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:nether_sprouts",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:crimson_roots"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "chance": 0.006,
+      "stackMin": 1,
+      "stackMax": 3,
+      "palette": [
+        {
+          "block": "minecraft:basalt"
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "palette": [
+        {
+          "block": "minecraft:fire"
         }
       ]
     },
@@ -118,7 +148,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#1A1515",
-      "fogColor": "#685F70",
+      "fogColor": "#6F5D58",
       "waterColor": "#CF4D13",
       "waterFogColor": "#5D2C1C",
       "grassColor": "#554A47",
@@ -150,5 +180,64 @@
     "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mesa/boojum-tree"
+        ],
+        "chance": 0.2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/balanced-rock"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/agave"
+        ],
+        "chance": 0.15,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/tumbleweed"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
   }
 }

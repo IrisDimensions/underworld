@@ -44,85 +44,59 @@
     },
     "snippet/biome-palette/basalt/blackstone-1-1"
   ],
-  "objects": [
-    "snippet/object-placer/basalt/oak-true-c0-07",
-    {
-      "place": [
-        "underworld/basalt/trees/oak/lponderosa1",
-        "underworld/basalt/trees/oak/lponderosa2",
-        "underworld/basalt/trees/oak/lponderosa3",
-        "underworld/basalt/trees/oak/lponderosa4",
-        "underworld/basalt/trees/oak/lponderosa5",
-        "underworld/basalt/trees/oak/lponderosa6",
-        "underworld/basalt/trees/oak/lponderosa7",
-        "underworld/basalt/trees/oak/lponderosa8",
-        "underworld/basalt/trees/oak/lponderosa9",
-        "underworld/basalt/trees/oak/lponderosa10",
-        "underworld/basalt/trees/oak/lponderosa11",
-        "underworld/basalt/trees/oak/lponderosa13",
-        "underworld/basalt/trees/oak/lponderosa14",
-        "underworld/basalt/trees/oak/lponderosa15"
-      ],
-      "mode": "CENTER_HEIGHT",
-      "chance": 0.28,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      }
-    },
-    {
-      "place": [
-        "underworld/basalt/clutter/arbusto1",
-        "underworld/basalt/clutter/arbusto2",
-        "underworld/basalt/clutter/arbusto3",
-        "underworld/basalt/clutter/arbusto4",
-        "underworld/basalt/clutter/arbusto5"
-      ],
-      "chance": 0.17,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      }
-    }
-  ],
   "decorators": [
-    "snippet/decorator/basalt/fungus-sprouts-fire-c0-13-trioctave-z0-3",
     {
-      "chance": 0.01,
+      "chance": 0.4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "forceBlock": {
+        "block": "minecraft:crimson_nylium"
+      },
       "palette": [
+        {
+          "block": "minecraft:crimson_roots",
+          "weight": 2
+        },
         {
           "block": "minecraft:crimson_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
         }
       ]
     },
     {
-      "chance": 0.025,
+      "chance": 0.02,
       "palette": [
         {
-          "block": "minecraft:nether_wart_block"
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
         }
       ]
     },
     {
-      "chance": 0.15,
+      "chance": 0.03,
       "palette": [
         {
           "block": "minecraft:fire"
         }
       ]
     },
-    "snippet/decorator/shared/leaf-litter",
-    "snippet/decorator/shared/bush",
     "snippet/decorator/shared/surface-quartz"
   ],
   "customDerivitives": [
@@ -132,7 +106,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#181414",
-      "fogColor": "#685F70",
+      "fogColor": "#486570",
       "waterColor": "#C35413",
       "waterFogColor": "#4F2211",
       "grassColor": "#635853",
@@ -143,5 +117,59 @@
       }
     }
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448"
+  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mountain/ponderosa-pine"
+        ],
+        "chance": 0.28,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/mountain/young-ponderosa-pine"
+        ],
+        "chance": 0.12,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/gorse"
+        ],
+        "chance": 0.2
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/bare-rock"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/dolmen"
+        ],
+        "chance": 0.002
+      }
+    ]
+  }
 }

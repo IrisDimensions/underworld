@@ -20,22 +20,7 @@
   },
   "wall": "snippet/biome-palette/wall/netherrack-basalt",
   "layers": [
-    {
-      "zoom": 0.256,
-      "palette": [
-        {
-          "weight": 3,
-          "block": "minecraft:netherrack"
-        },
-        {
-          "block": "minecraft:netherrack"
-        },
-        {
-          "weight": 4,
-          "block": "minecraft:netherrack"
-        }
-      ]
-    },
+    "snippet/biome-palette/wastes/crimson-nylium-patches-b",
     {
       "palette": [
         {
@@ -46,95 +31,97 @@
     "snippet/biome-palette/soil/netherrack-1-3",
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.5,
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/undergrowth/temperate/coppice-stool"
+        ],
+        "chance": 0.25
       },
-      "place": [
-        "underworld/wastes/clutter/oakclutt1",
-        "underworld/wastes/clutter/oakclutt2",
-        "underworld/wastes/clutter/oakclutt3",
-        "underworld/wastes/clutter/oakclutt4",
-        "underworld/wastes/clutter/oakclutt5",
-        "underworld/wastes/clutter/birchclutt1",
-        "underworld/wastes/clutter/birchclutt2",
-        "underworld/wastes/clutter/birchclutt3",
-        "underworld/wastes/clutter/birchclutt4",
-        "underworld/wastes/clutter/birchclutt5"
-      ]
-    }
-  ],
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bramble-thicket"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/windthrown-oak"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/tor"
+        ],
+        "chance": 0.015
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/outcrop"
+        ],
+        "chance": 0.04
+      }
+    ]
+  },
   "decorators": [
     {
-      "chance": 0.001425,
+      "chance": 0.4,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:crimson_fungus",
-          "weight": 10
+          "block": "minecraft:crimson_roots",
+          "weight": 5
         },
         {
-          "block": "minecraft:fire",
-          "weight": 3
+          "block": "minecraft:crimson_fungus"
         },
         {
-          "block": "minecraft:fire",
-          "weight": 3
-        },
-        {
-          "block": "minecraft:fire",
-          "weight": 3
+          "block": "minecraft:nether_sprouts",
+          "weight": 4
         }
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.086,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
         },
         {
-          "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:nether_sprouts"
-        },
-        {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:air",
+          "weight": 3
         }
       ]
     },
-    {
-      "chance": 0.122,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.0426,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        },
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    "snippet/decorator/shared/bush",
+    "snippet/decorator/fire/fire-patches-c0-067",
     "snippet/decorator/shared/surface-quartz"
   ],
   "customDerivitives": [
@@ -144,7 +131,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2C0C0A",
-      "fogColor": "#330808",
+      "fogColor": "#341011",
       "waterColor": "#DE591F",
       "waterFogColor": "#671A11",
       "grassColor": "#7C3929",

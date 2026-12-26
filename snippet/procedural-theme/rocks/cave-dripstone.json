@@ -1,0 +1,104 @@
+{
+  "name": "cave-dripstone",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:magma_block"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:magma_block",
+          "pattern": "PATCHES",
+          "scale": 4,
+          "chance": [
+            [
+              0,
+              0.3
+            ],
+            [
+              0.15,
+              0.18
+            ],
+            [
+              0.3,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:gravel",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:basalt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "trail",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "tuft",
+      "block": "minecraft:air"
+    }
+  ]
+}

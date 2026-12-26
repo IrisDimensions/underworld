@@ -1,0 +1,51 @@
+{
+  "variants": 10,
+  "seed": 5051,
+  "joined": true,
+  "params": [
+    {
+      "name": "tall",
+      "value": [
+        4,
+        8
+      ]
+    },
+    {
+      "name": "size",
+      "value": [
+        4.5,
+        6.5
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "trunk",
+      "block": "minecraft:warped_hyphae"
+    },
+    {
+      "role": "frond",
+      "block": "minecraft:warped_wart_block"
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/dwarf-palm"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "trunk"
+      ],
+      "at": "SIDE",
+      "length": 1,
+      "chance": 0.05
+    },
+    {
+      "block": "minecraft:nether_sprouts",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.25
+    }
+  ]
+}

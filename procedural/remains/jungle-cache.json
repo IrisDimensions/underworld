@@ -1,0 +1,110 @@
+{
+  "variants": 8,
+  "seed": 6831,
+  "themes": [
+    {
+      "name": "lime",
+      "materials": [
+        {
+          "role": "tarp",
+          "block": "minecraft:nether_wart_block"
+        }
+      ]
+    },
+    {
+      "name": "moss",
+      "materials": [
+        {
+          "role": "tarp",
+          "block": "minecraft:crimson_nylium"
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "tarp",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "goods",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:shroomlight",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 1,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/crates-under-tarpaulin"
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/crates-under-awning"
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "mirror": true,
+            "turn": 90,
+            "drawing": "snippet/procedural-drawing/remains/crates-under-tarpaulin"
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "wood",
+        "tarp"
+      ],
+      "at": "SIDE",
+      "length": [
+        1,
+        3
+      ],
+      "chance": 0.08
+    },
+    {
+      "block": "minecraft:crimson_roots",
+      "on": [
+        "wood",
+        "tarp",
+        "goods"
+      ],
+      "at": "ABOVE",
+      "chance": 0.1,
+      "pattern": "PATCHES"
+    },
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.25
+    }
+  ]
+}

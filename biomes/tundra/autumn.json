@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#141D20",
-      "fogColor": "#1B4745",
+      "fogColor": "#244E56",
       "waterColor": "#5E8890",
       "waterFogColor": "#263A41",
       "grassColor": "#5C6D72",
@@ -61,71 +61,16 @@
     },
     "snippet/biome-palette/soul/soul-soil-basalt-1-1"
   ],
-  "objects": [
-    "snippet/object-placer/soul/boulder-paint-c0-4",
-    "snippet/object-placer/soul/sbush-paint-c0-6",
-    "snippet/object-placer/soul/tredwood-c0-35-wart-inexact",
-    "snippet/object-placer/soul/srock-paint-c0-32",
-    "snippet/object-placer/soul/tredwoodsmol-c0-45-wart-inexact",
-    "snippet/object-placer/soul/spruceclutt-c0-35-wart-inexact",
-    "snippet/object-placer/soul/rshrub-c0-15-wart-inexact",
-    "snippet/object-placer/soul/tredwoodbee-c0-01-wart-inexact",
-    "snippet/object-placer/soul/stump-paint-c0-075-stem-edit",
-    "snippet/object-placer/soul/pumpkins-paint-c0-008"
-  ],
   "decorators": [
     {
-      "chance": 0.035,
+      "chance": 0.3,
       "palette": [
         {
-          "block": "minecraft:crimson_roots"
-        }
-      ],
-      "whitelist": [
+          "block": "minecraft:crimson_roots",
+          "weight": 3
+        },
         {
-          "block": "minecraft:soul_soil"
-        }
-      ]
-    },
-    "snippet/decorator/soul/soul-fire-roots-c0-001425",
-    "snippet/decorator/soul/soul-fire-c0-003",
-    {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:nether_sprouts"
-        }
-      ]
-    },
-    {
-      "chance": 0.075,
-      "palette": [
-        {
-          "block": "minecraft:soul_fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.018,
-      "palette": [
-        {
-          "block": "minecraft:soul_fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:warped_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:warped_fungus"
+          "block": "minecraft:warped_roots"
         }
       ]
     },
@@ -138,14 +83,45 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.03,
       "palette": [
         {
-          "block": "minecraft:blackstone_slab"
+          "block": "minecraft:crimson_fungus"
         }
       ]
     },
-    "snippet/decorator/soul/leaf-litter",
+    {
+      "chance": 0.2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "palette": [
+        {
+          "block": "minecraft:warped_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 6
+        }
+      ]
+    },
+    {
+      "chance": 0.006,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:soul_fire"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "childShrinkFactor": 2.4,
@@ -207,13 +183,131 @@
         "generated/stone-circle/northern-stone-circle",
         "generated/henge/northern-henge",
         "generated/graveyard/northern-graveyard",
-        "generated/temple/mountain-temple",
-        "generated/cottage/gingerbread-house"
+        "generated/temple/mountain-temple"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/plains-outpost",
+        "generated/outpost/taiga-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/golden-larch"
+        ],
+        "chance": 0.75,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/young-larch"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/rowan"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/broken-larch"
+        ],
+        "chance": 0.12,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/burning-bush"
+        ],
+        "chance": 0.4
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/autumn-bramble"
+        ],
+        "chance": 0.2
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/erratic"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/river-stones"
+        ],
+        "chance": 0.08
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/jagged-stump"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/pumpkin-patch"
+        ],
+        "chance": 0.008,
+        "mode": "PAINT",
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

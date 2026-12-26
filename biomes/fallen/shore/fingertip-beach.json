@@ -1,0 +1,144 @@
+{
+  "name": "Underworld Fingertip Beach",
+  "color": "#4A4246",
+  "rarity": 1,
+  "derivative": "minecraft:basalt_deltas",
+  "vanillaDerivative": "minecraft:basalt_deltas",
+  "customDerivitives": [
+    {
+      "id": "underworld_fallen_fingertip_beach",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#160F0E",
+      "fogColor": "#302220",
+      "waterColor": "#D8641C",
+      "waterFogColor": "#6A220C",
+      "grassColor": "#4E3A34",
+      "foliageColor": "#5A443C",
+      "ambientParticle": {
+        "particle": "minecraft:ash",
+        "rarity": 35
+      }
+    }
+  ],
+  "generators": [
+    {
+      "generator": "plain",
+      "min": -4,
+      "max": 2
+    }
+  ],
+  "layers": [
+    {
+      "minHeight": 3,
+      "maxHeight": 5,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:blackstone",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:soul_sand",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:basalt",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:blackstone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/fallen/coast/fingertips"
+        ],
+        "chance": 0.05,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fallen/coast/small-hands"
+        ],
+        "chance": 0.025,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fallen/coast/maimed-hand",
+          "procedural/fallen/coast/limp-hand"
+        ],
+        "chance": 0.05,
+        "separation": 48,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
+  "entitySpawners": [
+    "nether/surface/basalt-deltas",
+    "nether/cave"
+  ],
+  "effects": [
+    {
+      "interval": 24000,
+      "sound": "minecraft:ambient.soul_sand_valley.mood",
+      "soundDistance": 8,
+      "volume": 3.0,
+      "minPitch": 0.4,
+      "maxPitch": 0.6,
+      "chance": 4
+    }
+  ]
+}

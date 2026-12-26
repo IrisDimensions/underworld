@@ -1,0 +1,64 @@
+{
+  "variants": 6,
+  "seed": 85306,
+  "joined": true,
+  "materials": [
+    {
+      "role": "rock",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "rubble",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "soil",
+      "block": "minecraft:gravel"
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/rocks/jungle-stone"
+  ],
+  "parts": [
+    "snippet/procedural-part/rocks/karst-tower"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "ABOVE",
+      "chance": 0.3,
+      "on": [
+        "rock"
+      ],
+      "takes": "sprig",
+      "pattern": "PATCHES",
+      "scale": 3
+    },
+    {
+      "block": "minecraft:twisting_vines",
+      "at": "SIDE",
+      "chance": 0.18,
+      "on": [
+        "rock"
+      ],
+      "takes": "trail",
+      "length": [
+        3,
+        8
+      ],
+      "pattern": "PATCHES",
+      "scale": 3
+    },
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "chance": 0.12,
+      "takes": "tuft",
+      "radius": 3
+    }
+  ]
+}

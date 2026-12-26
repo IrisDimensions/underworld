@@ -1,0 +1,100 @@
+{
+  "name": "nursery",
+  "levels": [
+    "UPPER"
+  ],
+  "weight": 2,
+  "entrance": false,
+  "most": 1,
+  "smallest": 9,
+  "furniture": [
+    "snippet/procedural-furniture/home/bunk-bed",
+    {
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:smooth_quartz_stairs"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:red_nether_brick_slab"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:nether_wart_block"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "role": "plants"
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "blocks": [
+        {
+          "form": "FENCE"
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:bone_block"
+          }
+        },
+        {
+          "up": 2,
+          "form": "BUTTON"
+        }
+      ]
+    },
+    {
+      "chance": 0.8,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:warped_wart_block"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:nether_wart_block"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:nether_wart_block"
+          }
+        }
+      ]
+    },
+    "snippet/procedural-furniture/home/music-box",
+    "snippet/procedural-furniture/home/chest",
+    "snippet/procedural-furniture/home/small-table",
+    "snippet/procedural-furniture/walls/shelves",
+    "snippet/procedural-furniture/lamps/lamp",
+    {
+      "at": "FLOOR",
+      "row": [
+        2,
+        3
+      ],
+      "blocks": [
+        {
+          "role": "rug"
+        },
+        {
+          "out": 1,
+          "role": "rug"
+        }
+      ]
+    }
+  ]
+}

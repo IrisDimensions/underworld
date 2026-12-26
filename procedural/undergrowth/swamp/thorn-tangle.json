@@ -1,0 +1,154 @@
+{
+  "variants": 10,
+  "seed": 4421,
+  "joined": true,
+  "params": [
+    {
+      "name": "size",
+      "value": [
+        7,
+        11
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "vine",
+      "block": "minecraft:warped_hyphae",
+      "rules": [
+        {
+          "block": "minecraft:warped_wart_block",
+          "face": "UP",
+          "chance": 0.12
+        }
+      ]
+    },
+    {
+      "role": "thorn",
+      "block": "minecraft:nether_brick_fence",
+      "forms": {
+        "fence": "nether_brick_fence"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [
+          3,
+          4
+        ],
+        "radius": {
+          "param": "size",
+          "times": 0.6
+        },
+        "part": {
+          "role": "vine",
+          "stem": {
+            "length": {
+              "param": "size",
+              "times": [
+                1.5,
+                2.3
+              ]
+            },
+            "radius": [
+              0.85,
+              1.1
+            ],
+            "pitch": [
+              50,
+              75
+            ],
+            "azimuth": [
+              0,
+              360
+            ],
+            "facing": [
+              0,
+              360
+            ],
+            "taper": [
+              [
+                0,
+                1.25
+              ],
+              [
+                0.5,
+                0.85
+              ],
+              [
+                1,
+                0.5
+              ]
+            ],
+            "bend": [
+              120,
+              200
+            ],
+            "sway": [
+              0.6,
+              1.6
+            ]
+          }
+        }
+      }
+    },
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "vine",
+        "face": "ANY",
+        "count": [
+          14,
+          26
+        ],
+        "spacing": 2.2,
+        "part": {
+          "role": "thorn",
+          "mode": "FILL",
+          "blocks": [
+            {
+              "form": "FENCE"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "vine"
+      ],
+      "at": "BELOW",
+      "length": [
+        1,
+        3
+      ],
+      "chance": 0.14
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.14
+    }
+  ]
+}

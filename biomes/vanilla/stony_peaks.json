@@ -15,9 +15,61 @@
       "generator": "spikes"
     }
   ],
-  "wall": "snippet/biome-palette/soil/netherrack-1-1-slope2-6-iris",
+  "wall": "snippet/biome-palette/wastes/wall-basalt-netherrack-blackstone",
   "layers": [
-    "snippet/biome-palette/soil/netherrack-1-1-slope2-6-iris"
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "slopeCondition": {
+        "maximumSlope": 2.2
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5
+      },
+      "palette": [
+        {
+          "block": "minecraft:blackstone",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:netherrack",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:basalt"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:blackstone",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:netherrack",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:tuff"
+        },
+        {
+          "block": "minecraft:basalt"
+        }
+      ]
+    },
+    "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
   "customDerivitives": [
     {
@@ -26,7 +78,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#290A08",
-      "fogColor": "#330808",
+      "fogColor": "#321103",
       "waterColor": "#D86817",
       "waterFogColor": "#671708",
       "grassColor": "#84422F",
@@ -62,89 +114,6 @@
   },
   "structures": [
     {
-      "placementId": "generated-sites",
-      "structures": [
-        "generated/stone-circle/frozen-stone-circle",
-        "generated/graveyard/northern-graveyard",
-        "generated/temple/mountain-temple",
-        "generated/camp/plains-camp"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 26,
-      "separation": 11,
-      "salt": 7301
-    },
-    {
-      "placementId": "generated-hamlets",
-      "structures": [
-        "generated/hamlet/frozen-hamlet"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 56,
-      "separation": 24,
-      "salt": 7302
-    },
-    {
-      "placementId": "generated-towns",
-      "structures": [
-        "generated/ruined-town/ruined-frozen-town"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 96,
-      "separation": 42,
-      "salt": 7303
-    },
-    {
-      "placementId": "generated-ruined-towns",
-      "structures": [
-        "generated/ruined-town/ruined-frozen-town"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 90,
-      "separation": 40,
-      "salt": 7304
-    },
-    {
-      "placementId": "generated-forts",
-      "structures": [
-        "generated/ruined-fort/ruined-northern-fort"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 66,
-      "separation": 28,
-      "salt": 7305
-    },
-    {
-      "placementId": "generated-walled-towns",
-      "structures": [
-        "generated/ruined-walled-town/ruined-northern-walled-town"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 68,
-      "separation": 30,
-      "salt": 7308
-    },
-    {
-      "placementId": "generated-castles",
-      "structures": [
-        "generated/castle/frozen-castle"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 78,
-      "separation": 34,
-      "salt": 7309
-    },
-    {
-      "placementId": "generated-ruins",
-      "structures": [
-        "generated/menhir/frozen-menhir"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 18,
-      "separation": 7,
-      "salt": 7311
-    },
-    {
       "placementId": "generated-mines",
       "structures": [
         "generated/mine/plains-mine"
@@ -154,5 +123,28 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/highland/slate-fins"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/chalk/outcrop"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.3,
+        "mode": "PAINT"
+      }
+    ]
+  }
 }

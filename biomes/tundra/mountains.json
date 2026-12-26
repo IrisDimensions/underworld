@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#181414",
-      "fogColor": "#685F70",
+      "fogColor": "#4E606F",
       "waterColor": "#C54811",
       "waterFogColor": "#5B2515",
       "grassColor": "#534845",
@@ -91,57 +91,53 @@
     },
     "snippet/biome-palette/stone/blackstone-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/basalt/gravelsplotch-paint-c0-75",
-    "snippet/object-placer/basalt/evergreen-c0-8",
-    "snippet/object-placer/basalt/obelisk-c0-005",
+  "decorators": [
     {
-      "chance": 0.25,
-      "place": [
-        "underworld/basalt/trees/spruce/pine1",
-        "underworld/basalt/trees/spruce/pine2",
-        "underworld/basalt/trees/spruce/pine3",
-        "underworld/basalt/trees/spruce/pine4",
-        "underworld/basalt/trees/spruce/pine5",
-        "underworld/basalt/trees/spruce/pine6",
-        "underworld/basalt/trees/spruce/pine7",
-        "underworld/basalt/trees/spruce/pine8",
-        "underworld/basalt/trees/spruce/pine9",
-        "underworld/basalt/trees/spruce/pine10",
-        "underworld/basalt/trees/spruce/pine11",
-        "underworld/basalt/trees/spruce/pine12"
+      "chance": 0.34,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "forceBlock": {
+        "block": "minecraft:crimson_nylium"
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:crimson_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
       ]
     },
     {
-      "chance": 0.008,
-      "mode": "PAINT",
-      "place": [
-        "underworld/basalt/clutter/pumpkins1",
-        "underworld/basalt/clutter/pumpkins2",
-        "underworld/basalt/clutter/pumpkins3",
-        "underworld/basalt/clutter/pumpkins4",
-        "underworld/basalt/clutter/pumpkins5",
-        "underworld/basalt/clutter/pumpkins6"
-      ],
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "max": 360,
-          "min": 0,
-          "interval": 90
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
         }
-      },
-      "translate": {
-        "y": 1
-      }
-    }
-  ],
-  "decorators": [
-    "snippet/decorator/shared/fire-sprouts-c0-0077",
-    "snippet/decorator/shared/fire-ages-c0-0003",
+      ]
+    },
     {
-      "chance": 0.06,
+      "chance": 0.02,
       "palette": [
         {
           "block": "minecraft:fire"
@@ -164,5 +160,66 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/curtain-spruce"
+        ],
+        "chance": 0.75,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/lightning-spruce"
+        ],
+        "chance": 0.18,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/crag"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/erratic"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.35,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/cairn"
+        ],
+        "chance": 0.003
+      }
+    ]
+  }
 }

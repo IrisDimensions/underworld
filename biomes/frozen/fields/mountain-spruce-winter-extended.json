@@ -22,7 +22,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#161212",
-      "fogColor": "#685F70",
+      "fogColor": "#4C657F",
       "waterColor": "#C4542D",
       "waterFogColor": "#54261B",
       "grassColor": "#5A4D48",
@@ -46,75 +46,37 @@
     "snippet/biome-palette/basalt/blackstone-3-3-slope3",
     "snippet/biome-palette/basalt/blackstone-3-3-slope3-x2"
   ],
-  "objects": [
-    "snippet/object-placer/basalt/camp-paint-c0-005",
-    "snippet/object-placer/basalt/sbush-paint-c0-1",
-    "snippet/object-placer/basalt/sbush-paint-c0-1",
-    "snippet/object-placer/basalt/sbush-paint-c0-1",
-    "snippet/object-placer/basalt/spruce-c1"
-  ],
   "decorators": [
-    "snippet/decorator/shared/fire-sprouts-c0-001425",
-    "snippet/decorator/basalt/fire-ages-c0-003",
     {
-      "chance": 0.01,
+      "chance": 0.28,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "forceBlock": {
+        "block": "minecraft:bone_block"
+      },
       "palette": [
         {
-          "block": "minecraft:polished_blackstone_button",
-          "data": {
-            "face": "floor"
-          }
+          "block": "minecraft:air"
         }
       ]
     },
     {
-      "chance": 0.01,
+      "chance": 0.02,
+      "stackMin": 1,
+      "stackMax": 3,
       "palette": [
         {
-          "block": "minecraft:polished_blackstone_button",
-          "data": {
-            "face": "floor"
-          }
+          "block": "minecraft:bone_block"
         }
       ]
     },
     {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.075,
+      "chance": 0.006,
       "palette": [
         {
           "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.018,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.1,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:blackstone_slab"
         }
       ]
     },
@@ -139,5 +101,75 @@
     "slopeFade": 0.6,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/frozen/snow-ghost"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/frozen/bowing-snow-ghost"
+        ],
+        "chance": 0.75,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/frozen/small-snow-ghost"
+        ],
+        "chance": 0.9,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/erratic"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/outcrop"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/stone-man"
+        ],
+        "chance": 0.005
+      }
+    ]
   }
 }

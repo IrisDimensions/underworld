@@ -1,6 +1,6 @@
 {
   "variants": 10,
-  "seed": 703,
+  "seed": 9,
   "params": [
     {
       "name": "bow",
@@ -47,15 +47,33 @@
     },
     {
       "role": "spike",
-      "block": "minecraft:glowstone"
+      "block": "minecraft:waxed_cut_copper"
     },
     {
       "role": "glow",
-      "block": "minecraft:shroomlight"
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:waxed_copper_bulb[lit=true]",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:red_stained_glass",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:orange_stained_glass",
+            "weight": 2
+          }
+        ]
+      }
     },
     {
       "role": "light",
-      "block": "minecraft:lantern"
+      "block": "minecraft:soul_lantern"
     },
     {
       "role": "plants",
@@ -2158,7 +2176,7 @@
             {
               "up": 6,
               "fixture": {
-                "block": "minecraft:lantern[hanging=true]"
+                "block": "minecraft:soul_lantern[hanging=true]"
               }
             }
           ],
@@ -2260,7 +2278,7 @@
               "up": 4,
               "out": 5,
               "fixture": {
-                "block": "minecraft:lantern[hanging=true]"
+                "block": "minecraft:soul_lantern[hanging=true]"
               }
             }
           ],
@@ -2619,7 +2637,7 @@
             "floor": false
           },
           "offset": {
-            "z": 4
+            "z": 5
           }
         },
         {
@@ -2631,7 +2649,7 @@
             "round": true
           },
           "offset": {
-            "z": 4
+            "z": 5
           }
         },
         {
@@ -2651,7 +2669,7 @@
             }
           ],
           "offset": {
-            "z": 4
+            "z": 5
           }
         },
         {
@@ -3069,6 +3087,70 @@
             "x": 6,
             "z": 7
           }
+        },
+        {
+          "offset": {
+            "x": 2,
+            "y": 6,
+            "z": -11
+          },
+          "role": "trunk",
+          "box": {
+            "width": 1,
+            "depth": 1,
+            "height": 5
+          }
+        },
+        {
+          "mode": "CARVE",
+          "offset": {
+            "x": 2,
+            "y": 6,
+            "z": -10
+          },
+          "box": {
+            "width": 1,
+            "depth": 1,
+            "height": 7
+          }
+        },
+        {
+          "offset": {
+            "x": 2,
+            "y": 6,
+            "z": -10
+          },
+          "blocks": [
+            {
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            },
+            {
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            },
+            {
+              "up": 2,
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            },
+            {
+              "up": 3,
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            },
+            {
+              "up": 4,
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            }
+          ]
         }
       ]
     },
@@ -5161,7 +5243,7 @@
             {
               "up": 6,
               "fixture": {
-                "block": "minecraft:lantern[hanging=true]"
+                "block": "minecraft:soul_lantern[hanging=true]"
               }
             }
           ],
@@ -5263,7 +5345,7 @@
               "up": 4,
               "out": 5,
               "fixture": {
-                "block": "minecraft:lantern[hanging=true]"
+                "block": "minecraft:soul_lantern[hanging=true]"
               }
             }
           ],
@@ -5467,7 +5549,7 @@
             "floor": false
           },
           "offset": {
-            "z": 4
+            "z": 5
           }
         },
         {
@@ -5479,7 +5561,7 @@
             "round": true
           },
           "offset": {
-            "z": 4
+            "z": 5
           }
         },
         {
@@ -5499,7 +5581,7 @@
             }
           ],
           "offset": {
-            "z": 4
+            "z": 5
           }
         },
         {
@@ -5917,6 +5999,70 @@
             "x": -6,
             "z": 7
           }
+        },
+        {
+          "offset": {
+            "x": 2,
+            "y": 1,
+            "z": -11
+          },
+          "role": "trunk",
+          "box": {
+            "width": 1,
+            "depth": 1,
+            "height": 5
+          }
+        },
+        {
+          "mode": "CARVE",
+          "offset": {
+            "x": 2,
+            "y": 1,
+            "z": -10
+          },
+          "box": {
+            "width": 1,
+            "depth": 1,
+            "height": 7
+          }
+        },
+        {
+          "offset": {
+            "x": 2,
+            "y": 1,
+            "z": -10
+          },
+          "blocks": [
+            {
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            },
+            {
+              "up": 1,
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            },
+            {
+              "up": 2,
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            },
+            {
+              "up": 3,
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            },
+            {
+              "up": 4,
+              "fixture": {
+                "block": "minecraft:ladder[facing=south]"
+              }
+            }
+          ]
         }
       ]
     }

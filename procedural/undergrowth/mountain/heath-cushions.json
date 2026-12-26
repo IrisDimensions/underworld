@@ -1,0 +1,64 @@
+{
+  "variants": 12,
+  "seed": 4201,
+  "materials": [
+    {
+      "role": "cushion",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:magma_block",
+          "face": "UP",
+          "chance": 0.12
+        },
+        {
+          "block": "minecraft:blackstone",
+          "height": {
+            "from": 0,
+            "to": 0.3
+          },
+          "chance": 0.4
+        }
+      ]
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/cushions"
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_roots",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.22
+    }
+  ]
+}

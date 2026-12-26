@@ -1,0 +1,57 @@
+{
+  "blocks": [
+    {
+      "fixture": {
+        "block": "minecraft:smooth_quartz_stairs",
+        "marker": "buildings/villager",
+        "when": {
+          "decay": {
+            "to": 0.2
+          }
+        }
+      }
+    },
+    {
+      "out": 1,
+      "fixture": {
+        "block": "minecraft:red_nether_brick_slab"
+      }
+    },
+    {
+      "right": -1,
+      "role": "frame",
+      "form": "FENCE"
+    },
+    {
+      "right": -1,
+      "up": 1,
+      "role": "frame",
+      "form": "FENCE"
+    },
+    {
+      "right": -1,
+      "up": 2,
+      "role": "cloth"
+    },
+    {
+      "up": 2,
+      "form": "SLAB"
+    },
+    {
+      "right": 1,
+      "role": "frame",
+      "form": "FENCE"
+    },
+    {
+      "right": 1,
+      "up": 1,
+      "role": "frame",
+      "form": "FENCE"
+    },
+    {
+      "right": 1,
+      "up": 2,
+      "role": "cloth"
+    }
+  ]
+}

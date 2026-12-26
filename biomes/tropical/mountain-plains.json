@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#151212",
-      "fogColor": "#685F70",
+      "fogColor": "#426873",
       "waterColor": "#B14A1D",
       "waterFogColor": "#4C1E15",
       "grassColor": "#514643",
@@ -62,59 +62,43 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "place": [
-        "underworld/basalt/clutter/sbush1",
-        "underworld/basalt/clutter/sbush2",
-        "underworld/basalt/clutter/sbush3"
-      ],
-      "chance": 0.25,
-      "density": 5
-    },
-    {
-      "place": [
-        "underworld/basalt/trees/jungle/lgeneric1",
-        "underworld/basalt/trees/jungle/lgeneric2",
-        "underworld/basalt/trees/jungle/lgeneric3",
-        "underworld/basalt/trees/jungle/lgeneric4",
-        "underworld/basalt/trees/jungle/lgeneric5",
-        "underworld/basalt/trees/jungle/lgeneric6",
-        "underworld/basalt/trees/jungle/lgeneric7",
-        "underworld/basalt/trees/jungle/lgeneric8",
-        "underworld/basalt/trees/jungle/lgeneric9"
-      ],
-      "chance": 0.9,
-      "density": 2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      },
-      "translate": {
-        "y": -2
-      }
-    },
-    "snippet/object-placer/basalt/melons-paint-c0-008"
-  ],
   "decorators": [
-    "snippet/decorator/basalt/fire-fungus-c0-373",
-    "snippet/decorator/basalt/fungus-sprouts-fire-c0-13-trioctave-z0-3",
-    "snippet/decorator/basalt/wart-block-fungus-fire-c0-345",
     {
-      "chance": 0.325,
+      "chance": 0.4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "forceBlock": {
+        "block": "minecraft:crimson_nylium"
+      },
       "palette": [
         {
-          "block": "minecraft:fire",
-          "weight": 3
+          "block": "minecraft:crimson_roots",
+          "weight": 4
         },
         {
-          "block": "minecraft:crimson_fungus",
-          "weight": 10
+          "block": "minecraft:crimson_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:fire"
+        }
+      ]
+    },
+    {
+      "chance": 0.015,
+      "palette": [
+        {
+          "block": "minecraft:nether_wart_block"
         }
       ]
     },
@@ -157,5 +141,86 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/floss-silk-tree"
+        ],
+        "chance": 0.8,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/split-boulder"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/jungle-stones"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/taro"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/melon-patch"
+        ],
+        "chance": 0.01,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

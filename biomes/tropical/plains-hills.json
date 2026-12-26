@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#350405",
-      "fogColor": "#330303",
+      "fogColor": "#391403",
       "waterColor": "#C53527",
       "waterFogColor": "#6B1612",
       "grassColor": "#B32C3C",
@@ -64,92 +64,56 @@
     },
     "snippet/biome-palette/soil/netherrack-1-1"
   ],
-  "objects": [
-    {
-      "chance": 0.4,
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/crimson/trees/jungle/cocogeneric2",
-        "underworld/crimson/trees/jungle/cocogeneric3",
-        "underworld/crimson/trees/jungle/cocogeneric4",
-        "underworld/crimson/trees/jungle/cocogeneric5",
-        "underworld/crimson/trees/jungle/lgeneric6",
-        "underworld/crimson/trees/jungle/lgeneric7",
-        "underworld/crimson/trees/jungle/lgeneric8",
-        "underworld/crimson/trees/jungle/lgeneric9",
-        "underworld/crimson/trees/jungle/lgeneric1",
-        "underworld/crimson/trees/jungle/lgeneric2",
-        "underworld/crimson/trees/jungle/lgeneric3"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -5,
-        "z": 0
-      }
-    },
-    {
-      "mode": "PAINT",
-      "place": [
-        "underworld/crimson/clutter/sbush1",
-        "underworld/crimson/clutter/sbush2",
-        "underworld/crimson/clutter/sbush3"
-      ],
-      "chance": 0.332,
-      "density": 4
-    },
-    {
-      "place": [
-        "underworld/crimson/trees/jungle/lgeneric1",
-        "underworld/crimson/trees/jungle/lgeneric2",
-        "underworld/crimson/trees/jungle/lgeneric3",
-        "underworld/crimson/trees/jungle/lgeneric4",
-        "underworld/crimson/trees/jungle/lgeneric5",
-        "underworld/crimson/trees/jungle/lgeneric6",
-        "underworld/crimson/trees/jungle/lgeneric7",
-        "underworld/crimson/trees/jungle/lgeneric8",
-        "underworld/crimson/trees/jungle/lgeneric9"
-      ],
-      "chance": 0.71,
-      "density": 2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      },
-      "translate": {
-        "y": -2
-      }
-    },
-    "snippet/object-placer/crimson/melons-paint-c0-008-raised1"
-  ],
   "decorators": [
     {
-      "chance": 0.7,
+      "chance": 0.55,
       "palette": [
         {
-          "weight": 2,
-          "block": "minecraft:nether_sprouts"
+          "block": "minecraft:nether_sprouts",
+          "weight": 2
         },
         {
-          "weight": 1,
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:crimson_roots",
+          "weight": 2
         }
       ]
     },
-    "snippet/decorator/basalt/fungus-roots-sprouts-c0-06",
+    {
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_fungus"
+        },
+        {
+          "block": "minecraft:crimson_roots",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.06,
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts"
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:nether_wart_block"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp18-nowhere-crack416",
@@ -164,5 +128,93 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/traveller-tree"
+        ],
+        "chance": 0.6,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tropical/mango-tree"
+        ],
+        "chance": 0.6,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/karst-tower"
+        ],
+        "chance": 0.015,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/tree-fern"
+        ],
+        "chance": 0.45,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/split-boulder"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/melon-patch"
+        ],
+        "chance": 0.01,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

@@ -39,6 +39,27 @@
           }
         },
         "underwater": true
+      },
+      {
+        "place": [
+          "procedural/rocks/seabed/seabed-stones"
+        ],
+        "chance": 0.1,
+        "underwater": true
+      },
+      {
+        "place": [
+          "procedural/reef/coral-ridge"
+        ],
+        "chance": 0.02,
+        "underwater": true
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/sea-stack"
+        ],
+        "chance": 0.004,
+        "underwater": true
       }
     ]
   },
@@ -96,49 +117,116 @@
   ],
   "objects": [
     {
-      "chance": 0.005,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "underwater": true,
       "place": [
-        "underworld/basalt/clutter/substat1",
-        "underworld/basalt/clutter/substat2",
-        "underworld/basalt/clutter/substat3",
-        "underworld/basalt/clutter/substat4",
-        "underworld/basalt/clutter/substat5"
+        "procedural/shipwrecks/sunken-cog",
+        "procedural/shipwrecks/sunken-galleon",
+        "procedural/shipwrecks/sunken-whaler"
       ],
-      "translate": {
-        "x": 0,
-        "y": 2,
-        "z": 0
-      }
+      "chance": 0.0018,
+      "separation": 128,
+      "onwater": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 6
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
-      "chance": 0.004,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
       "place": [
-        "underworld/basalt/clutter/obelisk1",
-        "underworld/basalt/clutter/obelisk2",
-        "underworld/basalt/clutter/obelisk3",
-        "underworld/basalt/clutter/obelisk4",
-        "underworld/basalt/clutter/obelisk5",
-        "underworld/basalt/clutter/obelisk6",
-        "underworld/basalt/clutter/obelisk7"
+        "procedural/sunken-ruins/cold-town"
+      ],
+      "chance": 0.0009,
+      "separation": 128,
+      "onwater": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 4
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/cold-hamlet"
+      ],
+      "chance": 0.0017,
+      "separation": 128,
+      "onwater": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 5
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
       ]
     }
   ],
@@ -173,7 +261,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#151111",
-      "fogColor": "#685F70",
+      "fogColor": "#49627D",
       "waterColor": "#C75C17",
       "waterFogColor": "#581914",
       "grassColor": "#514844",
@@ -182,6 +270,21 @@
         "particle": "minecraft:ash",
         "rarity": 45
       }
+    }
+  ],
+  "structures": [
+    {
+      "placementId": "generated-sea-fortresses",
+      "structures": [
+        "generated/fortress/sea-fortress"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7362,
+      "minHeight": 30,
+      "underwater": true,
+      "allowWater": true
     }
   ]
 }

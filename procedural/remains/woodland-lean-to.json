@@ -1,0 +1,95 @@
+{
+  "variants": 6,
+  "seed": 6711,
+  "materials": [
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "wood",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "log",
+      "block": "minecraft:warped_stem"
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "hay",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "ore",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_quartz_ore",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_gold_ore",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "cushion",
+      "block": "minecraft:crimson_planks"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 1,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/lean-to"
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:nether_sprouts",
+      "on": [
+        "wood"
+      ],
+      "at": "ABOVE",
+      "chance": 0.1,
+      "pattern": "PATCHES"
+    },
+    {
+      "block": "minecraft:nether_sprouts",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.12
+    }
+  ]
+}

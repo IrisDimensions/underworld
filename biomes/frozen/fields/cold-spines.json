@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#0F161A",
-      "fogColor": "#1B4745",
+      "fogColor": "#264256",
       "waterColor": "#517B83",
       "waterFogColor": "#2C454B",
       "grassColor": "#6B7D81",
@@ -39,84 +39,41 @@
     "snippet/biome-palette/soul/soul-soil-3-3-slope3",
     "snippet/biome-palette/soul/soul-soil-basalt-3-3-slope3"
   ],
-  "objects": [
-    "snippet/object-placer/soul/sbush-paint-c0-1",
-    "snippet/object-placer/soul/sbush-paint-c0-1",
-    "snippet/object-placer/soul/sbush-paint-c0-1",
-    {
-      "place": [
-        "underworld/soul/trees/spruce/lfrostgeneric1",
-        "underworld/soul/trees/spruce/lfrostgeneric2",
-        "underworld/soul/trees/spruce/lfrostgeneric3",
-        "underworld/soul/trees/spruce/lfrostgeneric4",
-        "underworld/soul/trees/spruce/lfrostgeneric5",
-        "underworld/soul/trees/spruce/lfrostgeneric6",
-        "underworld/soul/trees/spruce/lfrostgeneric7",
-        "underworld/soul/trees/spruce/lfrostgeneric8",
-        "underworld/soul/trees/spruce/lfrostgeneric9",
-        "underworld/soul/trees/spruce/lfrostgeneric10",
-        "underworld/soul/trees/spruce/lfrostgeneric11",
-        "underworld/soul/trees/spruce/lfrostgeneric12",
-        "underworld/soul/trees/spruce/lfrostgeneric13",
-        "underworld/soul/trees/spruce/lfrostgeneric14",
-        "underworld/soul/trees/spruce/lfrostgeneric15",
-        "underworld/soul/trees/spruce/lfrostgeneric16",
-        "underworld/soul/trees/spruce/lfrostgeneric17",
-        "underworld/soul/trees/spruce/lfrostgeneric18",
-        "underworld/soul/trees/spruce/lfrostgeneric19",
-        "underworld/soul/trees/spruce/lfrostgeneric20",
-        "underworld/soul/trees/spruce/lfrostgeneric21"
-      ],
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:warped_fence"
-            },
-            {
-              "block": "minecraft:warped_fence_gate"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:warped_wart_block"
-              }
-            ]
-          }
-        }
-      ],
-      "chance": 0.6,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      }
-    }
-  ],
   "decorators": [
-    "snippet/decorator/soul/sprouts-soul-fire-c0-13",
     {
-      "chance": 0.01,
+      "chance": 0.16,
       "palette": [
         {
-          "block": "minecraft:nether_sprouts"
+          "block": "minecraft:warped_roots"
         }
       ]
     },
     {
-      "chance": 0.15,
+      "chance": 0.014,
+      "stackMin": 1,
+      "stackMax": 3,
+      "palette": [
+        {
+          "block": "minecraft:bone_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
       "palette": [
         {
           "block": "minecraft:soul_fire"
         }
       ]
     },
-    "snippet/decorator/soul/soul-fire-c0-006",
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": {
@@ -138,5 +95,48 @@
     "slopeFade": 0.6,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/frozen/spine-pine"
+        ],
+        "chance": 0.55,
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/frozen/young-spine-pine"
+        ],
+        "chance": 0.45,
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/pressure-ridge"
+        ],
+        "chance": 0.07
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/rime-brush"
+        ],
+        "chance": 0.18
+      },
+      {
+        "place": [
+          "procedural/remains/iced-ribs"
+        ],
+        "chance": 0.002,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
   }
 }

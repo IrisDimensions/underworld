@@ -26,7 +26,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10171A",
-      "fogColor": "#1B4745",
+      "fogColor": "#285452",
       "waterColor": "#669799",
       "waterFogColor": "#243F44",
       "grassColor": "#637778",
@@ -79,52 +79,6 @@
   ],
   "objects": [
     {
-      "chance": 0.02,
-      "mode": "FAST_MIN_HEIGHT",
-      "density": 3,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/trees/mushroom/ice1",
-        "underworld/soul/trees/mushroom/ice2",
-        "underworld/soul/trees/mushroom/ice3",
-        "underworld/soul/trees/mushroom/ice4",
-        "underworld/soul/trees/mushroom/ice5",
-        "underworld/soul/trees/mushroom/ice6",
-        "underworld/soul/trees/mushroom/ice7",
-        "underworld/soul/trees/mushroom/ice8",
-        "underworld/soul/trees/mushroom/ice9"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -5,
-        "z": 0
-      },
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:glowstone"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:soul_soil"
-              }
-            ]
-          }
-        }
-      ]
-    },
-    {
       "chance": 0.1,
       "mode": "CENTER_STILT",
       "density": 3,
@@ -155,41 +109,79 @@
       }
     },
     {
-      "chance": 0.45,
-      "density": 1,
-      "edit": [
-        "snippet/object-block-replacer/shared/warped-planks-to-stripped-warped-hyphae"
+      "place": [
+        "procedural/trees/frozen/ice-parasol"
       ],
+      "chance": 0.06,
       "rotation": {
+        "enabled": true,
         "yAxis": {
+          "enabled": true,
           "min": 0,
           "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+          "interval": 90
+        }
       },
+      "mirror": "RANDOM"
+    },
+    {
       "place": [
-        "underworld/soul/trees/sproak/generic1",
-        "underworld/soul/trees/sproak/generic2",
-        "underworld/soul/trees/sproak/generic3",
-        "underworld/soul/trees/sproak/generic4",
-        "underworld/soul/trees/sproak/generic5",
-        "underworld/soul/trees/sproak/generic7",
-        "underworld/soul/trees/sproak/generic8",
-        "underworld/soul/trees/sproak/generic9",
-        "underworld/soul/trees/sproak/generic10",
-        "underworld/soul/trees/sproak/generic11",
-        "underworld/soul/trees/sproak/generic12"
+        "procedural/trees/frozen/glazed-willow"
       ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
+      "chance": 0.4,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "min": 0,
+          "max": 270,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM"
+    },
+    {
+      "place": [
+        "procedural/rocks/frost/pressure-ridge"
+      ],
+      "chance": 0.08
     }
   ],
   "decorators": [
+    {
+      "chance": 0.03,
+      "stackMin": 1,
+      "stackMax": 3,
+      "palette": [
+        {
+          "block": "minecraft:bone_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.04,
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:soul_fire"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "childShrinkFactor": 20,

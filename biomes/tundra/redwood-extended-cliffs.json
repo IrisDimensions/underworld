@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#141D20",
-      "fogColor": "#1B4745",
+      "fogColor": "#234E4A",
       "waterColor": "#649099",
       "waterFogColor": "#243A41",
       "grassColor": "#6F8288",
@@ -92,103 +92,7 @@
     },
     "snippet/biome-palette/soul/soul-soil-basalt-1-1"
   ],
-  "objects": [
-    "snippet/object-placer/soul/boulder-paint-c0-4",
-    "snippet/object-placer/soul/sbush-paint-c0-6",
-    "snippet/object-placer/soul/tredwood-c0-35",
-    {
-      "chance": 0.3,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "xAxis": {
-          "min": -9,
-          "max": 9,
-          "interval": 1,
-          "enabled": true
-        },
-        "zAxis": {
-          "min": -9,
-          "max": 9,
-          "interval": 1,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/trees/spruce/sup-pine-1",
-        "underworld/soul/trees/spruce/sup-pine-2",
-        "underworld/soul/trees/spruce/sup-pine-3",
-        "underworld/soul/trees/spruce/sup-pine-4",
-        "underworld/soul/trees/spruce/sup-pine-5",
-        "underworld/soul/trees/spruce/sup-pine-6",
-        "underworld/soul/trees/spruce/sup-pine-7",
-        "underworld/soul/trees/spruce/sup-pine-8",
-        "underworld/soul/trees/spruce/sup-pine-9",
-        "underworld/soul/trees/spruce/sup-pine-10",
-        "underworld/soul/trees/spruce/sup-pine-11",
-        "underworld/soul/trees/spruce/sup-pine-12"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -6,
-        "z": 0
-      }
-    },
-    "snippet/object-placer/soul/srock-paint-c0-32",
-    "snippet/object-placer/soul/tredwoodsmol-c0-45-wart",
-    "snippet/object-placer/soul/spruceclutt-c0-35",
-    "snippet/object-placer/soul/rshrub-c0-15",
-    "snippet/object-placer/soul/tredwoodbee-c0-01",
-    "snippet/object-placer/soul/stump-paint-c0-075-stem-edit"
-  ],
   "decorators": [
-    "snippet/decorator/soul/soul-fire-roots-c0-001425",
-    "snippet/decorator/soul/soul-fire-c0-003",
-    {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:nether_sprouts"
-        }
-      ]
-    },
-    {
-      "chance": 0.075,
-      "palette": [
-        {
-          "block": "minecraft:soul_fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.018,
-      "palette": [
-        {
-          "block": "minecraft:soul_fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:warped_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:warped_fungus"
-        }
-      ]
-    },
     {
       "chance": 0.1,
       "palette": [
@@ -198,14 +102,57 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.06,
       "palette": [
         {
-          "block": "minecraft:blackstone_slab"
+          "block": "minecraft:crimson_roots"
         }
       ]
     },
-    "snippet/decorator/soul/leaf-litter",
+    {
+      "chance": 0.34,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "forceBlock": {
+        "block": "minecraft:warped_nylium"
+      },
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.015,
+      "palette": [
+        {
+          "block": "minecraft:crimson_fungus"
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:soul_fire"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": {
@@ -227,5 +174,84 @@
     "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/coast-redwood"
+        ],
+        "chance": 0.24,
+        "separation": 24,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/young-redwood"
+        ],
+        "chance": 0.4,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/redwood-ring"
+        ],
+        "chance": 0.09,
+        "separation": 44,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/sword-fern"
+        ],
+        "chance": 0.45,
+        "density": 2
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/split-boulder"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/spruce-thicket"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/jagged-stump"
+        ],
+        "chance": 0.07
+      }
+    ]
   }
 }

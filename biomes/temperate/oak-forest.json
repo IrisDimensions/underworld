@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2E0E0B",
-      "fogColor": "#330808",
+      "fogColor": "#33100A",
       "waterColor": "#D1651D",
       "waterFogColor": "#752211",
       "grassColor": "#824C2D",
@@ -43,7 +43,7 @@
   ],
   "wall": "snippet/biome-palette/wall/netherrack-basalt-blackstone",
   "layers": [
-    "snippet/biome-palette/wastes/netherrack-gravel-1-in-40",
+    "snippet/biome-palette/wastes/crimson-nylium-patches-c",
     {
       "minHeight": 2,
       "maxHeight": 2,
@@ -55,64 +55,10 @@
     },
     "snippet/biome-palette/soil/netherrack-1-1"
   ],
-  "objects": [
-    "snippet/object-placer/wastes/oak-mix-bush-c0-9",
-    "snippet/object-placer/wastes/boulder-c0-01",
-    "snippet/object-placer/wastes/smoakog-paint-c0-001",
-    "snippet/object-placer/wastes/pumpkins-paint-c0-008"
-  ],
   "decorators": [
-    "snippet/decorator/wastes/fungus-sprouts-fire-c0-13-trioctave-z0-35",
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.15,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.018,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.04,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.1,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:blackstone_slab"
-        }
-      ]
-    },
-    "snippet/decorator/shared/leaf-litter",
-    "snippet/decorator/shared/bush",
+    "snippet/decorator/roots/crimson-roots-mix-scatter-c0-42-b",
+    "snippet/decorator/roots/nether-sprouts-cells-c0-12",
+    "snippet/decorator/fire/fire-patches-c0-062",
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
@@ -124,13 +70,100 @@
         "generated/henge/plains-henge",
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
-        "generated/camp/plains-camp",
-        "generated/cottage/gingerbread-house"
+        "generated/camp/plains-camp"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/forest-oak"
+        ],
+        "chance": 0.62,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/old-oak"
+        ],
+        "chance": 0.35,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/stag-headed-oak"
+        ],
+        "chance": 0.2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bramble-thicket"
+        ],
+        "chance": 0.2
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/coppice-stool"
+        ],
+        "chance": 0.2
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/boulder-nest"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/ground/forest-floor"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/pumpkin-patch"
+        ],
+        "chance": 0.006,
+        "mode": "PAINT",
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

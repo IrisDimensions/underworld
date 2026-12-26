@@ -1,0 +1,200 @@
+{
+  "variants": 8,
+  "seed": 7136,
+  "materials": [
+    {
+      "role": "crate",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stripped_crimson_hyphae"
+          },
+          {
+            "block": "minecraft:crimson_planks"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "crate",
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "blocks": [
+              {
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "right": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "right": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "right": 2,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "right": 1,
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "right": 4,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:stripped_crimson_stem[axis=y]"
+                }
+              },
+              {
+                "right": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_slab"
+                }
+              },
+              {
+                "right": 4,
+                "out": -1,
+                "fixture": {
+                  "block": "minecraft:soul_lantern"
+                }
+              }
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "blocks": [
+              {
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "right": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "right": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "right": 1,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "up": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "up": 1,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "up": 1,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_stem[axis=z]"
+                }
+              },
+              {
+                "right": 3,
+                "out": 1,
+                "fixture": {
+                  "block": "minecraft:stripped_crimson_stem[axis=y]"
+                }
+              },
+              {
+                "right": 3,
+                "out": 2,
+                "fixture": {
+                  "block": "minecraft:crimson_slab"
+                }
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

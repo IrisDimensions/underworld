@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#0F181B",
-      "fogColor": "#1B4745",
+      "fogColor": "#214654",
       "waterColor": "#54888D",
       "waterFogColor": "#273C42",
       "grassColor": "#6C7C82",
@@ -49,16 +49,56 @@
     },
     "snippet/biome-palette/soul/basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/soul/gravelsplotch-paint-c0-35",
-    "snippet/object-placer/soul/dotree-c0-8",
-    "snippet/object-placer/soul/obelisk-c0-01"
-  ],
   "decorators": [
-    "snippet/decorator/soul/soul-fire-roots-c0-0077",
-    "snippet/decorator/soul/soul-fire-c0-0003",
     {
-      "chance": 0.06,
+      "chance": 0.14,
+      "palette": [
+        {
+          "block": "minecraft:warped_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.34,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "forceBlock": {
+        "block": "minecraft:warped_nylium"
+      },
+      "palette": [
+        {
+          "block": "minecraft:warped_fungus"
+        },
+        {
+          "block": "minecraft:warped_roots",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
       "palette": [
         {
           "block": "minecraft:soul_fire"
@@ -87,5 +127,86 @@
     "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/spiral-tree"
+        ],
+        "chance": 0.4,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/young-spiral-tree"
+        ],
+        "chance": 0.6,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/moongate-tree"
+        ],
+        "chance": 0.3,
+        "separation": 34,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/crystals/surface/amethyst-cluster"
+        ],
+        "chance": 0.05,
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/slate-shelves"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/stone-circle"
+        ],
+        "chance": 0.003
+      }
+    ]
   }
 }

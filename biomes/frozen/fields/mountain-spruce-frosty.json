@@ -22,7 +22,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#151211",
-      "fogColor": "#685F70",
+      "fogColor": "#47667C",
       "waterColor": "#B55516",
       "waterFogColor": "#4C1E16",
       "grassColor": "#655752",
@@ -46,23 +46,55 @@
     "snippet/biome-palette/basalt/blackstone-3-3-slope3",
     "snippet/biome-palette/basalt/blackstone-3-3-slope3-x2"
   ],
-  "objects": [
-    "snippet/object-placer/basalt/camp-paint-c0-005",
-    "snippet/object-placer/basalt/sbush-paint-c0-1",
-    "snippet/object-placer/basalt/sbush-paint-c0-1",
-    "snippet/object-placer/basalt/sbush-paint-c0-1",
-    "snippet/object-placer/basalt/spruce-c1"
-  ],
   "decorators": [
-    "snippet/decorator/shared/fire-sprouts-c0-001425",
-    "snippet/decorator/basalt/fire-ages-c0-003",
     {
-      "chance": 0.01,
+      "chance": 0.36,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "forceBlock": {
+        "block": "minecraft:crimson_nylium"
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:crimson_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:bone_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
       "palette": [
         {
           "block": "minecraft:polished_blackstone_button",
           "data": {
-            "face": "floor"
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
           }
         }
       ]
@@ -71,54 +103,55 @@
       "chance": 0.01,
       "palette": [
         {
-          "block": "minecraft:polished_blackstone_button",
-          "data": {
-            "face": "floor"
-          }
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.075,
-      "palette": [
-        {
           "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.018,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.1,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:blackstone_slab"
         }
       ]
     },
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp18-simplex-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp18-simplex-crack416",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/frozen/rime-spruce"
+        ],
+        "chance": 1,
+        "density": 2,
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/frozen/rime-shrub"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/outcrop"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/creeping-pine"
+        ],
+        "chance": 0.25
+      },
+      {
+        "place": [
+          "procedural/remains/snowbound-camp"
+        ],
+        "chance": 0.005,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

@@ -1,0 +1,48 @@
+{
+  "variants": 12,
+  "seed": 6041,
+  "joined": true,
+  "params": [
+    {
+      "name": "size",
+      "value": [
+        16,
+        30
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "bone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:tuff",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:smooth_basalt",
+          "chance": 0.2,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "tooth",
+      "block": "minecraft:andesite"
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/remains/rising-spine"
+  ]
+}

@@ -18,7 +18,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10181C",
-      "fogColor": "#1B4745",
+      "fogColor": "#2A525C",
       "waterColor": "#5E8F9C",
       "waterFogColor": "#22383C",
       "grassColor": "#5D6D72",
@@ -137,7 +137,7 @@
   ],
   "decorators": [
     {
-      "chance": 0.01,
+      "chance": 0.06,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -145,23 +145,25 @@
       ]
     },
     {
-      "chance": 0.15,
+      "chance": 0.012,
+      "stackMin": 1,
+      "stackMax": 2,
       "palette": [
         {
-          "block": "minecraft:soul_fire"
+          "block": "minecraft:bone_block"
         }
       ]
     },
     {
-      "chance": 0.045,
-      "palette": [
+      "chance": 0.03,
+      "whitelist": [
         {
-          "block": "minecraft:soul_fire"
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
         }
-      ]
-    },
-    {
-      "chance": 0.045,
+      ],
       "palette": [
         {
           "block": "minecraft:soul_fire"
@@ -312,6 +314,48 @@
       "spacing": 40,
       "separation": 16,
       "salt": 7307
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/snow-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
+    },
+    {
+      "placementId": "generated-snow-houses",
+      "structures": [
+        "generated/snow-house/snow-house"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 36,
+      "separation": 15,
+      "salt": 7321
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/frost/crag"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/outcrop"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/remains/snowed-cairn"
+        ],
+        "chance": 0.003
+      }
+    ]
+  }
 }

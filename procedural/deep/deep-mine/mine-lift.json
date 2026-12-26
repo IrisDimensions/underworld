@@ -48,6 +48,52 @@
     {
       "role": "dark",
       "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "ore",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_gold_ore"
+          },
+          {
+            "block": "minecraft:nether_quartz_ore",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "heap",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_quartz_ore",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:magma_block"
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          }
+        ]
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks"
     }
   ],
   "parts": [
@@ -2032,7 +2078,7 @@
           "up": -12,
           "out": 2,
           "fixture": {
-            "block": "minecraft:lantern"
+            "block": "minecraft:soul_lantern"
           }
         }
       ]
@@ -2391,7 +2437,7 @@
           "up": 9,
           "out": 5,
           "fixture": {
-            "block": "minecraft:lantern[hanging=true]"
+            "block": "minecraft:soul_lantern[hanging=true]"
           }
         },
         {
@@ -2423,7 +2469,7 @@
           "up": 9,
           "out": -3,
           "fixture": {
-            "block": "minecraft:lantern[hanging=true]"
+            "block": "minecraft:soul_lantern[hanging=true]"
           }
         }
       ]
@@ -2877,6 +2923,717 @@
           "up": 12,
           "out": 11,
           "role": "beam"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 3,
+        "y": 1
+      },
+      "blocks": [
+        {
+          "right": -1,
+          "role": "boards",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "role": "boards",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "role": "boards",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:gilded_blackstone"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:quartz_block"
+          }
+        },
+        {
+          "right": -1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        },
+        {
+          "right": 1,
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]",
+            "loot": [
+              "deep/deep-mine"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 11,
+        "y": 1,
+        "z": -10
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "role": "boards",
+          "form": "FENCE"
+        },
+        {
+          "right": 2,
+          "role": "boards",
+          "form": "FENCE"
+        },
+        {
+          "up": 1,
+          "role": "boards",
+          "form": "FENCE"
+        },
+        {
+          "right": 2,
+          "up": 1,
+          "role": "boards",
+          "form": "FENCE"
+        },
+        {
+          "up": 2,
+          "role": "boards",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "role": "boards",
+          "form": "SLAB"
+        },
+        {
+          "right": 2,
+          "up": 2,
+          "role": "boards",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:anvil[facing=east]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -6,
+        "y": 1,
+        "z": 11
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:crafting_table"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:smithing_table"
+          }
+        },
+        {
+          "right": 2,
+          "fixture": {
+            "block": "minecraft:barrel"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 11,
+        "y": 1,
+        "z": 3
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "right": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:cauldron"
+          }
+        },
+        {
+          "right": 2,
+          "out": 1,
+          "role": "heap"
+        },
+        {
+          "out": 1,
+          "role": "heap"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 7,
+        "y": 1,
+        "z": -11
+      },
+      "blocks": [
+        {
+          "right": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:cauldron"
+          }
+        },
+        {
+          "right": 2,
+          "out": 1,
+          "role": "heap"
+        },
+        {
+          "out": 1,
+          "role": "heap"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 3,
+        "y": 1,
+        "z": -5
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "right": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:cauldron"
+          }
+        },
+        {
+          "right": 2,
+          "out": 1,
+          "role": "heap"
+        },
+        {
+          "out": 1,
+          "role": "heap"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -10,
+        "y": 1,
+        "z": -11
+      },
+      "blocks": [
+        {
+          "role": "heap"
+        },
+        {
+          "right": 1,
+          "role": "heap"
+        },
+        {
+          "out": 1,
+          "role": "heap"
+        },
+        {
+          "up": 1,
+          "role": "heap"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -11,
+        "y": 1,
+        "z": 10
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "role": "heap"
+        },
+        {
+          "right": 1,
+          "role": "heap"
+        },
+        {
+          "out": 1,
+          "role": "heap"
+        },
+        {
+          "up": 1,
+          "role": "heap"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 10,
+        "y": 1,
+        "z": 11
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "role": "heap"
+        },
+        {
+          "right": 1,
+          "role": "heap"
+        },
+        {
+          "out": 1,
+          "role": "heap"
+        },
+        {
+          "up": 1,
+          "role": "heap"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -11,
+        "y": 3,
+        "z": 9
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_wall_torch[facing=south]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -5,
+        "y": 3,
+        "z": -7
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_wall_torch[facing=south]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -5,
+        "y": 3,
+        "z": 7
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_wall_torch[facing=south]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 9,
+        "y": 3,
+        "z": 11
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_wall_torch[facing=south]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 11,
+        "y": 3,
+        "z": -6
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_wall_torch[facing=south]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -7,
+        "y": 1,
+        "z": -11
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:cartography_table"
+          }
+        },
+        {
+          "right": 1,
+          "role": "boards",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 2,
+          "role": "boards",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:candle[candles=3,lit=true]"
+          }
+        },
+        {
+          "right": 2,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:crimson_trapdoor[facing=south,half=bottom,open=false]"
+          }
+        },
+        {
+          "right": 2,
+          "out": 1,
+          "role": "boards",
+          "form": "STAIRS",
+          "turn": 180
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 7,
+        "y": 1,
+        "z": 11
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "role": "boards",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "up": 2,
+          "role": "boards",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "role": "boards",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "role": "boards",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 2,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": 2,
+          "up": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": 2,
+          "up": 2,
+          "role": "fence",
+          "form": "FENCE"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -11,
+        "y": 1,
+        "z": 8
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "role": "boards",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "up": 2,
+          "role": "boards",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "role": "boards",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "role": "boards",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 2,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": 2,
+          "up": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": 2,
+          "up": 2,
+          "role": "fence",
+          "form": "FENCE"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -3,
+        "y": 1
+      },
+      "blocks": [
+        {
+          "role": "heap"
+        },
+        {
+          "right": 1,
+          "role": "ore"
+        },
+        {
+          "out": 1,
+          "role": "ore"
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "role": "heap"
+        },
+        {
+          "up": 1,
+          "role": "ore"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 2,
+        "y": 1,
+        "z": 3
+      },
+      "blocks": [
+        {
+          "role": "heap"
+        },
+        {
+          "right": 1,
+          "role": "ore"
+        },
+        {
+          "out": 1,
+          "role": "ore"
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "role": "heap"
+        },
+        {
+          "up": 1,
+          "role": "ore"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -3,
+        "y": 1,
+        "z": -3
+      },
+      "blocks": [
+        {
+          "right": -1,
+          "fixture": {
+            "block": "minecraft:stripped_crimson_stem[axis=x]"
+          }
+        },
+        {
+          "fixture": {
+            "block": "minecraft:stripped_crimson_stem[axis=x]"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:stripped_crimson_stem[axis=x]"
+          }
+        },
+        {
+          "right": -1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:stripped_crimson_stem[axis=x]"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:stripped_crimson_stem[axis=x]"
+          }
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:stripped_crimson_stem[axis=x]"
+          }
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:stripped_crimson_stem[axis=x]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:stripped_crimson_stem[axis=x]"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:stripped_crimson_stem[axis=x]"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 6,
+        "y": 1
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]",
+            "loot": [
+              "deep/deep-mine"
+            ]
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=south]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
         }
       ]
     }

@@ -1,0 +1,155 @@
+{
+  "children": [
+    {
+      "offset": {
+        "y": -1
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "hide"
+          },
+          {
+            "symbol": "=",
+            "role": "cloth"
+          },
+          {
+            "symbol": "+",
+            "role": "earth"
+          },
+          {
+            "symbol": "%",
+            "role": "frame"
+          },
+          {
+            "symbol": "&",
+            "role": "frame",
+            "turn": 90
+          },
+          {
+            "symbol": "@",
+            "fixture": {
+              "block": "minecraft:crimson_slab"
+            }
+          },
+          {
+            "symbol": "$",
+            "fixture": {
+              "block": "minecraft:polished_blackstone_stairs[facing=north]"
+            }
+          },
+          {
+            "symbol": "*",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]"
+            }
+          },
+          {
+            "symbol": "~",
+            "fixture": {
+              "block": "minecraft:chest[facing=south]",
+              "loot": [
+                "raiders/stores"
+              ]
+            }
+          },
+          {
+            "symbol": "|",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=2]"
+            }
+          },
+          {
+            "symbol": "/",
+            "fixture": {
+              "block": "minecraft:red_carpet",
+              "marker": "raiders/pillager"
+            }
+          },
+          {
+            "symbol": "o",
+            "role": "hung_light"
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "         ",
+              "",
+              " +++++++",
+              " +++++++",
+              " +++++++",
+              " +++++++",
+              "",
+              "",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              "%       %",
+              " =##=##=",
+              "  ~*$$",
+              "    @@",
+              "",
+              "     /",
+              "%       %"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "%=##=##=%",
+              "%=##=##=%",
+              "",
+              "",
+              "",
+              "%       %"
+            ]
+          },
+          {
+            "out": 2,
+            "rows": [
+              "%=##=##=%",
+              "%=##=##=%",
+              "",
+              "",
+              "%       %"
+            ]
+          },
+          {
+            "out": 3,
+            "rows": [
+              " =##=##=",
+              "%=##=##=%",
+              "    o",
+              "%       %"
+            ]
+          },
+          {
+            "out": 4,
+            "rows": [
+              "%=##=##=%",
+              "%=##=##=%",
+              "%=##=##=%"
+            ]
+          },
+          {
+            "out": 6,
+            "rows": [
+              "&&&&&&&&&"
+            ]
+          },
+          {
+            "right": 8,
+            "out": 6,
+            "rows": [
+              "|"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -11,10 +11,22 @@
           "pattern": "PATCHES",
           "scale": 3,
           "chance": [
-            [0, 0.7],
-            [0.3, 0.4],
-            [0.7, 0.1],
-            [1, 0]
+            [
+              0,
+              0.7
+            ],
+            [
+              0.3,
+              0.4
+            ],
+            [
+              0.7,
+              0.1
+            ],
+            [
+              1,
+              0
+            ]
           ]
         },
         {
@@ -34,10 +46,22 @@
           "pattern": "PATCHES",
           "scale": 3,
           "chance": [
-            [0, 0.7],
-            [0.3, 0.4],
-            [0.7, 0.1],
-            [1, 0]
+            [
+              0,
+              0.7
+            ],
+            [
+              0.3,
+              0.4
+            ],
+            [
+              0.7,
+              0.1
+            ],
+            [
+              1,
+              0
+            ]
           ]
         },
         {
@@ -154,10 +178,22 @@
               "pattern": "PATCHES",
               "scale": 3,
               "chance": [
-                [0, 0.7],
-                [0.3, 0.4],
-                [0.7, 0.1],
-                [1, 0]
+                [
+                  0,
+                  0.7
+                ],
+                [
+                  0.3,
+                  0.4
+                ],
+                [
+                  0.7,
+                  0.1
+                ],
+                [
+                  1,
+                  0
+                ]
               ]
             },
             {
@@ -177,10 +213,22 @@
               "pattern": "PATCHES",
               "scale": 3,
               "chance": [
-                [0, 0.7],
-                [0.3, 0.4],
-                [0.7, 0.1],
-                [1, 0]
+                [
+                  0,
+                  0.7
+                ],
+                [
+                  0.3,
+                  0.4
+                ],
+                [
+                  0.7,
+                  0.1
+                ],
+                [
+                  1,
+                  0
+                ]
               ]
             },
             {
@@ -293,9 +341,18 @@
               "pattern": "PATCHES",
               "scale": 3,
               "chance": [
-                [0, 0.6],
-                [0.3, 0.3],
-                [0.6, 0]
+                [
+                  0,
+                  0.6
+                ],
+                [
+                  0.3,
+                  0.3
+                ],
+                [
+                  0.6,
+                  0
+                ]
               ]
             },
             {
@@ -315,9 +372,18 @@
               "pattern": "PATCHES",
               "scale": 3,
               "chance": [
-                [0, 0.6],
-                [0.3, 0.3],
-                [0.6, 0]
+                [
+                  0,
+                  0.6
+                ],
+                [
+                  0.3,
+                  0.3
+                ],
+                [
+                  0.6,
+                  0
+                ]
               ]
             },
             {
@@ -420,10 +486,30 @@
     }
   ],
   "parts": [
-    "snippet/procedural-part/buildings/ruin-chapel"
+    "snippet/procedural-part/buildings/ruin-chapel",
+    {
+      "offset": {
+        "z": -3
+      },
+      "children": [
+        "snippet/procedural-part/sites/ruin-altar"
+      ]
+    },
+    {
+      "offset": {
+        "z": 1
+      },
+      "chance": 0.75,
+      "children": [
+        "snippet/procedural-part/sites/ruin-crypt"
+      ]
+    }
   ],
   "wear": {
-    "decay": [0.21, 0.32],
+    "decay": [
+      0.21,
+      0.32
+    ],
     "keep": [
       "foundation",
       "water",
@@ -444,7 +530,10 @@
         ],
         "pattern": "PATCHES",
         "scale": 2,
-        "length": [1, 4]
+        "length": [
+          1,
+          4
+        ]
       },
       {
         "at": "ABOVE",

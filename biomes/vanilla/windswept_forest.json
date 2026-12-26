@@ -20,29 +20,67 @@
   ],
   "wall": "snippet/biome-palette/wall/blackstone-basalt",
   "layers": [
-    "snippet/biome-palette/basalt/basalt-1-1-slope2-6",
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "slopeCondition": {
+        "minimumSlope": 0,
+        "maximumSlope": 2.6
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
+      "palette": [
+        {
+          "block": "minecraft:warped_nylium",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:crimson_nylium",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:basalt",
+          "weight": 7
+        }
+      ]
+    },
     "snippet/biome-palette/basalt/gravel-2-4-steep3-95",
     "snippet/biome-palette/basalt/blackstone-basalt-gravel-2-3",
     "snippet/biome-palette/stone/blackstone-basalt-6-18"
   ],
   "decorators": [
-    "snippet/decorator/basalt/fungus-sprouts-fire-c0-13-trioctave-z0-3",
     {
-      "chance": 0.01,
+      "chance": 0.36,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:warped_roots",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:crimson_roots",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 3
         }
       ]
     },
-    {
-      "chance": 0.15,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
+    "snippet/decorator/fire/fire-patches-c0-057-b",
     "snippet/decorator/shared/surface-quartz"
   ],
   "slab": "snippet/biome-palette/slab/brick-blackstone-slab-half",
@@ -53,7 +91,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#171212",
-      "fogColor": "#685F70",
+      "fogColor": "#505B7C",
       "waterColor": "#C24E25",
       "waterFogColor": "#4B150D",
       "grassColor": "#514844",
@@ -92,13 +130,61 @@
         "generated/henge/plains-henge",
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
-        "generated/camp/plains-camp",
-        "generated/cottage/gingerbread-house"
+        "generated/camp/plains-camp"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/vanilla/flag-pine"
+        ],
+        "chance": 0.7,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/vanilla/wind-bent-oak"
+        ],
+        "chance": 0.6,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/slate-shelves"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.2
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/needles"
+        ],
+        "chance": 0.015
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      }
+    ]
+  }
 }

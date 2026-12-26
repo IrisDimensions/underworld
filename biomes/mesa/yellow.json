@@ -108,17 +108,91 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/mesa/yellow-balanced-rock"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/yellow-fin"
+        ],
+        "chance": 0.02,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/yellow-hoodoos"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/shared/blackstone-buttons-c0-009",
     {
-      "chance": 0.01,
+      "chance": 0.4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:fire"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 20
         }
       ]
     },
-    "snippet/decorator/shared/dry-grass",
+    {
+      "chance": 0.006,
+      "palette": [
+        {
+          "block": "minecraft:bone_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.009,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button[face=floor]"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "lockLayers": true,
@@ -129,7 +203,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#161313",
-      "fogColor": "#685F70",
+      "fogColor": "#70614E",
       "waterColor": "#B43F1A",
       "waterFogColor": "#4F2113",
       "grassColor": "#5F544F",

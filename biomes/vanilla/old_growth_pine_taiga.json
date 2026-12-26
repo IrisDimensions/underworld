@@ -49,9 +49,23 @@
         "minimumSlope": 0,
         "maximumSlope": 2.6
       },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:netherrack"
+          "block": "minecraft:soul_soil",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:warped_nylium",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:netherrack",
+          "weight": 4
         }
       ]
     },
@@ -102,20 +116,54 @@
     }
   ],
   "decorators": [
-    "snippet/decorator/basalt/fungus-sprouts-fire-c0-13-trioctave-z0-3",
     {
-      "chance": 0.01,
+      "chance": 0.42,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:warped_roots",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:warped_fungus",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 5
         }
       ]
     },
+    "snippet/decorator/mushrooms/brown-mushroom-mix-patches-c0-08",
     {
-      "chance": 0.15,
+      "chance": 0.062,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:fire"
+          "block": "minecraft:soul_fire"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
         }
       ]
     },
@@ -139,7 +187,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2E0F0C",
-      "fogColor": "#330808",
+      "fogColor": "#300C0E",
       "waterColor": "#C34F03",
       "waterFogColor": "#6C2011",
       "grassColor": "#7A3E2A",
@@ -173,8 +221,7 @@
         "generated/temple/plains-temple",
         "generated/camp/plains-camp",
         "generated/manor/haunted-manor",
-        "generated/graveyard/crooked-graveyard",
-        "generated/cottage/gingerbread-house"
+        "generated/graveyard/crooked-graveyard"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
@@ -194,6 +241,99 @@
       "spacing": 80,
       "separation": 34,
       "salt": 7310
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/taiga-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/vanilla/old-growth-pine"
+        ],
+        "chance": 0.6,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/vanilla/old-growth-spruce"
+        ],
+        "chance": 0.45,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/vanilla/old-pine-snag"
+        ],
+        "chance": 0.12,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/sword-fern"
+        ],
+        "chance": 0.35
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/erratic"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/boulder-nest"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/windthrown-spruce"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/ground/forest-floor"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      }
+    ]
+  }
 }

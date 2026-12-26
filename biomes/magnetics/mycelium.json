@@ -78,72 +78,39 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "place": [
-        "underworld/basalt/trees/mushroom/browngeneric1",
-        "underworld/basalt/trees/mushroom/browngeneric2",
-        "underworld/basalt/trees/mushroom/redgeneric3",
-        "underworld/basalt/trees/mushroom/redgeneric4",
-        "underworld/basalt/trees/mushroom/redgeneric5",
-        "underworld/basalt/trees/mushroom/redgeneric6",
-        "underworld/basalt/trees/mushroom/redgeneric7",
-        "underworld/basalt/trees/mushroom/redgeneric8",
-        "underworld/basalt/trees/mushroom/redgeneric9",
-        "underworld/basalt/trees/mushroom/redgeneric10",
-        "underworld/basalt/trees/mushroom/redgeneric11"
-      ],
-      "chance": 0.25,
-      "mode": "CENTER_STILT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    },
-    {
-      "place": [
-        "underworld/basalt/clutter/stoneboulder1",
-        "underworld/basalt/clutter/stoneboulder2",
-        "underworld/basalt/clutter/stoneboulder3",
-        "underworld/basalt/clutter/boulder1",
-        "underworld/basalt/clutter/boulder2",
-        "underworld/basalt/clutter/boulder3"
-      ],
-      "chance": 0.06,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.08,
+      "chance": 0.12,
+      "style": {
+        "style": "WOOD",
+        "zoom": 0.4
+      },
       "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        },
         {
           "block": "minecraft:crimson_fungus"
         }
       ]
     },
     {
-      "chance": 0.4,
+      "chance": 0.05,
       "palette": [
         {
-          "block": "minecraft:basalt"
+          "block": "minecraft:red_mushroom"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:resin_clump",
+          "data": {
+            "down": true
+          }
         }
       ]
     },
@@ -248,143 +215,74 @@
       "topObjectOverrides": [
         {
           "place": [
-            "underworld/basalt/trees/mushroom/mushclut1",
-            "underworld/basalt/trees/mushroom/mushclut2",
-            "underworld/basalt/trees/mushroom/mushclut3",
-            "underworld/basalt/trees/mushroom/mushclut4",
-            "underworld/basalt/trees/mushroom/mushclut5",
-            "underworld/basalt/trees/mushroom/mushclut6",
-            "underworld/basalt/trees/mushroom/mushclut7",
-            "underworld/basalt/trees/mushroom/mushclut8",
-            "underworld/basalt/trees/mushroom/mushclut9",
-            "underworld/basalt/trees/mushroom/mushclut10"
+            "procedural/trees/magnetics/facing-caps"
           ],
-          "chance": 0.82,
-          "mode": "CENTER_HEIGHT",
-          "density": 7,
-          "scale": {
-            "size": 0.85
-          },
-          "warp": {
-            "style": "SIMPLEX",
-            "zoom": 0.28,
-            "multiplier": 1.15
-          },
+          "chance": 0.8,
+          "density": 3,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "CENTER_HEIGHT"
         },
         {
           "place": [
-            "underworld/basalt/trees/mushroom/browngeneric1",
-            "underworld/basalt/trees/mushroom/browngeneric2",
-            "underworld/basalt/trees/mushroom/redgeneric3",
-            "underworld/basalt/trees/mushroom/redgeneric4",
-            "underworld/basalt/trees/mushroom/redgeneric5",
-            "underworld/basalt/trees/mushroom/redgeneric6",
-            "underworld/basalt/trees/mushroom/redgeneric7",
-            "underworld/basalt/trees/mushroom/redgeneric8",
-            "underworld/basalt/trees/mushroom/redgeneric9",
-            "underworld/basalt/trees/mushroom/redgeneric10",
-            "underworld/basalt/trees/mushroom/redgeneric11",
-            "underworld/basalt/trees/mushroom/redlumotall1",
-            "underworld/basalt/trees/mushroom/redlumotall2",
-            "underworld/basalt/trees/mushroom/redlumotall3",
-            "underworld/basalt/trees/mushroom/redlumotall4",
-            "underworld/basalt/trees/mushroom/redlumotall5",
-            "underworld/basalt/trees/mushroom/greygeneric1",
-            "underworld/basalt/trees/mushroom/greygeneric2",
-            "underworld/basalt/trees/mushroom/greygeneric3",
-            "underworld/basalt/trees/mushroom/greygeneric4",
-            "underworld/basalt/trees/mushroom/greygeneric5",
-            "underworld/basalt/trees/mushroom/blackgeneric1",
-            "underworld/basalt/trees/mushroom/blackgeneric2",
-            "underworld/basalt/trees/mushroom/blackgeneric3",
-            "underworld/basalt/trees/mushroom/blackgeneric4",
-            "underworld/basalt/trees/mushroom/blackgeneric5"
+            "procedural/trees/mushroom/king-bolete"
           ],
-          "chance": 0.66,
-          "mode": "CENTER_STILT",
-          "density": 5,
-          "scale": {
-            "size": 0.75
-          },
-          "warp": {
-            "style": "SIMPLEX_VASCULAR",
-            "zoom": 0.32,
-            "multiplier": 1.05
-          },
+          "chance": 0.5,
+          "density": 1,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "CENTER_HEIGHT"
         },
         {
           "place": [
-            "underworld/basalt/trees/mushroom/smolshroom1",
-            "underworld/basalt/trees/mushroom/smolshroom2",
-            "underworld/basalt/trees/mushroom/smolshroom3",
-            "underworld/basalt/trees/mushroom/smolshroom4",
-            "underworld/basalt/trees/mushroom/smolshroom5"
+            "procedural/trees/mushroom/bonnet-tuft"
           ],
-          "chance": 0.9,
-          "mode": "CENTER_HEIGHT",
-          "density": 9,
-          "scale": {
-            "size": 0.8
-          },
-          "warp": {
-            "style": "SIMPLEX",
-            "zoom": 0.2,
-            "multiplier": 0.75
-          },
+          "chance": 0.6,
+          "density": 2,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "CENTER_HEIGHT"
         }
       ],
       "bottomObjectMode": "INHERIT_ONLY",
       "bottomObjectOverrides": [
         {
           "place": [
-            "underworld/basalt/trees/mushroom/browngeneric1",
-            "underworld/basalt/trees/mushroom/browngeneric2",
-            "underworld/basalt/trees/mushroom/redgeneric3",
-            "underworld/basalt/trees/mushroom/redgeneric4",
-            "underworld/basalt/trees/mushroom/redgeneric5",
-            "underworld/basalt/trees/mushroom/blackgeneric1",
-            "underworld/basalt/trees/mushroom/blackgeneric2",
-            "underworld/basalt/trees/mushroom/blackgeneric3"
+            "procedural/trees/magnetics/facing-caps"
           ],
           "chance": 0.6,
-          "mode": "FAST_MIN_HEIGHT",
-          "density": 6,
+          "density": 3,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "FAST_MIN_HEIGHT"
         }
       ]
     }
@@ -396,7 +294,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#1A1515",
-      "fogColor": "#685F70",
+      "fogColor": "#5F5275",
       "waterColor": "#C65B15",
       "waterFogColor": "#4B2214",
       "grassColor": "#645652",
@@ -426,5 +324,57 @@
     "slopeFade": 0.6,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/magnetics/facing-caps"
+        ],
+        "chance": 0.28,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mushroom/mushroom-rock"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/magnetic/ferro-bloom"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
   }
 }

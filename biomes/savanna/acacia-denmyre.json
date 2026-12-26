@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2F0C0C",
-      "fogColor": "#330808",
+      "fogColor": "#300C0F",
       "waterColor": "#E46615",
       "waterFogColor": "#631C05",
       "grassColor": "#743C27",
@@ -35,16 +35,7 @@
   ],
   "wall": "snippet/biome-palette/wall/netherrack-basalt",
   "layers": [
-    {
-      "style": {
-        "style": "FLAT"
-      },
-      "palette": [
-        {
-          "block": "minecraft:netherrack"
-        }
-      ]
-    },
+    "snippet/biome-palette/wastes/crimson-nylium-patches-b",
     {
       "palette": [
         {
@@ -63,70 +54,93 @@
     },
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.5,
-      "density": 2,
-      "edit": [
-        "snippet/object-block-replacer/shared/crimson-planks-to-stripped-crimson-hyphae"
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/wastes/trees/acacia/denmyre1",
-        "underworld/wastes/trees/acacia/denmyre2",
-        "underworld/wastes/trees/acacia/denmyre3",
-        "underworld/wastes/trees/acacia/denmyre4",
-        "underworld/wastes/trees/acacia/denmyre5",
-        "underworld/wastes/trees/acacia/denmyre6",
-        "underworld/wastes/trees/acacia/denmyre7"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    }
-  ],
   "decorators": [
-    "snippet/decorator/shared/fungus-c0-1",
     {
-      "chance": 0.0005,
-      "stackMax": 2,
-      "palette": [
+      "chance": 0.42,
+      "whitelist": [
         {
-          "block": "minecraft:crimson_stem"
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
         }
       ],
-      "stackMin": 1
-    },
-    "snippet/decorator/wastes/crimson-stem-fungus-c0-0005",
-    {
-      "chance": 0.12,
       "palette": [
         {
-          "block": "minecraft:fire"
+          "block": "minecraft:crimson_roots",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:crimson_fungus",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 2
         }
       ]
     },
-    "snippet/decorator/shared/blackstone-buttons-c0-03",
-    {
-      "chance": 0.017,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    "snippet/decorator/shared/dry-grass",
+    "snippet/decorator/fire/fire-patches-c0-062",
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
+  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
+  "structures": [
+    {
+      "placementId": "generated-wells",
+      "structures": [
+        "generated/well/savanna-well"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 38,
+      "separation": 16,
+      "salt": 7323
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/savanna/goblet-acacia"
+        ],
+        "chance": 0.72,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/savanna/boulder-nest"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/savanna/termite-mound"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/undergrowth/savanna/thorn-parasol"
+        ],
+        "chance": 0.1
+      },
+      {
+        "place": [
+          "procedural/remains/overgrown-bones"
+        ],
+        "chance": 0.005
+      }
+    ]
+  }
 }

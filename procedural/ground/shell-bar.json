@@ -1,0 +1,43 @@
+{
+  "variants": 10,
+  "seed": 53457,
+  "joined": true,
+  "materials": [
+    {
+      "role": "rock",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "rubble",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "soil",
+      "block": "minecraft:gravel"
+    },
+    {
+      "role": "tuft",
+      "block": "minecraft:crimson_roots"
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/ground/shell-sand"
+  ],
+  "parts": [
+    "snippet/procedural-part/ground/gravel-bar"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:polished_blackstone_button[face=floor]",
+      "at": "ABOVE",
+      "chance": 0.05,
+      "on": [
+        "soil"
+      ]
+    }
+  ]
+}

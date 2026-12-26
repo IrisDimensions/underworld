@@ -18,12 +18,25 @@
   "wall": "snippet/biome-palette/wall/netherrack-basalt",
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
       "style": {
-        "style": "FLAT"
+        "style": "SIMPLEX",
+        "zoom": 0.6
       },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:netherrack"
+          "block": "minecraft:soul_soil",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:crimson_nylium",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:netherrack",
+          "weight": 3
         }
       ]
     },
@@ -45,141 +58,84 @@
     },
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/wastes/camp-1-paint-c0-00975",
-    {
-      "chance": 0.2,
-      "density": 2,
-      "edit": [
-        "snippet/object-block-replacer/shared/crimson-planks-to-stripped-crimson-hyphae"
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/wastes/trees/acacia/denmyre1",
-        "underworld/wastes/trees/acacia/denmyre2",
-        "underworld/wastes/trees/acacia/denmyre3",
-        "underworld/wastes/trees/acacia/denmyre4",
-        "underworld/wastes/trees/acacia/denmyre5",
-        "underworld/wastes/trees/acacia/denmyre6",
-        "underworld/wastes/trees/acacia/denmyre7"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    {
-      "place": [
-        "underworld/wastes/trees/oak/generic1",
-        "underworld/wastes/trees/oak/generic2",
-        "underworld/wastes/trees/oak/generic3",
-        "underworld/wastes/trees/oak/generic4",
-        "underworld/wastes/trees/oak/generic5",
-        "underworld/wastes/trees/oak/generic6"
-      ],
-      "chance": 0.4,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/kneeling-oak"
+        ],
+        "chance": 0.28,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
           "enabled": true,
-          "interval": 90,
-          "min": 0,
-          "max": 360
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/root-gripped-boulder"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/split-boulder"
+        ],
+        "chance": 0.035
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.1
+      },
+      {
+        "place": [
+          "procedural/remains/woodland-lean-to"
+        ],
+        "chance": 0.004,
+        "slopeCondition": {
+          "maximumSlope": 1
         }
       }
-    },
-    "snippet/object-placer/wastes/pumpkins-paint-c0-008"
-  ],
+    ]
+  },
   "decorators": [
     {
-      "chance": 0.0455,
-      "palette": [
+      "chance": 0.4,
+      "whitelist": [
         {
-          "weight": 3,
-          "block": "minecraft:fire"
+          "block": "minecraft:crimson_nylium"
         },
         {
-          "block": "minecraft:fire",
-          "weight": 3
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:crimson_fungus",
+          "weight": 2
         },
         {
           "block": "minecraft:nether_sprouts",
-          "weight": 10
-        },
-        {
-          "block": "minecraft:nether_sprouts",
-          "weight": 10
+          "weight": 2
         }
       ]
     },
-    {
-      "chance": 0.24,
-      "palette": [
-        {
-          "weight": 1,
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:nether_wart_block"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:nether_sprouts"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:blackstone_slab"
-        }
-      ]
-    },
-    "snippet/decorator/shared/leaf-litter",
-    "snippet/decorator/shared/bush",
+    "snippet/decorator/mushrooms/brown-mushroom-mix-patches-c0-08",
+    "snippet/decorator/fire/fire-patches-c0-051",
     "snippet/decorator/shared/surface-quartz"
   ],
   "customDerivitives": [
@@ -189,7 +145,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2B0905",
-      "fogColor": "#330808",
+      "fogColor": "#300D0D",
       "waterColor": "#E8520D",
       "waterFogColor": "#70170D",
       "grassColor": "#70371A",

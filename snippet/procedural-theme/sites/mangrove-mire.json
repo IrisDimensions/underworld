@@ -1,0 +1,113 @@
+{
+  "name": "mangrove mire",
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:netherrack",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "beam",
+      "block": "minecraft:warped_hyphae",
+      "forms": {
+        "stairs": "minecraft:warped_stairs",
+        "slab": "minecraft:warped_slab",
+        "fence": "minecraft:warped_fence"
+      }
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "moss",
+      "block": "minecraft:warped_nylium"
+    },
+    {
+      "role": "leg",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_hyphae",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:stripped_mangrove_wood"
+          }
+        ]
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_planks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:nether_bricks"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:warped_stairs",
+        "slab": "minecraft:warped_slab"
+      }
+    },
+    {
+      "role": "door",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "drape",
+      "block": "minecraft:weeping_vines"
+    },
+    {
+      "role": "bark",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_hyphae",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:warped_nylium",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "wood",
+      "block": "minecraft:stripped_mangrove_wood"
+    }
+  ]
+}

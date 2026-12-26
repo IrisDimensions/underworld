@@ -46,17 +46,36 @@
     "snippet/biome-palette/basalt/blackstone-3-3-slope3"
   ],
   "decorators": [
-    "snippet/decorator/basalt/fungus-sprouts-fire-c0-13-trioctave-z0-3",
     {
-      "chance": 0.01,
+      "chance": 0.28,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "forceBlock": {
+        "block": "minecraft:warped_nylium"
+      },
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:warped_roots",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.15,
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:bone_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.04,
       "palette": [
         {
           "block": "minecraft:fire"
@@ -83,7 +102,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#181414",
-      "fogColor": "#685F70",
+      "fogColor": "#4B606B",
       "waterColor": "#AC541F",
       "waterFogColor": "#4F2313",
       "grassColor": "#584D4A",
@@ -113,5 +132,34 @@
     "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/highland/needles"
+        ],
+        "chance": 0.02
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/slate-shelves"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.3,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.12
+      }
+    ]
   }
 }

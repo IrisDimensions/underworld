@@ -24,32 +24,61 @@
     "snippet/biome-palette/warped/netherrack-2-4",
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/warped/mroofed-c0-1",
-    "snippet/object-placer/warped/mushroom-brown-red-c0-02",
-    "snippet/object-placer/warped/mushroom-brown-red-c0-07",
-    "snippet/object-placer/warped/troofed-c0-7",
-    "snippet/object-placer/warped/boulder-c0-135",
-    "snippet/object-placer/warped/stump-paint-c0-1",
-    "snippet/object-placer/warped/oakclutt-c0-3",
-    "snippet/object-placer/warped/genericgrave-c0-001"
-  ],
   "decorators": [
-    "snippet/decorator/warped/warped-fungus-c0-01",
     {
-      "chance": 0.0002,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    "snippet/decorator/warped/warped-buttons-c0-003",
-    {
-      "chance": 0.45,
+      "chance": 0.3,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
+        }
+      ]
+    },
+    {
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:warped_roots",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.06,
+      "palette": [
+        {
+          "block": "minecraft:warped_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.05,
+      "palette": [
+        {
+          "block": "minecraft:warped_fungus"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:warped_fungus"
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
+      "palette": [
+        {
+          "block": "minecraft:twisting_vines"
         }
       ]
     },
@@ -62,7 +91,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#051A1F",
-      "fogColor": "#1A051A",
+      "fogColor": "#230D24",
       "waterColor": "#339C8F",
       "waterFogColor": "#065D5D",
       "grassColor": "#1E8182",
@@ -73,5 +102,120 @@
       }
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp24-nowhere-crack448"
+  "terrain3D": "snippet/terrain-3d/hilly/amp24-nowhere-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/swamp/thatch-oak"
+        ],
+        "chance": 0.9,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/young-thatch-oak"
+        ],
+        "chance": 0.8,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/penny-bun"
+        ],
+        "chance": 0.09,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.15,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/root-gripped-boulder"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/moss-bed"
+        ],
+        "chance": 0.15,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fungi/surface/fairy-ring"
+        ],
+        "chance": 0.02,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/old-grave"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

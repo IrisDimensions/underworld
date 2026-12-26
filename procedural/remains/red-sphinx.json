@@ -1,0 +1,112 @@
+{
+  "variants": 6,
+  "seed": 6211,
+  "materials": [
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "base",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "face",
+      "block": "minecraft:tuff_bricks"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "stripe",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "gold",
+      "block": "minecraft:gilded_blackstone"
+    },
+    {
+      "role": "eye",
+      "block": "minecraft:magma_block"
+    },
+    {
+      "role": "column",
+      "block": "minecraft:chiseled_nether_bricks"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 1,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/sphinx-whole"
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/sphinx-broken"
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": [
+      0,
+      0.32
+    ],
+    "rubble": 0.5,
+    "keep": [
+      "base",
+      "column"
+    ]
+  },
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 3,
+      "chance": 0.03
+    },
+    {
+      "block": "minecraft:cobweb",
+      "on": [
+        "column"
+      ],
+      "at": "SIDE",
+      "chance": 0.01,
+      "max": 3
+    }
+  ]
+}

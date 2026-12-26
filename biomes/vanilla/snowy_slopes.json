@@ -22,7 +22,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#11191D",
-      "fogColor": "#1B4745",
+      "fogColor": "#274F5A",
       "waterColor": "#619FA0",
       "waterFogColor": "#233B3D",
       "grassColor": "#62767A",
@@ -51,10 +51,28 @@
     "snippet/biome-palette/soul/soul-soil-3-3-slope3",
     "snippet/biome-palette/soul/soul-soil-basalt-3-3-slope3"
   ],
-  "objects": [
-    "snippet/object-placer/soul/sbush-paint-c0-025",
-    "snippet/object-placer/soul/stone-boulder-paint-c0-055"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/frost/outcrop"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/creeping-pine"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/stone-man"
+        ],
+        "chance": 0.004
+      }
+    ]
+  },
   "decorators": [
     "snippet/decorator/soul/sprouts-roots-soul-fire-c0-13",
     {

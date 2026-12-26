@@ -16,125 +16,93 @@
     }
   ],
   "wall": {
+    "style": {
+      "style": "MARBLE",
+      "zoom": 0.6
+    },
     "palette": [
       {
         "block": "minecraft:blackstone"
+      },
+      {
+        "block": "minecraft:polished_blackstone"
+      },
+      {
+        "block": "minecraft:obsidian"
+      },
+      {
+        "block": "minecraft:black_stained_glass"
       }
     ]
   },
   "layers": [
     {
       "minHeight": 2,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:blackstone"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:black_stained_glass"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:polished_blackstone"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:black_glazed_terracotta",
+          "data": {
+            "facing": "north"
+          }
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
       "maxHeight": 3,
       "palette": [
         {
-          "block": "minecraft:blackstone"
-        }
-      ]
-    },
-    {
-      "minHeight": 4,
-      "maxHeight": 8,
-      "palette": [
+          "block": "minecraft:obsidian"
+        },
         {
           "block": "minecraft:blackstone"
         }
       ]
-    }
-  ],
-  "objects": [
+    },
     {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:black_stained_glass"
         }
-      },
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "underworld/basalt/clutter/concretelith1",
-        "underworld/basalt/clutter/concretelith2",
-        "underworld/basalt/clutter/concretelith3",
-        "underworld/basalt/clutter/concretelith4",
-        "underworld/basalt/clutter/concretelith5",
-        "underworld/basalt/clutter/concretelith6",
-        "underworld/basalt/clutter/concretelith7"
       ]
-    },
-    {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "underworld/basalt/clutter/concretelith1",
-        "underworld/basalt/clutter/concretelith2",
-        "underworld/basalt/clutter/concretelith3",
-        "underworld/basalt/clutter/concretelith4",
-        "underworld/basalt/clutter/concretelith5",
-        "underworld/basalt/clutter/concretelith6",
-        "underworld/basalt/clutter/concretelith7"
-      ],
-      "scale": {
-        "minimumScale": 0.5,
-        "maximumScale": 0.75,
-        "variations": 5,
-        "interpolation": "TRILINEAR"
-      }
-    },
-    {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "underworld/basalt/clutter/concretelith1",
-        "underworld/basalt/clutter/concretelith2",
-        "underworld/basalt/clutter/concretelith3",
-        "underworld/basalt/clutter/concretelith4",
-        "underworld/basalt/clutter/concretelith5",
-        "underworld/basalt/clutter/concretelith6",
-        "underworld/basalt/clutter/concretelith7"
-      ],
-      "scale": {
-        "minimumScale": 2.0,
-        "maximumScale": 4.0,
-        "variations": 7,
-        "interpolation": "TRILINEAR"
-      }
-    },
-    "snippet/object-placer/basalt/bone-c0-006",
-    "snippet/object-placer/basalt/bonespire-c0-003"
+    }
   ],
   "lockLayers": true,
   "customDerivitives": [
@@ -144,7 +112,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#191515",
-      "fogColor": "#685F70",
+      "fogColor": "#1A1A20",
       "waterColor": "#B24114",
       "waterFogColor": "#5D281D",
       "grassColor": "#574A47",
@@ -156,7 +124,146 @@
     }
   ],
   "decorators": [
+    {
+      "chance": 0.05,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:sculk_vein",
+          "data": {
+            "down": true
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.003,
+      "palette": [
+        {
+          "block": "minecraft:cobweb"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:black_candle",
+          "data": {
+            "candles": 1,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:black_candle",
+          "data": {
+            "candles": 2,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:black_candle",
+          "data": {
+            "candles": 3,
+            "lit": true
+          }
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392"
+  "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/prismatics/bramble-arch"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/prismatics/bramble-shoot"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/prismatic/black-spikes"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/black-shards"
+        ],
+        "chance": 0.14,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/rising-spine"
+        ],
+        "chance": 0.006,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

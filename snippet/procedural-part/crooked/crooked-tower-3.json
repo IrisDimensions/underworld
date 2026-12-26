@@ -506,7 +506,6 @@
             ]
           },
           {
-            "height": 2,
             "right": 6,
             "out": 4,
             "rows": [
@@ -519,7 +518,8 @@
               "#......#",
               " #....#",
               "  ##o#"
-            ]
+            ],
+            "height": 2
           },
           {
             "right": 2,
@@ -702,7 +702,6 @@
             ]
           },
           {
-            "height": 5,
             "right": 3,
             "out": 4,
             "rows": [
@@ -715,7 +714,8 @@
               " #.......#",
               " #......#",
               "  ######"
-            ]
+            ],
+            "height": 5
           },
           {
             "right": 2,
@@ -974,12 +974,12 @@
             ]
           },
           {
-            "height": 2,
             "right": 5,
             "out": 8,
             "rows": [
               "&&"
-            ]
+            ],
+            "height": 2
           },
           {
             "right": 5,
@@ -996,12 +996,12 @@
             ]
           },
           {
-            "height": 3,
             "right": 5,
             "out": 8,
             "rows": [
               "f"
-            ]
+            ],
+            "height": 3
           }
         ]
       }
@@ -1595,43 +1595,181 @@
             "fixture": {
               "block": "minecraft:white_candle[candles=2,lit=true]"
             }
+          },
+          {
+            "symbol": "j",
+            "role": "frame"
+          },
+          {
+            "symbol": "ÀÁÂÃ",
+            "fixture": {
+              "block": "minecraft:ladder[facing=south]"
+            }
+          },
+          {
+            "symbol": "q",
+            "role": "floor"
+          },
+          {
+            "symbol": "x",
+            "fixture": {
+              "block": "minecraft:lava_cauldron"
+            }
+          },
+          {
+            "symbol": "y",
+            "fixture": {
+              "block": "minecraft:brewing_stand"
+            }
+          },
+          {
+            "symbol": "z",
+            "fixture": {
+              "block": "minecraft:green_candle[candles=3,lit=true]"
+            }
+          },
+          {
+            "symbol": "A",
+            "fixture": {
+              "block": "minecraft:potted_crimson_roots"
+            }
+          },
+          {
+            "symbol": "B",
+            "role": "trim"
+          },
+          {
+            "symbol": "ÄÅÆÇ",
+            "fixture": {
+              "block": "minecraft:dried_ghast"
+            }
+          },
+          {
+            "symbol": "ÈÉÊË",
+            "fixture": {
+              "block": "minecraft:chest",
+              "loot": [
+                "crooked/witch"
+              ]
+            }
+          },
+          {
+            "symbol": "C",
+            "fixture": {
+              "block": "minecraft:amethyst_cluster[facing=up]"
+            }
+          },
+          {
+            "symbol": "D",
+            "fixture": {
+              "block": "minecraft:cauldron"
+            }
+          },
+          {
+            "symbol": "ÌÍÎÏ",
+            "fixture": {
+              "block": "minecraft:lectern"
+            }
+          },
+          {
+            "symbol": "E",
+            "role": "cask"
+          },
+          {
+            "symbol": "ÐÑÒÓ",
+            "fixture": {
+              "block": "minecraft:chest",
+              "loot": [
+                "crooked/home"
+              ]
+            }
+          },
+          {
+            "symbol": "ÔÕÖØ",
+            "fixture": {
+              "block": "minecraft:grindstone[face=floor]"
+            }
+          },
+          {
+            "symbol": "F",
+            "role": "cloth"
+          },
+          {
+            "symbol": "G",
+            "role": "light"
+          },
+          {
+            "symbol": "ÙÚÛÜ",
+            "role": "sconce"
+          },
+          {
+            "symbol": "ÝÞßà",
+            "fixture": {
+              "block": "minecraft:soul_wall_torch"
+            }
+          },
+          {
+            "symbol": "H",
+            "fixture": {
+              "block": "minecraft:soul_lantern"
+            }
+          },
+          {
+            "symbol": "I",
+            "role": "hem"
           }
         ],
         "layers": [
           {
             "rows": [
+              "   △",
               "        n",
-              " u",
+              " u      ÔÐ",
               " u       d",
-              "   ⇐f⇒",
-              "   ⇐f⇒",
-              "",
-              "s"
+              "   ⇐f⇒  ⇑f⇑",
+              " ← ⇐f⇒",
+              " ←",
+              "s F",
+              "   EE",
+              "      ▽"
             ]
           },
           {
             "right": 1,
-            "out": 1,
             "rows": [
+              "  à",
+              "",
               "u",
               "u",
-              "   R"
+              "   R    R",
+              "←        c",
+              "←       c",
+              " F",
+              "  E"
             ]
           },
           {
             "right": 6,
-            "out": 7,
+            "out": 5,
             "rows": [
+              "   h",
+              "",
+              "",
               " c",
               "h"
             ]
           },
           {
+            "right": 9,
+            "out": 5,
+            "rows": [
+              "i"
+            ],
             "height": 2
           },
           {
             "right": 5,
-            "out": 3,
+            "out": 4,
             "rows": [
               "h"
             ]
@@ -1639,19 +1777,21 @@
           {},
           {
             "right": 2,
-            "out": 2,
+            "out": 3,
             "rows": [
               "f     ↑",
-              "f⇒^^L",
-              " ^^^",
-              " ^^^ ↓",
-              "  e"
+              "f⇒IIL",
+              "GI^I  G",
+              " III ↓",
+              "  eG"
             ]
           },
           {
             "right": 2,
-            "out": 2,
+            "out": 1,
             "rows": [
+              "  Ù",
+              "",
               "⇦     w",
               "b",
               "",
@@ -1660,6 +1800,7 @@
           },
           {
             "right": 6,
+            "out": 1,
             "rows": [
               "c",
               "",
@@ -1673,25 +1814,27 @@
           {},
           {
             "right": 5,
-            "out": 3,
+            "out": 4,
             "rows": [
               "h"
             ]
           },
           {},
           {
-            "right": 6,
+            "right": 5,
+            "out": 1,
             "rows": [
-              "↑ o",
-              "  m",
-              "^^",
-              "^^",
-              "^^",
-              "   f"
+              " ↑ o",
+              "   m",
+              "III",
+              "I^I  G",
+              "III",
+              "    f"
             ]
           },
           {
             "right": 6,
+            "out": 1,
             "rows": [
               "↑",
               "",
@@ -1703,29 +1846,50 @@
           },
           {
             "right": 8,
-            "out": 6,
+            "out": 7,
             "rows": [
               "c"
             ]
           },
           {
-            "height": 2
+            "right": 4,
+            "out": 4,
+            "rows": [
+              "h",
+              "h",
+              "",
+              "   h"
+            ]
           },
           {
-            "right": 7,
-            "out": 3,
+            "right": 4,
+            "out": 4,
             "rows": [
-              "h"
+              "i     Ù",
+              "i",
+              "",
+              "   i"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 4,
+            "rows": [
+              "i  h",
+              "i",
+              "",
+              "   i"
             ]
           },
           {},
           {
             "right": 4,
+            "out": 1,
             "rows": [
               "   ↑↑",
               "f    △",
               "f",
-              "   l",
+              "   l  H",
               "←",
               "",
               " ▽  t"
@@ -1733,28 +1897,34 @@
           },
           {
             "right": 4,
+            "out": 1,
             "rows": [
               "   ⇧△",
               "a",
               "r",
+              "      ß",
+              "g",
               "",
-              "g"
+              "  Û"
             ]
           },
           {
-            "right": 8,
-            "out": 3,
+            "right": 4,
+            "out": 1,
             "rows": [
-              "  c",
+              "   Ù",
               "",
-              " c",
-              "c"
+              "",
+              "Ü     c",
+              "",
+              "     c",
+              "    c"
             ]
           },
           {},
           {
             "right": 7,
-            "out": 3,
+            "out": 4,
             "rows": [
               "h"
             ]
@@ -1762,50 +1932,151 @@
           {},
           {
             "right": 1,
+            "out": 1,
             "rows": [
               "      ↑",
               "       →",
-              "   ⇑>>>",
-              "  ⇒f⇐>>",
-              "←  ⇓>>>",
+              "   ⇑III",
+              "  ⇒f⇐^I",
+              "←  ⇓III",
               "       →",
               "      e"
             ]
           },
           {
-            "right": 1,
+            "out": 1,
             "rows": [
-              "      p",
               "       p",
-              "",
-              "   k",
-              "p",
-              "       p"
+              "    j   p",
+              "    À",
+              "    k",
+              " p",
+              "H       p G"
             ]
           },
           {
             "right": 1,
+            "out": 1,
             "rows": [
               " c",
+              "   j",
+              "c  À"
+            ]
+          },
+          {
+            "out": 2,
+            "rows": [
+              "Ú   j",
+              "    À",
+              "",
+              "",
+              "",
+              "    Û"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 2,
+            "rows": [
+              "j",
+              "À",
+              " h",
+              "      Ü"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 2,
+            "rows": [
+              "j",
+              "À",
+              " i"
+            ],
+            "height": 6
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              " qqqqqq",
+              " qqjqqqq",
+              "qqqÀqqqq",
+              "qqqqqqqq",
+              "qqqqqqqq",
+              " qqqqqqq",
+              " qqqqqq"
+            ]
+          },
+          {
+            "rows": [
+              "       △",
+              "",
+              " Ë",
+              " ←       f",
+              "         f",
+              "↓↓↓      f",
+              "",
+              " B  x   D",
+              "   Î↓↓↓▷"
+            ]
+          },
+          {
+            "out": 3,
+            "rows": [
+              " C       y",
+              "         z",
+              "↓↓↓      A",
+              "",
+              " Ç",
+              "    ↓↓↓"
+            ]
+          },
+          {
+            "right": 2,
+            "rows": [
+              "c h",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "       c",
               "",
               "c"
             ]
           },
-          {},
           {
-            "right": 5,
-            "out": 3,
+            "right": 4,
             "rows": [
-              "h"
+              "i",
+              "",
+              "",
+              "",
+              " h"
             ]
           },
           {
-            "height": 19,
             "right": 5,
-            "out": 3,
+            "out": 4,
             "rows": [
               "i"
+            ],
+            "height": 5
+          },
+          {
+            "right": 5,
+            "out": 4,
+            "rows": [
+              "ic"
             ]
+          },
+          {
+            "right": 5,
+            "out": 4,
+            "rows": [
+              "i"
+            ],
+            "height": 2
           }
         ]
       }

@@ -1,0 +1,117 @@
+{
+  "variants": 12,
+  "seed": 6301,
+  "themes": [
+    {
+      "name": "stone",
+      "weight": 2,
+      "materials": [
+        {
+          "role": "eye",
+          "block": "minecraft:gilded_blackstone"
+        }
+      ]
+    },
+    {
+      "name": "copper",
+      "materials": [
+        {
+          "role": "stone",
+          "palette": {
+            "style": {
+              "style": "STATIC"
+            },
+            "palette": [
+              {
+                "block": "minecraft:nether_bricks",
+                "weight": 4
+              },
+              {
+                "block": "minecraft:cracked_nether_bricks",
+                "weight": 1
+              }
+            ]
+          }
+        },
+        {
+          "role": "trim",
+          "block": "minecraft:red_nether_bricks"
+        },
+        {
+          "role": "eye",
+          "block": "minecraft:magma_block"
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "base",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "eye",
+      "block": "minecraft:gilded_blackstone"
+    },
+    {
+      "role": "blade",
+      "block": "minecraft:blackstone"
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/remains/statue"
+  ],
+  "wear": {
+    "decay": [
+      0,
+      0.25
+    ],
+    "rubble": 0.5,
+    "keep": [
+      "base"
+    ]
+  },
+  "decorations": [
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "stone",
+        "base"
+      ],
+      "at": "SIDE",
+      "length": [
+        1,
+        3
+      ],
+      "chance": 0.03
+    },
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.14
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "name": "mud",
+  "materials": [
+    {
+      "role": "rock",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:soul_sand",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:magma_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "rubble",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "tuft",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_sprouts"
+          },
+          {
+            "block": "minecraft:air",
+            "weight": 3
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -14,7 +14,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#0B2026",
-      "fogColor": "#1A051A",
+      "fogColor": "#180821",
       "waterColor": "#379C8E",
       "waterFogColor": "#105A56",
       "grassColor": "#268480",
@@ -99,40 +99,94 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "translate": {
-        "y": -4
-      },
-      "groundBlacklist": [
-        "minecraft:lava"
-      ],
-      "place": [
-        "underworld/warped/trees/willow/t1",
-        "underworld/warped/trees/willow/t2",
-        "underworld/warped/trees/willow/t3",
-        "underworld/warped/trees/willow/t4",
-        "underworld/warped/trees/willow/t5",
-        "underworld/warped/trees/willow/t6",
-        "underworld/warped/trees/willow/t7",
-        "underworld/warped/trees/willow/t8",
-        "underworld/warped/trees/mangrove/t1",
-        "underworld/warped/trees/mangrove/t2",
-        "underworld/warped/trees/mangrove/t3",
-        "underworld/warped/trees/mangrove/t4"
-      ],
-      "chance": 0.5,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/swamp/puddle-willow"
+        ],
+        "chance": 0.45,
+        "density": 1,
+        "rotation": {
           "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/young-puddle-willow"
+        ],
+        "chance": 0.25,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/reed-bed"
+        ],
+        "chance": 0.25,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/bog-stones"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/mossy-ribs"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 1
         }
       }
-    }
-  ],
+    ]
+  },
   "decorators": [
     {
       "chance": 0.25,

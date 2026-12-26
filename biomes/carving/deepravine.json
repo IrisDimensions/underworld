@@ -19,6 +19,67 @@
   "layers": [
     "snippet/biome-palette/soul/basalt-2-2"
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/cavern/stone-slab"
+        ],
+        "chance": 0.3,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/stone-rubble"
+        ],
+        "chance": 0.45,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  },
   "decorators": [
     {
       "partOf": "CEILING",
@@ -56,11 +117,6 @@
     }
   ],
   "childStyle": "snippet/style/cave-rooms",
-  "objects": [
-    "snippet/object-placer/soul/stoneclutt-carve-c0-21-d4",
-    "snippet/object-placer/soul/rock-rubble-carve-c0-165",
-    "snippet/object-placer/soul/rock-rubble-carve-c0-0972"
-  ],
   "caves": [
     "noise/shared/stone/ravine-chambers",
     "shapes/stone/rift"
@@ -78,7 +134,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#141C20",
-      "fogColor": "#1B4745",
+      "fogColor": "#1D484F",
       "waterColor": "#64949A",
       "waterFogColor": "#253C41",
       "grassColor": "#5D6B70",

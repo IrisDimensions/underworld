@@ -26,13 +26,21 @@
   "wall": "snippet/biome-palette/wall/netherrack-basalt",
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
           "block": "minecraft:netherrack",
-          "weight": 30
+          "weight": 5
         },
         {
-          "block": "minecraft:netherrack"
+          "block": "minecraft:warped_nylium",
+          "weight": 5
         }
       ]
     },
@@ -46,87 +54,124 @@
     "snippet/biome-palette/soil/netherrack-1-3",
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/wastes/bincluster-paint-c0-0025",
-    "snippet/object-placer/wastes/camp-1-paint-c0-00375",
-    "snippet/object-placer/wastes/antioch-birch-c0-9",
-    {
-      "chance": 0.08,
-      "density": 1,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/whip-birch"
+        ],
+        "chance": 0.75,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       },
-      "place": [
-        "underworld/wastes/trees/birch/antioch3b",
-        "underworld/wastes/trees/birch/antioch4b",
-        "underworld/wastes/trees/birch/antioch5b",
-        "underworld/wastes/trees/birch/antioch6b"
-      ]
-    },
-    "snippet/object-placer/wastes/pumpkins-paint-c0-008"
-  ],
+      {
+        "place": [
+          "procedural/trees/temperate/bent-whip-birch"
+        ],
+        "chance": 0.5,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/bare-rock"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/fieldstones"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/ground/gravel-patch"
+        ],
+        "chance": 0.1,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/broken-cart"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  },
   "decorators": [
     {
-      "chance": 0.021,
+      "chance": 0.35,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:fire",
-          "weight": 3
-        },
-        {
           "block": "minecraft:nether_sprouts",
-          "weight": 10
+          "weight": 6
         },
         {
-          "block": "minecraft:nether_sprouts",
-          "weight": 10
-        },
-        {
-          "block": "minecraft:crimson_fungus",
-          "weight": 10
-        },
-        {
-          "block": "minecraft:crimson_fungus",
-          "weight": 10
-        },
-        {
-          "block": "minecraft:fire",
-          "weight": 3
-        },
-        {
-          "block": "minecraft:fire",
-          "weight": 3
+          "block": "minecraft:warped_roots",
+          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.12,
-      "palette": [
+      "chance": 0.071,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45,
+        "exponent": 2
+      },
+      "whitelist": [
         {
-          "block": "minecraft:fire",
-          "weight": 10
+          "block": "minecraft:crimson_nylium"
         },
         {
-          "block": "minecraft:fire"
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
         }
-      ]
-    },
-    {
-      "chance": 0.017,
+      ],
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:warped_fungus"
+        },
+        {
+          "block": "minecraft:air"
         }
       ]
     },
-    "snippet/decorator/wastes/wildflowers",
-    "snippet/decorator/shared/bush",
+    "snippet/decorator/fire/fire-patches-c0-071",
     "snippet/decorator/shared/surface-quartz"
   ],
   "customDerivitives": [
@@ -136,7 +181,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#280A0B",
-      "fogColor": "#330808",
+      "fogColor": "#3A180A",
       "waterColor": "#E35A25",
       "waterFogColor": "#741B0D",
       "grassColor": "#712E1E",

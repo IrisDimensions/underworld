@@ -1,0 +1,99 @@
+{
+  "name": "purple",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:crying_obsidian",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:basalt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:crying_obsidian"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:crying_obsidian",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:crying_obsidian",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:gravel"
+          }
+        ]
+      }
+    },
+    {
+      "role": "crystal",
+      "block": "minecraft:purple_stained_glass",
+      "rules": [
+        {
+          "block": "minecraft:crying_obsidian",
+          "along": {
+            "from": 0,
+            "to": 0.5
+          }
+        },
+        {
+          "block": "minecraft:crying_obsidian",
+          "along": {
+            "from": 0.5,
+            "to": 0.64
+          },
+          "pattern": "PATCHES",
+          "scale": 1.5,
+          "chance": 0.5
+        }
+      ]
+    },
+    {
+      "role": "core",
+      "block": "minecraft:crying_obsidian"
+    },
+    {
+      "role": "shell",
+      "block": "minecraft:blackstone"
+    }
+  ]
+}

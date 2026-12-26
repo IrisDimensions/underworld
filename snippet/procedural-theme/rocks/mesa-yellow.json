@@ -1,0 +1,94 @@
+{
+  "name": "mesa-yellow",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 8,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:quartz_block",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "bands": 1
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:quartz_block"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:quartz_block",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:netherrack"
+          },
+          {
+            "block": "minecraft:gravel"
+          }
+        ]
+      }
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "trail",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "tuft",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_roots"
+          },
+          {
+            "block": "minecraft:air",
+            "weight": 5
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -30,7 +30,7 @@
   },
   "wall": "snippet/biome-palette/wall/netherrack-basalt",
   "layers": [
-    "snippet/biome-palette/wastes/netherrack-gravel-1-in-39",
+    "snippet/biome-palette/wastes/warped-nylium-patches-b",
     {
       "palette": [
         {
@@ -42,8 +42,6 @@
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
   "objects": [
-    "snippet/object-placer/wastes/bincluster-paint-c0-0025",
-    "snippet/object-placer/wastes/camp-1-paint-c0-00375",
     {
       "chance": 0.29,
       "density": 3,
@@ -71,29 +69,12 @@
       ]
     },
     "snippet/object-placer/wastes/birch-c0-08",
-    "snippet/object-placer/wastes/antioch-birch-b-c0-08",
-    "snippet/object-placer/wastes/pumpkins-paint-c0-008"
+    "snippet/object-placer/wastes/antioch-birch-b-c0-08"
   ],
   "decorators": [
-    "snippet/decorator/wastes/sprouts-fungus-fire-c0-021",
-    {
-      "chance": 0.12,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.017,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    "snippet/decorator/wastes/wildflowers",
-    "snippet/decorator/shared/bush",
+    "snippet/decorator/roots/warped-roots-mix-scatter-c0-4",
+    "snippet/decorator/roots/warped-fungus-patches-c0-08",
+    "snippet/decorator/fire/fire-patches-c0-067",
     "snippet/decorator/shared/surface-quartz"
   ],
   "childStyle": {
@@ -112,7 +93,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2D0A09",
-      "fogColor": "#330808",
+      "fogColor": "#3A1610",
       "waterColor": "#CA6121",
       "waterFogColor": "#651A0D",
       "grassColor": "#864323",
@@ -132,13 +113,59 @@
         "generated/henge/plains-henge",
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
-        "generated/camp/plains-camp",
-        "generated/cottage/gingerbread-house"
+        "generated/camp/plains-camp"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/woodland/boulder-nest"
+        ],
+        "chance": 0.035
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/fieldstones"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/fungi/surface/fairy-ring"
+        ],
+        "chance": 0.01,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/forest-floor"
+        ],
+        "chance": 0.15,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/broken-cart"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

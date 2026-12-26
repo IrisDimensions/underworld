@@ -25,64 +25,78 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "place": [
-        "underworld/basalt/clutter/coralpink1",
-        "underworld/basalt/clutter/coralpink2",
-        "underworld/basalt/clutter/coralpink3",
-        "underworld/basalt/clutter/coralpink4",
-        "underworld/basalt/clutter/coralpurp1",
-        "underworld/basalt/clutter/coralpurp2",
-        "underworld/basalt/clutter/coralpurp3",
-        "underworld/basalt/clutter/coralred1",
-        "underworld/basalt/clutter/coralby1",
-        "underworld/basalt/clutter/coralby2",
-        "underworld/basalt/clutter/coralby3",
-        "underworld/basalt/clutter/coralby4"
-      ],
-      "chance": 0.3,
-      "density": 3,
-      "underwater": true,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/reef/coral-ridge"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
           "enabled": true,
-          "interval": 90,
-          "max": 360,
-          "min": -360
-        }
-      }
-    },
-    {
-      "place": [
-        "underworld/basalt/clutter/stonedirtsetter1",
-        "underworld/basalt/clutter/stonedirtsetter2",
-        "underworld/basalt/clutter/stonedirtsetter3",
-        "underworld/basalt/clutter/stonedirtsetter4",
-        "underworld/basalt/clutter/stonedirtsetter5",
-        "underworld/basalt/clutter/stonedirtsetter6",
-        "underworld/basalt/clutter/stonedirtsetter7"
-      ],
-      "chance": 0.24,
-      "density": 4,
-      "underwater": true,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "max": 360,
-          "min": -360
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
         }
       },
-      "edit": [
-        "snippet/object-block-replacer/basalt/blackstone-to-magma-cellular"
-      ]
-    }
-  ],
+      {
+        "place": [
+          "procedural/reef/coral-head"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/reef/tube-sponge"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/coral/large-branch-coral"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "underwater": true
+      }
+    ]
+  },
   "decorators": [
     {
       "chance": 0.05,
@@ -146,7 +160,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#181314",
-      "fogColor": "#685F70",
+      "fogColor": "#42696F",
       "waterColor": "#C96219",
       "waterFogColor": "#5D2617",
       "grassColor": "#5C514C",

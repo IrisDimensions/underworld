@@ -105,43 +105,51 @@
       ]
     }
   ],
-  "objects": [
+  "decorators": [
     {
-      "place": [
-        "underworld/wastes/trees/acacia/vexed1",
-        "underworld/wastes/trees/acacia/vexed2",
-        "underworld/wastes/trees/acacia/vexed3"
-      ],
-      "chance": 0.4,
-      "edit": [
-        "snippet/object-block-replacer/shared/crimson-planks-to-crimson-hyphae-axis-y"
+      "chance": 0.35,
+      "palette": [
+        {
+          "block": "minecraft:fire"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 5
+        }
       ]
     },
-    "snippet/object-placer/wastes/camp-1-c0-00175",
-    "snippet/object-placer/wastes/bincluster-paint-c0-005",
-    "snippet/object-placer/wastes/savannad-c0-07",
-    "snippet/object-placer/wastes/savannaf-c0-2",
-    "snippet/object-placer/wastes/savannas-c0-04"
-  ],
-  "decorators": [
-    "snippet/decorator/shared/fire-fungus-sprouts-c0-136",
+    {
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "forceBlock": {
+        "block": "minecraft:crimson_nylium"
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:crimson_fungus",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
     {
       "chance": 0.01,
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:nether_wart_block"
         }
       ]
     },
-    {
-      "chance": 0.15,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    "snippet/decorator/shared/dry-grass",
     "snippet/decorator/shared/surface-quartz"
   ],
   "customDerivitives": [
@@ -151,7 +159,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2A0D0A",
-      "fogColor": "#330808",
+      "fogColor": "#300C0C",
       "waterColor": "#E57720",
       "waterFogColor": "#711601",
       "grassColor": "#80381F",
@@ -266,6 +274,145 @@
       "spacing": 80,
       "separation": 34,
       "salt": 7310
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/desert-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
+    },
+    {
+      "placementId": "generated-pyramids",
+      "structures": [
+        "generated/pyramid/desert-pyramid",
+        "generated/pyramid/white-desert-pyramid",
+        "generated/pyramid/mud-desert-pyramid",
+        "generated/pyramid/red-desert-pyramid"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 24,
+      "separation": 10,
+      "salt": 7332
+    },
+    {
+      "placementId": "generated-wells",
+      "structures": [
+        "generated/well/desert-well"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 38,
+      "separation": 16,
+      "salt": 7323
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/hot/dragon-tree"
+        ],
+        "chance": 0.38,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/hot/young-dragon-tree"
+        ],
+        "chance": 0.3,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/window-arch"
+        ],
+        "chance": 0.01,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/balanced-rock"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/agave"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/desert-cache"
+        ],
+        "chance": 0.008,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/prospector-camp"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

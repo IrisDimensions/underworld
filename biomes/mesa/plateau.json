@@ -197,10 +197,39 @@
   ],
   "decorators": [
     {
-      "chance": 0.05,
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:fire"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 20
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
+        }
+      ],
+      "forceBlock": {
+        "block": "minecraft:crimson_nylium"
+      }
+    },
+    {
+      "chance": 0.003,
+      "stackMin": 1,
+      "stackMax": 4,
+      "palette": [
+        {
+          "block": "minecraft:crimson_stem"
         }
       ]
     },
@@ -214,7 +243,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#161212",
-      "fogColor": "#685F70",
+      "fogColor": "#735854",
       "waterColor": "#A75318",
       "waterFogColor": "#5C1C10",
       "grassColor": "#584A47",
@@ -258,6 +287,91 @@
       "spacing": 40,
       "separation": 16,
       "salt": 7307
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/desert-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
+    },
+    {
+      "placementId": "generated-pyramids",
+      "structures": [
+        "generated/pyramid/red-desert-pyramid",
+        "generated/pyramid/mud-desert-pyramid",
+        "generated/pyramid/desert-pyramid",
+        "generated/pyramid/white-desert-pyramid"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 24,
+      "separation": 10,
+      "salt": 7332
+    },
+    {
+      "placementId": "generated-wells",
+      "structures": [
+        "generated/well/red-desert-well"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 38,
+      "separation": 16,
+      "salt": 7323
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/mesa/mesa-fin"
+        ],
+        "chance": 0.02,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mesa/balanced-rock"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/agave"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

@@ -1,0 +1,168 @@
+{
+  "variants": 12,
+  "seed": 4711,
+  "joined": true,
+  "params": [
+    {
+      "name": "size",
+      "value": [
+        3,
+        4.6
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "leaf",
+      "block": "minecraft:crimson_hyphae",
+      "rules": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "along": {
+            "from": 0.75,
+            "to": 1
+          }
+        }
+      ]
+    },
+    {
+      "role": "mast",
+      "block": "minecraft:stripped_crimson_hyphae"
+    },
+    {
+      "role": "bloom",
+      "block": "minecraft:shroomlight"
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [
+          1,
+          3
+        ],
+        "radius": [
+          4,
+          6
+        ],
+        "part": {
+          "role": "leaf",
+          "children": [
+            {
+              "cluster": {
+                "layout": "RING",
+                "count": [
+                  6,
+                  8
+                ],
+                "radius": 0.8,
+                "part": {
+                  "role": "leaf",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [
+                        0.85,
+                        1.15
+                      ]
+                    },
+                    "radius": 0.55,
+                    "taper": [
+                      [
+                        0,
+                        1.3
+                      ],
+                      [
+                        1,
+                        0.4
+                      ]
+                    ],
+                    "lean": [
+                      46,
+                      66
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "cluster": {
+                "layout": "RING",
+                "count": 4,
+                "radius": 0.6,
+                "part": {
+                  "role": "leaf",
+                  "stem": {
+                    "length": {
+                      "param": "size",
+                      "times": [
+                        0.8,
+                        1
+                      ]
+                    },
+                    "lean": [
+                      12,
+                      28
+                    ]
+                  }
+                }
+              }
+            },
+            {
+              "role": "mast",
+              "stem": {
+                "length": {
+                  "param": "size",
+                  "times": [
+                    2,
+                    2.8
+                  ]
+                },
+                "lean": [
+                  0,
+                  8
+                ]
+              },
+              "chance": 0.55,
+              "children": [
+                {
+                  "branches": {
+                    "count": [
+                      3,
+                      5
+                    ],
+                    "along": {
+                      "from": 0.6,
+                      "to": 1
+                    },
+                    "azimuth": "GOLDEN",
+                    "part": {
+                      "role": "bloom",
+                      "blob": {
+                        "radius": [
+                          0.6,
+                          1.25
+                        ],
+                        "height": 0.3,
+                        "depth": 0.2
+                      }
+                    }
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.12
+    }
+  ]
+}

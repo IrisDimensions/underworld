@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#092022",
-      "fogColor": "#1A051A",
+      "fogColor": "#290E20",
       "waterColor": "#239D96",
       "waterFogColor": "#045757",
       "grassColor": "#239485",
@@ -100,12 +100,63 @@
             "interval": 45
           }
         }
+      },
+      {
+        "place": [
+          "procedural/rocks/meadow/boulder-nest"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/hedgerow"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.4,
+      "chance": 0.24,
+      "style": {
+        "style": "VORTEX",
+        "zoom": 0.6
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots"
+        },
+        {
+          "block": "minecraft:warped_roots"
+        }
+      ],
+      "variance": {
+        "style": "VORTEX",
+        "zoom": 0.4
+      }
+    },
+    {
+      "chance": 0.3,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -113,21 +164,15 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.02,
       "palette": [
         {
-          "block": "minecraft:nether_sprouts"
-        },
-        {
-          "block": "minecraft:warped_roots"
-        },
-        {
-          "block": "minecraft:nether_sprouts"
+          "block": "minecraft:twisting_vines_plant"
         }
-      ]
+      ],
+      "stackMin": 2,
+      "stackMax": 8
     },
-    "snippet/decorator/warped/leaf-litter",
-    "snippet/decorator/warped/bush",
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": {

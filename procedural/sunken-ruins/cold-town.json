@@ -1,0 +1,1643 @@
+{
+  "variants": 8,
+  "seed": 4210,
+  "joined": true,
+  "themes": [
+    "snippet/procedural-theme/sunken-ruins/slate",
+    "snippet/procedural-theme/sunken-ruins/frost",
+    "snippet/procedural-theme/sunken-ruins/tarred",
+    "snippet/procedural-theme/sunken-ruins/mossy"
+  ],
+  "materials": [
+    {
+      "role": "base",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:basalt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "plaster",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_soil"
+          },
+          {
+            "block": "minecraft:packed_mud",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "beam",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_hyphae",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:stripped_warped_hyphae"
+          }
+        ]
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_planks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:soul_soil"
+          }
+        ]
+      }
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_planks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:stripped_warped_hyphae"
+          },
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "brick",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:chiseled_polished_blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "accent",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:cyan_terracotta",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "column",
+      "block": "minecraft:polished_basalt"
+    },
+    {
+      "role": "paving",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "glass",
+      "block": "minecraft:cyan_stained_glass"
+    },
+    {
+      "role": "bars",
+      "block": "minecraft:nether_brick_fence"
+    },
+    {
+      "role": "statue",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:basalt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "metal",
+      "block": "minecraft:waxed_cut_copper"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "role": "ember",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "growth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_fire"
+          },
+          {
+            "block": "minecraft:brown_mushroom",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:red_mushroom",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "crust",
+      "block": "minecraft:glow_lichen"
+    },
+    {
+      "role": "silt",
+      "block": "minecraft:basalt",
+      "rules": [
+        {
+          "block": "minecraft:blackstone",
+          "pattern": "PATCHES",
+          "scale": 6,
+          "chance": 0.5
+        },
+        {
+          "block": "minecraft:magma_block",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.1
+        }
+      ]
+    }
+  ],
+  "parts": [
+    {
+      "role": "silt",
+      "offset": {
+        "y": -1
+      },
+      "blob": {
+        "radius": [
+          33.6,
+          36.0
+        ],
+        "stretchX": 1.06,
+        "height": [
+          0,
+          0.6
+        ],
+        "depth": 4,
+        "roughness": 0.4
+      }
+    },
+    {
+      "offset": {
+        "x": 0.0,
+        "z": 0
+      },
+      "mode": "FILL",
+      "cluster": {
+        "layout": "LINE",
+        "count": 21,
+        "radius": 32.0,
+        "facing": 90,
+        "part": {
+          "offset": {
+            "x": [
+              -0.8,
+              0.8
+            ],
+            "y": -1,
+            "z": [
+              -0.8,
+              0.8
+            ]
+          },
+          "role": "paving",
+          "mode": "FILL",
+          "density": 0.72,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "blob": {
+            "radius": [
+              1.7000000000000002,
+              2.6
+            ],
+            "height": 0,
+            "depth": 1,
+            "roughness": 0.3
+          }
+        }
+      }
+    },
+    {
+      "offset": {
+        "x": 3,
+        "z": 0.0
+      },
+      "mode": "FILL",
+      "cluster": {
+        "layout": "LINE",
+        "count": 15,
+        "radius": 22.0,
+        "facing": 0,
+        "part": {
+          "offset": {
+            "x": [
+              -0.8,
+              0.8
+            ],
+            "y": -1,
+            "z": [
+              -0.8,
+              0.8
+            ]
+          },
+          "role": "paving",
+          "mode": "FILL",
+          "density": 0.72,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "blob": {
+            "radius": [
+              1.2999999999999998,
+              2.2
+            ],
+            "height": 0,
+            "depth": 1,
+            "roughness": 0.3
+          }
+        }
+      }
+    },
+    {
+      "offset": {
+        "x": [
+          -30,
+          -28
+        ],
+        "z": [
+          -1,
+          1
+        ]
+      },
+      "choose": [
+        {
+          "part": {
+            "cluster": {
+              "count": 1,
+              "radius": 0,
+              "part": {
+                "offset": {
+                  "y": -4
+                },
+                "drawing": "snippet/procedural-drawing/sunken-ruins/gate-leaning",
+                "turn": 90
+              }
+            }
+          }
+        },
+        {
+          "part": {
+            "cluster": {
+              "count": 1,
+              "radius": 0,
+              "part": {
+                "offset": {
+                  "y": -4
+                },
+                "drawing": "snippet/procedural-drawing/sunken-ruins/gate-broken",
+                "turn": 90
+              }
+            }
+          }
+        }
+      ],
+      "chance": 0.8
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": [
+                -16,
+                -12
+              ],
+              "z": [
+                -17,
+                -13
+              ]
+            },
+            "choose": [
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/gabled-house-leaning"
+                    }
+                  }
+                }
+              },
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/gabled-house-broken"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "weight": 3
+        },
+        {
+          "part": {
+            "offset": {
+              "x": [
+                -16,
+                -12
+              ],
+              "z": [
+                -17,
+                -13
+              ]
+            },
+            "choose": [
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/cottage-leaning"
+                    }
+                  }
+                }
+              },
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/cottage-broken"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "weight": 2
+        },
+        {
+          "part": {
+            "offset": {
+              "x": [
+                -16,
+                -12
+              ],
+              "z": [
+                -17,
+                -13
+              ]
+            },
+            "choose": [
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/leaning-tower-leaning"
+                    }
+                  }
+                }
+              },
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/leaning-tower-broken"
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "weight": 2
+        }
+      ],
+      "chance": 0.9
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": [
+                3,
+                7
+              ],
+              "z": [
+                -25,
+                -21
+              ]
+            },
+            "choose": [
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/hall-leaning",
+                      "turn": 90
+                    }
+                  }
+                }
+              },
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/hall-broken",
+                      "turn": 90
+                    }
+                  }
+                }
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "choose": [
+                  {
+                    "part": {
+                      "offset": {
+                        "x": [
+                          1,
+                          5
+                        ],
+                        "z": [
+                          -17,
+                          -13
+                        ]
+                      },
+                      "choose": [
+                        {
+                          "part": {
+                            "cluster": {
+                              "count": 1,
+                              "radius": 0,
+                              "part": {
+                                "offset": {
+                                  "y": -4
+                                },
+                                "drawing": "snippet/procedural-drawing/sunken-ruins/gabled-house-leaning"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "part": {
+                            "cluster": {
+                              "count": 1,
+                              "radius": 0,
+                              "part": {
+                                "offset": {
+                                  "y": -4
+                                },
+                                "drawing": "snippet/procedural-drawing/sunken-ruins/gabled-house-broken"
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "weight": 3
+                  },
+                  {
+                    "part": {
+                      "offset": {
+                        "x": [
+                          1,
+                          5
+                        ],
+                        "z": [
+                          -17,
+                          -13
+                        ]
+                      },
+                      "choose": [
+                        {
+                          "part": {
+                            "cluster": {
+                              "count": 1,
+                              "radius": 0,
+                              "part": {
+                                "offset": {
+                                  "y": -4
+                                },
+                                "drawing": "snippet/procedural-drawing/sunken-ruins/cottage-leaning"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "part": {
+                            "cluster": {
+                              "count": 1,
+                              "radius": 0,
+                              "part": {
+                                "offset": {
+                                  "y": -4
+                                },
+                                "drawing": "snippet/procedural-drawing/sunken-ruins/cottage-broken"
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "weight": 2
+                  },
+                  {
+                    "part": {
+                      "offset": {
+                        "x": [
+                          1,
+                          5
+                        ],
+                        "z": [
+                          -17,
+                          -13
+                        ]
+                      },
+                      "choose": [
+                        {
+                          "part": {
+                            "cluster": {
+                              "count": 1,
+                              "radius": 0,
+                              "part": {
+                                "offset": {
+                                  "y": -4
+                                },
+                                "drawing": "snippet/procedural-drawing/sunken-ruins/leaning-tower-leaning"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "part": {
+                            "cluster": {
+                              "count": 1,
+                              "radius": 0,
+                              "part": {
+                                "offset": {
+                                  "y": -4
+                                },
+                                "drawing": "snippet/procedural-drawing/sunken-ruins/leaning-tower-broken"
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "weight": 2
+                  }
+                ],
+                "chance": 1
+              },
+              {
+                "choose": [
+                  {
+                    "part": {
+                      "offset": {
+                        "x": [
+                          18,
+                          22
+                        ],
+                        "z": [
+                          -18,
+                          -14
+                        ]
+                      },
+                      "choose": [
+                        {
+                          "part": {
+                            "cluster": {
+                              "count": 1,
+                              "radius": 0,
+                              "part": {
+                                "offset": {
+                                  "y": -4
+                                },
+                                "drawing": "snippet/procedural-drawing/sunken-ruins/gabled-house-leaning"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "part": {
+                            "cluster": {
+                              "count": 1,
+                              "radius": 0,
+                              "part": {
+                                "offset": {
+                                  "y": -4
+                                },
+                                "drawing": "snippet/procedural-drawing/sunken-ruins/gabled-house-broken"
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "weight": 3
+                  },
+                  {
+                    "part": {
+                      "offset": {
+                        "x": [
+                          18,
+                          22
+                        ],
+                        "z": [
+                          -18,
+                          -14
+                        ]
+                      },
+                      "choose": [
+                        {
+                          "part": {
+                            "cluster": {
+                              "count": 1,
+                              "radius": 0,
+                              "part": {
+                                "offset": {
+                                  "y": -4
+                                },
+                                "drawing": "snippet/procedural-drawing/sunken-ruins/cottage-leaning"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "part": {
+                            "cluster": {
+                              "count": 1,
+                              "radius": 0,
+                              "part": {
+                                "offset": {
+                                  "y": -4
+                                },
+                                "drawing": "snippet/procedural-drawing/sunken-ruins/cottage-broken"
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "weight": 2
+                  },
+                  {
+                    "part": {
+                      "offset": {
+                        "x": [
+                          18,
+                          22
+                        ],
+                        "z": [
+                          -18,
+                          -14
+                        ]
+                      },
+                      "choose": [
+                        {
+                          "part": {
+                            "cluster": {
+                              "count": 1,
+                              "radius": 0,
+                              "part": {
+                                "offset": {
+                                  "y": -4
+                                },
+                                "drawing": "snippet/procedural-drawing/sunken-ruins/leaning-tower-leaning"
+                              }
+                            }
+                          }
+                        },
+                        {
+                          "part": {
+                            "cluster": {
+                              "count": 1,
+                              "radius": 0,
+                              "part": {
+                                "offset": {
+                                  "y": -4
+                                },
+                                "drawing": "snippet/procedural-drawing/sunken-ruins/leaning-tower-broken"
+                              }
+                            }
+                          }
+                        }
+                      ]
+                    },
+                    "weight": 2
+                  }
+                ],
+                "chance": 0.9
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": [
+                -15,
+                -11
+              ],
+              "z": [
+                13,
+                17
+              ]
+            },
+            "choose": [
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/gabled-house-leaning",
+                      "turn": 180
+                    }
+                  }
+                }
+              },
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/gabled-house-broken",
+                      "turn": 180
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "weight": 3
+        },
+        {
+          "part": {
+            "offset": {
+              "x": [
+                -15,
+                -11
+              ],
+              "z": [
+                13,
+                17
+              ]
+            },
+            "choose": [
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/cottage-leaning",
+                      "turn": 180
+                    }
+                  }
+                }
+              },
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/cottage-broken",
+                      "turn": 180
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "weight": 2
+        },
+        {
+          "part": {
+            "offset": {
+              "x": [
+                -15,
+                -11
+              ],
+              "z": [
+                13,
+                17
+              ]
+            },
+            "choose": [
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/leaning-tower-leaning",
+                      "turn": 180
+                    }
+                  }
+                }
+              },
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/leaning-tower-broken",
+                      "turn": 180
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "weight": 2
+        }
+      ],
+      "chance": 0.9
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": [
+                2,
+                6
+              ],
+              "z": [
+                14,
+                18
+              ]
+            },
+            "choose": [
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/gabled-house-leaning",
+                      "turn": 180
+                    }
+                  }
+                }
+              },
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/gabled-house-broken",
+                      "turn": 180
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "weight": 3
+        },
+        {
+          "part": {
+            "offset": {
+              "x": [
+                2,
+                6
+              ],
+              "z": [
+                14,
+                18
+              ]
+            },
+            "choose": [
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/cottage-leaning",
+                      "turn": 180
+                    }
+                  }
+                }
+              },
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/cottage-broken",
+                      "turn": 180
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "weight": 2
+        },
+        {
+          "part": {
+            "offset": {
+              "x": [
+                2,
+                6
+              ],
+              "z": [
+                14,
+                18
+              ]
+            },
+            "choose": [
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/leaning-tower-leaning",
+                      "turn": 180
+                    }
+                  }
+                }
+              },
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/leaning-tower-broken",
+                      "turn": 180
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "weight": 2
+        }
+      ],
+      "chance": 0.9
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": [
+                19,
+                23
+              ],
+              "z": [
+                13,
+                17
+              ]
+            },
+            "choose": [
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/gabled-house-leaning",
+                      "turn": 180
+                    }
+                  }
+                }
+              },
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/gabled-house-broken",
+                      "turn": 180
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "weight": 3
+        },
+        {
+          "part": {
+            "offset": {
+              "x": [
+                19,
+                23
+              ],
+              "z": [
+                13,
+                17
+              ]
+            },
+            "choose": [
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/cottage-leaning",
+                      "turn": 180
+                    }
+                  }
+                }
+              },
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/cottage-broken",
+                      "turn": 180
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "weight": 2
+        },
+        {
+          "part": {
+            "offset": {
+              "x": [
+                19,
+                23
+              ],
+              "z": [
+                13,
+                17
+              ]
+            },
+            "choose": [
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/leaning-tower-leaning",
+                      "turn": 180
+                    }
+                  }
+                }
+              },
+              {
+                "part": {
+                  "cluster": {
+                    "count": 1,
+                    "radius": 0,
+                    "part": {
+                      "offset": {
+                        "y": -4
+                      },
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/leaning-tower-broken",
+                      "turn": 180
+                    }
+                  }
+                }
+              }
+            ]
+          },
+          "weight": 2
+        }
+      ],
+      "chance": 0.9
+    },
+    {
+      "offset": {
+        "x": [
+          33,
+          35
+        ],
+        "z": [
+          -1,
+          1
+        ]
+      },
+      "choose": [
+        {
+          "part": {
+            "cluster": {
+              "count": 1,
+              "radius": 0,
+              "part": {
+                "offset": {
+                  "y": -4
+                },
+                "drawing": "snippet/procedural-drawing/sunken-ruins/rune-stone-leaning"
+              }
+            }
+          }
+        },
+        {
+          "part": {
+            "cluster": {
+              "count": 1,
+              "radius": 0,
+              "part": {
+                "offset": {
+                  "y": -4
+                },
+                "drawing": "snippet/procedural-drawing/sunken-ruins/rune-stone-broken"
+              }
+            }
+          }
+        }
+      ],
+      "chance": 0.7
+    },
+    {
+      "offset": {
+        "x": [
+          -11,
+          -5
+        ],
+        "z": [
+          28,
+          34
+        ]
+      },
+      "choose": [
+        {
+          "part": {
+            "cluster": {
+              "count": 1,
+              "radius": 0,
+              "part": {
+                "offset": {
+                  "y": -4
+                },
+                "drawing": "snippet/procedural-drawing/sunken-ruins/cottage-leaning",
+                "turn": 180
+              }
+            }
+          }
+        },
+        {
+          "part": {
+            "cluster": {
+              "count": 1,
+              "radius": 0,
+              "part": {
+                "offset": {
+                  "y": -4
+                },
+                "drawing": "snippet/procedural-drawing/sunken-ruins/cottage-broken",
+                "turn": 180
+              }
+            }
+          }
+        }
+      ],
+      "chance": 0.6
+    },
+    {
+      "offset": {
+        "x": [
+          21,
+          27
+        ],
+        "z": [
+          -32,
+          -26
+        ]
+      },
+      "choose": [
+        {
+          "part": {
+            "cluster": {
+              "count": 1,
+              "radius": 0,
+              "part": {
+                "offset": {
+                  "y": -4
+                },
+                "drawing": "snippet/procedural-drawing/sunken-ruins/leaning-tower-leaning"
+              }
+            }
+          }
+        },
+        {
+          "part": {
+            "cluster": {
+              "count": 1,
+              "radius": 0,
+              "part": {
+                "offset": {
+                  "y": -4
+                },
+                "drawing": "snippet/procedural-drawing/sunken-ruins/leaning-tower-broken"
+              }
+            }
+          }
+        }
+      ],
+      "chance": 0.4
+    },
+    {
+      "offset": {
+        "x": 0.0,
+        "z": -6
+      },
+      "cluster": {
+        "layout": "LINE",
+        "count": 7,
+        "radius": 20.0,
+        "facing": 90,
+        "part": {
+          "chance": 0.8,
+          "role": "column",
+          "offset": {
+            "y": -1
+          },
+          "mode": "FILL",
+          "stem": {
+            "length": [
+              3,
+              10
+            ],
+            "pitch": [
+              82,
+              90
+            ],
+            "azimuth": [
+              0,
+              360
+            ],
+            "radius": [
+              0.8,
+              1.1
+            ],
+            "taper": 0.9
+          }
+        }
+      }
+    },
+    {
+      "mode": "FILL",
+      "cluster": {
+        "count": [
+          14,
+          24
+        ],
+        "radius": 34,
+        "part": {
+          "choose": [
+            {
+              "weight": 5,
+              "part": {
+                "role": "wall",
+                "box": {
+                  "width": [
+                    1,
+                    2
+                  ],
+                  "height": 1,
+                  "depth": [
+                    1,
+                    2
+                  ]
+                }
+              }
+            },
+            {
+              "weight": 3,
+              "part": {
+                "role": "trim",
+                "box": {
+                  "width": 1,
+                  "height": 1,
+                  "depth": 1
+                }
+              }
+            },
+            {
+              "weight": 3,
+              "part": {
+                "role": "roof",
+                "box": {
+                  "width": [
+                    1,
+                    2
+                  ],
+                  "height": 1,
+                  "depth": 1
+                }
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "role": "column",
+                "joined": true,
+                "stem": {
+                  "length": [
+                    3,
+                    7
+                  ],
+                  "pitch": 0,
+                  "azimuth": [
+                    0,
+                    360
+                  ],
+                  "radius": 0.9
+                }
+              }
+            },
+            {
+              "weight": 2,
+              "part": {
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  }
+                ]
+              }
+            },
+            {
+              "weight": 1,
+              "part": {
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:barrel",
+                      "loot": [
+                        "sunken-ruins/household"
+                      ]
+                    }
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:seagrass",
+      "takes": "growth",
+      "on": [
+        "paving",
+        "silt",
+        "base",
+        "floor",
+        "roof"
+      ],
+      "at": "ABOVE",
+      "chance": 0.012,
+      "pattern": "RANDOM",
+      "scale": 4
+    },
+    {
+      "block": "minecraft:glow_lichen",
+      "takes": "crust",
+      "on": [
+        "wall",
+        "base",
+        "column",
+        "statue"
+      ],
+      "at": "SIDE",
+      "chance": 0.1,
+      "pattern": "PATCHES",
+      "scale": 4
+    }
+  ]
+}

@@ -101,96 +101,13 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "place": [
-        "underworld/basalt/trees/oak/antioch1",
-        "underworld/basalt/trees/oak/antioch2",
-        "underworld/basalt/trees/oak/antioch4",
-        "underworld/basalt/trees/oak/antioch5",
-        "underworld/basalt/trees/oak/antioch6",
-        "underworld/basalt/trees/oak/antioch7",
-        "underworld/basalt/trees/oak/antioch8",
-        "underworld/basalt/trees/oak/antioch9"
-      ],
-      "chance": 0.45,
-      "mode": "CENTER_STILT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    },
-    {
-      "place": [
-        "underworld/basalt/clutter/boulder1",
-        "underworld/basalt/clutter/boulder2",
-        "underworld/basalt/clutter/boulder3",
-        "underworld/basalt/clutter/boulder4",
-        "underworld/basalt/clutter/boulder5",
-        "underworld/basalt/clutter/boulder6",
-        "underworld/basalt/clutter/boulder7",
-        "underworld/basalt/clutter/boulder8",
-        "underworld/basalt/clutter/stoneboulder1",
-        "underworld/basalt/clutter/stoneboulder2",
-        "underworld/basalt/clutter/stoneboulder3",
-        "underworld/basalt/clutter/stoneboulder4",
-        "underworld/basalt/clutter/stoneboulder5"
-      ],
-      "chance": 0.12,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    },
-    {
-      "place": [
-        "underworld/basalt/clutter/shrub1",
-        "underworld/basalt/clutter/shrub2",
-        "underworld/basalt/clutter/shrub3",
-        "underworld/basalt/clutter/shrub4",
-        "underworld/basalt/clutter/shrub5",
-        "underworld/basalt/clutter/shrub6",
-        "underworld/basalt/clutter/oakshrub1",
-        "underworld/basalt/clutter/oakshrub2",
-        "underworld/basalt/clutter/oakshrub3"
-      ],
-      "chance": 0.15,
-      "mode": "CENTER_HEIGHT"
-    },
-    {
-      "place": [
-        "underworld/basalt/clutter/rock1",
-        "underworld/basalt/clutter/rock2",
-        "underworld/basalt/clutter/rock3",
-        "underworld/basalt/clutter/rock4"
-      ],
-      "chance": 0.08,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.15,
+      "chance": 0.12,
+      "style": {
+        "style": "HEXAGON",
+        "zoom": 0.6
+      },
       "palette": [
         {
           "block": "minecraft:fire"
@@ -204,7 +121,28 @@
           "block": "minecraft:crimson_fungus"
         },
         {
-          "block": "minecraft:nether_sprouts"
+          "block": "minecraft:brown_mushroom"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:dead_fire_coral",
+          "data": {
+            "waterlogged": false
+          }
+        },
+        {
+          "block": "minecraft:dead_tube_coral",
+          "data": {
+            "waterlogged": false
+          }
         }
       ]
     },
@@ -294,69 +232,57 @@
       "topObjectOverrides": [
         {
           "place": [
-            "underworld/basalt/clutter/boulder1",
-            "underworld/basalt/clutter/boulder2",
-            "underworld/basalt/clutter/boulder3",
-            "underworld/basalt/clutter/boulder4",
-            "underworld/basalt/clutter/boulder5",
-            "underworld/basalt/clutter/stoneboulder1",
-            "underworld/basalt/clutter/stoneboulder2",
-            "underworld/basalt/clutter/stoneboulder3"
+            "procedural/rocks/magnetic/split-boulder"
           ],
-          "chance": 0.45,
+          "chance": 0.6,
+          "density": 1,
           "mode": "CENTER_HEIGHT",
-          "density": 5,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
+              "interval": 90
+            }
           }
         },
         {
           "place": [
-            "underworld/basalt/clutter/shrub1",
-            "underworld/basalt/clutter/shrub2",
-            "underworld/basalt/clutter/shrub3",
-            "underworld/basalt/clutter/oakshrub1",
-            "underworld/basalt/clutter/oakshrub2",
-            "underworld/basalt/clutter/oakshrub3",
-            "underworld/basalt/clutter/rock1",
-            "underworld/basalt/clutter/rock2",
-            "underworld/basalt/clutter/rock3"
+            "procedural/undergrowth/magnetics/filing-bush"
           ],
-          "chance": 0.5,
+          "chance": 0.7,
+          "density": 2,
           "mode": "CENTER_HEIGHT",
-          "density": 5
+          "rotation": {
+            "enabled": true,
+            "yAxis": {
+              "enabled": true,
+              "min": 0,
+              "max": 270,
+              "interval": 90
+            }
+          }
         }
       ],
       "bottomObjectMode": "INHERIT_ONLY",
       "bottomObjectOverrides": [
         {
           "place": [
-            "underworld/basalt/trees/oak/antioch1",
-            "underworld/basalt/trees/oak/antioch2",
-            "underworld/basalt/trees/oak/antioch4",
-            "underworld/basalt/trees/oak/antioch5",
-            "underworld/basalt/clutter/stoneboulder4",
-            "underworld/basalt/clutter/stoneboulder5",
-            "underworld/basalt/clutter/rock4"
+            "procedural/trees/magnetics/shifted-oak"
           ],
           "chance": 0.38,
-          "mode": "FAST_MIN_HEIGHT",
-          "density": 4,
+          "density": 3,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          }
+              "interval": 90
+            }
+          },
+          "mode": "FAST_MIN_HEIGHT"
         }
       ]
     }
@@ -368,7 +294,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#171313",
-      "fogColor": "#685F70",
+      "fogColor": "#545772",
       "waterColor": "#BE581D",
       "waterFogColor": "#551E12",
       "grassColor": "#544A46",
@@ -398,5 +324,89 @@
     "slopeFade": 0.6,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/magnetics/shifted-oak"
+        ],
+        "chance": 0.45,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/magnetic/split-boulder"
+        ],
+        "chance": 0.07,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/magnetic/tor"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/magnetic/ferro-bloom"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/magnetics/filing-bush"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
   }
 }

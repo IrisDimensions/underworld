@@ -8,15 +8,30 @@
   "vanillaDerivative": "minecraft:nether_wastes",
   "layers": [
     {
-      "palette": [
-        {
-          "block": "minecraft:netherrack"
-        }
-      ],
       "maxHeight": 1,
       "slopeCondition": {
         "maximumSlope": 4
-      }
+      },
+      "minHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
+      "palette": [
+        {
+          "block": "minecraft:crimson_nylium",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:netherrack",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:gravel",
+          "weight": 2
+        }
+      ]
     },
     {
       "minHeight": 2,
@@ -31,163 +46,102 @@
     "snippet/biome-palette/wastes/netherrack-6-18"
   ],
   "wall": "snippet/biome-palette/wastes/wall-basalt-netherrack-blackstone",
-  "objects": [
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/wind-shorn-hawthorn"
+        ],
+        "chance": 0.8,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/gorse"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/bare-rock"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/tor"
+        ],
+        "chance": 0.008
+      },
+      {
+        "place": [
+          "procedural/remains/cairn"
+        ],
+        "chance": 0.003
+      }
+    ]
+  },
+  "decorators": [
     {
-      "place": [
-        "underworld/wastes/trees/oak/antioch1",
-        "underworld/wastes/trees/oak/antioch2",
-        "underworld/wastes/trees/oak/antioch4",
-        "underworld/wastes/trees/oak/antioch5",
-        "underworld/wastes/trees/oak/antioch6",
-        "underworld/wastes/trees/oak/antioch7",
-        "underworld/wastes/trees/oak/antioch8",
-        "underworld/wastes/trees/oak/antioch9",
-        "underworld/wastes/trees/oak/antioch10",
-        "underworld/wastes/trees/oak/antioch11",
-        "underworld/wastes/trees/oak/antioch12",
-        "underworld/wastes/trees/oak/antioch13",
-        "underworld/wastes/trees/oak/troofed1",
-        "underworld/wastes/trees/oak/troofed2",
-        "underworld/wastes/trees/oak/troofed3",
-        "underworld/wastes/trees/oak/troofed4",
-        "underworld/wastes/trees/oak/troofed5",
-        "underworld/wastes/trees/oak/troofed6",
-        "underworld/wastes/trees/oak/troofed7",
-        "underworld/wastes/trees/oak/troofed8",
-        "underworld/wastes/trees/oak/troofed9",
-        "underworld/wastes/trees/oak/troofed10"
-      ],
-      "carvingSupport": "SURFACE_ONLY",
-      "chance": 0.5,
-      "mode": "CENTER_STILT",
-      "stiltSettings": {
-        "yMax": 4,
-        "yRand": 1
-      },
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "edit": [
+      "chance": 0.42,
+      "whitelist": [
         {
-          "find": [
-            {
-              "block": "minecraft:nether_wart_block"
-            }
-          ],
-          "chance": 0.005,
-          "replace": {
-            "style": {
-              "style": "SIMPLEX",
-              "zoom": 0.4175
-            },
-            "palette": [
-              {
-                "block": "minecraft:shroomlight"
-              }
-            ]
-          }
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:crimson_fungus"
+        },
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 2
         }
       ]
     },
     {
-      "place": [
-        "underworld/wastes/trees/mixed/tredwood1",
-        "underworld/wastes/trees/mixed/tredwood2",
-        "underworld/wastes/trees/mixed/tredwood3",
-        "underworld/wastes/trees/mixed/tredwood4",
-        "underworld/wastes/trees/mixed/tredwood5",
-        "underworld/wastes/trees/mixed/tredwood6",
-        "underworld/wastes/trees/mixed/tredwood7",
-        "underworld/wastes/trees/mixed/tredwood8",
-        "underworld/wastes/trees/mixed/tredwood9",
-        "underworld/wastes/trees/mixed/tredwood10"
-      ],
-      "slopeCondition": {
-        "maximumSlope": 2
+      "chance": 0.095,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55,
+        "exponent": 2
       },
-      "carvingSupport": "SURFACE_ONLY",
-      "chance": 0.0025,
-      "mode": "MIN_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
         },
-        "enabled": true
-      }
-    }
-  ],
-  "decorators": [
-    "snippet/decorator/shared/fungus-sprouts-fire-c0-13-simplex",
-    {
-      "chance": 0.01,
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
     },
-    {
-      "chance": 0.225,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "stackMin": 1,
-      "stackMax": 7,
-      "chance": 0.025,
-      "forcePlace": false,
-      "palette": [
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        }
-      ]
-    },
-    "snippet/decorator/shared/bush",
+    "snippet/decorator/fire/fire-patches-c0-071",
     "snippet/decorator/shared/surface-quartz"
   ],
   "floatingChildBiomes": [
@@ -331,7 +285,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2A0605",
-      "fogColor": "#330808",
+      "fogColor": "#321006",
       "waterColor": "#EB4607",
       "waterFogColor": "#752212",
       "grassColor": "#733A23",

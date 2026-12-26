@@ -2,6 +2,24 @@
   "name": "Flux Crystal Caverns",
   "derivative": "minecraft:soul_sand_valley",
   "vanillaDerivative": "minecraft:soul_sand_valley",
+  "customDerivitives": [
+    {
+      "id": "underworld_carving_flux_crystal_caverns",
+      "temperature": 2.0,
+      "humidity": 0.0,
+      "downfallType": "none",
+      "skyColor": "#101622",
+      "fogColor": "#2B2D49",
+      "waterColor": "#4F7984",
+      "waterFogColor": "#082D35",
+      "grassColor": "#677F87",
+      "foliageColor": "#728B92",
+      "ambientParticle": {
+        "particle": "minecraft:white_ash",
+        "rarity": 45
+      }
+    }
+  ],
   "caveMinDepthBelowSurface": 12,
   "caves": [
     "noise/biomes/carving/flux-crystal-caverns",
@@ -71,49 +89,6 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "chance": 0.18,
-      "density": 2,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "underworld/basalt/clutter/amethyst-cluster1",
-        "underworld/basalt/clutter/amethyst-cluster2",
-        "underworld/basalt/clutter/amethyst-cluster3",
-        "underworld/basalt/clutter/amethyst-cluster4",
-        "underworld/basalt/clutter/amethyst-cluster5"
-      ],
-      "bottom": true,
-      "scale": {
-        "size": 1
-      }
-    },
-    {
-      "chance": 0.08,
-      "density": 1,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "underworld/basalt/clutter/stoneboulder1",
-        "underworld/basalt/clutter/stoneboulder2",
-        "underworld/basalt/clutter/stoneboulder3",
-        "underworld/basalt/clutter/rock1",
-        "underworld/basalt/clutter/rock2",
-        "underworld/basalt/clutter/rock3"
-      ],
-      "bottom": true,
-      "scale": {
-        "size": 0.6
-      }
-    }
-  ],
   "proceduralObjects": {
     "recipes": [
       {
@@ -151,6 +126,93 @@
             "max": 360,
             "interval": 45
           }
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/geode"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -3
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/amethyst-shards"
+        ],
+        "chance": 0.25,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/chalk-rubble"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
         }
       }
     ]

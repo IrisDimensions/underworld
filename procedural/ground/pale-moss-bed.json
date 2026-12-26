@@ -1,0 +1,40 @@
+{
+  "variants": 12,
+  "seed": 66594,
+  "joined": true,
+  "materials": [
+    {
+      "role": "rock",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "rubble",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "soil",
+      "block": "minecraft:gravel"
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/ground/pale"
+  ],
+  "parts": [
+    "snippet/procedural-part/ground/patch"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "ABOVE",
+      "chance": 0.3,
+      "on": [
+        "soil"
+      ],
+      "takes": "tuft"
+    }
+  ]
+}

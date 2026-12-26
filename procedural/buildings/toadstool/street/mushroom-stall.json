@@ -29,7 +29,8 @@
       "forms": {
         "stairs": "minecraft:quartz_stairs",
         "slab": "minecraft:quartz_slab",
-        "wall": "minecraft:diorite_wall"
+        "wall": "minecraft:diorite_wall",
+        "fence": "minecraft:crimson_fence"
       }
     },
     {
@@ -80,7 +81,7 @@
     },
     {
       "role": "glow",
-      "block": "minecraft:shroomlight"
+      "block": "minecraft:blackstone"
     },
     {
       "role": "furniture",
@@ -377,6 +378,15 @@
       "offset": {
         "z": 4
       }
+    },
+    {
+      "role": "hanging-light",
+      "offset": {
+        "y": 4
+      },
+      "blocks": [
+        {}
+      ]
     }
   ],
   "wear": {

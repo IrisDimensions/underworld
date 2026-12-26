@@ -1,0 +1,68 @@
+{
+  "name": "moss",
+  "materials": [
+    {
+      "role": "rock",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:warped_nylium",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:soul_soil"
+          }
+        ]
+      }
+    },
+    {
+      "role": "tuft",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 2
+          }
+        ]
+      }
+    }
+  ]
+}

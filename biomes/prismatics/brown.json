@@ -16,215 +16,87 @@
     }
   ],
   "wall": {
+    "style": {
+      "style": "MARBLE",
+      "zoom": 0.6
+    },
     "palette": [
       {
         "block": "minecraft:soul_soil"
+      },
+      {
+        "block": "minecraft:brown_terracotta"
+      },
+      {
+        "block": "minecraft:packed_mud"
+      },
+      {
+        "block": "minecraft:brown_stained_glass"
       }
     ]
   },
   "layers": [
     {
       "minHeight": 2,
+      "maxHeight": 4,
+      "palette": [
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "palette": [
+        {
+          "block": "minecraft:brown_stained_glass"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:brown_terracotta"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
       "maxHeight": 3,
       "palette": [
         {
-          "block": "minecraft:soul_soil"
+          "block": "minecraft:packed_mud"
         }
       ]
     },
     {
-      "minHeight": 4,
-      "maxHeight": 8,
+      "minHeight": 1,
+      "maxHeight": 2,
       "palette": [
         {
-          "block": "minecraft:soul_soil"
+          "block": "minecraft:brown_stained_glass"
         }
       ]
     }
-  ],
-  "objects": [
-    {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "underworld/basalt/clutter/concretelith1",
-        "underworld/basalt/clutter/concretelith2",
-        "underworld/basalt/clutter/concretelith3",
-        "underworld/basalt/clutter/concretelith4",
-        "underworld/basalt/clutter/concretelith5",
-        "underworld/basalt/clutter/concretelith6",
-        "underworld/basalt/clutter/concretelith7"
-      ],
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:blackstone"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:soul_soil"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:blackstone"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:soul_soil"
-              }
-            ]
-          }
-        }
-      ]
-    },
-    {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "underworld/basalt/clutter/concretelith1",
-        "underworld/basalt/clutter/concretelith2",
-        "underworld/basalt/clutter/concretelith3",
-        "underworld/basalt/clutter/concretelith4",
-        "underworld/basalt/clutter/concretelith5",
-        "underworld/basalt/clutter/concretelith6",
-        "underworld/basalt/clutter/concretelith7"
-      ],
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:blackstone"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:soul_soil"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:blackstone"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:soul_soil"
-              }
-            ]
-          }
-        }
-      ],
-      "scale": {
-        "minimumScale": 0.5,
-        "maximumScale": 0.75,
-        "variations": 5,
-        "interpolation": "TRILINEAR"
-      }
-    },
-    {
-      "chance": 0.032,
-      "density": 2,
-      "bottom": true,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "underworld/basalt/clutter/concretelith1",
-        "underworld/basalt/clutter/concretelith2",
-        "underworld/basalt/clutter/concretelith3",
-        "underworld/basalt/clutter/concretelith4",
-        "underworld/basalt/clutter/concretelith5",
-        "underworld/basalt/clutter/concretelith6",
-        "underworld/basalt/clutter/concretelith7"
-      ],
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:blackstone"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:soul_soil"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:blackstone"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:soul_soil"
-              }
-            ]
-          }
-        }
-      ],
-      "scale": {
-        "minimumScale": 2.0,
-        "maximumScale": 4.0,
-        "variations": 7,
-        "interpolation": "TRILINEAR"
-      }
-    },
-    "snippet/object-placer/basalt/bone-c0-006",
-    "snippet/object-placer/basalt/bonespire-c0-003"
   ],
   "lockLayers": true,
   "customDerivitives": [
@@ -234,7 +106,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#161212",
-      "fogColor": "#685F70",
+      "fogColor": "#553C2A",
       "waterColor": "#AC4527",
       "waterFogColor": "#4E1910",
       "grassColor": "#5D514B",
@@ -246,7 +118,124 @@
     }
   ],
   "decorators": [
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:wither_rose"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:brown_candle",
+          "data": {
+            "candles": 1,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:brown_candle",
+          "data": {
+            "candles": 2,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:brown_candle",
+          "data": {
+            "candles": 3,
+            "lit": true
+          }
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392"
+  "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/prismatics/morel"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/prismatics/morel-button"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/prismatic/brown-rubble"
+        ],
+        "chance": 0.14,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/rising-spine"
+        ],
+        "chance": 0.005,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

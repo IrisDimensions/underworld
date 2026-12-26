@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#11181D",
-      "fogColor": "#1B4745",
+      "fogColor": "#1E4A47",
       "waterColor": "#639395",
       "waterFogColor": "#213A3C",
       "grassColor": "#5C6B6F",
@@ -83,106 +83,72 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/soul/gravelsplotch-paint-c0-75",
-    {
-      "chance": 0.8,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/trees/spruce/levergreen1",
-        "underworld/soul/trees/spruce/levergreen1",
-        "underworld/soul/trees/spruce/mevergreen1",
-        "underworld/soul/trees/spruce/mevergreen2",
-        "underworld/soul/trees/spruce/mevergreen3"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
-    },
-    {
-      "chance": 0.005,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/clutter/obelisk1",
-        "underworld/soul/clutter/obelisk2",
-        "underworld/soul/clutter/obelisk3",
-        "underworld/soul/clutter/obelisk4",
-        "underworld/soul/clutter/obelisk5",
-        "underworld/soul/clutter/obelisk6",
-        "underworld/soul/clutter/obelisk7"
-      ]
-    },
-    "snippet/object-placer/soul/boulder-c0-035",
-    {
-      "chance": 0.075,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/clutter/stump1",
-        "underworld/soul/clutter/stump2",
-        "underworld/soul/clutter/stump3",
-        "underworld/soul/clutter/stump4",
-        "underworld/soul/clutter/stump5",
-        "underworld/soul/clutter/stump6"
-      ]
-    },
-    {
-      "chance": 0.125,
-      "place": [
-        "underworld/soul/trees/spruce/pine1",
-        "underworld/soul/trees/spruce/pine2",
-        "underworld/soul/trees/spruce/pine3",
-        "underworld/soul/trees/spruce/pine4",
-        "underworld/soul/trees/spruce/pine5",
-        "underworld/soul/trees/spruce/pine6",
-        "underworld/soul/trees/spruce/pine7",
-        "underworld/soul/trees/spruce/pine8",
-        "underworld/soul/trees/spruce/pine9",
-        "underworld/soul/trees/spruce/pine10",
-        "underworld/soul/trees/spruce/pine11",
-        "underworld/soul/trees/spruce/pine12"
-      ]
-    },
-    "snippet/object-placer/soul/pumpkins-paint-c0-008"
-  ],
   "decorators": [
-    "snippet/decorator/soul/soul-fire-roots-c0-0077",
-    "snippet/decorator/soul/soul-fire-roots-c0-001425",
-    "snippet/decorator/soul/soul-fire-c0-0003",
     {
-      "chance": 0.06,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "forceBlock": {
+        "block": "minecraft:warped_nylium"
+      },
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.08,
+      "palette": [
+        {
+          "block": "minecraft:warped_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
       "palette": [
         {
           "block": "minecraft:soul_fire"
         }
       ]
     },
-    "snippet/decorator/soul/bush",
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": {
@@ -204,5 +170,100 @@
     "slopeFade": 0.8,
     "fluidClearance": 8,
     "fluidFade": 24
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/black-spruce"
+        ],
+        "chance": 0.9,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/leaning-black-spruce"
+        ],
+        "chance": 0.9,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/black-spruce-clump"
+        ],
+        "chance": 0.3,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/pistolbutt-spruce"
+        ],
+        "chance": 0.25,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/slate-fins"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.25,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/jagged-stump"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/crag"
+        ],
+        "chance": 0.008
+      }
+    ]
   }
 }

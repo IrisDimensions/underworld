@@ -1,0 +1,95 @@
+{
+  "name": "dark mire",
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone"
+          },
+          {
+            "block": "minecraft:netherrack",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "beam",
+      "block": "minecraft:warped_hyphae",
+      "forms": {
+        "stairs": "minecraft:warped_stairs",
+        "slab": "minecraft:warped_slab",
+        "fence": "minecraft:warped_fence"
+      }
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "moss",
+      "block": "minecraft:warped_nylium"
+    },
+    {
+      "role": "leg",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_hyphae",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:stripped_warped_hyphae"
+          }
+        ]
+      }
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "door",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "bark",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_hyphae",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:warped_nylium",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "wood",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "drape",
+      "block": "minecraft:weeping_vines"
+    }
+  ]
+}

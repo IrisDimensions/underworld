@@ -1,0 +1,152 @@
+{
+  "name": "sea-stone",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.19,
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 2
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "face": "UP",
+          "pattern": "PATCHES",
+          "scale": 4,
+          "chance": [
+            [
+              0,
+              0
+            ],
+            [
+              0.8,
+              0.1
+            ],
+            [
+              1,
+              0.4
+            ]
+          ]
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": [
+            [
+              0,
+              0
+            ],
+            [
+              0.65,
+              0
+            ],
+            [
+              0.85,
+              0.35
+            ],
+            [
+              1,
+              0.6
+            ]
+          ]
+        },
+        {
+          "block": "minecraft:magma_block",
+          "pattern": "PATCHES",
+          "scale": 4,
+          "chance": [
+            [
+              0,
+              0.3
+            ],
+            [
+              0.15,
+              0.18
+            ],
+            [
+              0.3,
+              0
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gravel"
+          }
+        ]
+      }
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:gravel",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "trail",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "tuft",
+      "block": "minecraft:air"
+    }
+  ]
+}

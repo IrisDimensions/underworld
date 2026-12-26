@@ -1,0 +1,131 @@
+{
+  "name": "meat-kitchen",
+  "weight": 2,
+  "most": 1,
+  "levels": [
+    "GROUND"
+  ],
+  "furniture": [
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:smoker"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]",
+            "loot": [
+              "minecraft:chests/bastion_hoglin_stable"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "at": "MIDDLE",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_campfire"
+          }
+        },
+        {
+          "right": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "right": -1,
+          "role": "fence",
+          "form": "FENCE"
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:cauldron"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:nether_wart_block"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:nether_wart_block"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CEILING",
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "form": "STAIRS"
+        },
+        {
+          "right": 1,
+          "form": "STAIRS"
+        }
+      ]
+    },
+    {
+      "at": "CEILING",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern[hanging=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "HIGH_ON_WALL",
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_wall_torch"
+          }
+        }
+      ]
+    }
+  ]
+}

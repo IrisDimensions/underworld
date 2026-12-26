@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#071E21",
-      "fogColor": "#1A051A",
+      "fogColor": "#1D0E28",
       "waterColor": "#238983",
       "waterFogColor": "#0B5452",
       "grassColor": "#25898A",
@@ -95,12 +95,64 @@
             "interval": 90
           }
         }
+      },
+      {
+        "place": [
+          "procedural/rocks/savanna/termite-mound"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/savanna/kopje"
+        ],
+        "chance": 0.01,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/savanna/thorn-parasol"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.4,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.9
+      },
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -108,18 +160,42 @@
       ]
     },
     {
-      "chance": 0.04,
+      "chance": 0.16,
+      "style": {
+        "style": "DUNE",
+        "zoom": 0.8
+      },
       "palette": [
         {
-          "block": "minecraft:warped_fungus"
-        },
-        {
-          "block": "minecraft:nether_sprouts"
+          "block": "minecraft:crimson_roots"
         }
       ]
     },
-    "snippet/decorator/warped/leaf-litter",
-    "snippet/decorator/warped/bush",
+    {
+      "chance": 0.012,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_fungus"
+        },
+        {
+          "block": "minecraft:warped_fungus"
+        }
+      ]
+    },
+    {
+      "chance": 0.006,
+      "palette": [
+        {
+          "block": "minecraft:twisting_vines_plant"
+        }
+      ],
+      "stackMin": 1,
+      "stackMax": 3
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp18-iris-half-crack416"

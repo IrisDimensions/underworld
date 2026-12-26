@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10171A",
-      "fogColor": "#1B4745",
+      "fogColor": "#254657",
       "waterColor": "#517781",
       "waterFogColor": "#2C4549",
       "grassColor": "#617376",
@@ -58,49 +58,47 @@
     "snippet/biome-palette/soul/soul-soil-7-18-slope3-5",
     "snippet/biome-palette/soul/basalt-6-18"
   ],
-  "objects": [
-    {
-      "place": [
-        "underworld/soul/trees/spruce/lfrostgeneric1",
-        "underworld/soul/trees/spruce/lfrostgeneric2",
-        "underworld/soul/trees/spruce/lfrostgeneric3",
-        "underworld/soul/trees/spruce/lfrostgeneric4",
-        "underworld/soul/trees/spruce/lfrostgeneric5",
-        "underworld/soul/trees/spruce/lfrostgeneric6",
-        "underworld/soul/trees/spruce/lfrostgeneric7",
-        "underworld/soul/trees/spruce/lfrostgeneric8",
-        "underworld/soul/trees/spruce/lfrostgeneric9",
-        "underworld/soul/trees/spruce/lfrostgeneric10",
-        "underworld/soul/trees/spruce/lfrostgeneric11",
-        "underworld/soul/trees/spruce/lfrostgeneric12",
-        "underworld/soul/trees/spruce/lfrostgeneric13",
-        "underworld/soul/trees/spruce/lfrostgeneric14",
-        "underworld/soul/trees/spruce/lfrostgeneric15",
-        "underworld/soul/trees/spruce/lfrostgeneric16",
-        "underworld/soul/trees/spruce/lfrostgeneric17",
-        "underworld/soul/trees/spruce/lfrostgeneric18",
-        "underworld/soul/trees/spruce/lfrostgeneric19",
-        "underworld/soul/trees/spruce/lfrostgeneric20"
-      ],
-      "chance": 0.62,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": 0,
-          "max": 270
-        }
-      },
-      "warp": {
-        "style": "IRIS",
-        "exponent": 1.2,
-        "zoom": 0.328
-      }
-    },
-    "snippet/object-placer/soul/obelisk-paint-c0-005"
-  ],
   "decorators": [
+    {
+      "chance": 0.08,
+      "palette": [
+        {
+          "block": "minecraft:warped_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:bone_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.005,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:soul_fire"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp18-simplex-crack416",
@@ -115,5 +113,43 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/frozen/bowed-birch"
+        ],
+        "chance": 0.62,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/erratic"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/rime-brush"
+        ],
+        "chance": 0.1
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/stone-man"
+        ],
+        "chance": 0.005
+      }
+    ]
+  }
 }

@@ -18,12 +18,21 @@
   "wall": "snippet/biome-palette/wall/netherrack-basalt",
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
       "style": {
-        "style": "FLAT"
+        "style": "SIMPLEX",
+        "zoom": 0.6
       },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:netherrack"
+          "block": "minecraft:warped_nylium",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:netherrack",
+          "weight": 4
         }
       ]
     },
@@ -45,33 +54,63 @@
     },
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/wastes/bincluster-paint-c0-0025",
-    "snippet/object-placer/wastes/camp-1-paint-c0-00375",
-    "snippet/object-placer/wastes/acacia-denmyre-c0-5",
-    "snippet/object-placer/wastes/oakdenclutt-c0-3"
-  ],
   "decorators": [
-    "snippet/decorator/wastes/fungus-fire-c0-0044",
     {
-      "chance": 0.105,
+      "chance": 0.42,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:fire"
+          "block": "minecraft:warped_roots",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:warped_fungus"
+        },
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 7
         }
       ]
     },
-    "snippet/decorator/shared/blackstone-buttons-c0-003",
     {
-      "chance": 0.027,
+      "chance": 0.086,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.5,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:warped_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
     },
-    "snippet/decorator/wastes/wildflowers",
-    "snippet/decorator/shared/bush",
+    "snippet/decorator/fire/fire-patches-c0-051",
     "snippet/decorator/shared/surface-quartz"
   ],
   "customDerivitives": [
@@ -81,7 +120,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#280C0B",
-      "fogColor": "#330808",
+      "fogColor": "#37130F",
       "waterColor": "#E56014",
       "waterFogColor": "#711D01",
       "grassColor": "#75391C",
@@ -101,13 +140,83 @@
         "generated/henge/plains-henge",
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
-        "generated/camp/plains-camp",
-        "generated/cottage/gingerbread-house"
+        "generated/camp/plains-camp"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/vanilla/old-growth-birch"
+        ],
+        "chance": 0.55,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/vanilla/broken-old-birch"
+        ],
+        "chance": 0.25,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/birch-stool"
+        ],
+        "chance": 0.25
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/outcrop"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/ground/forest-floor"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/woodland-lean-to"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

@@ -77,7 +77,6 @@
     },
     {
       "at": "WALL",
-      "chance": 0.6,
       "blocks": [
         {
           "fixture": {
@@ -89,34 +88,6 @@
           "fixture": {
             "block": "minecraft:red_nether_brick_slab"
           }
-        },
-        {
-          "right": -1
-        },
-        {
-          "right": -1,
-          "up": 1
-        },
-        {
-          "right": 1
-        },
-        {
-          "right": 1,
-          "up": 1
-        },
-        {
-          "right": -1,
-          "up": 2,
-          "form": "SLAB"
-        },
-        {
-          "up": 2,
-          "form": "SLAB"
-        },
-        {
-          "right": 1,
-          "up": 2,
-          "form": "SLAB"
         }
       ]
     },
@@ -180,6 +151,8 @@
         }
       ]
     },
+    "snippet/procedural-furniture/storybook/sideboard",
+    "snippet/procedural-furniture/lamps/wall-torches",
     {
       "at": "FLOOR",
       "chance": 0.9,

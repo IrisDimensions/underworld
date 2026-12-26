@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#071C20",
-      "fogColor": "#1A051A",
+      "fogColor": "#120B26",
       "waterColor": "#2CA590",
       "waterFogColor": "#0C5E56",
       "grassColor": "#389F9B",
@@ -77,36 +77,116 @@
             "interval": 90
           }
         }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/reed-bed"
+        ],
+        "chance": 0.25,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/bog-stones"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/cracked-mud"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.3,
+      "chance": 0.22,
       "palette": [
         {
-          "block": "minecraft:nether_sprouts",
-          "weight": 3
+          "block": "minecraft:nether_sprouts"
         },
         {
-          "block": "minecraft:nether_sprouts",
-          "weight": 1
+          "block": "minecraft:warped_roots"
         }
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.07,
+      "palette": [
+        {
+          "block": "minecraft:twisting_vines_plant"
+        }
+      ],
+      "stackMin": 1,
+      "stackMax": 5
+    },
+    {
+      "chance": 0.05,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.5
+      },
       "palette": [
         {
           "block": "minecraft:warped_fungus"
         }
       ]
     },
-    "snippet/decorator/warped/leaf-litter",
-    "snippet/decorator/warped/bush",
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:brown_mushroom"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": {
     "enabled": false
-  }
+  },
+  "structures": [
+    {
+      "placementId": "generated-bog-huts",
+      "structures": [
+        "generated/bog-hut/bog-hut"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 36,
+      "separation": 15,
+      "salt": 7322,
+      "allowWater": true
+    }
+  ]
 }

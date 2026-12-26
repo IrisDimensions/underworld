@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#171313",
-      "fogColor": "#685F70",
+      "fogColor": "#416575",
       "waterColor": "#D05815",
       "waterFogColor": "#51170E",
       "grassColor": "#5C514D",
@@ -36,12 +36,25 @@
   "wall": "snippet/biome-palette/wall/blackstone-basalt",
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
       "style": {
-        "style": "FLAT"
+        "style": "SIMPLEX",
+        "zoom": 0.6
       },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:basalt"
+          "block": "minecraft:blackstone",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:crimson_nylium",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:basalt",
+          "weight": 7
         }
       ]
     },
@@ -63,54 +76,67 @@
     },
     "snippet/biome-palette/stone/blackstone-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/basalt/acacia-denmyre-c0-5"
-  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/vanilla/windswept-acacia"
+        ],
+        "chance": 0.95,
+        "density": 2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/savanna/balanced-rock"
+        ],
+        "chance": 0.02
+      },
+      {
+        "place": [
+          "procedural/rocks/savanna/termite-mound"
+        ],
+        "chance": 0.08
+      },
+      {
+        "place": [
+          "procedural/undergrowth/hot/agave"
+        ],
+        "chance": 0.08
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/shared/fungus-c0-1",
+    "snippet/decorator/roots/crimson-roots-mix-scatter-c0-36",
     {
-      "chance": 0.0005,
-      "stackMax": 2,
-      "palette": [
+      "chance": 0.057,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4,
+        "exponent": 2
+      },
+      "whitelist": [
         {
           "block": "minecraft:basalt"
-        }
-      ],
-      "stackMin": 1
-    },
-    {
-      "chance": 0.0005,
-      "stackMax": 2,
-      "palette": [
+        },
         {
-          "block": "minecraft:basalt"
+          "block": "minecraft:blackstone"
         }
       ],
-      "topPalette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ],
-      "stackMin": 1
-    },
-    {
-      "chance": 0.12,
       "palette": [
         {
           "block": "minecraft:fire"
-        }
-      ]
-    },
-    "snippet/decorator/shared/blackstone-buttons-c0-03",
-    {
-      "chance": 0.017,
-      "palette": [
+        },
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:air",
+          "weight": 3
         }
       ]
     },
-    "snippet/decorator/shared/dry-grass",
+    "snippet/decorator/shared/blackstone-buttons-c0-009",
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"

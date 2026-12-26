@@ -1,0 +1,4464 @@
+{
+  "variants": 12,
+  "seed": 9141,
+  "materials": [
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 7
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab",
+        "wall": "minecraft:red_nether_brick_wall"
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:nether_bricks",
+      "forms": {
+        "fence": "minecraft:nether_brick_fence",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "horn",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "wall": "minecraft:blackstone_wall",
+        "slab": "minecraft:blackstone_slab",
+        "stairs": "minecraft:blackstone_stairs",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "window",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_stained_glass",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:orange_stained_glass",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "finial",
+      "block": "minecraft:nether_bricks",
+      "forms": {
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "inner",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "bone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:tuff",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:dead_brain_coral_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:dripstone_block",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:dead_bubble_coral_block",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:tuff_stairs",
+        "slab": "minecraft:tuff_slab",
+        "wall": "minecraft:tuff_wall"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "offset": {
+        "x": -31,
+        "z": -31
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/cinder-ground"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "offset": {
+        "z": -32
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/cinder-ground"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "offset": {
+        "x": 31,
+        "z": -30
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/cinder-ground"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "offset": {
+        "x": 32,
+        "z": 2
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/cinder-ground"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "offset": {
+        "x": 30,
+        "z": 31
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/cinder-ground"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "offset": {
+        "x": -2,
+        "z": 32
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/cinder-ground"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "offset": {
+        "x": -31,
+        "z": 30
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/cinder-ground"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "offset": {
+        "x": -32,
+        "z": -3
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/cinder-ground"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": -32,
+        "z": -20
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": -24,
+        "z": -19
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": -14,
+        "z": -16
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": -8,
+        "z": -9
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": -3
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": 5,
+        "z": 5
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": 11,
+        "z": 13
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": 18,
+        "z": 18
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": 30,
+        "z": 19
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": -31,
+        "z": 17
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": -29,
+        "z": 7
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": -20,
+        "z": 1
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": -13,
+        "z": -2
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": -4,
+        "z": -1
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": 7
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": 16,
+        "z": -1
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": 24,
+        "z": -5
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": 28,
+        "z": -15
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": -22,
+        "z": -32
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": -12,
+        "z": -28
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": -6,
+        "z": -24
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": 2,
+        "z": -15
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": -1,
+        "z": -4
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "z": 4
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": -1,
+        "z": 13
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": 5,
+        "z": 22
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": 13,
+        "z": 30
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": -1,
+        "z": -1
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": 8,
+        "z": 2
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": 18,
+        "z": 3
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": 26,
+        "z": 3
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": 18,
+        "z": -31
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": 8,
+        "z": -28
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "z": -24
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": -1,
+        "z": -14
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": -3,
+        "z": -6
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": 2,
+        "z": 3
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": 1,
+        "z": 14
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "z": 22
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": -8,
+        "z": 26
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "rift",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": -15,
+        "z": 32
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/lava-pit"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 1,
+        "max": 1
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep"
+              ],
+              "facing": 180
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 1,
+        "max": 1
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": 10,
+              "z": 23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/covered-bridge"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10,
+              "z": 23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/covered-bridge"
+              ],
+              "facing": 180
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/gate-stair"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 1,
+        "max": 1
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": 10,
+              "z": -23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/guard-hall"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10,
+              "z": -23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/guard-hall"
+              ],
+              "facing": 180
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "y": 10,
+        "z": -38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/blaze-platform"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": 23,
+        "y": 10,
+        "z": -15
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/wart-garden"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": 23,
+        "y": 10,
+        "z": 15
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/skull-shrine"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 1,
+        "max": 1
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": -23,
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/open-bridge"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": -23,
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/open-bridge"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 1,
+        "max": 1
+      },
+      "offset": {
+        "x": -38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/broken-bridge"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 180
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": 23,
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/open-bridge"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": 23,
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/open-bridge"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": 38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": 38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": 38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": 38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": 38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": 38,
+        "y": 10,
+        "z": -15
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/blaze-platform"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": 38,
+        "y": 10,
+        "z": 15
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/watch-tower"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": -23,
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/guard-hall"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": -23,
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/guard-hall"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": -38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": -38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": -38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": -38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": -38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": -38,
+        "y": 10,
+        "z": 15
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/gate-stair"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "x": -38,
+        "y": 10,
+        "z": -15
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/wart-garden"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/broken-bridge"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 2,
+        "max": 2
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/skull-shrine"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep"
+              ],
+              "facing": 180
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": -15,
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/watch-tower"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": 15,
+              "y": 10,
+              "z": 23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/covered-bridge"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": 15,
+              "y": 10,
+              "z": 23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/covered-bridge"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": 30,
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": 30,
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": 30,
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": 30,
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": 30,
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": 30,
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/gate-stair"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "y": 10,
+        "z": -38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/blaze-platform"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": -15,
+              "y": 10,
+              "z": -23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/guard-hall"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": -15,
+              "y": 10,
+              "z": -23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/guard-hall"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": -30,
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/broken-bridge"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": -23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/skull-shrine"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 3,
+        "max": 3
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/wart-garden"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 180
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": 10,
+              "z": 23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/guard-hall"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10,
+              "z": 23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/guard-hall"
+              ],
+              "facing": 180
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": 15,
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/blaze-platform"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": -15,
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/gate-stair"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": 10,
+              "z": -23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/open-bridge"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10,
+              "z": -23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/open-bridge"
+              ],
+              "facing": 180
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "y": 10,
+        "z": -38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "y": 10,
+        "z": -38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "y": 10,
+        "z": -38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "y": 10,
+        "z": -38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "y": 10,
+        "z": -38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": 15,
+        "y": 10,
+        "z": -38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/broken-bridge"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": -15,
+        "y": 10,
+        "z": -38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/wart-garden"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": 38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/watch-tower"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 4,
+        "max": 4
+      },
+      "offset": {
+        "x": -23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/broken-bridge"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep",
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep",
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep",
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 180
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep",
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "x": -23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "x": -23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "x": -23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "x": -23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "x": -23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "x": -38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/gate-stair"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": -23,
+              "y": 10,
+              "z": -15
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/covered-bridge"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": -23,
+              "y": 10,
+              "z": -15
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/covered-bridge"
+              ],
+              "facing": 180
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "x": -23,
+        "y": 10,
+        "z": -30
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/blaze-platform"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "x": 38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/watch-tower"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": 23,
+              "y": 10,
+              "z": 15
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/open-bridge"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": 23,
+              "y": 10,
+              "z": 15
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/open-bridge"
+              ],
+              "facing": 180
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "x": 23,
+        "y": 10,
+        "z": 30
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/wart-garden"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/skull-shrine"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 5,
+        "max": 5
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/broken-bridge"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 180
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": 10,
+              "z": 23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/covered-bridge"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10,
+              "z": 23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/covered-bridge"
+              ],
+              "facing": 180
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "x": -15,
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/wart-garden"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "x": 15,
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/broken-bridge"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "x": 23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": 23,
+              "y": 10,
+              "z": -15
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/guard-hall"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": 23,
+              "y": 10,
+              "z": -15
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/guard-hall"
+              ],
+              "facing": 180
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "x": 23,
+        "y": 10,
+        "z": -30
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "x": 23,
+        "y": 10,
+        "z": -30
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "x": 23,
+        "y": 10,
+        "z": -30
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "x": 23,
+        "y": 10,
+        "z": -30
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "x": 23,
+        "y": 10,
+        "z": -30
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "x": 38,
+        "y": 10,
+        "z": -30
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/blaze-platform"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": -23,
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/covered-bridge"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": -23,
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/covered-bridge"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "x": -38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/gate-stair"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 6,
+        "max": 6
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/skull-shrine"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 7,
+        "max": 7
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep"
+              ],
+              "facing": 180
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 7,
+        "max": 7
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": 23,
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/guard-hall"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": 23,
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/guard-hall"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 7,
+        "max": 7
+      },
+      "offset": {
+        "x": 38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/blaze-platform"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 7,
+        "max": 7
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": -23,
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/covered-bridge"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": -23,
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/covered-bridge"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 7,
+        "max": 7
+      },
+      "offset": {
+        "x": -38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/blaze-platform"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 7,
+        "max": 7
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": 10,
+              "z": 23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/open-bridge"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10,
+              "z": 23
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/open-bridge"
+              ],
+              "facing": 180
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 7,
+        "max": 7
+      },
+      "offset": {
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/gate-stair"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 7,
+        "max": 7
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 7,
+        "max": 7
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 7,
+        "max": 7
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 7,
+        "max": 7
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 7,
+        "max": 7
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 7,
+        "max": 7
+      },
+      "offset": {
+        "x": 15,
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/wart-garden"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 7,
+        "max": 7
+      },
+      "offset": {
+        "x": -15,
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/watch-tower"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep",
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 0
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep",
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep",
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 180
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/spire-keep",
+                "procedural/buildings/fortress/nave-keep"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "y": 10,
+        "z": 38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/gate-stair"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "x": 15,
+        "y": 10,
+        "z": 23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/skull-shrine"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/crossing"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-rail"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 180
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/bridge-link"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "y": 10,
+        "z": -38
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/watch-tower"
+        ],
+        "facing": 0
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "x": -15,
+        "y": 10,
+        "z": -23
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/blaze-platform"
+        ],
+        "facing": 90
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "x": 23,
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/open-bridge"
+              ],
+              "facing": 90
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": 23,
+              "y": 10
+            },
+            "object": {
+              "place": [
+                "procedural/buildings/fortress/open-bridge"
+              ],
+              "facing": 270
+            }
+          }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "x": 38,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/broken-bridge"
+        ],
+        "facing": 270
+      }
+    },
+    {
+      "when": {
+        "param": "plan",
+        "min": 8,
+        "max": 8
+      },
+      "offset": {
+        "x": -23,
+        "y": 10
+      },
+      "object": {
+        "place": [
+          "procedural/buildings/fortress/wart-garden"
+        ],
+        "facing": 90
+      }
+    }
+  ],
+  "params": [
+    {
+      "name": "plan",
+      "whole": true,
+      "value": [
+        1,
+        8
+      ]
+    },
+    {
+      "name": "rift",
+      "whole": true,
+      "value": [
+        1,
+        4
+      ]
+    }
+  ]
+}

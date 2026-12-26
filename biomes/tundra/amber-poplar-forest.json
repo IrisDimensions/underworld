@@ -11,7 +11,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#141D20",
-      "fogColor": "#1B4745",
+      "fogColor": "#1F4B4C",
       "waterColor": "#5E8890",
       "waterFogColor": "#263A41",
       "grassColor": "#5C6D72",
@@ -169,35 +169,7 @@
       }
     },
     "snippet/object-placer/soul/poplar-fallen-stilt-c0-11",
-    "snippet/object-placer/soul/poplar-stump-center-stilt-c0-07",
-    {
-      "chance": 0.1,
-      "density": 1,
-      "place": [
-        "underworld/soul/clutter/stoneclutt5",
-        "underworld/soul/clutter/stoneclutt6",
-        "underworld/soul/clutter/stoneclutt7"
-      ],
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": -2
-      },
-      "carvingSupport": "SURFACE_ONLY",
-      "surfaceSupportBuffer": 1,
-      "surfaceSupportDepth": 2,
-      "slopeCondition": {
-        "maximumSlope": 1.5
-      }
-    }
+    "snippet/object-placer/soul/poplar-stump-center-stilt-c0-07"
   ],
   "proceduralObjects": {
     "recipes": [
@@ -308,6 +280,25 @@
             "minecraft:shroomlight"
           ]
         }
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/river-stones"
+        ],
+        "chance": 0.07
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/boulder-nest"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/ground/forest-floor"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
       }
     ]
   },

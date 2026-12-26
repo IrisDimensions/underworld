@@ -162,6 +162,7 @@
     },
     {
       "role": "floor",
+      "takes": "inner",
       "block": "minecraft:crimson_planks"
     },
     {
@@ -214,16 +215,15 @@
         },
         "palette": [
           {
-            "block": "minecraft:glowstone",
+            "block": "minecraft:yellow_stained_glass",
             "weight": 5
           },
           {
-            "block": "minecraft:ochre_froglight",
+            "block": "minecraft:orange_stained_glass",
             "weight": 3
           },
           {
-            "block": "minecraft:yellow_stained_glass",
-            "weight": 2
+            "block": "minecraft:white_stained_glass"
           }
         ]
       }
@@ -238,11 +238,15 @@
     },
     {
       "role": "shelf",
-      "block": "minecraft:warped_shelf"
+      "block": "minecraft:bookshelf"
     },
     {
       "role": "rug",
-      "block": "minecraft:warped_trapdoor"
+      "block": "minecraft:red_carpet"
+    },
+    {
+      "role": "hem",
+      "block": "minecraft:black_carpet"
     },
     {
       "role": "cloth",
@@ -304,7 +308,7 @@
     },
     {
       "role": "lit_gourd",
-      "block": "minecraft:shroomlight"
+      "block": "minecraft:jack_o_lantern[facing=south]"
     },
     {
       "role": "gourd",
@@ -324,7 +328,25 @@
     },
     {
       "role": "skull",
-      "block": "minecraft:quartz_block"
+      "block": "minecraft:tuff",
+      "rules": [
+        {
+          "block": "minecraft:smooth_basalt",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 4
+        },
+        {
+          "block": "minecraft:dead_brain_coral_block",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 3
+        },
+        {
+          "block": "minecraft:bone_block",
+          "chance": 0.08
+        }
+      ]
     },
     {
       "role": "pit",
@@ -390,6 +412,10 @@
         "slab": "minecraft:polished_blackstone_slab",
         "wall": "minecraft:polished_blackstone_wall"
       }
+    },
+    {
+      "role": "sconce",
+      "block": "minecraft:soul_wall_torch"
     }
   ],
   "parts": [
@@ -2249,7 +2275,7 @@
         {
           "up": 1,
           "fixture": {
-            "block": "minecraft:iron_chain[axis=y]"
+            "block": "minecraft:red_candle[candles=2,lit=true]"
           }
         }
       ]
@@ -2383,7 +2409,7 @@
         {
           "up": 1,
           "fixture": {
-            "block": "minecraft:iron_chain[axis=y]"
+            "block": "minecraft:red_candle[candles=2,lit=true]"
           }
         }
       ],
@@ -2495,7 +2521,7 @@
         {
           "up": 1,
           "fixture": {
-            "block": "minecraft:iron_chain[axis=y]"
+            "block": "minecraft:red_candle[candles=2,lit=true]"
           }
         }
       ],
@@ -3495,6 +3521,42 @@
           "fixture": {
             "block": "minecraft:ladder[facing=south]"
           }
+        }
+      ]
+    },
+    {
+      "when": {
+        "param": "rampart",
+        "min": 8
+      },
+      "mode": "CARVE",
+      "offset": {
+        "y": 0,
+        "z": 9
+      },
+      "box": {
+        "width": 1,
+        "height": 2,
+        "depth": 3
+      }
+    },
+    {
+      "when": {
+        "param": "rampart",
+        "min": 8
+      },
+      "role": "door",
+      "offset": {
+        "z": 9
+      },
+      "blocks": [
+        {
+          "form": "DOOR"
+        },
+        {
+          "up": 1,
+          "form": "DOOR",
+          "upper": true
         }
       ]
     }

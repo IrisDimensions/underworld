@@ -16,7 +16,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#131D20",
-      "fogColor": "#1B4745",
+      "fogColor": "#254C57",
       "waterColor": "#547E89",
       "waterFogColor": "#233941",
       "grassColor": "#596A6D",
@@ -76,110 +76,91 @@
   ],
   "objects": [
     {
-      "chance": 0.000256,
-      "density": 1,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
       "place": [
-        "underworld/soul/clutter/grave1"
-      ]
-    },
-    {
-      "chance": 0.005,
-      "density": 1,
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:twisting_vines"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:air"
-              }
-            ]
-          }
-        }
+        "procedural/trees/frozen/spruce-island"
       ],
+      "chance": 0.3,
       "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/clutter/obelisk1",
-        "underworld/soul/clutter/obelisk2",
-        "underworld/soul/clutter/obelisk3",
-        "underworld/soul/clutter/obelisk4",
-        "underworld/soul/clutter/obelisk5",
-        "underworld/soul/clutter/obelisk6",
-        "underworld/soul/clutter/obelisk7"
-      ]
-    },
-    {
-      "density": 1,
-      "place": [
-        "underworld/soul/trees/spruce/pine1",
-        "underworld/soul/trees/spruce/pine2",
-        "underworld/soul/trees/spruce/pine3",
-        "underworld/soul/trees/spruce/pine4",
-        "underworld/soul/trees/spruce/pine5",
-        "underworld/soul/trees/spruce/pine6",
-        "underworld/soul/trees/spruce/pine7",
-        "underworld/soul/trees/spruce/pine8",
-        "underworld/soul/trees/spruce/pine9"
-      ],
-      "slopeCondition": {
-        "maximumSlope": 2
-      },
-      "chance": 0.6,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": 0,
-          "max": 270
-        }
-      },
-      "warp": {
-        "style": "IRIS",
-        "exponent": 1.2,
-        "zoom": 0.328
+        "enabled": false
       }
     },
     {
-      "density": 1,
-      "mode": "PAINT",
-      "chance": 0.00975,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
       "place": [
-        "underworld/soul/clutter/camp1"
-      ]
+        "procedural/trees/frozen/skirted-spruce"
+      ],
+      "chance": 0.45,
+      "rotation": {
+        "enabled": false
+      }
+    },
+    {
+      "place": [
+        "procedural/rocks/frost/boulder-nest"
+      ],
+      "chance": 0.04
+    },
+    {
+      "place": [
+        "procedural/rocks/megalith/stone-man"
+      ],
+      "chance": 0.004
+    },
+    {
+      "place": [
+        "procedural/remains/snowed-grave"
+      ],
+      "chance": 0.002,
+      "slopeCondition": {
+        "maximumSlope": 2
+      }
+    },
+    {
+      "place": [
+        "procedural/remains/snowbound-camp"
+      ],
+      "chance": 0.005,
+      "slopeCondition": {
+        "maximumSlope": 1
+      }
     }
   ],
   "decorators": [
+    {
+      "chance": 0.1,
+      "palette": [
+        {
+          "block": "minecraft:warped_roots",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:nether_sprouts"
+        }
+      ]
+    },
+    {
+      "chance": 0.006,
+      "palette": [
+        {
+          "block": "minecraft:bone_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:soul_fire"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"

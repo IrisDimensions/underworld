@@ -1,0 +1,2027 @@
+{
+  "variants": 8,
+  "seed": 9404,
+  "themes": [
+    "snippet/procedural-theme/deep/buried-keep",
+    "snippet/procedural-theme/deep/mossy-buried-keep",
+    "snippet/procedural-theme/deep/sunken-sand-keep",
+    "snippet/procedural-theme/deep/frozen-buried-keep",
+    "snippet/procedural-theme/deep/raven-buried-keep"
+  ],
+  "materials": [
+    {
+      "role": "frame",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "boards",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "plate",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "upper",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_planks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:stripped_crimson_stem"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab"
+      }
+    },
+    {
+      "role": "inner",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:crimson_planks",
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab",
+        "wall": "minecraft:cobblestone_wall"
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 8
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall"
+      }
+    },
+    {
+      "role": "ceiling",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:blackstone",
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:red_nether_bricks",
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab",
+        "wall": "minecraft:red_nether_brick_wall"
+      }
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:nether_bricks",
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "chiseled",
+      "block": "minecraft:chiseled_polished_blackstone"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gravel"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "iris",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:waxed_oxidized_cut_copper",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "pupil",
+      "block": "minecraft:crying_obsidian"
+    },
+    {
+      "role": "glass",
+      "block": "minecraft:red_stained_glass"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "lantern",
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "role": "chain",
+      "block": "minecraft:iron_chain[axis=y]"
+    },
+    {
+      "role": "bars",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "role": "window",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "role": "wool",
+      "block": "minecraft:red_wool"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:red_carpet"
+    },
+    {
+      "role": "turf",
+      "block": "minecraft:crimson_nylium"
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "plant",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_roots",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:crimson_fungus"
+          }
+        ]
+      }
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:nether_wart_block"
+    }
+  ],
+  "parts": [
+    {
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "floor"
+          },
+          {
+            "symbol": ".",
+            "role": "trim"
+          },
+          {
+            "symbol": "=",
+            "role": "foundation"
+          },
+          {
+            "symbol": "+",
+            "role": "trim",
+            "form": "STAIRS",
+            "turn": 180
+          },
+          {
+            "symbol": "o",
+            "role": "turf"
+          },
+          {
+            "symbol": "O",
+            "role": "trim",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "x",
+            "role": "trim",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "X",
+            "role": "pillar"
+          },
+          {
+            "symbol": "%",
+            "role": "trim",
+            "form": "STAIRS",
+            "turn": 270
+          },
+          {
+            "symbol": "&",
+            "role": "trim",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "@",
+            "fixture": {
+              "block": "minecraft:lava"
+            }
+          },
+          {
+            "symbol": "*",
+            "role": "iris"
+          },
+          {
+            "symbol": ":",
+            "fixture": {
+              "block": "minecraft:chest[facing=north]",
+              "loot": [
+                "minecraft:chests/stronghold_corridor"
+              ]
+            }
+          },
+          {
+            "symbol": ";",
+            "fixture": {
+              "block": "minecraft:decorated_pot"
+            }
+          },
+          {
+            "symbol": "~",
+            "role": "wall"
+          },
+          {
+            "symbol": "^",
+            "role": "leaves"
+          },
+          {
+            "symbol": "v",
+            "role": "chiseled"
+          },
+          {
+            "symbol": "<",
+            "fixture": {
+              "block": "minecraft:lava[level=8]"
+            }
+          },
+          {
+            "symbol": ">",
+            "role": "trim",
+            "form": "STAIRS",
+            "turn": 180,
+            "upper": true
+          },
+          {
+            "symbol": "|",
+            "role": "trim",
+            "form": "STAIRS",
+            "turn": 90,
+            "upper": true
+          },
+          {
+            "symbol": "-",
+            "role": "trim",
+            "form": "STAIRS",
+            "turn": 270,
+            "upper": true
+          },
+          {
+            "symbol": "_",
+            "role": "lantern"
+          },
+          {
+            "symbol": "/",
+            "role": "trim",
+            "form": "STAIRS",
+            "upper": true
+          },
+          {
+            "symbol": "!",
+            "role": "ceiling"
+          },
+          {
+            "symbol": "?",
+            "role": "pillar",
+            "form": "WALL"
+          },
+          {
+            "symbol": "$",
+            "role": "pillar",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "A",
+            "role": "light"
+          },
+          {
+            "symbol": "B",
+            "role": "trim",
+            "form": "WALL"
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "        #############",
+              "       ###############",
+              "      #################",
+              "     ###################",
+              "    #####################",
+              "   #######################",
+              "  #########.......#########",
+              " #########..#####..#########",
+              "########..#########..########",
+              "########.###=====###.########",
+              "#######.###=======###.#######",
+              "######..##=========##..######",
+              "######.##===========##.######",
+              "######.##===========##.######",
+              "######.##===========##.######",
+              "######.##===========##.######",
+              "######.##===========##.######",
+              "######..##=========##..######",
+              "#######.###=======###.#######",
+              "########.###=====###.########",
+              "########..#########..########",
+              " #########..#####..#########",
+              "  #########.......#########",
+              "   #######################",
+              "    #####################",
+              "     ###################",
+              "      #################",
+              "       ###############",
+              "        #############"
+            ]
+          },
+          {
+            "rows": [
+              "        .............",
+              "       ..           ..",
+              "      ..             ..",
+              "     ..               ..",
+              "    ..    +       +    ..",
+              "   ..oO  xX%     xX%  Oo..",
+              "  .. O    &       &    O ..",
+              " ..                       ..",
+              "..          +++++          ..",
+              ".    +     +.....+     +    .",
+              ".   xX%   +.@@@@@.+   xX%   .",
+              ".    &   x.@@@@@@@.%   &    .",
+              ".       x.@@@...@@@.%       .",
+              ".       x.*@.....@@.%       .",
+              ".       x.X@.....@@.%       .",
+              ".       x.**.....@@.%       .",
+              ".       x.*X*...@@@.%       .",
+              ".    +   xX**@@@@@.%   +    .",
+              ".   xX%   &*@@@@@.&   xX%   .",
+              ".    &     &.....&     &    .",
+              "..          &&&&&          ..",
+              " ..                       ..",
+              "  .. O    +       +    O ..",
+              "   ..oO  xX%     xX%  Oo..",
+              "    ..    &       &    ..",
+              "     ..               ..",
+              "      ..             ..",
+              "       ..         :;..",
+              "        ............."
+            ]
+          },
+          {
+            "rows": [
+              "        ~~~~~~~~~~~~~",
+              "       ~~           ~~",
+              "      ~~             ~~",
+              "     ~~               ~~",
+              "    ~~                 ~~",
+              "   ~~^    X       X    ^~~",
+              "  ~~                     ~~",
+              " ~~                       ~~",
+              "~~                         ~~",
+              "~                           ~",
+              "~    X                 X    ~",
+              "~           X               ~",
+              "~         *X ...            ~",
+              "~        *X*.vvv.           ~",
+              "~        X**.vvv.           ~",
+              "~        **X.vvv.           ~",
+              "~        *X* ...            ~",
+              "~         **                ~",
+              "~    X        <        X    ~",
+              "~                           ~",
+              "~~                         ~~",
+              " ~~                       ~~",
+              "  ~~                     ~~",
+              "   ~~^    X       X    ^~~",
+              "    ~~                 ~~",
+              "     ~~               ~~",
+              "      ~~             ~~",
+              "       ~~           ~~",
+              "        ~~~~~~~~~~~~~"
+            ]
+          },
+          {
+            "rows": [
+              "        ~~~~~~~~~~~~~",
+              "       ~~           ~~",
+              "      ~~             ~~",
+              "     ~~               ~~",
+              "    ~~                 ~~",
+              "   ~~     X       X     ~~",
+              "  ~~                     ~~",
+              " ~~                       ~~",
+              "~~                         ~~",
+              "~                           ~",
+              "~    X      X          X    ~",
+              "~          X**X             ~",
+              "~         X**               ~",
+              "~        X**X               ~",
+              "~         *X                ~",
+              "~         X                 ~",
+              "~         *                 ~",
+              "~                           ~",
+              "~    X        <        X    ~",
+              "~                           ~",
+              "~~                         ~~",
+              " ~~                       ~~",
+              "  ~~                     ~~",
+              "   ~~     X       X     ~~",
+              "    ~~                 ~~",
+              "     ~~               ~~",
+              "      ~~             ~~",
+              "       ~~           ~~",
+              "        ~~~~~~~~~~~~~"
+            ]
+          },
+          {
+            "rows": [
+              "        ~~~~~~~~~~~~~",
+              "       ~~           ~~",
+              "      ~~             ~~",
+              "     ~~               ~~",
+              "    ~~                 ~~",
+              "   ~~     X       X     ~~",
+              "  ~~                     ~~",
+              " ~~                       ~~",
+              "~~                         ~~",
+              "~                           ~",
+              "~    X      **X        X    ~",
+              "~          **X**            ~",
+              "~          *X** *           ~",
+              "~         *X                ~",
+              "~                           ~",
+              "~                           ~",
+              "~                           ~",
+              "~                           ~",
+              "~    X        <        X    ~",
+              "~                           ~",
+              "~~                         ~~",
+              " ~~                       ~~",
+              "  ~~                     ~~",
+              "   ~~     X       X     ~~",
+              "    ~~                 ~~",
+              "     ~~               ~~",
+              "      ~~             ~~",
+              "       ~~           ~~",
+              "        ~~~~~~~~~~~~~"
+            ]
+          },
+          {
+            "rows": [
+              "        ~~~~~~~~~~~~~",
+              "       ~~           ~~",
+              "      ~~             ~~",
+              "     ~~               ~~",
+              "    ~~                 ~~",
+              "   ~~     X       X     ~~",
+              "  ~~                     ~~",
+              " ~~                       ~~",
+              "~~                         ~~",
+              "~                           ~",
+              "~    X        **       X    ~",
+              "~           X**X*           ~",
+              "~             X**X          ~",
+              "~               X*          ~",
+              "~                           ~",
+              "~                           ~",
+              "~                           ~",
+              "~                           ~",
+              "~    X        <        X    ~",
+              "~                           ~",
+              "~~                         ~~",
+              " ~~                       ~~",
+              "  ~~                     ~~",
+              "   ~~     X       X     ~~",
+              "    ~~                 ~~",
+              "     ~~               ~~",
+              "      ~~             ~~",
+              "       ~~           ~~",
+              "        ~~~~~~~~~~~~~"
+            ]
+          },
+          {
+            "rows": [
+              "        ~~~~~~~~~~~~~",
+              "       ~~           ~~",
+              "      ~~             ~~",
+              "     ~~               ~~",
+              "    ~~                 ~~",
+              "   ~~     X       X     ~~",
+              "  ~~                     ~~",
+              " ~~                       ~~",
+              "~~                         ~~",
+              "~                           ~",
+              "~    X                 X    ~",
+              "~             X**           ~",
+              "~              *X*          ~",
+              "~              X**X         ~",
+              "~               *X          ~",
+              "~               X           ~",
+              "~                           ~",
+              "~                           ~",
+              "~    X        <        X    ~",
+              "~                           ~",
+              "~~                         ~~",
+              " ~~                       ~~",
+              "  ~~                     ~~",
+              "   ~~     X       X     ~~",
+              "    ~~                 ~~",
+              "     ~~               ~~",
+              "      ~~             ~~",
+              "       ~~           ~~",
+              "        ~~~~~~~~~~~~~"
+            ]
+          },
+          {
+            "rows": [
+              "        ~~~~~~~~~~~~~",
+              "       ~~           ~~",
+              "      ~~             ~~",
+              "     ~~               ~~",
+              "    ~~                 ~~",
+              "   ~~     X       X     ~~",
+              "  ~~                     ~~",
+              " ~~                       ~~",
+              "~~                         ~~",
+              "~                           ~",
+              "~    X                 X    ~",
+              "~                           ~",
+              "~               *           ~",
+              "~               *X          ~",
+              "~              *X**         ~",
+              "~              X**          ~",
+              "~              **           ~",
+              "~                           ~",
+              "~    X        <        X    ~",
+              "~                           ~",
+              "~~                         ~~",
+              " ~~                       ~~",
+              "  ~~                     ~~",
+              "   ~~     X       X     ~~",
+              "    ~~                 ~~",
+              "     ~~               ~~",
+              "      ~~             ~~",
+              "       ~~           ~~",
+              "        ~~~~~~~~~~~~~"
+            ]
+          },
+          {
+            "rows": [
+              "        ~~~~~~~~~~~~~",
+              "       ~~           ~~",
+              "      ~~             ~~",
+              "     ~~               ~~",
+              "    ~~    >       >    ~~",
+              "   ~~    |X-  _  |X-    ~~",
+              "  ~~      /       /      ~~",
+              " ~~                       ~~",
+              "~~                         ~~",
+              "~    >                 >    ~",
+              "~   |X-               |X-   ~",
+              "~    /                 /    ~",
+              "~                           ~",
+              "~                           ~",
+              "~    _          **     _    ~",
+              "~             X**X          ~",
+              "~             **X           ~",
+              "~    >         X       >    ~",
+              "~   |X-       <       |X-   ~",
+              "~    /                 /    ~",
+              "~~                         ~~",
+              " ~~                       ~~",
+              "  ~~      >       >      ~~",
+              "   ~~    |X-  _  |X-    ~~",
+              "    ~~    /       /    ~~",
+              "     ~~               ~~",
+              "      ~~             ~~",
+              "       ~~           ~~",
+              "        ~~~~~~~~~~~~~"
+            ]
+          },
+          {
+            "rows": [
+              "        ~~~~~~~~~~~~~",
+              "       ~~           ~~",
+              "      ~~             ~~",
+              "     ~~               ~~",
+              "    ~~                 ~~",
+              "   ~~     X.......X     ~~",
+              "  ~~     ..       ..     ~~",
+              " ~~     ..         ..     ~~",
+              "~~     ..           ..     ~~",
+              "~     ..             ..     ~",
+              "~    X.               .X    ~",
+              "~    .                 .    ~",
+              "~    .                 .    ~",
+              "~    .                 .    ~",
+              "~    .        X        .    ~",
+              "~    .       X**X      .    ~",
+              "~    .       **X*      .    ~",
+              "~    .        X*       .    ~",
+              "~    X.       <       .X    ~",
+              "~     ..             ..     ~",
+              "~~     ..           ..     ~~",
+              " ~~     ..         ..     ~~",
+              "  ~~     ..       ..     ~~",
+              "   ~~     X.......X     ~~",
+              "    ~~                 ~~",
+              "     ~~               ~~",
+              "      ~~             ~~",
+              "       ~~           ~~",
+              "        ~~~~~~~~~~~~~"
+            ]
+          },
+          {
+            "rows": [
+              "        ~~~~~~~~~~~~~",
+              "       ~~           ~~",
+              "      ~~             ~~",
+              "     ~~               ~~",
+              "    ~~                 ~~",
+              "   ~~     X       X     ~~",
+              "  ~~                     ~~",
+              " ~~                       ~~",
+              "~~                         ~~",
+              "~                           ~",
+              "~    X                 X    ~",
+              "~                           ~",
+              "~                           ~",
+              "~                           ~",
+              "~                           ~",
+              "~            ***            ~",
+              "~            ***            ~",
+              "~            ***            ~",
+              "~    X        <        X    ~",
+              "~                           ~",
+              "~~                         ~~",
+              " ~~                       ~~",
+              "  ~~                     ~~",
+              "   ~~     X       X     ~~",
+              "    ~~                 ~~",
+              "     ~~               ~~",
+              "      ~~             ~~",
+              "       ~~           ~~",
+              "        ~~~~~~~~~~~~~"
+            ]
+          },
+          {
+            "rows": [
+              "      ~~!!!!!.!!!!!~~",
+              "     ~~             ~~",
+              "    ~~               ~~",
+              "   ~~                 ~~",
+              "  ~~     X       X     ~~",
+              " ~~                     ~~",
+              "~~                       ~~",
+              "~                         ~",
+              "!                         !",
+              "!   X                 X   !",
+              "!                         !",
+              "!                         !",
+              "!           ***           !",
+              ".           ***           .",
+              "!           ***           !",
+              "!                         !",
+              "!            *            !",
+              "!   X       *@*       X   !",
+              "!           ?*?           !",
+              "~                         ~",
+              "~~                       ~~",
+              " ~~                     ~~",
+              "  ~~     X       X     ~~",
+              "   ~~                 ~~",
+              "    ~~               ~~",
+              "     ~~             ~~",
+              "      ~~!!!!!.!!!!!~~"
+            ],
+            "right": 1,
+            "out": 1
+          },
+          {
+            "rows": [
+              "       ~!!!!!.!!!!!~",
+              "      ~             ~",
+              "     ~               ~",
+              "    ~                 ~",
+              "   ~     X       X     ~",
+              "  ~                     ~",
+              " ~                       ~",
+              "~                         ~",
+              "!                         !",
+              "!   X                 X   !",
+              "!                         !",
+              "!                         !",
+              "!          $***$          !",
+              ".          $***$          .",
+              "!           ***           !",
+              "!           ***           !",
+              "!           ***           !",
+              "!   X       ***       X   !",
+              "!           ***           !",
+              "~            *            ~",
+              " ~                       ~",
+              "  ~                     ~",
+              "   ~     X       X     ~",
+              "    ~                 ~",
+              "     ~               ~",
+              "      ~             ~",
+              "       ~!!!!!.!!!!!~"
+            ],
+            "right": 1,
+            "out": 1
+          },
+          {
+            "rows": [
+              "      !!!!!!.!!!!!!",
+              "     !             !",
+              "    !               !",
+              "   .    X       X    .",
+              "  !                   !",
+              " !                     !",
+              "!                       !",
+              "!                       !",
+              "!  X                 X  !",
+              "!                       !",
+              "!                       !",
+              "!          ***          !",
+              ".          X*X          .",
+              "!          ***          !",
+              "!          ***          !",
+              "!          AXA          !",
+              "!  X        &        X  !",
+              "!                       !",
+              "!                       !",
+              " !                     !",
+              "  !                   !",
+              "   .    X       X    .",
+              "    !               !",
+              "     !             !",
+              "      !!!!!!.!!!!!!"
+            ],
+            "right": 2,
+            "out": 2
+          },
+          {
+            "rows": [
+              "       !!!!!.!!!!!",
+              "      !!!!!!.!!!!!!",
+              "     !!           !!",
+              "    !!  X       X  !!",
+              "   !.               .!",
+              "  !!                 !!",
+              " !!                   !!",
+              "!!                     !!",
+              "!! X                 X !!",
+              "!!                     !!",
+              "!!                     !!",
+              "!!         . .         !!",
+              "..         + +         ..",
+              "!!                     !!",
+              "!!                     !!",
+              "!!                     !!",
+              "!! X                 X !!",
+              "!!                     !!",
+              " !!                   !!",
+              "  !!                 !!",
+              "   !.               .!",
+              "    !!  X       X  !!",
+              "     !!           !!",
+              "      !!!!!!.!!!!!!",
+              "       !!!!!.!!!!!"
+            ],
+            "right": 2,
+            "out": 2
+          },
+          {
+            "rows": [
+              "     !!!!!.!!!!!",
+              "    !!X       X!!",
+              "   !!           !!",
+              "  !.             .!",
+              " !!               !!",
+              "!!                 !!",
+              "!X                 X!",
+              "!                   !",
+              "!                   !",
+              "!        B B        !",
+              ".                   .",
+              "!                   !",
+              "!                   !",
+              "!                   !",
+              "!X                 X!",
+              "!!                 !!",
+              " !!               !!",
+              "  !.             .!",
+              "   !!           !!",
+              "    !!X       X!!",
+              "     !!!!!.!!!!!"
+            ],
+            "right": 4,
+            "out": 4
+          },
+          {
+            "rows": [
+              "     !!!!.!!!!",
+              "    !!!!!.!!!!!",
+              "   !!!!!!.!!!!!!",
+              "  !.!!       !!.!",
+              " !!!.         .!!!",
+              "!!!!           !!!!",
+              "!!!             !!!",
+              "!!!             !!!",
+              "!!!             !!!",
+              "...             ...",
+              "!!!             !!!",
+              "!!!             !!!",
+              "!!!             !!!",
+              "!!!!           !!!!",
+              " !!!.         .!!!",
+              "  !.!!       !!.!",
+              "   !!!!!!.!!!!!!",
+              "    !!!!!.!!!!!",
+              "     !!!!.!!!!"
+            ],
+            "right": 5,
+            "out": 5
+          },
+          {
+            "rows": [
+              "   !!!.!!!",
+              "  !!!!.!!!!",
+              " !.!!!.!!!.!",
+              "!!!.!!.!!.!!!",
+              "!!!!.!.!.!!!!",
+              "!!!!!...!!!!!",
+              ".............",
+              "!!!!!...!!!!!",
+              "!!!!.!.!.!!!!",
+              "!!!.!!.!!.!!!",
+              " !.!!!.!!!.!",
+              "  !!!!.!!!!",
+              "   !!!.!!!"
+            ],
+            "right": 8,
+            "out": 8
+          }
+        ]
+      }
+    },
+    {
+      "choose": [
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": 12,
+              "y": 1,
+              "z": 5
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 90
+                },
+                {
+                  "symbol": ".",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "#",
+                    "#",
+                    "#",
+                    ".",
+                    ""
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": 9,
+              "y": 1,
+              "z": 8
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:chest[facing=west]",
+                    "loot": [
+                      "minecraft:chests/stronghold_corridor"
+                    ]
+                  }
+                },
+                {
+                  "symbol": ".",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]",
+                    "loot": [
+                      "deep/buried-keep"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:candle[candles=3,lit=true]"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "       # ",
+                    "       .",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "=+",
+                    ""
+                  ]
+                },
+                {
+                  "rows": [
+                    "o"
+                  ],
+                  "right": 7,
+                  "out": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": 9,
+              "y": 1,
+              "z": 7
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "rubble"
+                },
+                {
+                  "symbol": ".",
+                  "fixture": {
+                    "block": "minecraft:skeleton_skull[rotation=2]"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:bone_block[axis=x]"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "role": "rubble",
+                  "form": "SLAB"
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "     ##  ",
+                    "      #",
+                    "     ###",
+                    "    ####",
+                    "     ##",
+                    "",
+                    "",
+                    "",
+                    ".="
+                  ]
+                },
+                {
+                  "rows": [
+                    " +",
+                    " #",
+                    "##",
+                    "##+",
+                    " +"
+                  ],
+                  "right": 5
+                },
+                {
+                  "rows": [
+                    "#",
+                    " +"
+                  ],
+                  "right": 5,
+                  "out": 2
+                }
+              ]
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": 9,
+              "y": 1,
+              "z": 7
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "rubble",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": ".",
+                  "role": "rubble"
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:spawner",
+                    "spawner": "minecraft:endermite"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:cobweb"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "       # ",
+                    "       .",
+                    "      =+",
+                    "      +",
+                    "",
+                    "",
+                    "",
+                    "",
+                    ".#"
+                  ]
+                },
+                {
+                  "rows": [
+                    "      +",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "#"
+                  ],
+                  "out": 2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": -12,
+              "y": 1,
+              "z": 5
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 270
+                },
+                {
+                  "symbol": ".",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "#",
+                    "#",
+                    "#",
+                    ".",
+                    ""
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": -8,
+              "y": 1,
+              "z": 8
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:chest[facing=east]",
+                    "loot": [
+                      "minecraft:chests/stronghold_corridor"
+                    ]
+                  }
+                },
+                {
+                  "symbol": ".",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]",
+                    "loot": [
+                      "deep/buried-keep"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:candle[candles=3,lit=true]"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "#        ",
+                    ".",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "      =+",
+                    ""
+                  ]
+                },
+                {
+                  "rows": [
+                    "o"
+                  ],
+                  "out": 1
+                }
+              ]
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": -8,
+              "y": 1,
+              "z": 7
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "rubble"
+                },
+                {
+                  "symbol": ".",
+                  "fixture": {
+                    "block": "minecraft:bone_block[axis=x]"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:skeleton_skull[rotation=2]"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "role": "rubble",
+                  "form": "SLAB"
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    " ##      ",
+                    " #",
+                    "###",
+                    "###",
+                    " ##",
+                    "  #",
+                    "",
+                    "",
+                    "      .="
+                  ]
+                },
+                {
+                  "rows": [
+                    "  +",
+                    " #",
+                    "+##",
+                    "  +",
+                    " +"
+                  ]
+                },
+                {
+                  "rows": [
+                    "+"
+                  ],
+                  "right": 2,
+                  "out": 2
+                }
+              ]
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": -8,
+              "y": 1,
+              "z": 7
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "rubble",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": ".",
+                  "role": "rubble"
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:cobweb"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:spawner",
+                    "spawner": "minecraft:endermite"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "#        ",
+                    ".",
+                    "=+",
+                    " =",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "      #."
+                  ]
+                },
+                {
+                  "rows": [
+                    "=",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "      #"
+                  ],
+                  "right": 1,
+                  "out": 2
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": 12,
+              "y": 1,
+              "z": -4
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": ".",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 90
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "#",
+                    ".",
+                    ".",
+                    ".",
+                    ""
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": 9,
+              "y": 1,
+              "z": -7
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]",
+                    "loot": [
+                      "deep/buried-keep"
+                    ]
+                  }
+                },
+                {
+                  "symbol": ".",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:chest[facing=west]",
+                    "loot": [
+                      "minecraft:chests/stronghold_corridor"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:candle[candles=3,lit=true]"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "#.       ",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "       =",
+                    "       +",
+                    ""
+                  ]
+                },
+                {
+                  "rows": [
+                    "o"
+                  ],
+                  "right": 7,
+                  "out": 6
+                }
+              ]
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": 9,
+              "y": 1,
+              "z": -7
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:skeleton_skull[rotation=2]"
+                  }
+                },
+                {
+                  "symbol": ".",
+                  "fixture": {
+                    "block": "minecraft:bone_block[axis=x]"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "role": "rubble"
+                },
+                {
+                  "symbol": "+",
+                  "role": "rubble",
+                  "form": "SLAB"
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "#.       ",
+                    "",
+                    "",
+                    "     =",
+                    "     ==",
+                    "    ====",
+                    "     ===",
+                    "      ==",
+                    "     =="
+                  ]
+                },
+                {
+                  "rows": [
+                    " +",
+                    "+===",
+                    " ===",
+                    "  =+",
+                    " +"
+                  ],
+                  "right": 4,
+                  "out": 4
+                },
+                {
+                  "rows": [
+                    "+"
+                  ],
+                  "right": 5,
+                  "out": 6
+                }
+              ]
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": 9,
+              "y": 1,
+              "z": -7
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "rubble"
+                },
+                {
+                  "symbol": ".",
+                  "role": "rubble",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:cobweb"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:spawner",
+                    "spawner": "minecraft:endermite"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "#.       ",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "      =",
+                    "      +=",
+                    "       #",
+                    "       ."
+                  ]
+                },
+                {
+                  "rows": [
+                    ".",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "      ="
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": -12,
+              "y": 1,
+              "z": -4
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": ".",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 270
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "#",
+                    ".",
+                    ".",
+                    ".",
+                    ""
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": -8,
+              "y": 1,
+              "z": -7
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": ".",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]",
+                    "loot": [
+                      "deep/buried-keep"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:chest[facing=east]",
+                    "loot": [
+                      "minecraft:chests/stronghold_corridor"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:candle[candles=3,lit=true]"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "      #. ",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "=",
+                    "+",
+                    ""
+                  ]
+                },
+                {
+                  "rows": [
+                    "o"
+                  ],
+                  "out": 6
+                }
+              ]
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": -9,
+              "y": 1,
+              "z": -7
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:bone_block[axis=x]"
+                  }
+                },
+                {
+                  "symbol": ".",
+                  "fixture": {
+                    "block": "minecraft:skeleton_skull[rotation=2]"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "role": "rubble"
+                },
+                {
+                  "symbol": "+",
+                  "role": "rubble",
+                  "form": "SLAB"
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "       #.",
+                    "",
+                    "",
+                    "",
+                    "  ==",
+                    " ====",
+                    "====",
+                    "===",
+                    "  =="
+                  ]
+                },
+                {
+                  "rows": [
+                    "+==",
+                    " ==",
+                    " ="
+                  ],
+                  "right": 1,
+                  "out": 5
+                },
+                {
+                  "rows": [
+                    "="
+                  ],
+                  "right": 3,
+                  "out": 6
+                }
+              ]
+            }
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "offset": {
+              "x": -8,
+              "y": 1,
+              "z": -7
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "rubble",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": ".",
+                  "role": "rubble"
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:cobweb"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:spawner",
+                    "spawner": "minecraft:endermite"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "      #. ",
+                    "",
+                    "",
+                    "",
+                    "",
+                    " =",
+                    "=+",
+                    ".",
+                    "#"
+                  ]
+                },
+                {
+                  "rows": [
+                    "      #",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "="
+                  ],
+                  "right": 1
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "bars",
+      "boards",
+      "ceiling",
+      "chain",
+      "chiseled",
+      "door",
+      "fence",
+      "floor",
+      "foundation",
+      "frame",
+      "furniture",
+      "glass",
+      "inner",
+      "iris",
+      "lantern",
+      "leaves",
+      "light",
+      "pillar",
+      "plant",
+      "plate",
+      "pupil",
+      "roof",
+      "rubble",
+      "rug",
+      "soil",
+      "steps",
+      "trim",
+      "turf",
+      "upper",
+      "wall",
+      "window",
+      "wool"
+    ]
+  }
+}

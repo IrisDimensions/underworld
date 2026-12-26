@@ -52,62 +52,67 @@
     "snippet/biome-palette/soil/blackstone-1-3",
     "snippet/biome-palette/stone/blackstone-basalt-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.35,
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/undergrowth/swamp/reed-bed"
+        ],
+        "chance": 0.55,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
         },
-        "enabled": true
+        "underwater": true
       },
-      "place": [
-        "underworld/basalt/clutter/oakclutt1",
-        "underworld/basalt/clutter/oakclutt2",
-        "underworld/basalt/clutter/oakclutt3"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
+      {
+        "place": [
+          "procedural/undergrowth/swamp/sallow"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "underwater": true
+      },
+      {
+        "place": [
+          "procedural/rocks/seabed/seabed-stones"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
-    }
-  ],
+    ]
+  },
   "decorators": [
     {
-      "chance": 0.003,
+      "chance": 0.02,
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.122,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.0426,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        },
-        {
-          "block": "minecraft:fire"
+          "block": "minecraft:magma_block"
         }
       ]
     },
@@ -120,7 +125,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#191514",
-      "fogColor": "#685F70",
+      "fogColor": "#535D53",
       "waterColor": "#C3571C",
       "waterFogColor": "#5B201B",
       "grassColor": "#5C524D",

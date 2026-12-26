@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#111A1F",
-      "fogColor": "#1B4745",
+      "fogColor": "#224C53",
       "waterColor": "#5E9090",
       "waterFogColor": "#28414A",
       "grassColor": "#5E6F72",
@@ -46,80 +46,70 @@
     "snippet/biome-palette/soul/soul-soil-2-4",
     "snippet/biome-palette/soul/basalt-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.00256,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/clutter/grave1"
-      ]
-    },
-    "snippet/object-placer/soul/stoneclutt-c0-2",
-    "snippet/object-placer/soul/tredwoodsmol-c0-25",
-    "snippet/object-placer/soul/pine-c0-05",
-    "snippet/object-placer/soul/stump-paint-c0-01",
-    "snippet/object-placer/soul/pumpkins-paint-c0-008"
-  ],
   "decorators": [
     {
-      "chance": 0.00195,
+      "chance": 0.16,
       "palette": [
         {
-          "block": "minecraft:soul_fire",
-          "weight": 3
+          "block": "minecraft:nether_sprouts",
+          "weight": 2
         },
         {
-          "block": "minecraft:crimson_roots",
-          "weight": 10
+          "block": "minecraft:warped_roots"
         }
       ]
     },
     {
-      "chance": 0.0069,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
       "palette": [
         {
-          "block": "minecraft:soul_fire"
+          "block": "minecraft:warped_roots"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.001,
+      "chance": 0.2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
       "palette": [
         {
           "block": "minecraft:crimson_roots"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
     },
-    "snippet/decorator/soul/soul-fire-c0-0003",
-    "snippet/decorator/soul/sprouts-soul-fire-c0-00053",
     {
-      "chance": 0.05,
+      "chance": 0.002,
       "palette": [
         {
-          "block": "minecraft:nether_sprouts"
-        },
-        {
-          "block": "minecraft:nether_sprouts"
+          "block": "minecraft:bone_block"
         }
-      ],
-      "style": {
-        "style": "FRACTAL_SMOKE"
-      }
+      ]
     },
     {
-      "chance": 0.063,
-      "palette": [
+      "chance": 0.006,
+      "whitelist": [
         {
-          "block": "minecraft:soul_fire"
+          "block": "minecraft:soul_soil"
         },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
+      "palette": [
         {
           "block": "minecraft:soul_fire"
         }
@@ -131,5 +121,96 @@
   "terrain3D": "snippet/terrain-3d/hilly/amp22-perlin-crack416",
   "children": [
     "tundra/russet-poplar-woods"
-  ]
+  ],
+  "structures": [
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/taiga-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/skirted-fir"
+        ],
+        "chance": 0.2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/weeping-birch"
+        ],
+        "chance": 0.13,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/taiga-snag"
+        ],
+        "chance": 0.05,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/erratic"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/boulder-nest"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/windthrown-spruce"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/remains/old-grave"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

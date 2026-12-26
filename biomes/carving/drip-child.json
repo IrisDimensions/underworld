@@ -42,6 +42,89 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/cavern/dripstone-spikes"
+        ],
+        "chance": 0.4,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/dripstone-spikes"
+        ],
+        "chance": 0.4,
+        "density": 2,
+        "mode": "CEILING_HANG",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/dripstone-rubble"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      }
+    ]
+  },
   "decorators": [
     {
       "chance": 0.0759,
@@ -81,33 +164,6 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/soul/stoneclutt-carve-c0-21-d6",
-    "snippet/object-placer/soul/rock-rubble-carve-c0-2145",
-    {
-      "chance": 0.13122,
-      "density": 6,
-      "carvingSupport": "CARVING_ONLY",
-      "caveAnchorMode": "PROFILE_DEFAULT",
-      "translate": {
-        "y": -1
-      },
-      "place": [
-        "underworld/soul/clutter/stoneclutt5",
-        "underworld/soul/clutter/stoneclutt6",
-        "underworld/soul/clutter/stoneclutt7",
-        "underworld/soul/clutter/rock2",
-        "underworld/soul/clutter/rock3",
-        "underworld/soul/clutter/boulder13",
-        "underworld/soul/clutter/boulder14",
-        "underworld/soul/clutter/boulder15"
-      ],
-      "bottom": true,
-      "scale": {
-        "size": 0.75
-      }
-    }
-  ],
   "caves": [
     "noise/shared/stone/warped-ravine-chambers",
     "shapes/stone/stalactite-thicket"
@@ -121,7 +177,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#131A1F",
-      "fogColor": "#1B4745",
+      "fogColor": "#254B3F",
       "waterColor": "#5D838E",
       "waterFogColor": "#264148",
       "grassColor": "#6E8689",

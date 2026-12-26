@@ -1,0 +1,1401 @@
+{
+  "variants": 2,
+  "seed": 341,
+  "themes": [
+    "snippet/procedural-theme/sites/mossy-dungeon"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "chance": 0.12,
+          "pattern": "PATCHES",
+          "scale": 3
+        }
+      ]
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:chiseled_nether_bricks"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "ceiling",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "carved",
+      "block": "minecraft:chiseled_polished_blackstone"
+    },
+    {
+      "role": "green",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:waxed_oxidized_cut_copper",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:green_terracotta"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "offset": {
+        "y": -4
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": ".",
+            "clear": true
+          },
+          {
+            "symbol": "=",
+            "role": "ceiling"
+          },
+          {
+            "symbol": "_",
+            "role": "floor"
+          },
+          {
+            "symbol": "#",
+            "role": "wall"
+          },
+          {
+            "symbol": "A",
+            "role": "carved"
+          },
+          {
+            "symbol": "B",
+            "role": "foundation"
+          },
+          {
+            "symbol": "C",
+            "role": "pillar"
+          },
+          {
+            "symbol": "D",
+            "role": "rubble"
+          },
+          {
+            "symbol": "E",
+            "role": "trim"
+          },
+          {
+            "symbol": "F",
+            "fixture": {
+              "block": "minecraft:bone_block[axis=x]"
+            }
+          },
+          {
+            "symbol": "G",
+            "fixture": {
+              "block": "minecraft:candle[candles=4,lit=true]"
+            }
+          },
+          {
+            "symbol": "H",
+            "fixture": {
+              "block": "minecraft:chest[facing=south]",
+              "loot": [
+                "sites/dungeon"
+              ]
+            }
+          },
+          {
+            "symbol": "I",
+            "fixture": {
+              "block": "minecraft:dispenser[facing=east]",
+              "loot": [
+                "sites/dungeon-traps"
+              ]
+            }
+          },
+          {
+            "symbol": "L",
+            "fixture": {
+              "block": "minecraft:dispenser[facing=west]",
+              "loot": [
+                "sites/dungeon-traps"
+              ]
+            }
+          },
+          {
+            "symbol": "M",
+            "fixture": {
+              "block": "minecraft:warped_roots"
+            }
+          },
+          {
+            "symbol": "N",
+            "fixture": {
+              "block": "minecraft:gold_block"
+            }
+          },
+          {
+            "symbol": "O",
+            "fixture": {
+              "block": "minecraft:heavy_weighted_pressure_plate"
+            }
+          },
+          {
+            "symbol": "P",
+            "fixture": {
+              "block": "minecraft:ladder[facing=north]"
+            }
+          },
+          {
+            "symbol": "Q",
+            "fixture": {
+              "block": "minecraft:ladder[facing=south]"
+            }
+          },
+          {
+            "symbol": "R",
+            "fixture": {
+              "block": "minecraft:red_carpet"
+            }
+          },
+          {
+            "symbol": "S",
+            "fixture": {
+              "block": "minecraft:wither_skeleton_skull[rotation=2]"
+            }
+          },
+          {
+            "symbol": "T",
+            "fixture": {
+              "block": "minecraft:polished_blackstone_pressure_plate"
+            }
+          },
+          {
+            "symbol": "U",
+            "fixture": {
+              "block": "minecraft:soul_wall_torch[facing=east]"
+            }
+          },
+          {
+            "symbol": "V",
+            "fixture": {
+              "block": "minecraft:soul_wall_torch[facing=west]"
+            }
+          },
+          {
+            "symbol": "W",
+            "fixture": {
+              "block": "minecraft:lava"
+            }
+          },
+          {
+            "symbol": "<",
+            "fixture": {
+              "block": "minecraft:tripwire_hook[attached=true,facing=east]"
+            }
+          },
+          {
+            "symbol": ">",
+            "fixture": {
+              "block": "minecraft:tripwire_hook[attached=true,facing=west]"
+            }
+          },
+          {
+            "symbol": "-",
+            "fixture": {
+              "block": "minecraft:tripwire[attached=true,east=true,west=true]"
+            }
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBDDDDDDDDDDDDDBBB",
+              "BBBDDDDDDDDDDDDDBBB",
+              "BBBDDDDDDDDDDDDDBBB",
+              "BBBDDDDDDDDDDDDDBBB",
+              "BBBDDDDDDDDDDDDDBBB",
+              "BBBDDDDDDDDDDDDDBBB",
+              "BBBDDDDDDDDDDDDDBBB",
+              "BBBDDDDDDDDDDDDDBBB",
+              "BBBDDDDDDDDDDDDDBBB",
+              "BBBDDDDDDDDDDDDDBBB",
+              "BBBDDDDDDDDDDDDDBBB",
+              "BBBDDDDDDDDDDDDDBBB",
+              "BBBDDDDDDDDDDDDDBBB",
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBBBBBBBBBBBBBBBBB"
+            ]
+          },
+          {
+            "rows": [
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBQWWWWWWWWWWWQBBB",
+              "BBBWWWWWWWWWWWWWBBB",
+              "BBBWWCWWWWWWWCWWBBB",
+              "BBBWWWWWBBBWWWWWBBB",
+              "BBBWWWWBBBBBWWWWBBB",
+              "BBBWWWBBBBBBBWWWBBB",
+              "BBBWWWBBBBBBBWWWBBB",
+              "BBBWWWBBBBBBBWWWBBB",
+              "BBBWWWWBBBBBWWWWBBB",
+              "BBBWWWWWBBBWWWWWBBB",
+              "BBBWWCWWWWWWWCWWBBB",
+              "BBBWWWWWWWWWWWFWBBB",
+              "BBBPWWWWWWWWWWWPBBB",
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBBBBBBBBBBBBBBBBB"
+            ]
+          },
+          {
+            "rows": [
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBQ...........QBBB",
+              "BBB.............BBB",
+              "BBB..C.......C..BBB",
+              "BBB.....BBB.....BBB",
+              "BBB....BBBBB....BBB",
+              "BBB...BBBBBBB...BBB",
+              "BBB...BBBBBBB...BBB",
+              "BBB...BBBBBBB...BBB",
+              "BBB....BBBBB....BBB",
+              "BBB.....BBB.....BBB",
+              "BBB..C.......C..BBB",
+              "BBB...........S.BBB",
+              "BBBP...........PBBB",
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBBBBBBBBBBBBBBBBB",
+              "BBBBBBBBBBBBBBBBBBB"
+            ]
+          },
+          {
+            "rows": [
+              "___________________",
+              "___________________",
+              "___________________",
+              "___Q....___....Q___",
+              "___.....___.....___",
+              "___..C..___..C..___",
+              "___.....___.....___",
+              "___...._____....___",
+              "___________________",
+              "___________________",
+              "___________________",
+              "___...._____....___",
+              "___.....___.....___",
+              "___..C..___..C..___",
+              "___.....___.....___",
+              "___P....___....P___",
+              "___________________",
+              "___________________",
+              "___________________"
+            ]
+          },
+          {
+            "rows": [
+              "###################",
+              "#.......R....R.R.R#",
+              "#....M..R..R......#",
+              "#.................#",
+              "#.................#",
+              "#....C.......C...R#",
+              "#........T........#",
+              "#<--------------->#",
+              "#.......EEER....R.#",
+              "#......TEEET......#",
+              "#..M.R..EEE.......#",
+              "#<--------------->#",
+              "#.R......T........#",
+              "#....C.......C....#",
+              "#........M........#",
+              "#................R#",
+              "#..........R......#",
+              "#...R.............#",
+              "###################"
+            ]
+          },
+          {
+            "rows": [
+              "###################",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#....C.......C....#",
+              "#.................#",
+              "I.................#",
+              "#.......G.G.......#",
+              "#........E........#",
+              "#.......GHG.......#",
+              "#.................L",
+              "#.................#",
+              "#....C.......C....#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "###################"
+            ]
+          },
+          {
+            "rows": [
+              "###################",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#....A.......A....#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#........N........#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#....A.......A....#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "###################"
+            ]
+          },
+          {
+            "rows": [
+              "###################",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#...VC.......CU...#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#........O........#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#...VC.......CU...#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "###################"
+            ]
+          },
+          {
+            "height": 2,
+            "rows": [
+              "###################",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#....C.......C....#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#....C.......C....#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "#.................#",
+              "###################"
+            ]
+          },
+          {
+            "rows": [
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "===================",
+              "==================="
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "offset": {
+        "x": -4,
+        "y": 1,
+        "z": -8
+      },
+      "blocks": [
+        {
+          "right": -1,
+          "role": "carved"
+        },
+        {
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "up": 1,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "up": 2,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": -1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "up": 4,
+          "role": "green"
+        },
+        {
+          "up": 1,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -4,
+        "y": 1,
+        "z": 8
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "right": -1,
+          "role": "carved"
+        },
+        {
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "up": 1,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "up": 2,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": -1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "up": 4,
+          "role": "green"
+        },
+        {
+          "up": 1,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 4,
+        "y": 1,
+        "z": -8
+      },
+      "blocks": [
+        {
+          "right": -1,
+          "role": "carved"
+        },
+        {
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "up": 1,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "up": 2,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": -1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "up": 4,
+          "role": "green"
+        },
+        {
+          "up": 1,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 4,
+        "y": 1,
+        "z": 8
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "right": -1,
+          "role": "carved"
+        },
+        {
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "up": 1,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "up": 2,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": -1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "up": 4,
+          "role": "green"
+        },
+        {
+          "up": 1,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -8,
+        "y": 1,
+        "z": -4
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "right": -1,
+          "role": "carved"
+        },
+        {
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "up": 1,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "up": 2,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": -1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "up": 4,
+          "role": "green"
+        },
+        {
+          "up": 1,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 8,
+        "y": 1,
+        "z": -4
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "right": -1,
+          "role": "carved"
+        },
+        {
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "up": 1,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "up": 2,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": -1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "up": 4,
+          "role": "green"
+        },
+        {
+          "up": 1,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -8,
+        "y": 1,
+        "z": 4
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "right": -1,
+          "role": "carved"
+        },
+        {
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "up": 1,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "up": 2,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": -1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "up": 4,
+          "role": "green"
+        },
+        {
+          "up": 1,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 8,
+        "y": 1,
+        "z": 4
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "right": -1,
+          "role": "carved"
+        },
+        {
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "role": "carved"
+        },
+        {
+          "up": 1,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:black_terracotta"
+          }
+        },
+        {
+          "up": 2,
+          "role": "carved"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "role": "green"
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": -1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 4,
+          "role": "carved",
+          "form": "SLAB"
+        },
+        {
+          "up": 4,
+          "role": "green"
+        },
+        {
+          "up": 1,
+          "out": 1,
+          "role": "carved",
+          "form": "SLAB"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -7,
+        "z": -7
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 7,
+        "z": 7
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 7,
+        "z": -7
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -7,
+        "z": 7
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        }
+      ]
+    }
+  ]
+}

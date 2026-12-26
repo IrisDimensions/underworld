@@ -1,0 +1,128 @@
+{
+  "children": [
+    {
+      "offset": {
+        "y": -1
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "trim"
+          },
+          {
+            "symbol": "=",
+            "role": "fence",
+            "form": "FENCE"
+          },
+          {
+            "symbol": "+",
+            "role": "stake",
+            "turn": 0
+          },
+          {
+            "symbol": "^>v<",
+            "role": "trim",
+            "form": "TRAPDOOR"
+          },
+          {
+            "symbol": "%",
+            "role": "hide"
+          },
+          {
+            "symbol": "&",
+            "role": "earth"
+          },
+          {
+            "symbol": "@",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]",
+              "loot": [
+                "raiders/stores"
+              ]
+            }
+          },
+          {
+            "symbol": "$",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]"
+            }
+          },
+          {
+            "symbol": "*",
+            "fixture": {
+              "block": "minecraft:nether_wart_block"
+            }
+          },
+          {
+            "symbol": "~",
+            "fixture": {
+              "block": "minecraft:red_carpet",
+              "marker": "raiders/pillager"
+            }
+          },
+          {
+            "symbol": "|",
+            "role": "cloth"
+          },
+          {
+            "symbol": "/",
+            "role": "cloth2"
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "           ",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "    &  &"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 1,
+            "rows": [
+              "v v",
+              "+ +   =",
+              "+ +",
+              "+ +   =",
+              "^ ^",
+              "~"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 1,
+            "rows": [
+              " v v",
+              "#####==",
+              "#####",
+              "#####==",
+              " ^ ^"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 2,
+            "rows": [
+              " @  /",
+              "*  %",
+              "$ |%"
+            ]
+          },
+          {
+            "right": 6,
+            "out": 3,
+            "rows": [
+              "%"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

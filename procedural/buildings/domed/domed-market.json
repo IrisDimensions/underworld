@@ -55,15 +55,33 @@
     },
     {
       "role": "spike",
-      "block": "minecraft:glowstone"
+      "block": "minecraft:waxed_cut_copper"
     },
     {
       "role": "glow",
-      "block": "minecraft:shroomlight"
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:waxed_copper_bulb[lit=true]",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:red_stained_glass",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:orange_stained_glass",
+            "weight": 2
+          }
+        ]
+      }
     },
     {
       "role": "light",
-      "block": "minecraft:lantern"
+      "block": "minecraft:soul_lantern"
     },
     {
       "role": "plants",
@@ -1756,7 +1774,7 @@
               "right": -2,
               "out": -1,
               "fixture": {
-                "block": "minecraft:glowstone"
+                "block": "minecraft:honeycomb_block"
               }
             },
             {
@@ -1782,7 +1800,7 @@
             {
               "right": 2,
               "fixture": {
-                "block": "minecraft:chest",
+                "block": "minecraft:barrel[facing=up]",
                 "loot": [
                   "buildings/shop"
                 ]
@@ -1989,7 +2007,7 @@
               "right": -2,
               "out": -1,
               "fixture": {
-                "block": "minecraft:shroomlight"
+                "block": "minecraft:resin_block"
               }
             },
             {
@@ -2015,7 +2033,7 @@
             {
               "right": 2,
               "fixture": {
-                "block": "minecraft:chest",
+                "block": "minecraft:barrel[facing=up]",
                 "loot": [
                   "buildings/shop"
                 ]
@@ -2248,7 +2266,7 @@
             {
               "right": 2,
               "fixture": {
-                "block": "minecraft:chest",
+                "block": "minecraft:barrel[facing=up]",
                 "loot": [
                   "buildings/shop"
                 ]
@@ -4300,7 +4318,7 @@
               "right": -2,
               "out": -1,
               "fixture": {
-                "block": "minecraft:shroomlight"
+                "block": "minecraft:resin_block"
               }
             },
             {
@@ -4326,7 +4344,7 @@
             {
               "right": 2,
               "fixture": {
-                "block": "minecraft:chest",
+                "block": "minecraft:barrel[facing=up]",
                 "loot": [
                   "buildings/shop"
                 ]
@@ -4558,7 +4576,7 @@
             {
               "right": 2,
               "fixture": {
-                "block": "minecraft:chest",
+                "block": "minecraft:barrel[facing=up]",
                 "loot": [
                   "buildings/shop"
                 ]
@@ -5398,7 +5416,7 @@
               "up": 4,
               "out": 5,
               "fixture": {
-                "block": "minecraft:lantern[hanging=true]"
+                "block": "minecraft:soul_lantern[hanging=true]"
               }
             }
           ],
@@ -5594,7 +5612,7 @@
               "right": -2,
               "out": -1,
               "fixture": {
-                "block": "minecraft:glowstone"
+                "block": "minecraft:honeycomb_block"
               }
             },
             {
@@ -5620,7 +5638,7 @@
             {
               "right": 2,
               "fixture": {
-                "block": "minecraft:chest",
+                "block": "minecraft:barrel[facing=up]",
                 "loot": [
                   "buildings/shop"
                 ]
@@ -5829,7 +5847,7 @@
               "right": -2,
               "out": -1,
               "fixture": {
-                "block": "minecraft:shroomlight"
+                "block": "minecraft:resin_block"
               }
             },
             {
@@ -5855,7 +5873,7 @@
             {
               "right": 2,
               "fixture": {
-                "block": "minecraft:chest",
+                "block": "minecraft:barrel[facing=up]",
                 "loot": [
                   "buildings/shop"
                 ]
@@ -6088,7 +6106,7 @@
             {
               "right": 2,
               "fixture": {
-                "block": "minecraft:chest",
+                "block": "minecraft:barrel[facing=up]",
                 "loot": [
                   "buildings/shop"
                 ]

@@ -1,0 +1,131 @@
+{
+  "children": [
+    {
+      "offset": {
+        "y": -1
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "hide"
+          },
+          {
+            "symbol": "=",
+            "role": "cloth"
+          },
+          {
+            "symbol": "+",
+            "role": "frame"
+          },
+          {
+            "symbol": "%",
+            "role": "fence",
+            "form": "FENCE"
+          },
+          {
+            "symbol": "&",
+            "fixture": {
+              "block": "minecraft:barrel[facing=south]"
+            }
+          },
+          {
+            "symbol": "@",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]",
+              "loot": [
+                "raiders/stores"
+              ]
+            }
+          },
+          {
+            "symbol": "$",
+            "role": "earth"
+          },
+          {
+            "symbol": "*",
+            "fixture": {
+              "block": "minecraft:chest[facing=south]",
+              "loot": [
+                "minecraft:chests/bastion_other",
+                "raiders/stores"
+              ]
+            }
+          },
+          {
+            "symbol": "~",
+            "fixture": {
+              "block": "minecraft:nether_wart_block"
+            }
+          },
+          {
+            "symbol": "|",
+            "fixture": {
+              "block": "minecraft:red_carpet",
+              "marker": "raiders/pillager"
+            }
+          },
+          {
+            "symbol": "/",
+            "role": "hung_light"
+          },
+          {
+            "symbol": "o",
+            "role": "trim",
+            "form": "SLAB"
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "       ",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "  $  $"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "+~@*@&+",
+              "",
+              "",
+              "%     %",
+              "",
+              "  |"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "+o& & +",
+              "",
+              "",
+              "%     %"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "+     +",
+              "   /",
+              "",
+              "=##=##="
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "=##=##=",
+              "=##=##=",
+              "=##=##="
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

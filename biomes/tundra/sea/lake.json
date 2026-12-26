@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#161312",
-      "fogColor": "#685F70",
+      "fogColor": "#496070",
       "waterColor": "#AB5419",
       "waterFogColor": "#5A1C10",
       "grassColor": "#5E534F",
@@ -64,122 +64,166 @@
     "snippet/biome-palette/stone/blackstone-basalt-6-18"
   ],
   "objects": [
-    "snippet/object-placer/basalt/bincluster-paint-c0-0025",
     {
-      "chance": 0.5,
-      "density": 2,
-      "edit": [
-        "snippet/object-block-replacer/shared/crimson-planks-to-stripped-crimson-hyphae"
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
       "place": [
-        "underworld/basalt/trees/acacia/denmyre1",
-        "underworld/basalt/trees/acacia/denmyre2",
-        "underworld/basalt/trees/acacia/denmyre3",
-        "underworld/basalt/trees/acacia/denmyre4",
-        "underworld/basalt/trees/acacia/denmyre5",
-        "underworld/basalt/trees/acacia/denmyre6",
-        "underworld/basalt/trees/acacia/denmyre7"
+        "procedural/shipwrecks/sunken-longship",
+        "procedural/shipwrecks/sunken-whaler",
+        "procedural/shipwrecks/sunken-cog"
       ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    {
+      "chance": 0.0018,
+      "separation": 128,
+      "onwater": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 6
+      },
       "edit": [
         {
           "find": [
             {
-              "block": "minecraft:crimson_hyphae"
+              "block": "minecraft:structure_void"
             }
           ],
           "replace": {
             "palette": [
               {
-                "block": "minecraft:nether_wart_block"
+                "block": "minecraft:void_air"
               }
             ]
           }
         }
-      ],
-      "chance": 0.3,
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
+      ]
+    },
+    {
       "place": [
-        "underworld/basalt/clutter/oakdenclutt1",
-        "underworld/basalt/clutter/oakdenclutt2",
-        "underworld/basalt/clutter/oakdenclutt3",
-        "underworld/basalt/clutter/oakdenclutt4",
-        "underworld/basalt/clutter/oakdenclutt5",
-        "underworld/basalt/clutter/oakdenclutt6",
-        "underworld/basalt/clutter/oakdenclutt7",
-        "underworld/basalt/clutter/oakdenclutt8",
-        "underworld/basalt/clutter/oakdenclutt9",
-        "underworld/basalt/clutter/oakdenclutt10"
+        "procedural/sunken-ruins/cold-hamlet"
       ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
+      "chance": 0.0017,
+      "separation": 128,
+      "onwater": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 5
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
+      ]
     }
   ],
   "decorators": [
-    "snippet/decorator/shared/fire-sprouts-c0-001425",
-    "snippet/decorator/shared/fire-ages-c0-0003",
     {
-      "chance": 0.06,
+      "chance": 0.02,
       "palette": [
         {
-          "block": "minecraft:fire"
-        },
-        {
-          "block": "minecraft:fire"
-        }
-      ],
-      "style": {
-        "style": "IRIS",
-        "zoom": 0.82
-      }
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        },
-        {
-          "block": "minecraft:fire"
+          "block": "minecraft:magma_block"
         }
       ]
     },
-    "snippet/decorator/shared/blackstone-buttons-c0-003",
     {
-      "chance": 0.017,
+      "chance": 0.26,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "forceBlock": {
+        "block": "minecraft:magma_block"
+      },
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "chance": 0.2,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "forceBlock": {
+        "block": "minecraft:blackstone"
+      },
+      "palette": [
+        {
+          "block": "minecraft:air"
         }
       ]
     },
     "snippet/decorator/shared/surface-quartz"
-  ]
+  ],
+  "structures": [
+    {
+      "placementId": "generated-sea-fortresses",
+      "structures": [
+        "generated/fortress/pale-sea-fortress"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7362,
+      "minHeight": 30,
+      "underwater": true,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/drowned-spruce"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM",
+        "underwater": true,
+        "forcePlace": true
+      },
+      {
+        "place": [
+          "procedural/rocks/seabed/seabed-stones"
+        ],
+        "chance": 0.1,
+        "underwater": true
+      }
+    ]
+  }
 }

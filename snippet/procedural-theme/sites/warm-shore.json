@@ -1,0 +1,90 @@
+{
+  "name": "warm shore",
+  "materials": [
+    {
+      "role": "bone",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:polished_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:polished_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:polished_basalt",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab"
+      }
+    },
+    {
+      "role": "bone_worn",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_basalt"
+          },
+          {
+            "block": "minecraft:smooth_basalt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "tooth",
+      "block": "minecraft:smooth_basalt",
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab"
+      }
+    },
+    {
+      "role": "skin",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:cyan_terracotta"
+          }
+        ]
+      }
+    },
+    {
+      "role": "plank",
+      "block": "minecraft:warped_planks",
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:warped_slab",
+        "fence": "minecraft:warped_fence"
+      }
+    },
+    {
+      "role": "hull_two",
+      "block": "minecraft:warped_planks",
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:warped_slab"
+      }
+    }
+  ]
+}

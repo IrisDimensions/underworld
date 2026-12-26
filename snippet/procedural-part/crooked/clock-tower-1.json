@@ -514,7 +514,6 @@
             ]
           },
           {
-            "height": 2,
             "right": 12,
             "out": 5,
             "rows": [
@@ -525,7 +524,8 @@
               "#......#",
               " #....#",
               "  ##o#"
-            ]
+            ],
+            "height": 2
           },
           {
             "right": 12,
@@ -977,7 +977,6 @@
             ]
           },
           {
-            "height": 2,
             "right": 9,
             "out": 6,
             "rows": [
@@ -986,7 +985,8 @@
               "&....&",
               "&....&",
               "&&&&&&"
-            ]
+            ],
+            "height": 2
           },
           {
             "right": 9,
@@ -1009,12 +1009,12 @@
             ]
           },
           {
-            "height": 4,
             "right": 12,
             "out": 8,
             "rows": [
               "f"
-            ]
+            ],
+            "height": 4
           }
         ]
       }
@@ -1547,11 +1547,6 @@
             }
           },
           {
-            "symbol": "r",
-            "role": "rug",
-            "turn": 90
-          },
-          {
             "symbol": "^>v<",
             "role": "shelf"
           },
@@ -1663,6 +1658,137 @@
           {
             "symbol": "P",
             "role": "plants"
+          },
+          {
+            "symbol": "ÀÁÂÃ",
+            "fixture": {
+              "block": "minecraft:ladder[facing=south]"
+            }
+          },
+          {
+            "symbol": "g",
+            "role": "floor"
+          },
+          {
+            "symbol": "j",
+            "fixture": {
+              "block": "minecraft:orange_stained_glass"
+            }
+          },
+          {
+            "symbol": "k",
+            "fixture": {
+              "block": "minecraft:crafting_table"
+            }
+          },
+          {
+            "symbol": "o",
+            "fixture": {
+              "block": "minecraft:white_candle[candles=3,lit=true]"
+            }
+          },
+          {
+            "symbol": "q",
+            "role": "gear"
+          },
+          {
+            "symbol": "ÄÅÆÇ",
+            "fixture": {
+              "block": "minecraft:chest",
+              "loot": [
+                "crooked/attic"
+              ]
+            }
+          },
+          {
+            "symbol": "u",
+            "role": "cask"
+          },
+          {
+            "symbol": "ÈÉÊË",
+            "fixture": {
+              "block": "minecraft:skeleton_skull[rotation=0]"
+            }
+          },
+          {
+            "symbol": "x",
+            "fixture": {
+              "block": "minecraft:nether_bricks"
+            }
+          },
+          {
+            "symbol": "ÌÍÎÏ",
+            "fixture": {
+              "block": "minecraft:bell[attachment=ceiling]"
+            }
+          },
+          {
+            "symbol": "ÐÑÒÓ",
+            "fixture": {
+              "block": "minecraft:decorated_pot"
+            }
+          },
+          {
+            "symbol": "y",
+            "role": "trim",
+            "form": "WALL"
+          },
+          {
+            "symbol": "ÔÕÖØ",
+            "fixture": {
+              "block": "minecraft:chest",
+              "loot": [
+                "crooked/shop"
+              ]
+            }
+          },
+          {
+            "symbol": "ÙÚÛÜ",
+            "role": "rug"
+          },
+          {
+            "symbol": "z",
+            "role": "cloth"
+          },
+          {
+            "symbol": "A",
+            "role": "trim"
+          },
+          {
+            "symbol": "ÝÞßà",
+            "fixture": {
+              "block": "minecraft:red_wall_banner"
+            }
+          },
+          {
+            "symbol": "B",
+            "fixture": {
+              "block": "minecraft:yellow_candle[candles=3,lit=true]"
+            }
+          },
+          {
+            "symbol": "áâãä",
+            "role": "sconce"
+          },
+          {
+            "symbol": "C",
+            "fixture": {
+              "block": "minecraft:soul_lantern[hanging=true]"
+            }
+          },
+          {
+            "symbol": "D",
+            "role": "light"
+          },
+          {
+            "symbol": "E",
+            "fixture": {
+              "block": "minecraft:orange_candle[candles=4,lit=true]"
+            }
+          },
+          {
+            "symbol": "F",
+            "role": "hem"
           }
         ],
         "layers": [
@@ -1670,30 +1796,36 @@
             "rows": [
               "   ^",
               "     ↑↑↑",
-              "",
+              " ^^",
               "^",
-              "    →f←",
-              "",
-              "   rrr",
-              "   rrr   P",
-              "   rrr"
+              "   F→f←",
+              "   FÙF   z",
+              "   FÙF    A",
+              "   FÙF   P",
+              "   FFF uu",
+              " Ó u"
             ]
           },
           {
             "rows": [
               "   ^",
-              "",
-              "",
+              "  c",
+              " ^^",
               "^",
-              "     a"
+              "     a",
+              "         z",
+              "          È",
+              "",
+              "        u",
+              "   P"
             ]
           },
           {
             "out": 4,
             "rows": [
               "h",
-              "",
-              "",
+              "         Ù",
+              " à",
               "",
               "        c",
               "       c"
@@ -1708,11 +1840,48 @@
             ]
           },
           {
-            "height": 5,
+            "right": 3,
+            "out": 5,
+            "rows": [
+              "ä i"
+            ]
+          },
+          {
             "right": 5,
             "out": 5,
             "rows": [
               "i"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 5,
+            "rows": [
+              " i",
+              "C"
+            ]
+          },
+          {
+            "right": 5,
+            "out": 2,
+            "rows": [
+              "  ã",
+              "h",
+              "",
+              "i",
+              "      â",
+              "",
+              "  h"
+            ]
+          },
+          {
+            "right": 5,
+            "out": 5,
+            "rows": [
+              "i",
+              "",
+              "",
+              "  i"
             ]
           },
           {},
@@ -1730,8 +1899,11 @@
           },
           {
             "right": 7,
-            "out": 5,
+            "out": 2,
             "rows": [
+              "   á",
+              "",
+              "",
               "     l",
               "     s",
               "w   w"
@@ -1744,48 +1916,67 @@
               "c"
             ]
           },
-          {},
+          {
+            "right": 13,
+            "out": 5,
+            "rows": [
+              "ã"
+            ]
+          },
           {
             "right": 9,
             "out": 5,
             "rows": [
-              "h"
+              "h",
+              "",
+              " h"
             ]
           },
           {
-            "height": 5,
             "right": 9,
             "out": 5,
             "rows": [
-              "i"
-            ]
+              "i",
+              "",
+              " i"
+            ],
+            "height": 5
           },
           {},
-          {
-            "right": 10,
-            "out": 5,
-            "rows": [
-              " rrr",
-              "↑rmrf",
-              "fvp"
-            ]
-          },
           {
             "right": 10,
             "out": 6,
             "rows": [
-              "    n",
-              "dv"
+              "↑ m f",
+              "fvpu"
             ]
           },
           {
             "right": 9,
             "out": 4,
             "rows": [
+              "ä",
+              "",
+              "     n",
+              " dv D"
+            ]
+          },
+          {
+            "right": 9,
+            "out": 3,
+            "rows": [
+              "   ä",
               "c"
             ]
           },
-          {},
+          {
+            "right": 9,
+            "out": 5,
+            "rows": [
+              "     á",
+              "ã"
+            ]
+          },
           {
             "right": 12,
             "out": 5,
@@ -1794,83 +1985,282 @@
             ]
           },
           {
-            "height": 6,
             "right": 12,
             "out": 5,
             "rows": [
+              "i"
+            ],
+            "height": 3
+          },
+          {
+            "right": 7,
+            "out": 4,
+            "rows": [
+              "      h",
+              "ã    i",
+              "",
+              "",
+              "   h"
+            ]
+          },
+          {
+            "right": 10,
+            "out": 5,
+            "rows": [
+              "  i",
+              "",
+              "",
+              "i"
+            ]
+          },
+          {
+            "right": 10,
+            "out": 2,
+            "rows": [
+              "â",
+              "",
+              "",
+              "  i",
+              "",
+              "",
               "i"
             ]
           },
           {},
           {
-            "right": 8,
+            "right": 4,
             "out": 1,
             "rows": [
-              "⇑",
-              "",
-              "",
-              "b   ⇒",
-              "    ⇒"
+              "qx D⇑  xq",
+              "f       k",
+              "←       u",
+              " y  b   ⇒",
+              "        ⇒",
+              " FFFFF z",
+              " FÙÙÙF  Õ",
+              " FFFvy  >",
+              "Â ↓    u>"
             ]
           },
           {
-            "right": 8,
+            "right": 4,
             "out": 1,
             "rows": [
-              "⇑",
+              "qq j⇑j qq",
+              "o",
+              "        o",
+              "jy      ⇒",
+              "j       ⇒",
+              "j      zj",
               "",
-              "",
-              "    ⇒",
-              "    ⇒"
+              "    vy",
+              "Â  jjj P"
             ]
           },
           {
-            "right": 12,
-            "out": 9,
+            "right": 4,
+            "out": 1,
             "rows": [
-              "c"
+              "x jjjjjáx",
+              "",
+              "j       j",
+              "jq      j",
+              "j       j",
+              "j      Új",
+              "j       j",
+              "     q",
+              "Âßjjjjj c"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 1,
+            "rows": [
+              "E jjjjjjj",
+              "j        j",
+              "j        j",
+              "j        j",
+              "j   ii   j",
+              "j    i  hj",
+              "j        j",
+              "j     E  j",
+              " Âjjjjjjj"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 1,
+            "rows": [
+              "  jjjjjjj",
+              "j        j",
+              "j        j",
+              "jh   h   j",
+              "j   ii   j",
+              "j    i  ij",
+              "j        j",
+              "j        j",
+              " Âjjjjjjjh"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 1,
+            "rows": [
+              "  jjjjjjj",
+              "j        j",
+              "j    h   j",
+              "ji   i   j",
+              "j   ii   j",
+              "j    i  ij",
+              "j        j",
+              "j   h    j",
+              " Âjjjjjjji"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 1,
+            "rows": [
+              "   jjjjj",
+              "         â",
+              "j    i   j",
+              "ji   i   j",
+              "j   ii   j",
+              "j    i  ij",
+              "j        j",
+              "h   i",
+              " Â jjjjj i"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 1,
+            "rows": [
+              "   ájjjh",
+              "",
+              "     i",
+              "ji   i   j",
+              "j   ii   j",
+              "j    i  ij",
+              "         h",
+              "i   i",
+              " Â  jjj  i"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 1,
+            "rows": [
+              "gggggggggg",
+              "gggggggggg",
+              "gggggggggg",
+              "gggggggggg",
+              "gggggggggg",
+              "gggggggggg",
+              "gggggggggg",
+              "gggggggggg",
+              "gÂgggggggg"
+            ]
+          },
+          {
+            "right": 2,
+            "rows": [
+              "Ó qx     ↑ Ð",
+              "",
+              "u  ↑",
+              "u  f       u",
+              "   ↓       Å",
+              "<        ÙÙ",
+              "←        ÙÙu",
+              "f        ÙÙu",
+              "u          >",
+              "u          f",
+              "u          k"
+            ]
+          },
+          {
+            "right": 2,
+            "rows": [
+              "  x",
+              "",
+              "u",
+              "   B       É",
+              "",
+              "<",
+              "",
+              "o          u",
+              "P          >",
+              "u          o",
+              "           q"
+            ]
+          },
+          {
+            "right": 9,
+            "out": 1,
+            "rows": [
+              "h",
+              "  i",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "h"
             ]
           },
           {
             "right": 7,
-            "out": 5,
+            "out": 2,
             "rows": [
+              "    i",
+              "",
+              " h",
+              "hh",
+              " h",
+              "",
+              "  i"
+            ]
+          },
+          {
+            "right": 5,
+            "out": 2,
+            "rows": [
+              "      i",
+              "",
+              "   i",
+              "  ii",
+              "   i",
+              "i    Ì",
+              "    i"
+            ]
+          },
+          {
+            "right": 5,
+            "out": 4,
+            "rows": [
+              "   i",
+              "  ii",
+              "   i",
+              "i    i"
+            ],
+            "height": 2
+          },
+          {
+            "right": 7,
+            "out": 4,
+            "rows": [
+              " i",
               "ii",
               " i"
-            ]
+            ],
+            "height": 2
           },
           {
             "right": 7,
             "out": 4,
             "rows": [
-              " h",
-              "ii",
               " i",
-              "",
-              "",
-              "     h"
-            ]
-          },
-          {
-            "height": 7,
-            "right": 7,
-            "out": 4,
-            "rows": [
-              " i",
-              "ii",
-              " i",
-              "",
-              "",
-              "     i"
-            ]
-          },
-          {
-            "height": 7,
-            "right": 7,
-            "out": 4,
-            "rows": [
-              " i",
-              "ii",
+              "iii",
               " i"
             ]
           },

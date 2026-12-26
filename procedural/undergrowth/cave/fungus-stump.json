@@ -1,0 +1,115 @@
+{
+  "variants": 12,
+  "seed": 5061,
+  "joined": true,
+  "params": [
+    {
+      "name": "girth",
+      "value": [
+        1.5,
+        2.4
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "log",
+      "block": "minecraft:warped_hyphae"
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:shroomlight",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "stalk",
+      "block": "minecraft:warped_stem"
+    },
+    {
+      "role": "cap",
+      "block": "minecraft:warped_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:shroomlight",
+          "face": "UP",
+          "chance": 0.12
+        }
+      ]
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/jagged-stump",
+    {
+      "offset": {
+        "y": 0.5
+      },
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [
+          1,
+          3
+        ],
+        "radius": [
+          0.8,
+          1.6
+        ],
+        "part": {
+          "role": "stalk",
+          "stem": {
+            "length": [
+              2,
+              4.6
+            ],
+            "lean": [
+              0,
+              20
+            ]
+          },
+          "children": [
+            {
+              "role": "cap",
+              "blob": {
+                "radius": [
+                  1.3,
+                  2.3
+                ],
+                "height": 1,
+                "depth": 0
+              },
+              "mode": "FILL"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:warped_fungus",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.14
+    },
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "cap"
+      ],
+      "at": "BELOW",
+      "chance": 0.1
+    }
+  ]
+}

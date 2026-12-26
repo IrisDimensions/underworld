@@ -49,7 +49,121 @@
       ]
     }
   ],
-  "objects": [],
+  "objects": [
+    {
+      "place": [
+        "procedural/shipwrecks/sunken-longship",
+        "procedural/shipwrecks/sunken-whaler",
+        "procedural/shipwrecks/sunken-cog"
+      ],
+      "chance": 0.0018,
+      "separation": 128,
+      "onwater": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 6
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/cold-town"
+      ],
+      "chance": 0.0009,
+      "separation": 128,
+      "onwater": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 4
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "place": [
+        "procedural/sunken-ruins/cold-hamlet"
+      ],
+      "chance": 0.0017,
+      "separation": 128,
+      "onwater": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 5
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
   "seaLayers": [
     {
       "minHeight": 1,
@@ -97,7 +211,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#141111",
-      "fogColor": "#685F70",
+      "fogColor": "#595D80",
       "waterColor": "#C55126",
       "waterFogColor": "#5B2B18",
       "grassColor": "#61544F",

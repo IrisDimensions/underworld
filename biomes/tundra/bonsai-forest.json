@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10161B",
-      "fogColor": "#1B4745",
+      "fogColor": "#29534D",
       "waterColor": "#639F9F",
       "waterFogColor": "#23383F",
       "grassColor": "#6A7D7F",
@@ -61,54 +61,166 @@
     "snippet/biome-palette/soul/soul-soil-2-4",
     "snippet/biome-palette/soul/basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/soul/camp-c0-00375",
-    "snippet/object-placer/soul/bonsai-med-c0-8",
-    "snippet/object-placer/soul/stoneclutt-c0-32",
-    "snippet/object-placer/soul/tredwoodsmol-c0-75",
-    "snippet/object-placer/soul/spruceclutt-c0-35",
-    "snippet/object-placer/soul/tredwoodbee-c0-01",
-    "snippet/object-placer/soul/boulder-c0-035",
-    "snippet/object-placer/soul/stump-paint-c0-075"
-  ],
   "decorators": [
-    "snippet/decorator/shared/blackstone-buttons-c0-003",
-    "snippet/decorator/soul/soul-fire-roots-c0-001425",
-    "snippet/decorator/soul/soul-fire-c0-0003",
     {
-      "chance": 0.000435,
+      "chance": 0.42,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
       "palette": [
         {
-          "block": "minecraft:soul_fire"
+          "block": "minecraft:nether_sprouts",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:warped_fungus"
+        }
+      ]
+    },
+    {
+      "chance": 0.27,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.35
+      },
+      "palette": [
+        {
+          "block": "minecraft:warped_roots",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "east"
+          }
+        },
+        {
+          "block": "minecraft:polished_blackstone_button",
+          "data": {
+            "face": "floor",
+            "powered": false,
+            "facing": "south"
+          }
         }
       ]
     },
     {
       "chance": 0.003,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
       "palette": [
         {
           "block": "minecraft:soul_fire"
         }
       ]
     },
-    {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:nether_sprouts"
-        }
-      ]
-    },
-    {
-      "chance": 0.005,
-      "palette": [
-        {
-          "block": "minecraft:crimson_roots"
-        }
-      ]
-    },
-    "snippet/decorator/soul/bush",
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448"
+  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/cloud-pine"
+        ],
+        "chance": 0.8,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/cascade-pine"
+        ],
+        "chance": 0.35,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/rock-pine"
+        ],
+        "chance": 0.4,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/slate-shelves"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/river-stones"
+        ],
+        "chance": 0.1
+      },
+      {
+        "place": [
+          "procedural/ground/moss-bed"
+        ],
+        "chance": 0.25,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/woodland-lean-to"
+        ],
+        "chance": 0.004,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

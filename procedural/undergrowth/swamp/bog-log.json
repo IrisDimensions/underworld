@@ -1,0 +1,77 @@
+{
+  "variants": 12,
+  "seed": 4451,
+  "joined": true,
+  "sink": 0.3,
+  "params": [
+    {
+      "name": "long",
+      "value": [
+        9,
+        16
+      ]
+    },
+    {
+      "name": "thick",
+      "value": [
+        1.1,
+        1.75
+      ]
+    },
+    {
+      "name": "hollow",
+      "value": [
+        0,
+        1
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "log",
+      "block": "minecraft:warped_stem",
+      "rules": [
+        {
+          "block": "minecraft:warped_wart_block",
+          "face": "UP",
+          "chance": 0.2,
+          "pattern": "PATCHES"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/fallen-trunk"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:warped_fungus",
+      "on": [
+        "log"
+      ],
+      "at": "ABOVE",
+      "chance": 0.12,
+      "max": 5
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.14
+    }
+  ]
+}

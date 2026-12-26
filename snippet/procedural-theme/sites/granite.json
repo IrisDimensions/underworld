@@ -59,11 +59,21 @@
             "weight": 2
           }
         ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall"
       }
     },
     {
       "role": "trim",
-      "block": "minecraft:polished_blackstone"
+      "block": "minecraft:polished_blackstone",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall"
+      }
     },
     {
       "role": "slab",
@@ -111,11 +121,11 @@
     },
     {
       "role": "light",
-      "block": "minecraft:lantern"
+      "block": "minecraft:soul_lantern"
     },
     {
       "role": "fire",
-      "block": "minecraft:campfire[lit=true]"
+      "block": "minecraft:soul_campfire[lit=true]"
     },
     {
       "role": "growth",

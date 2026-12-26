@@ -21,29 +21,61 @@
     "snippet/biome-palette/warped/netherrack-2-4",
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/warped/darkoak-c0-7",
-    "snippet/object-placer/warped/willow-paint-c0-2",
-    "snippet/object-placer/warped/boulder-c0-135",
-    "snippet/object-placer/warped/oakclutt-c0-17",
-    "snippet/object-placer/warped/stump-paint-c0-08",
-    "snippet/object-placer/warped/genericgrave-c0-00005"
-  ],
   "decorators": [
     {
-      "chance": 0.01,
+      "chance": 0.35,
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:warped_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:warped_roots",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:warped_fungus"
+        },
+        {
+          "block": "minecraft:air"
+        }
+      ]
+    },
+    {
+      "chance": 0.1,
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
         }
       ]
     },
-    "snippet/decorator/warped/warped-crimson-fungus-c0-0002",
     {
-      "chance": 0.45,
+      "chance": 0.012,
+      "stackMin": 1,
+      "stackMax": 4,
       "palette": [
         {
-          "block": "minecraft:nether_sprouts"
+          "block": "minecraft:twisting_vines"
         }
       ]
     },
@@ -86,7 +118,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#041B20",
-      "fogColor": "#1A051A",
+      "fogColor": "#2A0D1C",
       "waterColor": "#31A79D",
       "waterFogColor": "#0D5455",
       "grassColor": "#1E8078",
@@ -97,5 +129,98 @@
       }
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp18-nowhere-crack416"
+  "terrain3D": "snippet/terrain-3d/hilly/amp18-nowhere-crack416",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/swamp/curtain-willow"
+        ],
+        "chance": 0.35,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/young-curtain-willow"
+        ],
+        "chance": 0.5,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/sunken-willow"
+        ],
+        "chance": 0.12,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/sallow"
+        ],
+        "chance": 0.15,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/root-gripped-boulder"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/rotten-stump"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/old-grave"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

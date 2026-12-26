@@ -1,0 +1,413 @@
+{
+  "variants": 4,
+  "seed": 8657,
+  "themes": [
+    "snippet/procedural-theme/mansion/wine",
+    "snippet/procedural-theme/mansion/moss",
+    "snippet/procedural-theme/mansion/ash"
+  ],
+  "materials": [
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks"
+          },
+          {
+            "block": "minecraft:chiseled_nether_bricks"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_planks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:stripped_crimson_hyphae",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:red_nether_bricks"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab",
+        "fence": "minecraft:crimson_fence",
+        "door": "minecraft:crimson_door",
+        "trapdoor": "minecraft:crimson_trapdoor",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab",
+        "fence": "minecraft:crimson_fence",
+        "door": "minecraft:crimson_door",
+        "trapdoor": "minecraft:crimson_trapdoor",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "beam",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "bark",
+      "block": "minecraft:crimson_hyphae"
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 6
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks"
+          },
+          {
+            "block": "minecraft:polished_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_blackstone",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall"
+      }
+    },
+    {
+      "role": "panel",
+      "block": "minecraft:crimson_planks",
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab",
+        "fence": "minecraft:crimson_fence",
+        "door": "minecraft:crimson_door",
+        "trapdoor": "minecraft:crimson_trapdoor",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "frieze",
+      "block": "minecraft:stripped_crimson_hyphae"
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:polished_blackstone_bricks",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "floor2",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "parquet",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "pave",
+      "block": "minecraft:polished_blackstone",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall"
+      }
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks",
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab",
+        "fence": "minecraft:crimson_fence",
+        "door": "minecraft:crimson_door",
+        "trapdoor": "minecraft:crimson_trapdoor",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks",
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab",
+        "fence": "minecraft:crimson_fence",
+        "door": "minecraft:crimson_door",
+        "trapdoor": "minecraft:crimson_trapdoor",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks",
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab",
+        "fence": "minecraft:crimson_fence",
+        "door": "minecraft:crimson_door",
+        "trapdoor": "minecraft:crimson_trapdoor",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "paper",
+      "block": "minecraft:red_terracotta"
+    },
+    {
+      "role": "paper2",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "paper3",
+      "block": "minecraft:stripped_crimson_hyphae"
+    },
+    {
+      "role": "paper4",
+      "block": "minecraft:black_terracotta"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:red_wool"
+    },
+    {
+      "role": "cloth2",
+      "block": "minecraft:black_wool"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:red_carpet"
+    },
+    {
+      "role": "rug2",
+      "block": "minecraft:black_carpet"
+    },
+    {
+      "role": "wall_flag",
+      "block": "minecraft:red_wall_banner[facing=south]"
+    },
+    {
+      "role": "glass",
+      "block": "minecraft:orange_stained_glass"
+    },
+    {
+      "role": "glass2",
+      "block": "minecraft:red_stained_glass"
+    },
+    {
+      "role": "pupil",
+      "block": "minecraft:coal_block"
+    },
+    {
+      "role": "gold",
+      "block": "minecraft:waxed_chiseled_copper"
+    },
+    {
+      "role": "gilt",
+      "block": "minecraft:gilded_blackstone"
+    },
+    {
+      "role": "horn",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "crest",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "role": "bars",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "role": "brick",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:nether_bricks"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab",
+        "wall": "minecraft:red_nether_brick_wall"
+      }
+    },
+    {
+      "role": "pipe",
+      "block": "minecraft:chiseled_nether_bricks"
+    },
+    {
+      "role": "skin",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall"
+      }
+    },
+    {
+      "role": "log_pile",
+      "block": "minecraft:crimson_stem[axis=x]"
+    },
+    {
+      "role": "leaf",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:crimson_shelf[facing=south]"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:lantern"
+    },
+    {
+      "role": "hung_light",
+      "block": "minecraft:lantern[hanging=true]"
+    },
+    {
+      "role": "wall_light",
+      "block": "minecraft:wall_torch[facing=south]"
+    },
+    {
+      "role": "cellar",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_bricks"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "cobble",
+      "block": "minecraft:blackstone",
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "hedge",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "earth",
+      "block": "minecraft:crimson_nylium"
+    },
+    {
+      "role": "climber",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "tuft",
+      "block": "minecraft:air"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": "snippet/procedural-part/mansion/mansion-gate-1"
+        },
+        {
+          "part": "snippet/procedural-part/mansion/mansion-gate-2"
+        }
+      ]
+    }
+  ]
+}

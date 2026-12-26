@@ -33,39 +33,9 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "place": [
-        "underworld/basalt/trees/jungle/lgeneric1",
-        "underworld/basalt/trees/jungle/lgeneric2",
-        "underworld/basalt/trees/jungle/lgeneric3",
-        "underworld/basalt/trees/jungle/lgeneric4",
-        "underworld/basalt/trees/jungle/lgeneric5",
-        "underworld/basalt/trees/jungle/lgeneric7",
-        "underworld/basalt/trees/jungle/lgeneric8",
-        "underworld/basalt/trees/jungle/lgeneric9"
-      ],
-      "chance": 0.24,
-      "density": 3,
-      "edit": [
-        "snippet/object-block-replacer/shared/crimson-stem-to-crimson-hyphae"
-      ],
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": 0,
-          "max": 270
-        }
-      },
-      "translate": {
-        "y": -3
-      }
-    }
-  ],
   "decorators": [
     {
+      "chance": 0.004,
       "palette": [
         {
           "block": "minecraft:magma_block"
@@ -73,38 +43,16 @@
       ]
     },
     {
+      "chance": 0.02,
       "palette": [
         {
-          "block": "minecraft:magma_block"
+          "block": "minecraft:crimson_button[face=floor]"
         }
       ]
     },
     {
-      "palette": [
-        {
-          "block": "minecraft:magma_block"
-        }
-      ]
-    },
-    {
-      "chance": 0.01,
-      "palette": [
-        {
-          "data": {
-            "face": "floor",
-            "powered": false,
-            "facing": "east"
-          },
-          "block": "minecraft:crimson_button"
-        },
-        {
-          "block": "minecraft:air"
-        }
-      ]
-    },
-    {
-      "partOf": "SHORE_LINE",
       "chance": 0.29,
+      "partOf": "SHORE_LINE",
       "stackMin": 1,
       "stackMax": 4,
       "palette": [
@@ -113,7 +61,38 @@
         }
       ]
     },
-    "snippet/decorator/basalt/firefly-bush",
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:fire"
+        }
+      ]
+    },
+    {
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:fire"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 12
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "palette": [
+        {
+          "block": "minecraft:basalt"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "customDerivitives": [
@@ -123,7 +102,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#181514",
-      "fogColor": "#685F70",
+      "fogColor": "#5C5B4E",
       "waterColor": "#A6511D",
       "waterFogColor": "#5D2514",
       "grassColor": "#5C504C",
@@ -133,5 +112,79 @@
         "rarity": 45
       }
     }
-  ]
+  ],
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/mild-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/swamp/shore-alder"
+        ],
+        "chance": 0.24,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/shore/driftwood"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/cracked-mud"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/bog-stones"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

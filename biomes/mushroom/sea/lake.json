@@ -51,114 +51,80 @@
   ],
   "objects": [
     {
-      "chance": 0.08,
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
       "place": [
-        "underworld/basalt/trees/mushroom/mushclut1",
-        "underworld/basalt/trees/mushroom/mushclut2",
-        "underworld/basalt/trees/mushroom/mushclut3",
-        "underworld/basalt/trees/mushroom/mushclut4",
-        "underworld/basalt/trees/mushroom/mushclut5",
-        "underworld/basalt/trees/mushroom/mushclut6",
-        "underworld/basalt/trees/mushroom/mushclut7",
-        "underworld/basalt/trees/mushroom/mushclut8",
-        "underworld/basalt/trees/mushroom/mushclut9",
-        "underworld/basalt/trees/mushroom/mushclut10"
+        "procedural/shipwrecks/sunken-cog",
+        "procedural/shipwrecks/sunken-galleon",
+        "procedural/shipwrecks/sunken-whaler"
       ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
+      "chance": 0.0018,
+      "separation": 128,
+      "onwater": true,
+      "rotation": {
+        "enabled": true,
+        "yAxis": {
+          "enabled": true,
+          "max": 360,
+          "min": 0,
+          "interval": 90
+        }
+      },
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 6
+      },
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
+      ]
     },
     {
-      "chance": 0.08,
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
       "place": [
-        "underworld/basalt/trees/mushroom/mushclut1",
-        "underworld/basalt/trees/mushroom/mushclut2",
-        "underworld/basalt/trees/mushroom/mushclut3",
-        "underworld/basalt/trees/mushroom/mushclut4",
-        "underworld/basalt/trees/mushroom/mushclut5",
-        "underworld/basalt/trees/mushroom/mushclut6",
-        "underworld/basalt/trees/mushroom/mushclut7",
-        "underworld/basalt/trees/mushroom/mushclut8",
-        "underworld/basalt/trees/mushroom/mushclut9",
-        "underworld/basalt/trees/mushroom/mushclut10"
+        "procedural/sunken-ruins/cold-hamlet"
       ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    {
-      "chance": 0.025,
-      "density": 1,
+      "chance": 0.0017,
+      "separation": 128,
+      "onwater": true,
       "rotation": {
+        "enabled": true,
         "yAxis": {
+          "enabled": true,
+          "max": 360,
           "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+          "interval": 90
+        }
       },
-      "place": [
-        "underworld/basalt/trees/mushroom/smolshroom1",
-        "underworld/basalt/trees/mushroom/smolshroom2",
-        "underworld/basalt/trees/mushroom/smolshroom3",
-        "underworld/basalt/trees/mushroom/smolshroom4",
-        "underworld/basalt/trees/mushroom/smolshroom5"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    {
-      "chance": 0.1,
-      "density": 1,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+      "mirror": "RANDOM",
+      "slopeCondition": {
+        "maximumSlope": 5
       },
-      "place": [
-        "underworld/basalt/trees/mushroom/smolshroom1",
-        "underworld/basalt/trees/mushroom/smolshroom2",
-        "underworld/basalt/trees/mushroom/smolshroom3",
-        "underworld/basalt/trees/mushroom/smolshroom4",
-        "underworld/basalt/trees/mushroom/smolshroom5"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
+      "edit": [
+        {
+          "find": [
+            {
+              "block": "minecraft:structure_void"
+            }
+          ],
+          "replace": {
+            "palette": [
+              {
+                "block": "minecraft:void_air"
+              }
+            ]
+          }
+        }
+      ]
     }
   ],
   "decorators": [
@@ -170,7 +136,24 @@
           "block": "minecraft:crimson_fungus"
         },
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:brown_mushroom"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:dead_brain_coral",
+          "data": {
+            "waterlogged": false
+          }
+        },
+        {
+          "block": "minecraft:dead_horn_coral",
+          "data": {
+            "waterlogged": false
+          }
         }
       ]
     },
@@ -203,7 +186,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#161212",
-      "fogColor": "#685F70",
+      "fogColor": "#68587C",
       "waterColor": "#CD692E",
       "waterFogColor": "#59261C",
       "grassColor": "#605550",
@@ -213,5 +196,43 @@
         "rarity": 45
       }
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mushroom/sea-bell"
+        ],
+        "chance": 0.35,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "underwater": true
+      },
+      {
+        "place": [
+          "procedural/rocks/seabed/seabed-stones"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "underwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

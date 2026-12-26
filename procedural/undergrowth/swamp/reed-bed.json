@@ -1,0 +1,116 @@
+{
+  "variants": 12,
+  "seed": 4411,
+  "params": [
+    {
+      "name": "tall",
+      "value": [
+        2.6,
+        5.5
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "reed",
+      "block": "minecraft:twisting_vines_plant",
+      "rules": [
+        {
+          "block": "minecraft:twisting_vines[age=25]",
+          "along": {
+            "from": 0.85,
+            "to": 1
+          }
+        }
+      ]
+    },
+    {
+      "role": "mud",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_nylium",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "mud",
+      "offset": {
+        "y": -1
+      },
+      "blob": {
+        "radius": [
+          4,
+          6
+        ],
+        "height": 0,
+        "depth": 0,
+        "roughness": 0.4,
+        "stretchX": [
+          0.7,
+          1.3
+        ]
+      }
+    },
+    {
+      "cluster": {
+        "layout": "GOLDEN",
+        "count": [
+          34,
+          58
+        ],
+        "radius": [
+          3.6,
+          5.4
+        ],
+        "part": {
+          "role": "reed",
+          "stem": {
+            "length": {
+              "param": "tall",
+              "times": [
+                0.6,
+                1.15
+              ]
+            },
+            "radius": 0.5,
+            "lean": 0
+          }
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 2
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.2
+    }
+  ]
+}

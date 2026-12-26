@@ -1,0 +1,68 @@
+{
+  "variants": 10,
+  "seed": 4431,
+  "joined": true,
+  "params": [
+    {
+      "name": "lift",
+      "value": [
+        2.6,
+        4.4
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:warped_hyphae"
+    },
+    {
+      "role": "root",
+      "block": "minecraft:warped_hyphae"
+    },
+    {
+      "role": "leaves",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 7
+          },
+          {
+            "block": "minecraft:shroomlight",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/stilt-bush"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "leaves"
+      ],
+      "at": "BELOW",
+      "length": 1,
+      "chance": 0.14
+    },
+    {
+      "block": "minecraft:nether_sprouts",
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.2
+    },
+    {
+      "block": "minecraft:warped_fungus",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.05
+    }
+  ]
+}

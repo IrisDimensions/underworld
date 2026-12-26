@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#11191D",
-      "fogColor": "#1B4745",
+      "fogColor": "#23473A",
       "waterColor": "#57828A",
       "waterFogColor": "#22393D",
       "grassColor": "#6D8487",
@@ -39,24 +39,25 @@
   "wall": "snippet/biome-palette/soul/wall-basalt",
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
       "style": {
-        "style": "NOWHERE"
+        "style": "SIMPLEX",
+        "zoom": 0.6
       },
-      "zoom": 0.5,
+      "zoom": 0.8,
       "palette": [
         {
-          "weight": 3,
-          "block": "minecraft:soul_soil"
+          "block": "minecraft:soul_sand",
+          "weight": 4
         },
         {
-          "block": "minecraft:soul_soil"
+          "block": "minecraft:soul_soil",
+          "weight": 7
         },
         {
-          "block": "minecraft:soul_soil"
-        },
-        {
-          "weight": 4,
-          "block": "minecraft:soul_soil"
+          "block": "minecraft:warped_nylium",
+          "weight": 3
         }
       ]
     },
@@ -81,119 +82,77 @@
     },
     "snippet/biome-palette/soul/basalt-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.4,
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/trees/oak/dead1",
-        "underworld/soul/trees/oak/dead2",
-        "underworld/soul/trees/oak/dead3",
-        "underworld/soul/trees/oak/dead4",
-        "underworld/soul/trees/oak/dead5",
-        "underworld/soul/trees/oak/dead6"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
-    },
-    {
-      "chance": 0.4,
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/clutter/shrub1",
-        "underworld/soul/clutter/shrub2",
-        "underworld/soul/clutter/shrub3",
-        "underworld/soul/clutter/shrub4",
-        "underworld/soul/clutter/shrub5",
-        "underworld/soul/clutter/shrub6"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
-    },
-    {
-      "chance": 0.2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/clutter/stone1",
-        "underworld/soul/clutter/stone2",
-        "underworld/soul/clutter/stone3",
-        "underworld/soul/clutter/stone4",
-        "underworld/soul/clutter/stone5",
-        "underworld/soul/clutter/stone6",
-        "underworld/soul/clutter/stone7"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.005,
+      "chance": 0.34,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:warped_fungus"
+          "block": "minecraft:warped_roots",
+          "weight": 4
         },
         {
           "block": "minecraft:warped_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.13,
-      "palette": [
-        {
-          "block": "minecraft:nether_sprouts"
         },
-        {
-          "block": "minecraft:nether_sprouts"
-        }
-      ]
-    },
-    {
-      "chance": 0.0975,
-      "palette": [
         {
           "block": "minecraft:nether_sprouts",
-          "weight": 10
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "chance": 0.08,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
         },
         {
-          "block": "minecraft:soul_fire",
+          "block": "minecraft:soul_sand"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:soul_fire"
+        },
+        {
+          "block": "minecraft:air",
           "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.015,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "stackMin": 1,
+      "stackMax": 3,
+      "palette": [
+        {
+          "block": "minecraft:twisting_vines"
         }
       ]
     },
@@ -201,5 +160,95 @@
   ],
   "terrain3D": {
     "enabled": false
+  },
+  "structures": [
+    {
+      "placementId": "generated-jungle-pyramids",
+      "structures": [
+        "generated/jungle-pyramid/dark-jungle-pyramid",
+        "generated/jungle-pyramid/jungle-pyramid",
+        "generated/jungle-pyramid/painted-jungle-pyramid"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 28,
+      "separation": 12,
+      "salt": 7333
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/vanilla/prop-root-mangrove"
+        ],
+        "chance": 0.7,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/vanilla/tall-mangrove"
+        ],
+        "chance": 0.5,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/vanilla/young-mangrove"
+        ],
+        "chance": 0.7,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/mangrove-stilts"
+        ],
+        "chance": 0.4
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/cypress-knees"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/reed-bed"
+        ],
+        "chance": 0.15
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/bog-stones"
+        ],
+        "chance": 0.06
+      }
+    ]
   }
 }

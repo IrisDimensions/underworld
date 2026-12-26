@@ -1,0 +1,464 @@
+{
+  "name": "ashen",
+  "materials": [
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall",
+        "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:tuff_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:polished_tuff",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:gilded_blackstone",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:tuff_brick_stairs",
+        "slab": "minecraft:tuff_brick_slab",
+        "wall": "minecraft:tuff_brick_wall"
+      }
+    },
+    {
+      "role": "upper",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall",
+        "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "gable",
+      "block": "minecraft:pale_oak_planks",
+      "forms": {
+        "stairs": "minecraft:pale_oak_stairs",
+        "slab": "minecraft:pale_oak_slab",
+        "wall": "minecraft:tuff_wall",
+        "fence": "minecraft:pale_oak_fence"
+      }
+    },
+    {
+      "role": "inner",
+      "block": "minecraft:polished_blackstone_bricks",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall",
+        "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "masonry",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:tuff_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:tuff_brick_stairs",
+        "slab": "minecraft:tuff_brick_slab",
+        "wall": "minecraft:tuff_brick_wall"
+      }
+    },
+    {
+      "role": "masonry-trim",
+      "block": "minecraft:polished_blackstone",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:crimson_fence",
+        "button": "minecraft:polished_blackstone_button",
+        "pressurePlate": "minecraft:polished_blackstone_pressure_plate"
+      }
+    },
+    {
+      "role": "masonry-floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall",
+        "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_blackstone",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:crimson_fence",
+        "button": "minecraft:polished_blackstone_button",
+        "pressurePlate": "minecraft:polished_blackstone_pressure_plate"
+      }
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:crimson_fence",
+        "button": "minecraft:polished_blackstone_button",
+        "pressurePlate": "minecraft:polished_blackstone_pressure_plate"
+      }
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:stripped_pale_oak_log",
+      "forms": {
+        "stairs": "minecraft:pale_oak_stairs",
+        "slab": "minecraft:pale_oak_slab",
+        "wall": "minecraft:tuff_wall",
+        "fence": "minecraft:pale_oak_fence"
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:crimson_fence",
+        "button": "minecraft:polished_blackstone_button",
+        "pressurePlate": "minecraft:polished_blackstone_pressure_plate"
+      }
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:polished_blackstone_bricks",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall",
+        "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:light_gray_terracotta",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:light_gray_wool",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:white_terracotta",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:pale_oak_stairs",
+        "slab": "minecraft:pale_oak_slab",
+        "wall": "minecraft:diorite_wall"
+      }
+    },
+    {
+      "role": "crest",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:gray_wool",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:gray_terracotta",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:tuff_wall",
+        "fence": "minecraft:pale_oak_fence"
+      }
+    },
+    {
+      "role": "gold",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:gold_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:raw_gold_block",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:waxed_cut_copper_stairs",
+        "slab": "minecraft:waxed_cut_copper_slab",
+        "wall": "minecraft:blackstone_wall",
+        "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "tusk",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:dead_brain_coral_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:tuff",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "wall": "minecraft:andesite_wall",
+        "slab": "minecraft:andesite_slab",
+        "stairs": "minecraft:andesite_stairs",
+        "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "window",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:white_stained_glass",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:light_gray_stained_glass",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "shutter",
+      "block": "minecraft:crimson_planks",
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:crimson_fence",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks",
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:crimson_fence",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks",
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:crimson_fence",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks",
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:crimson_fence",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "finial",
+      "block": "minecraft:gold_block",
+      "forms": {
+        "fence": "minecraft:crimson_fence",
+        "wall": "minecraft:red_nether_brick_wall"
+      }
+    },
+    {
+      "role": "chimney",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall",
+        "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "cloth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:light_gray_wool",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:white_wool",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ]
+}

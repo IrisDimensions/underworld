@@ -73,19 +73,19 @@
     },
     {
       "role": "light",
-      "block": "minecraft:lantern"
+      "block": "minecraft:soul_lantern"
     },
     {
       "role": "lamp",
-      "block": "minecraft:lantern[hanging=true]"
+      "block": "minecraft:soul_lantern[hanging=true]"
     },
     {
       "role": "glow",
-      "block": "minecraft:shroomlight"
+      "block": "minecraft:magma_block"
     },
     {
       "role": "star",
-      "block": "minecraft:shroomlight"
+      "block": "minecraft:waxed_exposed_copper_bulb[lit=true]"
     },
     {
       "role": "foundation",
@@ -2393,7 +2393,7 @@
           "up": 5,
           "out": 3,
           "fixture": {
-            "block": "minecraft:iron_chain"
+            "block": "minecraft:iron_chain[axis=y]"
           }
         },
         {
@@ -2413,6 +2413,103 @@
           "out": 2,
           "fixture": {
             "block": "minecraft:gilded_blackstone"
+          }
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "right": -3,
+          "up": 3,
+          "out": -3,
+          "fixture": {
+            "block": "minecraft:soul_wall_torch[facing=south]"
+          }
+        },
+        {
+          "right": 3,
+          "up": 3,
+          "out": -3,
+          "fixture": {
+            "block": "minecraft:soul_wall_torch[facing=south]"
+          }
+        },
+        {
+          "right": -2,
+          "out": -5,
+          "role": "steps",
+          "form": "STAIRS"
+        },
+        {
+          "right": -1,
+          "out": -5,
+          "role": "steps",
+          "form": "STAIRS"
+        },
+        {
+          "out": -5,
+          "role": "steps",
+          "form": "STAIRS"
+        },
+        {
+          "right": 1,
+          "out": -5,
+          "role": "steps",
+          "form": "STAIRS"
+        },
+        {
+          "right": 2,
+          "out": -5,
+          "role": "steps",
+          "form": "STAIRS"
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "right": -6,
+          "out": 2,
+          "fixture": {
+            "block": "minecraft:chest[facing=east]",
+            "loot": [
+              "deep/sunken-cistern"
+            ]
+          }
+        },
+        {
+          "right": -6,
+          "out": 3,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": 6,
+          "out": 2,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        },
+        {
+          "right": 6,
+          "out": 3,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        },
+        {
+          "right": 6,
+          "up": 1,
+          "out": 3,
+          "role": "light"
+        },
+        {
+          "right": 5,
+          "out": 3,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
           }
         }
       ]

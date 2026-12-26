@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10161A",
-      "fogColor": "#1B4745",
+      "fogColor": "#214B43",
       "waterColor": "#609799",
       "waterFogColor": "#264046",
       "grassColor": "#6C8184",
@@ -65,22 +65,17 @@
     },
     "snippet/biome-palette/soul/soul-soil-basalt-1-1"
   ],
-  "objects": [
-    "snippet/object-placer/soul/boulder-paint-c0-4",
-    "snippet/object-placer/soul/sbush-paint-c0-6",
-    "snippet/object-placer/soul/tredwood-c0-35",
-    "snippet/object-placer/soul/srock-paint-c0-32",
-    "snippet/object-placer/soul/tredwoodsmol-c0-45-wart",
-    "snippet/object-placer/soul/spruceclutt-c0-35",
-    "snippet/object-placer/soul/rshrub-c0-15",
-    "snippet/object-placer/soul/tredwoodbee-c0-01",
-    "snippet/object-placer/soul/stump-paint-c0-075-stem-edit"
-  ],
   "decorators": [
-    "snippet/decorator/soul/soul-fire-roots-c0-001425",
-    "snippet/decorator/soul/soul-fire-c0-003",
     {
-      "chance": 0.06,
+      "chance": 0.15,
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.17,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -88,54 +83,56 @@
       ]
     },
     {
-      "chance": 0.075,
+      "chance": 0.34,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.45
+      },
+      "forceBlock": {
+        "block": "minecraft:warped_nylium"
+      },
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:warped_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.014,
+      "palette": [
+        {
+          "block": "minecraft:warped_fungus",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:crimson_fungus"
+        }
+      ]
+    },
+    {
+      "chance": 0.005,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
       "palette": [
         {
           "block": "minecraft:soul_fire"
         }
       ]
     },
-    {
-      "chance": 0.018,
-      "palette": [
-        {
-          "block": "minecraft:soul_fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:warped_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
-      "palette": [
-        {
-          "block": "minecraft:warped_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.1,
-      "palette": [
-        {
-          "block": "minecraft:nether_sprouts"
-        }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:blackstone_slab"
-        }
-      ]
-    },
-    "snippet/decorator/soul/leaf-litter",
     "snippet/decorator/shared/surface-quartz"
   ],
   "childShrinkFactor": 2.4,
@@ -188,6 +185,182 @@
       "spacing": 80,
       "separation": 34,
       "salt": 7310
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/taiga-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
+    },
+    {
+      "placementId": "generated-mansions",
+      "structures": [
+        "generated/mansion/moss-mansion",
+        "generated/mansion/ash-mansion",
+        "generated/mansion/wine-mansion"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7334
+    },
+    {
+      "placementId": "generated-proving-halls",
+      "structures": [
+        "generated/proving-halls/copper-proving-halls",
+        "generated/proving-halls/overgrown-proving-halls"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 36,
+      "separation": 15,
+      "salt": 7351
+    },
+    {
+      "placementId": "generated-lost-mines",
+      "structures": [
+        "generated/lost-mine/lost-mine"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 28,
+      "separation": 12,
+      "salt": 7352
+    },
+    {
+      "placementId": "generated-buried-keeps",
+      "structures": [
+        "generated/buried-keep/buried-keep",
+        "generated/buried-keep/mossy-buried-keep"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 84,
+      "separation": 37,
+      "salt": 7353
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/coast-redwood"
+        ],
+        "chance": 0.34,
+        "separation": 25,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/young-redwood"
+        ],
+        "chance": 0.24,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/hollow-redwood"
+        ],
+        "chance": 0.07,
+        "separation": 48,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/redwood-ring"
+        ],
+        "chance": 0.05,
+        "separation": 52,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/fallen-redwood"
+        ],
+        "chance": 0.08,
+        "separation": 48,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/sword-fern"
+        ],
+        "chance": 0.6,
+        "density": 2
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/root-arches"
+        ],
+        "chance": 0.08
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/hollow-redwood"
+        ],
+        "chance": 0.04,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/boulder-nest"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/windthrown-spruce"
+        ],
+        "chance": 0.04
+      }
+    ]
+  }
 }

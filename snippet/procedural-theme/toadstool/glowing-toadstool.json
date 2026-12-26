@@ -7,12 +7,13 @@
       "forms": {
         "stairs": "minecraft:warped_stairs",
         "slab": "minecraft:warped_slab",
-        "wall": "minecraft:blackstone_wall"
+        "wall": "minecraft:warped_fence",
+        "fence": "minecraft:warped_fence"
       }
     },
     {
       "role": "inner",
-      "block": "minecraft:stripped_warped_hyphae"
+      "block": "minecraft:warped_hyphae"
     },
     {
       "role": "foundation",
@@ -26,11 +27,8 @@
             "weight": 4
           },
           {
-            "block": "minecraft:polished_blackstone_bricks",
+            "block": "minecraft:basalt",
             "weight": 2
-          },
-          {
-            "block": "minecraft:gilded_blackstone"
           }
         ]
       },
@@ -60,17 +58,17 @@
         },
         "palette": [
           {
-            "block": "minecraft:crying_obsidian"
+            "block": "minecraft:crimson_hyphae",
+            "weight": 4
           },
           {
-            "block": "minecraft:obsidian",
-            "weight": 2
+            "block": "minecraft:nether_wart_block"
           }
         ]
       },
       "forms": {
-        "stairs": "minecraft:polished_blackstone_stairs",
-        "slab": "minecraft:polished_blackstone_slab"
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab"
       }
     },
     {
@@ -81,21 +79,21 @@
         },
         "palette": [
           {
-            "block": "minecraft:crying_obsidian"
+            "block": "minecraft:crimson_hyphae",
+            "weight": 4
           },
           {
-            "block": "minecraft:obsidian",
-            "weight": 2
+            "block": "minecraft:nether_wart_block"
           }
         ]
       },
       "forms": {
-        "stairs": "minecraft:polished_blackstone_stairs",
-        "slab": "minecraft:polished_blackstone_slab"
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab"
       },
       "rules": [
         {
-          "block": "minecraft:glowstone",
+          "block": "minecraft:shroomlight",
           "face": "ANY",
           "chance": 0.11,
           "pattern": "PATCHES",
@@ -105,10 +103,10 @@
     },
     {
       "role": "spot",
-      "block": "minecraft:glowstone",
+      "block": "minecraft:shroomlight",
       "forms": {
-        "stairs": "minecraft:polished_blackstone_stairs",
-        "slab": "minecraft:polished_blackstone_slab"
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab"
       }
     },
     {
@@ -119,17 +117,17 @@
         },
         "palette": [
           {
-            "block": "minecraft:crying_obsidian",
+            "block": "minecraft:crimson_hyphae",
             "weight": 3
           },
           {
-            "block": "minecraft:glowstone"
+            "block": "minecraft:shroomlight"
           }
         ]
       },
       "forms": {
-        "stairs": "minecraft:polished_blackstone_stairs",
-        "slab": "minecraft:polished_blackstone_slab"
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab"
       }
     },
     {
@@ -153,14 +151,14 @@
       },
       "rules": [
         {
-          "block": "minecraft:crying_obsidian",
+          "block": "minecraft:blackstone",
           "along": {
             "from": 0,
             "to": 0.07
           }
         },
         {
-          "block": "minecraft:crying_obsidian",
+          "block": "minecraft:blackstone",
           "chance": 0.45,
           "along": {
             "from": 0.07,
@@ -223,7 +221,7 @@
     },
     {
       "role": "glow",
-      "block": "minecraft:glowstone"
+      "block": "minecraft:shroomlight"
     },
     {
       "role": "masonry",
@@ -252,7 +250,7 @@
       "forms": {
         "stairs": "minecraft:warped_stairs",
         "slab": "minecraft:warped_slab",
-        "wall": "minecraft:blackstone_wall"
+        "wall": "minecraft:warped_fence"
       }
     },
     {
@@ -290,11 +288,11 @@
     },
     {
       "role": "rug",
-      "block": "minecraft:warped_trapdoor"
+      "block": "minecraft:purple_carpet"
     },
     {
       "role": "ink",
-      "block": "minecraft:crying_obsidian"
+      "block": "minecraft:blackstone"
     }
   ]
 }

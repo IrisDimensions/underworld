@@ -1,0 +1,48 @@
+{
+  "variants": 10,
+  "seed": 4231,
+  "joined": true,
+  "params": [
+    {
+      "name": "reach",
+      "value": [
+        4.5,
+        9
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:warped_hyphae",
+      "rules": [
+        {
+          "block": "minecraft:soul_soil",
+          "chance": 0.2
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:warped_wart_block",
+      "rules": [
+        {
+          "block": "minecraft:tuff",
+          "face": "UP",
+          "chance": 0.12
+        }
+      ]
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/creeping-pine"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:nether_sprouts",
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.1
+    }
+  ]
+}

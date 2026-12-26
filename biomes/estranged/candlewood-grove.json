@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#092224",
-      "fogColor": "#1A051A",
+      "fogColor": "#210D25",
       "waterColor": "#239D8B",
       "waterFogColor": "#0A5253",
       "grassColor": "#2E988D",
@@ -64,7 +64,7 @@
         "place": [
           "procedural/trees/estranged/candlewood"
         ],
-        "chance": 0.5,
+        "chance": 0.9,
         "density": 1,
         "rotation": {
           "enabled": true,
@@ -75,12 +75,80 @@
             "interval": 90
           }
         }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bee-tree"
+        ],
+        "chance": 0.015,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/outcrop"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bramble-thicket"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.4,
+      "chance": 0.3,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -88,18 +156,98 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.03,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:candle",
+          "data": {
+            "candles": 1,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:candle",
+          "data": {
+            "candles": 2,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:candle",
+          "data": {
+            "candles": 3,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:red_candle",
+          "data": {
+            "candles": 1,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:red_candle",
+          "data": {
+            "candles": 2,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:red_candle",
+          "data": {
+            "candles": 3,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:orange_candle",
+          "data": {
+            "candles": 1,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:orange_candle",
+          "data": {
+            "candles": 2,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:orange_candle",
+          "data": {
+            "candles": 3,
+            "lit": true
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
-        },
-        {
-          "block": "minecraft:nether_sprouts"
         }
       ]
     },
     "snippet/decorator/warped/leaf-litter",
-    "snippet/decorator/warped/bush",
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp18-iris-half-crack416"

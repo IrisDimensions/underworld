@@ -1,0 +1,706 @@
+{
+  "variants": 8,
+  "seed": 9130,
+  "materials": [
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 7
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab",
+        "wall": "minecraft:red_nether_brick_wall"
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:nether_bricks",
+      "forms": {
+        "fence": "minecraft:nether_brick_fence",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "horn",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "wall": "minecraft:blackstone_wall",
+        "slab": "minecraft:blackstone_slab",
+        "stairs": "minecraft:blackstone_stairs",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "window",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_stained_glass",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:orange_stained_glass",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "finial",
+      "block": "minecraft:nether_bricks",
+      "forms": {
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "inner",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "bone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:tuff",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:dead_brain_coral_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:dripstone_block",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:dead_bubble_coral_block",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:tuff_stairs",
+        "slab": "minecraft:tuff_slab",
+        "wall": "minecraft:tuff_wall"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "offset": {
+        "y": -30,
+        "z": 1
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "pillar"
+          },
+          {
+            "symbol": "=",
+            "role": "foundation"
+          },
+          {
+            "symbol": "+",
+            "role": "trim"
+          },
+          {
+            "symbol": "%",
+            "role": "wall"
+          },
+          {
+            "symbol": "&",
+            "role": "floor"
+          },
+          {
+            "symbol": "$",
+            "role": "fence",
+            "form": "FENCE"
+          },
+          {
+            "symbol": "@",
+            "role": "wall",
+            "form": "WALL"
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "     ###",
+              "    =###=",
+              "  ##=###=##",
+              "  #########",
+              " ==#######==",
+              "#############",
+              "#############",
+              "#############",
+              " ==#######==",
+              "  #########",
+              "  ##=###=##",
+              "    =###=",
+              "     ###"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "   =###=",
+              " ##=###=##",
+              " #########",
+              "==#######==",
+              "###########",
+              "###########",
+              "###########",
+              "==#######==",
+              " #########",
+              " ##=###=##",
+              "   =###="
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "    ###",
+              " ##=###=##",
+              " #########",
+              " =#######=",
+              "###########",
+              "###########",
+              "###########",
+              " =#######=",
+              " #########",
+              " ##=###=##",
+              "    ###"
+            ]
+          },
+          {
+            "rows": [
+              "     +++",
+              "  + +++++ +",
+              " +++++++++++",
+              "  +++++++++",
+              " +++++++++++",
+              "+++++++++++++",
+              "+++++++++++++",
+              "+++++++++++++",
+              " +++++++++++",
+              "  +++++++++",
+              " +++++++++++",
+              "  + +++++ +",
+              "     +++"
+            ]
+          },
+          {
+            "height": 3,
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "    ###",
+              "  #=###=#",
+              " #########",
+              " =#######=",
+              "###########",
+              "###########",
+              "###########",
+              " =#######=",
+              " #########",
+              "  #=###=#",
+              "    ###"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "    ###",
+              "  # ### #",
+              " #########",
+              "  #######",
+              "###########",
+              "###########",
+              "###########",
+              "  #######",
+              " #########",
+              "  # ### #",
+              "    ###"
+            ]
+          },
+          {
+            "height": 3,
+            "right": 2,
+            "out": 2,
+            "rows": [
+              "   ###",
+              " #######",
+              " #######",
+              "#########",
+              "#########",
+              "#########",
+              " #######",
+              " #######",
+              "   ###"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 3,
+            "rows": [
+              " #####",
+              "#######",
+              "#######",
+              "#######",
+              "#######",
+              "#######",
+              " #####"
+            ]
+          },
+          {
+            "right": 2,
+            "out": 2,
+            "rows": [
+              "   +++",
+              " +++++++",
+              " +++++++",
+              "+++++++++",
+              "+++++++++",
+              "+++++++++",
+              " +++++++",
+              " +++++++",
+              "   +++"
+            ]
+          },
+          {
+            "height": 5,
+            "right": 3,
+            "out": 3,
+            "rows": [
+              "  ###",
+              " #####",
+              "#######",
+              "#######",
+              "#######",
+              " #####",
+              "  ###"
+            ]
+          },
+          {
+            "height": 3,
+            "right": 3,
+            "out": 3,
+            "rows": [
+              " #####",
+              "#######",
+              "#######",
+              "#######",
+              "#######",
+              "#######",
+              " #####"
+            ]
+          },
+          {
+            "right": 2,
+            "out": 2,
+            "rows": [
+              "   ###",
+              "  #####",
+              " #######",
+              "#########",
+              "#########",
+              "#########",
+              " #######",
+              "  #####",
+              "   ###"
+            ]
+          },
+          {
+            "right": 2,
+            "out": 2,
+            "rows": [
+              "   +++",
+              "  +++++",
+              " +++++++",
+              "+++++++++",
+              "+++++++++",
+              "+++++++++",
+              " +++++++",
+              "  +++++",
+              "   +++"
+            ]
+          },
+          {
+            "height": 3,
+            "right": 2,
+            "out": 2,
+            "rows": [
+              "   +++",
+              " +++++++",
+              " +++++++",
+              "+++++++++",
+              "+++++++++",
+              "+++++++++",
+              " +++++++",
+              " +++++++",
+              "   +++"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "    +++",
+              "  +%+++%+",
+              " +++++++++",
+              " %+++++++%",
+              "+++++++++++",
+              "+++++++++++",
+              "+++++++++++",
+              " %+++++++%",
+              " +++++++++",
+              "  +%+++%+",
+              "    +++"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "    +++",
+              " ++%+++%++",
+              " +++++++++",
+              " %+++++++%",
+              "+++++++++++",
+              "+++++++++++",
+              "+++++++++++",
+              " %+++++++%",
+              " +++++++++",
+              " ++%+++%++",
+              "  % +++ %",
+              "  %     %",
+              "  %     %"
+            ]
+          },
+          {
+            "rows": [
+              "     +++",
+              "    %+++%",
+              "  ++%+++%++",
+              "  +++++++++",
+              " %%+++++++%%",
+              "+++++++++++++",
+              "+++++++++++++",
+              "+++++++++++++",
+              " %%+++++++%%",
+              "  +++++++++",
+              "  ++%+++%++",
+              "   %%+++%%",
+              "   %%+++%%",
+              "   %%%%%%%"
+            ]
+          },
+          {
+            "rows": [
+              "    %+++%",
+              "  +%%+++%%+",
+              " +++%+++%+++",
+              " %+++++++++%",
+              "%%%+++++++%%%",
+              "+++++++++++++",
+              "+++++++++++++",
+              "+++++++++++++",
+              "%%%+++++++%%%",
+              " %+++++++++%",
+              " +++%+++%+++",
+              "  +%%+++%%+",
+              "   %%+++%%",
+              "   %%%%%%%"
+            ]
+          },
+          {
+            "rows": [
+              "   +++++++",
+              "  +&&&&&&&+",
+              " +&&&&&&&&&+",
+              "+&&&&&&&&&&&+",
+              "+&&&&&&&&&&&+",
+              "+&&&&&&&&&&&+",
+              "+&&&&&&&&&&&+",
+              "+&&&&&&&&&&&+",
+              "+&&&&&&&&&&&+",
+              "+&&&&&&&&&&&+",
+              " +&&&&&&&&&+",
+              "  +&&&&&&&+",
+              "   +++++++",
+              "   +&&&&&+"
+            ]
+          },
+          {
+            "rows": [
+              "   %%%%%%%",
+              "  %       %",
+              " %         %",
+              "%           %",
+              "%           %",
+              "%           %",
+              "%           %",
+              "%           %",
+              "%           %",
+              "%           %",
+              " %         %",
+              "  %%     %%",
+              "   %     %",
+              "   %     %"
+            ]
+          },
+          {
+            "rows": [
+              "   $@$$$@$",
+              "  $       $",
+              " $         $",
+              "$           $",
+              "@           @",
+              "$           $",
+              "$           $",
+              "$           $",
+              "@           @",
+              "$           $",
+              " $         $",
+              "  $$     $$",
+              "   $     $",
+              "   $     $"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "offset": {
+        "y": 1
+      },
+      "building": {
+        "width": 13,
+        "depth": 13,
+        "footprints": [
+          "ROUND",
+          "OCTAGON"
+        ],
+        "storeys": [
+          3,
+          5
+        ],
+        "storeyHeight": 5,
+        "sway": 1.2,
+        "swell": 0.2,
+        "frames": [
+          "COURSES"
+        ],
+        "windows": [
+          {
+            "width": 1,
+            "height": 2,
+            "chance": 0.9,
+            "sills": false
+          }
+        ],
+        "slantedWindows": 0.5,
+        "doors": [
+          {
+            "width": 1,
+            "open": true,
+            "light": false
+          }
+        ],
+        "roofs": [
+          {
+            "shape": "WITCH_HAT",
+            "pitch": 3,
+            "overhang": 2,
+            "bend": [
+              4,
+              9
+            ],
+            "finial": 3
+          },
+          {
+            "shape": "CONE",
+            "pitch": 3,
+            "overhang": 1,
+            "bend": [
+              3,
+              6
+            ],
+            "finial": 3
+          },
+          {
+            "shape": "FLAT",
+            "battlements": true,
+            "parapet": 2
+          }
+        ],
+        "rooms": [
+          "snippet/procedural-room/fortress/ritual-room",
+          "snippet/procedural-room/fortress/weapon-room",
+          "snippet/procedural-room/fortress/bone-room",
+          "snippet/procedural-room/fortress/brewing-room"
+        ]
+      }
+    }
+  ]
+}

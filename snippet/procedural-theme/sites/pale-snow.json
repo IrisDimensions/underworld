@@ -1,0 +1,81 @@
+{
+  "name": "pale snow",
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "post",
+      "block": "minecraft:warped_stem"
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_planks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:stripped_warped_hyphae"
+          }
+        ]
+      }
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "fur",
+      "block": "minecraft:red_wool"
+    },
+    {
+      "role": "rug",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:orange_carpet",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:orange_carpet",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:red_carpet"
+          }
+        ]
+      }
+    },
+    {
+      "role": "snow",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:smooth_quartz"
+          },
+          {
+            "block": "minecraft:quartz_bricks",
+            "weight": 3
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:smooth_quartz_stairs",
+        "slab": "minecraft:smooth_quartz_slab",
+        "wall": "minecraft:diorite_wall"
+      }
+    }
+  ]
+}

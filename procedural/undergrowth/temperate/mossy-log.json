@@ -1,0 +1,72 @@
+{
+  "variants": 12,
+  "seed": 4131,
+  "joined": true,
+  "params": [
+    {
+      "name": "long",
+      "value": [
+        9,
+        16
+      ]
+    },
+    {
+      "name": "thick",
+      "value": [
+        1.1,
+        1.75
+      ]
+    },
+    {
+      "name": "hollow",
+      "value": [
+        0,
+        1
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "log",
+      "block": "minecraft:crimson_stem",
+      "rules": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "face": "UP",
+          "chance": 0.2,
+          "pattern": "PATCHES"
+        }
+      ]
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/fallen-trunk"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_fungus",
+      "on": [
+        "log"
+      ],
+      "at": "ABOVE",
+      "chance": 0.07,
+      "max": 3
+    },
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "log"
+      ],
+      "at": "SIDE",
+      "length": 1,
+      "chance": 0.05,
+      "max": 4
+    },
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.2
+    }
+  ]
+}

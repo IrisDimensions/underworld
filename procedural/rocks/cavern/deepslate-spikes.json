@@ -1,0 +1,54 @@
+{
+  "variants": 12,
+  "seed": 17182,
+  "joined": true,
+  "materials": [
+    {
+      "role": "rock",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "rubble",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "soil",
+      "block": "minecraft:gravel"
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:crimson_roots"
+    },
+    {
+      "role": "tuft",
+      "block": "minecraft:crimson_roots"
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/rocks/cave-deepslate"
+  ],
+  "parts": [
+    "snippet/procedural-part/rocks/cavern/stalagmites"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:twisting_vines",
+      "at": "SIDE",
+      "chance": 0.06,
+      "on": [
+        "rock"
+      ],
+      "takes": "trail",
+      "length": [
+        2,
+        4
+      ],
+      "pattern": "PATCHES",
+      "scale": 3
+    }
+  ]
+}

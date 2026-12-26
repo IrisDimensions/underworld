@@ -1,0 +1,1135 @@
+{
+  "variants": 6,
+  "seed": 9143,
+  "materials": [
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 7
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab",
+        "wall": "minecraft:red_nether_brick_wall"
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:nether_bricks",
+      "forms": {
+        "fence": "minecraft:nether_brick_fence",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "horn",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "wall": "minecraft:blackstone_wall",
+        "slab": "minecraft:blackstone_slab",
+        "stairs": "minecraft:blackstone_stairs",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "window",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_stained_glass",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:orange_stained_glass",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "finial",
+      "block": "minecraft:nether_bricks",
+      "forms": {
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "inner",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "bone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:tuff",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:dead_brain_coral_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:dripstone_block",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:dead_bubble_coral_block",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:tuff_stairs",
+        "slab": "minecraft:tuff_slab",
+        "wall": "minecraft:tuff_wall"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:soul_soil"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:smooth_basalt"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:gravel"
+                  }
+                },
+                {
+                  "symbol": "%",
+                  "fixture": {
+                    "block": "minecraft:basalt"
+                  }
+                },
+                {
+                  "symbol": "&",
+                  "fixture": {
+                    "block": "minecraft:soul_sand"
+                  }
+                },
+                {
+                  "symbol": "$",
+                  "fixture": {
+                    "block": "minecraft:blackstone"
+                  }
+                },
+                {
+                  "symbol": "@",
+                  "role": "foundation"
+                },
+                {
+                  "symbol": "*",
+                  "fixture": {
+                    "block": "minecraft:basalt[axis=y]"
+                  }
+                },
+                {
+                  "symbol": "o",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "x",
+                  "role": "wall",
+                  "form": "WALL"
+                },
+                {
+                  "symbol": "0",
+                  "role": "wall",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "1",
+                  "fixture": {
+                    "block": "minecraft:wither_rose"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "      #",
+                    "      + +$=",
+                    " =& #&# ##",
+                    "#+++####$##",
+                    "#%#=####%",
+                    " &#$#&###",
+                    " #= =$##$$",
+                    "  #$    ##",
+                    "   #"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 1,
+                  "rows": [
+                    "      ooo",
+                    "      oo",
+                    " 0 @@ ooo",
+                    "   @@@",
+                    "    ***",
+                    "* x  *",
+                    "*x    1"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 1,
+                  "rows": [
+                    "       o",
+                    "      oo",
+                    "       oo",
+                    "    @",
+                    "    ***",
+                    "*"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 2,
+                  "out": 5,
+                  "rows": [
+                    "     *",
+                    "*"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": 1,
+              "y": -1,
+              "z": 1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:blackstone"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:basalt"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:smooth_basalt"
+                  }
+                },
+                {
+                  "symbol": "%",
+                  "fixture": {
+                    "block": "minecraft:soul_soil"
+                  }
+                },
+                {
+                  "symbol": "&",
+                  "fixture": {
+                    "block": "minecraft:soul_sand"
+                  }
+                },
+                {
+                  "symbol": "$",
+                  "fixture": {
+                    "block": "minecraft:gravel"
+                  }
+                },
+                {
+                  "symbol": "@",
+                  "role": "foundation"
+                },
+                {
+                  "symbol": "*",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "o",
+                  "role": "bone"
+                },
+                {
+                  "symbol": "x",
+                  "fixture": {
+                    "block": "minecraft:skeleton_skull[rotation=14]"
+                  }
+                },
+                {
+                  "symbol": "0",
+                  "fixture": {
+                    "block": "minecraft:soul_fire"
+                  }
+                },
+                {
+                  "symbol": "1",
+                  "role": "wall",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "2",
+                  "role": "wall",
+                  "form": "WALL"
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "       ##",
+                    "      # #=",
+                    "    &#&% &  #",
+                    "  # #$###%###",
+                    "# =##%%+##  #",
+                    "=######%$#",
+                    " ##%#=&##=",
+                    " #++#+## &",
+                    " #%%$#",
+                    " #  $",
+                    " ###",
+                    "  &"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 1,
+                  "rows": [
+                    "      1",
+                    "   @@",
+                    "*  @@@",
+                    "*2@@@@@",
+                    "*ox@@@",
+                    "1  @@",
+                    "",
+                    " 0"
+                  ]
+                },
+                {
+                  "right": 5,
+                  "out": 2,
+                  "rows": [
+                    " @",
+                    "@@@",
+                    "@@@",
+                    "@@@",
+                    " @"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -1,
+              "z": 1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:smooth_basalt"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:gravel"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:soul_sand"
+                  }
+                },
+                {
+                  "symbol": "%",
+                  "fixture": {
+                    "block": "minecraft:basalt"
+                  }
+                },
+                {
+                  "symbol": "&",
+                  "fixture": {
+                    "block": "minecraft:soul_soil"
+                  }
+                },
+                {
+                  "symbol": "$",
+                  "fixture": {
+                    "block": "minecraft:blackstone"
+                  }
+                },
+                {
+                  "symbol": "@",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "*",
+                  "role": "trim"
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:basalt[axis=y]"
+                  }
+                },
+                {
+                  "symbol": "x",
+                  "role": "wall",
+                  "form": "WALL"
+                },
+                {
+                  "symbol": "0",
+                  "fixture": {
+                    "block": "minecraft:soul_fire"
+                  }
+                },
+                {
+                  "symbol": "1",
+                  "fixture": {
+                    "block": "minecraft:wither_rose"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "  ==",
+                    "#+%==",
+                    "= &==%",
+                    "  &=%$=",
+                    " ==&$===",
+                    " = ==&=%= =",
+                    "  ====##===",
+                    "  ==$=&%==",
+                    "     +=$",
+                    "     =&#",
+                    "      %%",
+                    "      ="
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 2,
+                  "rows": [
+                    "  x",
+                    "  o",
+                    "oo0 xoo",
+                    "    0o o",
+                    "  @@   o",
+                    "   @ 1  x",
+                    "    *oo",
+                    "    *o"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 4,
+                  "rows": [
+                    "o    oo",
+                    "       o",
+                    "       o",
+                    "",
+                    "     oo",
+                    "     o"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 4,
+                  "rows": [
+                    "o    o",
+                    "       o",
+                    "",
+                    "",
+                    "     oo"
+                  ]
+                },
+                {
+                  "right": 6,
+                  "out": 4,
+                  "rows": [
+                    "o",
+                    "  o",
+                    "",
+                    "",
+                    "o"
+                  ]
+                },
+                {
+                  "right": 6,
+                  "out": 5,
+                  "rows": [
+                    "  o",
+                    "",
+                    "",
+                    "o"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -1,
+              "z": -1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:soul_sand"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "role": "horn"
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:basalt"
+                  }
+                },
+                {
+                  "symbol": "%",
+                  "fixture": {
+                    "block": "minecraft:gravel"
+                  }
+                },
+                {
+                  "symbol": "&",
+                  "fixture": {
+                    "block": "minecraft:smooth_basalt"
+                  }
+                },
+                {
+                  "symbol": "$",
+                  "fixture": {
+                    "block": "minecraft:soul_soil"
+                  }
+                },
+                {
+                  "symbol": "@",
+                  "fixture": {
+                    "block": "minecraft:blackstone"
+                  }
+                },
+                {
+                  "symbol": "*",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "o",
+                  "role": "foundation"
+                },
+                {
+                  "symbol": "x",
+                  "fixture": {
+                    "block": "minecraft:basalt[axis=y]"
+                  }
+                },
+                {
+                  "symbol": "0",
+                  "role": "wall",
+                  "form": "WALL"
+                },
+                {
+                  "symbol": "1",
+                  "role": "bone"
+                },
+                {
+                  "symbol": "2",
+                  "fixture": {
+                    "block": "minecraft:skeleton_skull[rotation=13]"
+                  }
+                },
+                {
+                  "symbol": "3",
+                  "role": "wall",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "4",
+                  "fixture": {
+                    "block": "minecraft:chest[facing=north]",
+                    "loot": [
+                      "minecraft:chests/nether_bridge"
+                    ]
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "        %%",
+                    "         %",
+                    "       @++",
+                    "   &$ +++#++",
+                    "  =$%@++$@+ +",
+                    "# +@%++++&+++",
+                    "  ++@+++$++++",
+                    "   ++++&+ + +",
+                    "  %+%++#@+",
+                    "  +++@&&",
+                    "  + + +@+"
+                  ]
+                },
+                {
+                  "rows": [
+                    "        **",
+                    "         *",
+                    "       ***",
+                    "  =   *****",
+                    " ===   ****",
+                    "oo=3   **0",
+                    "            x",
+                    "",
+                    "  12  4",
+                    "           =",
+                    "  x   3"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    "       **",
+                    "        *",
+                    "      ***",
+                    " =   *****",
+                    "===   ***",
+                    " =    *",
+                    "           x",
+                    "",
+                    "",
+                    "          =",
+                    " x"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 3,
+                  "rows": [
+                    " =",
+                    "===",
+                    " ==",
+                    "          x",
+                    "",
+                    "        =",
+                    "        ==",
+                    "x"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 4,
+                  "rows": [
+                    " ==",
+                    " ===",
+                    "  = =",
+                    "     = =",
+                    "       ==",
+                    "",
+                    "x"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    " =",
+                    "===",
+                    " ===",
+                    "  ====",
+                    "   ="
+                  ]
+                },
+                {
+                  "right": 5,
+                  "out": 5,
+                  "rows": [
+                    "=",
+                    " =",
+                    "  ="
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": 1,
+              "y": -1,
+              "z": 1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:soul_sand"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:gravel"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:smooth_basalt"
+                  }
+                },
+                {
+                  "symbol": "%",
+                  "fixture": {
+                    "block": "minecraft:soul_soil"
+                  }
+                },
+                {
+                  "symbol": "&",
+                  "fixture": {
+                    "block": "minecraft:basalt"
+                  }
+                },
+                {
+                  "symbol": "$",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "@",
+                  "fixture": {
+                    "block": "minecraft:basalt[axis=y]"
+                  }
+                },
+                {
+                  "symbol": "*",
+                  "role": "wall",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "o",
+                  "role": "wall",
+                  "form": "WALL"
+                },
+                {
+                  "symbol": "x",
+                  "fixture": {
+                    "block": "minecraft:soul_fire"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "    ###=%#",
+                    " ####+##=",
+                    "  ####% =",
+                    "  ++#=##",
+                    " =#### &",
+                    " ##",
+                    "###"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    "   $$   o",
+                    "  *$ *@",
+                    "   @ x",
+                    " **",
+                    "@@",
+                    "@",
+                    " @"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "      @",
+                    "   @",
+                    "",
+                    "@@",
+                    "",
+                    " @"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 1,
+                  "out": 4,
+                  "rows": [
+                    "@",
+                    "",
+                    " @"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 6,
+                  "rows": [
+                    "@"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "x": 1,
+              "y": -1,
+              "z": 1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "fixture": {
+                    "block": "minecraft:smooth_basalt"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:basalt"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "fixture": {
+                    "block": "minecraft:soul_soil"
+                  }
+                },
+                {
+                  "symbol": "%",
+                  "fixture": {
+                    "block": "minecraft:gravel"
+                  }
+                },
+                {
+                  "symbol": "&",
+                  "fixture": {
+                    "block": "minecraft:soul_sand"
+                  }
+                },
+                {
+                  "symbol": "$",
+                  "fixture": {
+                    "block": "minecraft:blackstone"
+                  }
+                },
+                {
+                  "symbol": "@",
+                  "role": "trim"
+                },
+                {
+                  "symbol": "*",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:basalt[axis=y]"
+                  }
+                },
+                {
+                  "symbol": "x",
+                  "role": "bone"
+                },
+                {
+                  "symbol": "0",
+                  "fixture": {
+                    "block": "minecraft:skeleton_skull[rotation=11]"
+                  }
+                },
+                {
+                  "symbol": "1",
+                  "role": "wall",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "2",
+                  "role": "wall",
+                  "form": "WALL"
+                },
+                {
+                  "symbol": "3",
+                  "role": "fence",
+                  "form": "FENCE"
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "        ##",
+                    "  =#   ##&=",
+                    "  + ##### ##",
+                    " #+#$#=#$##&#",
+                    "  %&##%%###%##",
+                    " # ##&## # &",
+                    "  #$####",
+                    "   #=##",
+                    "##=# =",
+                    "  ##"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 2,
+                  "rows": [
+                    " *  2",
+                    "**   1",
+                    " ****   *@x0",
+                    "@****   *@1",
+                    " @***",
+                    "",
+                    "",
+                    " o"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 3,
+                  "rows": [
+                    "**",
+                    " @ **   @",
+                    "@@***   @",
+                    "   *"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 4,
+                  "rows": [
+                    "**  **",
+                    "**  **"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 4,
+                  "rows": [
+                    "@@**@@",
+                    "@@**@@"
+                  ]
+                },
+                {
+                  "right": 5,
+                  "out": 4,
+                  "rows": [
+                    "@@",
+                    "@@"
+                  ]
+                },
+                {
+                  "right": 5,
+                  "out": 4,
+                  "rows": [
+                    "*"
+                  ]
+                },
+                {
+                  "right": 5,
+                  "out": 4,
+                  "rows": [
+                    "3"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

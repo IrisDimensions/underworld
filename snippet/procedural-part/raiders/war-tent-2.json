@@ -1,0 +1,215 @@
+{
+  "children": [
+    {
+      "offset": {
+        "y": -1
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "hide"
+          },
+          {
+            "symbol": "=",
+            "role": "earth"
+          },
+          {
+            "symbol": "+",
+            "role": "cloth"
+          },
+          {
+            "symbol": "%",
+            "role": "frame"
+          },
+          {
+            "symbol": "&",
+            "role": "frame",
+            "turn": 0
+          },
+          {
+            "symbol": "@",
+            "role": "cloth2"
+          },
+          {
+            "symbol": "$",
+            "role": "rug"
+          },
+          {
+            "symbol": "*",
+            "fixture": {
+              "block": "minecraft:crimson_slab"
+            }
+          },
+          {
+            "symbol": "~",
+            "fixture": {
+              "block": "minecraft:polished_blackstone_stairs[facing=east]"
+            }
+          },
+          {
+            "symbol": "|",
+            "fixture": {
+              "block": "minecraft:polished_blackstone_stairs[facing=west]"
+            }
+          },
+          {
+            "symbol": "/",
+            "fixture": {
+              "block": "minecraft:red_carpet",
+              "marker": "raiders/pillager"
+            }
+          },
+          {
+            "symbol": "o",
+            "fixture": {
+              "block": "minecraft:chest[facing=south]",
+              "loot": [
+                "raiders/stores"
+              ]
+            }
+          },
+          {
+            "symbol": "x",
+            "fixture": {
+              "block": "minecraft:crafting_table"
+            }
+          },
+          {
+            "symbol": "n",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=0]"
+            }
+          },
+          {
+            "symbol": "m",
+            "role": "furniture",
+            "form": "STAIRS",
+            "turn": 90
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "         ",
+              "",
+              "  =====",
+              "  =====",
+              "  =====",
+              "  =====",
+              "  =====",
+              "  =====",
+              "  =====",
+              "  =====",
+              "  =====",
+              "  =====",
+              ""
+            ]
+          },
+          {
+            "rows": [
+              " #     #",
+              " @##@##@",
+              " +|*o  +",
+              " #  $  #",
+              " #  $*~#",
+              " #  $ x#",
+              " #  /  #",
+              " +  $  +",
+              " +  $  +",
+              " #|*$ m#",
+              " #  /  #",
+              " #   *~#",
+              "%       %"
+            ]
+          },
+          {
+            "rows": [
+              " ##   ##",
+              " +##@##+",
+              " ++   ++",
+              " ##   ##",
+              " ##   ##",
+              " ##   ##",
+              " ##   ##",
+              " ++   ++",
+              " ++   ++",
+              " ##   ##",
+              " ##   ##",
+              " ##   ##",
+              "%%     %%"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "  # #",
+              "  #@#",
+              "  + +",
+              "  # #",
+              "  # #",
+              "  # #",
+              "  # #",
+              "  + +",
+              "  + +",
+              "  # #",
+              "  # #",
+              "  # #",
+              "%%   %%"
+            ]
+          },
+          {
+            "right": 2,
+            "rows": [
+              "  #",
+              "  @",
+              "  +",
+              "  #",
+              "  #",
+              "  #",
+              "  #",
+              "  +",
+              "  +",
+              "  #",
+              "  #",
+              "  #",
+              "%   %"
+            ]
+          },
+          {
+            "right": 2,
+            "rows": [
+              "  &",
+              "  &",
+              "  &",
+              "  &",
+              "  &",
+              "  &",
+              "  &",
+              "  &",
+              "  &",
+              "  &",
+              "  &",
+              "  &",
+              "%%&%%"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 12,
+            "rows": [
+              "n"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 12,
+            "rows": [
+              "%%%"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

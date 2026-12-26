@@ -1,0 +1,115 @@
+{
+  "variants": 8,
+  "seed": 6721,
+  "materials": [
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "wood",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "log",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "hay",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "ore",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_quartz_ore",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_gold_ore",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "cushion",
+      "block": "minecraft:crimson_planks"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/lean-to"
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/torn-tent"
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "on": [
+        "wood",
+        "cloth"
+      ],
+      "at": "ABOVE",
+      "chance": 0.1,
+      "pattern": "PATCHES"
+    },
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "wood",
+        "cloth"
+      ],
+      "at": "SIDE",
+      "length": [
+        1,
+        2
+      ],
+      "chance": 0.05
+    },
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.16
+    }
+  ]
+}

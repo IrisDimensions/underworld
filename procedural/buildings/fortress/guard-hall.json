@@ -1,0 +1,3038 @@
+{
+  "variants": 3,
+  "seed": 9125,
+  "materials": [
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 7
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab",
+        "wall": "minecraft:red_nether_brick_wall"
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:nether_bricks",
+      "forms": {
+        "fence": "minecraft:nether_brick_fence",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "horn",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "wall": "minecraft:blackstone_wall",
+        "slab": "minecraft:blackstone_slab",
+        "stairs": "minecraft:blackstone_stairs",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "window",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_stained_glass",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:orange_stained_glass",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "finial",
+      "block": "minecraft:nether_bricks",
+      "forms": {
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "inner",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "bone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:tuff",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:dead_brain_coral_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:dripstone_block",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:dead_bubble_coral_block",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:tuff_stairs",
+        "slab": "minecraft:tuff_slab",
+        "wall": "minecraft:tuff_wall"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": -30
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "trim"
+                },
+                {
+                  "symbol": "=",
+                  "role": "floor"
+                },
+                {
+                  "symbol": "+",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "%",
+                  "fixture": {
+                    "block": "minecraft:nether_bricks",
+                    "marker": "fortress/wither-skeleton"
+                  }
+                },
+                {
+                  "symbol": "&",
+                  "role": "pillar"
+                },
+                {
+                  "symbol": "$",
+                  "role": "foundation"
+                },
+                {
+                  "symbol": "@",
+                  "role": "window"
+                },
+                {
+                  "symbol": "*",
+                  "role": "roof"
+                },
+                {
+                  "symbol": "o",
+                  "role": "horn"
+                },
+                {
+                  "symbol": "x",
+                  "role": "trim",
+                  "form": "WALL"
+                },
+                {
+                  "symbol": "0",
+                  "role": "frame",
+                  "turn": 90
+                },
+                {
+                  "symbol": "1",
+                  "fixture": {
+                    "block": "minecraft:iron_chain[axis=y]"
+                  }
+                },
+                {
+                  "symbol": "2",
+                  "fixture": {
+                    "block": "minecraft:soul_lantern[hanging=true]"
+                  }
+                },
+                {
+                  "symbol": "3",
+                  "fixture": {
+                    "block": "minecraft:chest[facing=south]",
+                    "loot": [
+                      "minecraft:chests/nether_bridge"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "4",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]",
+                    "loot": [
+                      "fortress/armory"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "5",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]"
+                  }
+                },
+                {
+                  "symbol": "6",
+                  "fixture": {
+                    "block": "minecraft:red_candle[candles=3,lit=true]"
+                  }
+                },
+                {
+                  "symbol": "7",
+                  "fixture": {
+                    "block": "minecraft:crimson_shelf[facing=west]"
+                  }
+                },
+                {
+                  "symbol": "8",
+                  "fixture": {
+                    "block": "minecraft:smithing_table"
+                  }
+                },
+                {
+                  "symbol": "9",
+                  "fixture": {
+                    "block": "minecraft:grindstone[face=floor,facing=north]"
+                  }
+                },
+                {
+                  "symbol": "a",
+                  "role": "bone"
+                },
+                {
+                  "symbol": "b",
+                  "fixture": {
+                    "block": "minecraft:skeleton_skull[rotation=14]"
+                  }
+                },
+                {
+                  "symbol": "c",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": "d",
+                  "role": "furniture",
+                  "form": "FENCE"
+                },
+                {
+                  "symbol": "e",
+                  "role": "furniture",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "f",
+                  "fixture": {
+                    "block": "minecraft:black_candle[candles=4,lit=true]"
+                  }
+                },
+                {
+                  "symbol": "g",
+                  "role": "furniture",
+                  "form": "STAIRS",
+                  "turn": 270
+                },
+                {
+                  "symbol": "h",
+                  "fixture": {
+                    "block": "minecraft:soul_wall_torch[facing=east]"
+                  }
+                },
+                {
+                  "symbol": "i",
+                  "fixture": {
+                    "block": "minecraft:soul_wall_torch[facing=west]"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "height": 3,
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "      $",
+                    "     $$$",
+                    "    $$$$$",
+                    "   $$$$$$$",
+                    "  $$$$$$$$$",
+                    " $$$$$$$$$$$",
+                    "$$$$$$$$$$$$$",
+                    " $$$$$$$$$$$",
+                    "  $$$$$$$$$",
+                    "   $$$$$$$",
+                    "    $$$$$",
+                    "     $$$",
+                    "      $"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "     $",
+                    "    $$$",
+                    "   $$$$$",
+                    "  $$$$$$$",
+                    " $$$$$$$$$",
+                    "$$$$$$$$$$$",
+                    " $$$$$$$$$",
+                    "  $$$$$$$",
+                    "   $$$$$",
+                    "    $$$",
+                    "     $"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "     #",
+                    "    ###",
+                    "   #####",
+                    "  #######",
+                    " #########",
+                    "###########",
+                    " #########",
+                    "  #######",
+                    "   #####",
+                    "    ###",
+                    "     #"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "      #",
+                    "     ###",
+                    "    #####",
+                    "   #######",
+                    "  #########",
+                    " ###########",
+                    "#############",
+                    " ###########",
+                    "  #########",
+                    "   #######",
+                    "    #####",
+                    "     ###",
+                    "      #"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "     $",
+                    "    $$$",
+                    "   $$$$$",
+                    "  $$$$$$$",
+                    " $$$$$$$$$",
+                    "$$$$$$$$$$$",
+                    " $$$$$$$$$",
+                    "  $$$$$$$",
+                    "   $$$$$",
+                    "    $$$",
+                    "     $"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "   $$$",
+                    "   $$$",
+                    "  $$$$$",
+                    "$$$$$$$$$",
+                    "$$$$$$$$$",
+                    "$$$$$$$$$",
+                    "  $$$$$",
+                    "   $$$",
+                    "   $$$"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "    $",
+                    "   $$$",
+                    "  $$$$$",
+                    " $$$$$$$",
+                    "$$$$$$$$$",
+                    " $$$$$$$",
+                    "  $$$$$",
+                    "   $$$",
+                    "    $"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "  +&+",
+                    "  +++",
+                    "+++++++",
+                    "&+++++&",
+                    "+++++++",
+                    "  +++",
+                    "  +&+"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "   &",
+                    "  +&+",
+                    " +++++",
+                    "&&+++&&",
+                    " +++++",
+                    "  +&+",
+                    "   &"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "   #",
+                    "  ###",
+                    " #####",
+                    "#######",
+                    " #####",
+                    "  ###",
+                    "   #"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "  ###",
+                    "  ###",
+                    "#######",
+                    "#######",
+                    "#######",
+                    "  ###",
+                    "  ###"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 5,
+                  "out": 5,
+                  "rows": [
+                    "  &",
+                    " +++",
+                    "&+++&",
+                    " +++",
+                    "  &"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "   &",
+                    "  +&+",
+                    " +++++",
+                    "&&+++&&",
+                    " +++++",
+                    "  +&+",
+                    "   &"
+                  ]
+                },
+                {
+                  "height": 4,
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "  +&+",
+                    "  +++",
+                    "+++++++",
+                    "&+++++&",
+                    "+++++++",
+                    "  +++",
+                    "  +&+"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "    &",
+                    "   +&+",
+                    "  +++++",
+                    " +++++++",
+                    "&&+++++&&",
+                    " +++++++",
+                    "  +++++",
+                    "   +&+",
+                    "    &"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "  + +",
+                    "#+   +#",
+                    "+++++++",
+                    "+++++++",
+                    "+++++++",
+                    "#+   +#",
+                    "  + +"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "#++ ++#",
+                    "+++++++",
+                    "+++++++",
+                    "+++++++",
+                    "+++++++",
+                    "+++++++",
+                    "#++ ++#"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "+#+ + +#+",
+                    " +++++++",
+                    " +++++++",
+                    " +++++++",
+                    "+++++++++",
+                    " +++++++",
+                    " +++++++",
+                    " +++++++",
+                    "+#+ + +#+"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "  #+   +#",
+                    " +++++++++",
+                    "+++++++++++",
+                    " +++++++++",
+                    " +++++++++",
+                    " +++++++++",
+                    " +++++++++",
+                    " +++++++++",
+                    "+++++++++++",
+                    " +++++++++",
+                    "  #+   +#"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    "   #+++++#",
+                    "+  #+++++#  +",
+                    " +++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    "+++++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    "+++++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    "+  #+++++#  +",
+                    "   #+++++#"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    "   #=====#",
+                    "#############",
+                    "#===========#",
+                    "#======%====#",
+                    "#===========#",
+                    "#===========#",
+                    "#===========#",
+                    "#=======%===#",
+                    "#===========#",
+                    "#===%=======#",
+                    "#===========#",
+                    "#===========#",
+                    "#====%======#",
+                    "#############",
+                    "   #=====#"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "&+++#   #+++&",
+                    "+3        ca+",
+                    "+           +",
+                    "&           &",
+                    "+           +",
+                    "+gd        7+",
+                    "+gd        7+",
+                    "+gd        7+",
+                    "+           +",
+                    "&           &",
+                    "+5          +",
+                    "+4        98+",
+                    "&+++#   #+++&"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "&+@+#   #+@+&",
+                    "+          b+",
+                    "@           @",
+                    "&           &",
+                    "+           +",
+                    "@ e         @",
+                    "@ e         @",
+                    "@ e         @",
+                    "+           +",
+                    "&           &",
+                    "@           @",
+                    "+6          +",
+                    "&+@+#   #+@+&"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "&+@+#   #+@+&",
+                    "+           +",
+                    "@           @",
+                    "&h         i&",
+                    "+           +",
+                    "@           @",
+                    "@ f         @",
+                    "@           @",
+                    "+           +",
+                    "&h         i&",
+                    "@           @",
+                    "+           +",
+                    "&+@+#   #+@+&"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "&+++#   #+++&",
+                    "+           +",
+                    "@           @",
+                    "&           &",
+                    "+           +",
+                    "+           +",
+                    "@           @",
+                    "+           +",
+                    "+           +",
+                    "&           &",
+                    "@           @",
+                    "+           +",
+                    "&+++#   #+++&"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "&++++# #++++&",
+                    "+           +",
+                    "+           +",
+                    "&     2     &",
+                    "+           +",
+                    "+           +",
+                    "+           +",
+                    "+           +",
+                    "+           +",
+                    "&     2     &",
+                    "+           +",
+                    "+           +",
+                    "&++++# #++++&"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "&###########&",
+                    "#           #",
+                    "#           #",
+                    "&     1     &",
+                    "#           #",
+                    "#           #",
+                    "#           #",
+                    "#           #",
+                    "#           #",
+                    "&     1     &",
+                    "#           #",
+                    "#           #",
+                    "&###########&"
+                  ]
+                },
+                {
+                  "rows": [
+                    "##           ##",
+                    "**+++++++++++**",
+                    "**           **",
+                    "**           **",
+                    "**00000000000**",
+                    "**           **",
+                    "**           **",
+                    "**00000000000**",
+                    "**           **",
+                    "**           **",
+                    "**00000000000**",
+                    "**           **",
+                    "**           **",
+                    "**+++++++++++**",
+                    "##           ##"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    "##         ##",
+                    "**+++++++++**",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**+++++++++**",
+                    "##         ##"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    "###        ##",
+                    "***++@@@+++**",
+                    "***        **",
+                    "***        **",
+                    "***        **",
+                    "***        **",
+                    "***        **",
+                    "***        **",
+                    "***        **",
+                    "***        **",
+                    "***        **",
+                    "***        **",
+                    "***        **",
+                    "***++@@@+++**",
+                    "###        ##"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "rows": [
+                    "##       ##",
+                    "**++@@@++**",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**++@@@++**",
+                    "##       ##"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "rows": [
+                    "##     ##",
+                    "**+@@@+**",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**+@@@+**",
+                    "##     ##"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "rows": [
+                    "##    ##",
+                    "**++++**",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**++++**",
+                    "##    ##"
+                  ]
+                },
+                {
+                  "right": 5,
+                  "rows": [
+                    "##   ##",
+                    "**+++**",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**+++**",
+                    "##   ##"
+                  ]
+                },
+                {
+                  "right": 6,
+                  "rows": [
+                    "## ##",
+                    "**+**",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "**+**",
+                    "## ##"
+                  ]
+                },
+                {
+                  "right": 7,
+                  "rows": [
+                    "####",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "####"
+                  ]
+                },
+                {
+                  "right": 8,
+                  "rows": [
+                    "###",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "###"
+                  ]
+                },
+                {
+                  "right": 9,
+                  "rows": [
+                    "##",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "##"
+                  ]
+                },
+                {
+                  "right": 10,
+                  "rows": [
+                    "o",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "o"
+                  ]
+                },
+                {
+                  "right": 10,
+                  "rows": [
+                    "o",
+                    "x",
+                    "",
+                    "x",
+                    "",
+                    "x",
+                    "",
+                    "x",
+                    "",
+                    "x",
+                    "",
+                    "x",
+                    "",
+                    "x",
+                    "o"
+                  ]
+                },
+                {
+                  "right": 10,
+                  "rows": [
+                    "o",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "o"
+                  ]
+                },
+                {
+                  "right": 9,
+                  "rows": [
+                    " o",
+                    "oo",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "oo",
+                    " o"
+                  ]
+                },
+                {
+                  "right": 8,
+                  "out": 1,
+                  "rows": [
+                    "oo",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "oo"
+                  ]
+                },
+                {
+                  "right": 7,
+                  "out": 1,
+                  "rows": [
+                    "ooo",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "ooo"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -30
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "trim"
+                },
+                {
+                  "symbol": "=",
+                  "role": "floor"
+                },
+                {
+                  "symbol": "+",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "%",
+                  "fixture": {
+                    "block": "minecraft:nether_bricks",
+                    "marker": "fortress/wither-skeleton"
+                  }
+                },
+                {
+                  "symbol": "&",
+                  "role": "pillar"
+                },
+                {
+                  "symbol": "$",
+                  "role": "foundation"
+                },
+                {
+                  "symbol": "@",
+                  "role": "window"
+                },
+                {
+                  "symbol": "*",
+                  "role": "roof"
+                },
+                {
+                  "symbol": "o",
+                  "role": "horn"
+                },
+                {
+                  "symbol": "x",
+                  "role": "trim",
+                  "form": "WALL"
+                },
+                {
+                  "symbol": "0",
+                  "role": "frame",
+                  "turn": 90
+                },
+                {
+                  "symbol": "1",
+                  "fixture": {
+                    "block": "minecraft:iron_chain[axis=y]"
+                  }
+                },
+                {
+                  "symbol": "2",
+                  "fixture": {
+                    "block": "minecraft:soul_lantern[hanging=true]"
+                  }
+                },
+                {
+                  "symbol": "3",
+                  "fixture": {
+                    "block": "minecraft:chest[facing=south]",
+                    "loot": [
+                      "minecraft:chests/nether_bridge"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "4",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]",
+                    "loot": [
+                      "fortress/armory"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "5",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]"
+                  }
+                },
+                {
+                  "symbol": "6",
+                  "fixture": {
+                    "block": "minecraft:red_candle[candles=3,lit=true]"
+                  }
+                },
+                {
+                  "symbol": "7",
+                  "fixture": {
+                    "block": "minecraft:crimson_shelf[facing=west]"
+                  }
+                },
+                {
+                  "symbol": "8",
+                  "fixture": {
+                    "block": "minecraft:smithing_table"
+                  }
+                },
+                {
+                  "symbol": "9",
+                  "fixture": {
+                    "block": "minecraft:grindstone[face=floor,facing=north]"
+                  }
+                },
+                {
+                  "symbol": "a",
+                  "role": "bone"
+                },
+                {
+                  "symbol": "b",
+                  "fixture": {
+                    "block": "minecraft:skeleton_skull[rotation=14]"
+                  }
+                },
+                {
+                  "symbol": "c",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": "d",
+                  "role": "furniture",
+                  "form": "FENCE"
+                },
+                {
+                  "symbol": "e",
+                  "role": "furniture",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "f",
+                  "fixture": {
+                    "block": "minecraft:black_candle[candles=4,lit=true]"
+                  }
+                },
+                {
+                  "symbol": "g",
+                  "role": "furniture",
+                  "form": "STAIRS",
+                  "turn": 270
+                },
+                {
+                  "symbol": "h",
+                  "fixture": {
+                    "block": "minecraft:soul_wall_torch[facing=east]"
+                  }
+                },
+                {
+                  "symbol": "i",
+                  "fixture": {
+                    "block": "minecraft:soul_wall_torch[facing=west]"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "height": 3,
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "      $",
+                    "     $$$",
+                    "    $$$$$",
+                    "   $$$$$$$",
+                    "  $$$$$$$$$",
+                    " $$$$$$$$$$$",
+                    "$$$$$$$$$$$$$",
+                    " $$$$$$$$$$$",
+                    "  $$$$$$$$$",
+                    "   $$$$$$$",
+                    "    $$$$$",
+                    "     $$$",
+                    "      $"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "     $",
+                    "    $$$",
+                    "   $$$$$",
+                    "  $$$$$$$",
+                    " $$$$$$$$$",
+                    "$$$$$$$$$$$",
+                    " $$$$$$$$$",
+                    "  $$$$$$$",
+                    "   $$$$$",
+                    "    $$$",
+                    "     $"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "     #",
+                    "    ###",
+                    "   #####",
+                    "  #######",
+                    " #########",
+                    "###########",
+                    " #########",
+                    "  #######",
+                    "   #####",
+                    "    ###",
+                    "     #"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "      #",
+                    "     ###",
+                    "    #####",
+                    "   #######",
+                    "  #########",
+                    " ###########",
+                    "#############",
+                    " ###########",
+                    "  #########",
+                    "   #######",
+                    "    #####",
+                    "     ###",
+                    "      #"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "     $",
+                    "    $$$",
+                    "   $$$$$",
+                    "  $$$$$$$",
+                    " $$$$$$$$$",
+                    "$$$$$$$$$$$",
+                    " $$$$$$$$$",
+                    "  $$$$$$$",
+                    "   $$$$$",
+                    "    $$$",
+                    "     $"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "   $$$",
+                    "   $$$",
+                    "  $$$$$",
+                    "$$$$$$$$$",
+                    "$$$$$$$$$",
+                    "$$$$$$$$$",
+                    "  $$$$$",
+                    "   $$$",
+                    "   $$$"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "    $",
+                    "   $$$",
+                    "  $$$$$",
+                    " $$$$$$$",
+                    "$$$$$$$$$",
+                    " $$$$$$$",
+                    "  $$$$$",
+                    "   $$$",
+                    "    $"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "  +&+",
+                    "  +++",
+                    "+++++++",
+                    "&+++++&",
+                    "+++++++",
+                    "  +++",
+                    "  +&+"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "   &",
+                    "  +&+",
+                    " +++++",
+                    "&&+++&&",
+                    " +++++",
+                    "  +&+",
+                    "   &"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "   #",
+                    "  ###",
+                    " #####",
+                    "#######",
+                    " #####",
+                    "  ###",
+                    "   #"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "  ###",
+                    "  ###",
+                    "#######",
+                    "#######",
+                    "#######",
+                    "  ###",
+                    "  ###"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 5,
+                  "out": 5,
+                  "rows": [
+                    "  &",
+                    " +++",
+                    "&+++&",
+                    " +++",
+                    "  &"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "   &",
+                    "  +&+",
+                    " +++++",
+                    "&&+++&&",
+                    " +++++",
+                    "  +&+",
+                    "   &"
+                  ]
+                },
+                {
+                  "height": 4,
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "  +&+",
+                    "  +++",
+                    "+++++++",
+                    "&+++++&",
+                    "+++++++",
+                    "  +++",
+                    "  +&+"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "    &",
+                    "   +&+",
+                    "  +++++",
+                    " +++++++",
+                    "&&+++++&&",
+                    " +++++++",
+                    "  +++++",
+                    "   +&+",
+                    "    &"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "  + +",
+                    "#+   +#",
+                    "+++++++",
+                    "+++++++",
+                    "+++++++",
+                    "#+   +#",
+                    "  + +"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "#++ ++#",
+                    "+++++++",
+                    "+++++++",
+                    "+++++++",
+                    "+++++++",
+                    "+++++++",
+                    "#++ ++#"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "+#+ + +#+",
+                    " +++++++",
+                    " +++++++",
+                    " +++++++",
+                    "+++++++++",
+                    " +++++++",
+                    " +++++++",
+                    " +++++++",
+                    "+#+ + +#+"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "  #+   +#",
+                    " +++++++++",
+                    "+++++++++++",
+                    " +++++++++",
+                    " +++++++++",
+                    " +++++++++",
+                    " +++++++++",
+                    " +++++++++",
+                    "+++++++++++",
+                    " +++++++++",
+                    "  #+   +#"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    "   #+++++#",
+                    "+  #+++++#  +",
+                    " +++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    "+++++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    "+++++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    "+  #+++++#  +",
+                    "   #+++++#"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    "   #=====#",
+                    "#############",
+                    "#===========#",
+                    "#======%====#",
+                    "#===========#",
+                    "#===========#",
+                    "#===========#",
+                    "#=======%===#",
+                    "#===========#",
+                    "#===%=======#",
+                    "#===========#",
+                    "#===========#",
+                    "#====%======#",
+                    "#############",
+                    "   #=====#"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "&+++#   #+++&",
+                    "+3        ca+",
+                    "+           +",
+                    "&           &",
+                    "+           +",
+                    "+gd        7+",
+                    "+gd        7+",
+                    "+gd        7+",
+                    "+           +",
+                    "&           &",
+                    "+5          +",
+                    "+4        98+",
+                    "&+++#   #+++&"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "&+@+#   #+@+&",
+                    "+          b+",
+                    "@           @",
+                    "&           &",
+                    "+           +",
+                    "@ e         @",
+                    "@ e         @",
+                    "@ e         @",
+                    "+           +",
+                    "&           &",
+                    "@           @",
+                    "+6          +",
+                    "&+@+#   #+@+&"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "&+@+#   #+@+&",
+                    "+           +",
+                    "@           @",
+                    "&h         i&",
+                    "+           +",
+                    "@           @",
+                    "@ f         @",
+                    "@           @",
+                    "+           +",
+                    "&h         i&",
+                    "@           @",
+                    "+           +",
+                    "&+@+#   #+@+&"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "&+++#   #+++&",
+                    "+           +",
+                    "@           @",
+                    "&           &",
+                    "+           +",
+                    "+           +",
+                    "@           @",
+                    "+           +",
+                    "+           +",
+                    "&           &",
+                    "@           @",
+                    "+           +",
+                    "&+++#   #+++&"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "&++++# #++++&",
+                    "+           +",
+                    "+           +",
+                    "&     2     &",
+                    "+           +",
+                    "+           +",
+                    "+           +",
+                    "+           +",
+                    "+           +",
+                    "&     2     &",
+                    "+           +",
+                    "+           +",
+                    "&++++# #++++&"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "&###########&",
+                    "#           #",
+                    "#           #",
+                    "&     1     &",
+                    "#           #",
+                    "#           #",
+                    "#           #",
+                    "#           #",
+                    "#           #",
+                    "&     1     &",
+                    "#           #",
+                    "#           #",
+                    "&###########&"
+                  ]
+                },
+                {
+                  "rows": [
+                    "##           ##",
+                    "**+++++++++++**",
+                    "**           **",
+                    "**           **",
+                    "**00000000000**",
+                    "**           **",
+                    "**           **",
+                    "**00000000000**",
+                    "**           **",
+                    "**           **",
+                    "**00000000000**",
+                    "**           **",
+                    "**           **",
+                    "**+++++++++++**",
+                    "##           ##"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    "##         ##",
+                    "**+++++++++**",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**         **",
+                    "**+++++++++**",
+                    "##         ##"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    "##        ###",
+                    "**+++@@@++***",
+                    "**        ***",
+                    "**        ***",
+                    "**        ***",
+                    "**        ***",
+                    "**        ***",
+                    "**        ***",
+                    "**        ***",
+                    "**        ***",
+                    "**        ***",
+                    "**        ***",
+                    "**        ***",
+                    "**+++@@@++***",
+                    "##        ###"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "rows": [
+                    "##       ##",
+                    "**++@@@++**",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**       **",
+                    "**++@@@++**",
+                    "##       ##"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "rows": [
+                    "##     ##",
+                    "**+@@@+**",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**     **",
+                    "**+@@@+**",
+                    "##     ##"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "rows": [
+                    "##    ##",
+                    "**++++**",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**    **",
+                    "**++++**",
+                    "##    ##"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "rows": [
+                    "##   ##",
+                    "**+++**",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**   **",
+                    "**+++**",
+                    "##   ##"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "rows": [
+                    "## ##",
+                    "**+**",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "** **",
+                    "**+**",
+                    "## ##"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "rows": [
+                    "####",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "****",
+                    "####"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "rows": [
+                    "###",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "***",
+                    "###"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "rows": [
+                    "##",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "**",
+                    "##"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "rows": [
+                    "o",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "*",
+                    "o"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "rows": [
+                    "o",
+                    "x",
+                    "",
+                    "x",
+                    "",
+                    "x",
+                    "",
+                    "x",
+                    "",
+                    "x",
+                    "",
+                    "x",
+                    "",
+                    "x",
+                    "o"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "rows": [
+                    "o",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "o"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "rows": [
+                    "o",
+                    "oo",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "oo",
+                    "o"
+                  ]
+                },
+                {
+                  "right": 5,
+                  "out": 1,
+                  "rows": [
+                    "oo",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "oo"
+                  ]
+                },
+                {
+                  "right": 5,
+                  "out": 1,
+                  "rows": [
+                    "ooo",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "ooo"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -30
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "trim"
+                },
+                {
+                  "symbol": "=",
+                  "role": "floor"
+                },
+                {
+                  "symbol": "+",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "%",
+                  "fixture": {
+                    "block": "minecraft:nether_bricks",
+                    "marker": "fortress/wither-skeleton"
+                  }
+                },
+                {
+                  "symbol": "&",
+                  "role": "pillar"
+                },
+                {
+                  "symbol": "$",
+                  "role": "foundation"
+                },
+                {
+                  "symbol": "@",
+                  "role": "window"
+                },
+                {
+                  "symbol": "*",
+                  "role": "horn"
+                },
+                {
+                  "symbol": "o",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 90,
+                  "upper": true
+                },
+                {
+                  "symbol": "x",
+                  "role": "wall",
+                  "form": "WALL"
+                },
+                {
+                  "symbol": "0",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 180,
+                  "upper": true
+                },
+                {
+                  "symbol": "1",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 0,
+                  "upper": true
+                },
+                {
+                  "symbol": "2",
+                  "fixture": {
+                    "block": "minecraft:ladder[facing=west]"
+                  }
+                },
+                {
+                  "symbol": "3",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 270,
+                  "upper": true
+                },
+                {
+                  "symbol": "4",
+                  "fixture": {
+                    "block": "minecraft:iron_chain[axis=y]"
+                  }
+                },
+                {
+                  "symbol": "5",
+                  "fixture": {
+                    "block": "minecraft:soul_lantern[hanging=true]"
+                  }
+                },
+                {
+                  "symbol": "6",
+                  "fixture": {
+                    "block": "minecraft:chest[facing=south]",
+                    "loot": [
+                      "minecraft:chests/nether_bridge"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "7",
+                  "fixture": {
+                    "block": "minecraft:iron_bars"
+                  }
+                },
+                {
+                  "symbol": "8",
+                  "role": "trim",
+                  "form": "SLAB",
+                  "upper": true
+                },
+                {
+                  "symbol": "9",
+                  "fixture": {
+                    "block": "minecraft:spawner",
+                    "spawner": "minecraft:blaze"
+                  }
+                },
+                {
+                  "symbol": "a",
+                  "fixture": {
+                    "block": "minecraft:soul_campfire"
+                  }
+                },
+                {
+                  "symbol": "b",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]",
+                    "loot": [
+                      "fortress/armory"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "c",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]"
+                  }
+                },
+                {
+                  "symbol": "d",
+                  "fixture": {
+                    "block": "minecraft:red_candle[candles=3,lit=true]"
+                  }
+                },
+                {
+                  "symbol": "e",
+                  "fixture": {
+                    "block": "minecraft:crimson_shelf[facing=west]"
+                  }
+                },
+                {
+                  "symbol": "f",
+                  "fixture": {
+                    "block": "minecraft:smithing_table"
+                  }
+                },
+                {
+                  "symbol": "g",
+                  "fixture": {
+                    "block": "minecraft:grindstone[face=floor,facing=north]"
+                  }
+                },
+                {
+                  "symbol": "h",
+                  "role": "furniture",
+                  "form": "FENCE"
+                },
+                {
+                  "symbol": "i",
+                  "role": "furniture",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "j",
+                  "fixture": {
+                    "block": "minecraft:black_candle[candles=4,lit=true]"
+                  }
+                },
+                {
+                  "symbol": "k",
+                  "role": "furniture",
+                  "form": "STAIRS",
+                  "turn": 270
+                },
+                {
+                  "symbol": "l",
+                  "fixture": {
+                    "block": "minecraft:soul_wall_torch[facing=east]"
+                  }
+                },
+                {
+                  "symbol": "m",
+                  "fixture": {
+                    "block": "minecraft:soul_wall_torch[facing=west]"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "height": 3,
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "      $",
+                    "     $$$",
+                    "    $$$$$",
+                    "   $$$$$$$",
+                    "  $$$$$$$$$",
+                    " $$$$$$$$$$$",
+                    "$$$$$$$$$$$$$",
+                    " $$$$$$$$$$$",
+                    "  $$$$$$$$$",
+                    "   $$$$$$$",
+                    "    $$$$$",
+                    "     $$$",
+                    "      $"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "     $",
+                    "    $$$",
+                    "   $$$$$",
+                    "  $$$$$$$",
+                    " $$$$$$$$$",
+                    "$$$$$$$$$$$",
+                    " $$$$$$$$$",
+                    "  $$$$$$$",
+                    "   $$$$$",
+                    "    $$$",
+                    "     $"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "     #",
+                    "    ###",
+                    "   #####",
+                    "  #######",
+                    " #########",
+                    "###########",
+                    " #########",
+                    "  #######",
+                    "   #####",
+                    "    ###",
+                    "     #"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "      #",
+                    "     ###",
+                    "    #####",
+                    "   #######",
+                    "  #########",
+                    " ###########",
+                    "#############",
+                    " ###########",
+                    "  #########",
+                    "   #######",
+                    "    #####",
+                    "     ###",
+                    "      #"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "     $",
+                    "    $$$",
+                    "   $$$$$",
+                    "  $$$$$$$",
+                    " $$$$$$$$$",
+                    "$$$$$$$$$$$",
+                    " $$$$$$$$$",
+                    "  $$$$$$$",
+                    "   $$$$$",
+                    "    $$$",
+                    "     $"
+                  ]
+                },
+                {
+                  "right": 5,
+                  "out": 5,
+                  "rows": [
+                    "   $$$",
+                    "   $$$",
+                    "  $$$$$",
+                    "$$$$$$$$$",
+                    "$$$$$$$$$",
+                    "$$$$$$$$$",
+                    "  $$$$$",
+                    "   $$$",
+                    "   $$$"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 5,
+                  "out": 5,
+                  "rows": [
+                    "    $",
+                    "   $$$",
+                    "  $$$$$",
+                    " $$$$$$$",
+                    "$$$$$$$$$",
+                    " $$$$$$$",
+                    "  $$$$$",
+                    "   $$$",
+                    "    $"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 6,
+                  "out": 6,
+                  "rows": [
+                    "  +&+",
+                    "  +++",
+                    "+++++++",
+                    "&+++++&",
+                    "+++++++",
+                    "  +++",
+                    "  +&+"
+                  ]
+                },
+                {
+                  "right": 6,
+                  "out": 6,
+                  "rows": [
+                    "   &",
+                    "  +&+",
+                    " +++++",
+                    "&&+++&&",
+                    " +++++",
+                    "  +&+",
+                    "   &"
+                  ]
+                },
+                {
+                  "right": 6,
+                  "out": 6,
+                  "rows": [
+                    "   #",
+                    "  ###",
+                    " #####",
+                    "#######",
+                    " #####",
+                    "  ###",
+                    "   #"
+                  ]
+                },
+                {
+                  "right": 6,
+                  "out": 6,
+                  "rows": [
+                    "  ###",
+                    "  ###",
+                    "#######",
+                    "#######",
+                    "#######",
+                    "  ###",
+                    "  ###"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 7,
+                  "out": 7,
+                  "rows": [
+                    "  &",
+                    " +++",
+                    "&+++&",
+                    " +++",
+                    "  &"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 6,
+                  "out": 6,
+                  "rows": [
+                    "   &",
+                    "  +&+",
+                    " +++++",
+                    "&&+++&&",
+                    " +++++",
+                    "  +&+",
+                    "   &"
+                  ]
+                },
+                {
+                  "height": 4,
+                  "right": 6,
+                  "out": 6,
+                  "rows": [
+                    "  +&+",
+                    "  +++",
+                    "+++++++",
+                    "&+++++&",
+                    "+++++++",
+                    "  +++",
+                    "  +&+"
+                  ]
+                },
+                {
+                  "right": 5,
+                  "out": 5,
+                  "rows": [
+                    "    &",
+                    "   +&+",
+                    "  +++++",
+                    " +++++++",
+                    "&&+++++&&",
+                    " +++++++",
+                    "  +++++",
+                    "   +&+",
+                    "    &"
+                  ]
+                },
+                {
+                  "right": 6,
+                  "out": 6,
+                  "rows": [
+                    "  + +",
+                    "#+   +#",
+                    "+++++++",
+                    "+++++++",
+                    "+++++++",
+                    "#+   +#",
+                    "  + +"
+                  ]
+                },
+                {
+                  "right": 6,
+                  "out": 6,
+                  "rows": [
+                    "#++ ++#",
+                    "+++++++",
+                    "+++++++",
+                    "+++++++",
+                    "+++++++",
+                    "+++++++",
+                    "#++ ++#"
+                  ]
+                },
+                {
+                  "right": 5,
+                  "out": 5,
+                  "rows": [
+                    "+#+ + +#+",
+                    " +++++++",
+                    " +++++++",
+                    " +++++++",
+                    "+++++++++",
+                    " +++++++",
+                    " +++++++",
+                    " +++++++",
+                    "+#+ + +#+"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 4,
+                  "rows": [
+                    "  #+   +#",
+                    " +++++++++",
+                    "+++++++++++",
+                    " +++++++++",
+                    " +++++++++",
+                    " +++++++++",
+                    " +++++++++",
+                    " +++++++++",
+                    "+++++++++++",
+                    " +++++++++",
+                    "  #+   +#"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 2,
+                  "rows": [
+                    "   #+++++#",
+                    "+  #+++++#  +",
+                    " +++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    "+++++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    "+++++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    " +++++++++++",
+                    "+  #+++++#  +",
+                    "   #+++++#"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 2,
+                  "rows": [
+                    "   #=====#",
+                    "#############",
+                    "#===========#",
+                    "#======%====#",
+                    "#===========#",
+                    "#===========#",
+                    "#===========#",
+                    "#=======%===#",
+                    "#===========#",
+                    "#===%=======#",
+                    "#===========#",
+                    "#===========#",
+                    "#====%======#",
+                    "#############",
+                    "   #=====#"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "&+++#   #+++&",
+                    "+6         2+",
+                    "+           +",
+                    "&           &",
+                    "+           +",
+                    "+kh        e+",
+                    "+kh        e+",
+                    "+kh        e+",
+                    "+           +",
+                    "&           &",
+                    "+c          +",
+                    "+b        gf+",
+                    "&+++#   #+++&"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "&+@+#   #+@+&",
+                    "+          2+",
+                    "@           @",
+                    "&           &",
+                    "+           +",
+                    "@ i         @",
+                    "@ i         @",
+                    "@ i         @",
+                    "+           +",
+                    "&           &",
+                    "@           @",
+                    "+d          +",
+                    "&+@+#   #+@+&"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "&+@+#   #+@+&",
+                    "+          2+",
+                    "@           @",
+                    "&l         m&",
+                    "+           +",
+                    "@           @",
+                    "@ j         @",
+                    "@           @",
+                    "+           +",
+                    "&l         m&",
+                    "@           @",
+                    "+           +",
+                    "&+@+#   #+@+&"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "&+++#   #+++&",
+                    "+          2+",
+                    "@           @",
+                    "&           &",
+                    "+           +",
+                    "+           +",
+                    "@           @",
+                    "+           +",
+                    "+           +",
+                    "&           &",
+                    "@           @",
+                    "+           +",
+                    "&+++#   #+++&"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "&++++# #++++&",
+                    "+          2+",
+                    "+           +",
+                    "&     5     &",
+                    "+           +",
+                    "+           +",
+                    "+           +",
+                    "+           +",
+                    "+           +",
+                    "&     5     &",
+                    "+           +",
+                    "+           +",
+                    "&++++# #++++&"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "* 0 0 0 0 0 0 *",
+                    " &###########&",
+                    "o#          2#3",
+                    " #           #",
+                    "o&     4     &3",
+                    " #           #",
+                    "o#           #3",
+                    " #           #",
+                    "o#           #3",
+                    " #           #",
+                    "o&     4     &3",
+                    " #           #",
+                    "o#           #3",
+                    " &###########&",
+                    "* 1 1 1 1 1 1 *"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    " *             *",
+                    "***###########***",
+                    " *=============*",
+                    " #===========2=#",
+                    " #=============#",
+                    " #=============#",
+                    " #=============#",
+                    " #=============#",
+                    " #=============#",
+                    " #=============#",
+                    " #=============#",
+                    " #=============#",
+                    " #=============#",
+                    " #=============#",
+                    " *=============*",
+                    "***###########***",
+                    " *             *"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "**             **",
+                    "***#++#++#++#+***",
+                    " *             *",
+                    " #             +",
+                    " +             #",
+                    " +   6         +",
+                    " #             +",
+                    " +     ###     #",
+                    " +     ###     +",
+                    " #     ###     +",
+                    " +             #",
+                    " +         b   +",
+                    " #             +",
+                    " +             #",
+                    " *             *",
+                    "***+#++#++#++#***",
+                    "**             **"
+                  ]
+                },
+                {
+                  "rows": [
+                    " *               *",
+                    "***             ***",
+                    " **  x  x  x  x **",
+                    "                x",
+                    "",
+                    "  x",
+                    "                x",
+                    "",
+                    "  x     7 7",
+                    "         9      x",
+                    "        7 7",
+                    "  x",
+                    "                x",
+                    "",
+                    "  x",
+                    "                x",
+                    " **x  x  x  x  x**",
+                    "***             ***",
+                    " *               *"
+                  ]
+                },
+                {
+                  "rows": [
+                    " *               *",
+                    "***             ***",
+                    " *               *",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "        7 7",
+                    "",
+                    "        7 7",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    " *               *",
+                    "***             ***",
+                    " *               *"
+                  ]
+                },
+                {
+                  "rows": [
+                    " *               *",
+                    "***             ***",
+                    " *               *",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "        888",
+                    "        8#8",
+                    "        888",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    " *               *",
+                    "***             ***",
+                    " *               *"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "*               *",
+                    "**             **",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "        a",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "**             **",
+                    "*               *"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "*             *",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "*             *"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "*             *",
+                    "**           **",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "**           **",
+                    "*             *"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "**          *",
+                    "**",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "**",
+                    "*           *"
+                  ]
+                },
+                {
+                  "right": 4,
+                  "out": 3,
+                  "rows": [
+                    "          **",
+                    "*         *",
+                    "**",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "**",
+                    "**        *",
+                    "          **"
+                  ]
+                },
+                {
+                  "right": 5,
+                  "out": 4,
+                  "rows": [
+                    "        **",
+                    "*       **",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "*       **",
+                    "        **"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

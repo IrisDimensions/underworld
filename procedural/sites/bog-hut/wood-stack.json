@@ -1,0 +1,580 @@
+{
+  "variants": 4,
+  "seed": 9444,
+  "themes": [
+    "snippet/procedural-theme/sites/mangrove-mire",
+    "snippet/procedural-theme/sites/dark-mire",
+    "snippet/procedural-theme/sites/pale-mire"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:netherrack",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "beam",
+      "block": "minecraft:warped_hyphae",
+      "forms": {
+        "stairs": "minecraft:warped_stairs",
+        "slab": "minecraft:warped_slab",
+        "fence": "minecraft:warped_fence"
+      }
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "moss",
+      "block": "minecraft:warped_nylium"
+    },
+    {
+      "role": "leg",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_hyphae",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:stripped_mangrove_wood"
+          }
+        ]
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_planks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:nether_bricks"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:warped_stairs",
+        "slab": "minecraft:warped_slab"
+      }
+    },
+    {
+      "role": "jar",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:purple_stained_glass",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:green_stained_glass",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:orange_stained_glass"
+          },
+          {
+            "block": "minecraft:purple_stained_glass"
+          }
+        ]
+      }
+    },
+    {
+      "role": "bone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:polished_basalt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "dark",
+      "block": "minecraft:black_wool"
+    },
+    {
+      "role": "window",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:green_stained_glass"
+          },
+          {
+            "block": "minecraft:purple_stained_glass"
+          }
+        ]
+      }
+    },
+    {
+      "role": "door",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "drape",
+      "block": "minecraft:weeping_vines"
+    },
+    {
+      "role": "feather",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:brown_mushroom_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:red_wool"
+          },
+          {
+            "block": "minecraft:warped_wart_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "pipe",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone"
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "root",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_hyphae"
+          },
+          {
+            "block": "minecraft:warped_hyphae",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "bark",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_hyphae",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:warped_nylium",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "wood",
+      "block": "minecraft:stripped_mangrove_wood"
+    },
+    {
+      "role": "cap",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_wart_block"
+          },
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "hull",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "hull_dark",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "shell",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "role": "shell_mid",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "shell_dark",
+      "block": "minecraft:black_terracotta"
+    },
+    {
+      "role": "shell_rim",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:yellow_terracotta"
+          },
+          {
+            "block": "minecraft:nether_bricks"
+          }
+        ]
+      }
+    },
+    {
+      "role": "skin",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_wart_block"
+          },
+          {
+            "block": "minecraft:netherrack"
+          },
+          {
+            "block": "minecraft:soul_soil"
+          }
+        ]
+      }
+    },
+    {
+      "role": "kettle",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "kettle_worn",
+      "block": "minecraft:cracked_polished_blackstone_bricks"
+    },
+    {
+      "role": "kettle_rim",
+      "block": "minecraft:waxed_exposed_copper"
+    },
+    {
+      "role": "rope",
+      "block": "minecraft:brown_mushroom_block"
+    },
+    {
+      "role": "leaf",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:warped_nylium"
+          }
+        ]
+      }
+    },
+    {
+      "role": "cap_top",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:warped_wart_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "spot",
+      "block": "minecraft:mushroom_stem"
+    },
+    {
+      "role": "gill",
+      "block": "minecraft:mushroom_stem"
+    },
+    {
+      "role": "sail",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_wool",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:gray_wool",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:brown_mushroom_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "mire",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:warped_nylium"
+          }
+        ]
+      }
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:soul_soil"
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "rug",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_trapdoor",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:brown_carpet",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_sprouts"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "offset": {
+        "y": -3
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "mire"
+          },
+          {
+            "symbol": "%",
+            "role": "beam",
+            "form": "FENCE"
+          },
+          {
+            "symbol": "&",
+            "fixture": {
+              "block": "minecraft:warped_stem[axis=z]"
+            }
+          },
+          {
+            "symbol": "@",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]",
+              "loot": [
+                "sites/bog-hut"
+              ]
+            }
+          },
+          {
+            "symbol": "=",
+            "role": "leg"
+          },
+          {
+            "symbol": "+",
+            "role": "leg",
+            "turn": 90
+          },
+          {
+            "symbol": "*",
+            "fixture": {
+              "block": "minecraft:crimson_fungus"
+            }
+          },
+          {
+            "symbol": "o",
+            "fixture": {
+              "block": "minecraft:soul_lantern"
+            }
+          },
+          {
+            "symbol": "x",
+            "fixture": {
+              "block": "minecraft:warped_fungus"
+            }
+          },
+          {
+            "symbol": "$",
+            "role": "roof",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "A",
+            "role": "roof",
+            "form": "SLAB"
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "   ##",
+              " #######",
+              "#########",
+              "#########",
+              "#########",
+              " #######",
+              "  ###"
+            ],
+            "height": 3
+          },
+          {
+            "out": 1,
+            "rows": [
+              "%&&&&&%",
+              " &&&&&",
+              "",
+              " @     =",
+              "     +  *"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "% &&&&%",
+              "  &&&&",
+              "",
+              " o     x"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "%  && %",
+              "   &&"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "%     %"
+            ]
+          },
+          {
+            "rows": [
+              "$$$$$$$",
+              "$$$$$$$",
+              "AAAAAAA",
+              "AAAAAAA"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

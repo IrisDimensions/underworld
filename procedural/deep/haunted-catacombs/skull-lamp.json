@@ -11,7 +11,37 @@
     },
     {
       "role": "head",
-      "block": "minecraft:smooth_quartz"
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:dead_brain_coral_block",
+            "weight": 6
+          },
+          {
+            "block": "minecraft:dead_bubble_coral_block",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:tuff",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:dripstone_block"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:andesite_stairs",
+        "slab": "minecraft:andesite_slab",
+        "wall": "minecraft:andesite_wall"
+      }
     },
     {
       "role": "lamp",
@@ -183,7 +213,7 @@
                         "up": 9,
                         "out": 2,
                         "fixture": {
-                          "block": "minecraft:shroomlight"
+                          "block": "minecraft:magma_block"
                         }
                       }
                     ]
@@ -346,7 +376,7 @@
                         "up": 9,
                         "out": 2,
                         "fixture": {
-                          "block": "minecraft:shroomlight"
+                          "block": "minecraft:magma_block"
                         }
                       }
                     ]
@@ -520,7 +550,7 @@
                         "up": 10,
                         "out": 2,
                         "fixture": {
-                          "block": "minecraft:shroomlight"
+                          "block": "minecraft:magma_block"
                         }
                       }
                     ]
@@ -694,7 +724,7 @@
                         "up": 10,
                         "out": 2,
                         "fixture": {
-                          "block": "minecraft:shroomlight"
+                          "block": "minecraft:magma_block"
                         }
                       }
                     ]
@@ -872,7 +902,7 @@
                         "up": 11,
                         "out": 2,
                         "fixture": {
-                          "block": "minecraft:shroomlight"
+                          "block": "minecraft:magma_block"
                         }
                       }
                     ]
@@ -1050,7 +1080,7 @@
                         "up": 11,
                         "out": 2,
                         "fixture": {
-                          "block": "minecraft:shroomlight"
+                          "block": "minecraft:magma_block"
                         }
                       }
                     ]

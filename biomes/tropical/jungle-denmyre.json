@@ -43,96 +43,53 @@
     },
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    {
-      "chance": 0.5,
-      "density": 2,
-      "edit": [
-        "snippet/object-block-replacer/shared/crimson-planks-to-stripped-crimson-hyphae"
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/crimson/trees/acacia/denmyre1",
-        "underworld/crimson/trees/acacia/denmyre2",
-        "underworld/crimson/trees/acacia/denmyre3",
-        "underworld/crimson/trees/acacia/denmyre4",
-        "underworld/crimson/trees/acacia/denmyre5",
-        "underworld/crimson/trees/acacia/denmyre6",
-        "underworld/crimson/trees/acacia/denmyre7"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    {
-      "chance": 0.5,
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:crimson_hyphae"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:nether_wart_block"
-              }
-            ]
-          }
-        }
-      ],
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/crimson/clutter/oakdenclutt1",
-        "underworld/crimson/clutter/oakdenclutt2",
-        "underworld/crimson/clutter/oakdenclutt3",
-        "underworld/crimson/clutter/oakdenclutt4",
-        "underworld/crimson/clutter/oakdenclutt5",
-        "underworld/crimson/clutter/oakdenclutt6",
-        "underworld/crimson/clutter/oakdenclutt7",
-        "underworld/crimson/clutter/oakdenclutt8",
-        "underworld/crimson/clutter/oakdenclutt9",
-        "underworld/crimson/clutter/oakdenclutt10"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.4,
+      "chance": 0.42,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
         }
       ]
     },
-    "snippet/decorator/shared/blackstone-buttons-c0-003",
     {
-      "chance": 0.017,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:crimson_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.15,
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts"
+        }
+      ]
+    },
+    {
+      "chance": 0.04,
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
@@ -160,7 +117,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#320E0A",
-      "fogColor": "#330303",
+      "fogColor": "#320910",
       "waterColor": "#E34C35",
       "waterFogColor": "#7A131F",
       "grassColor": "#B42C3C",
@@ -171,5 +128,88 @@
       }
     }
   ],
-  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
+  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/rain-tree"
+        ],
+        "chance": 0.42,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tropical/young-rain-tree"
+        ],
+        "chance": 0.5,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/root-gripped-boulder"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/taro"
+        ],
+        "chance": 0.4,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/liana-loops"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/moss-bed"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

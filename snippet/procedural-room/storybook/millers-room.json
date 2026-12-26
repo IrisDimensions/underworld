@@ -1,0 +1,101 @@
+{
+  "name": "bedroom",
+  "levels": [
+    "UPPER"
+  ],
+  "least": 1,
+  "most": 1,
+  "weight": 3,
+  "entrance": false,
+  "furniture": [
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:smooth_quartz_stairs",
+            "marker": "buildings/villager",
+            "when": {
+              "decay": {
+                "to": 0.2
+              }
+            }
+          },
+          "turn": 270
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:red_nether_brick_slab"
+          }
+        },
+        {
+          "right": -1,
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:red_candle[candles=2,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:smooth_quartz_stairs"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:red_nether_brick_slab"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chest",
+            "loot": [
+              "buildings/home"
+            ]
+          }
+        }
+      ]
+    },
+    "snippet/procedural-furniture/home/wardrobe",
+    "snippet/procedural-furniture/home/dresser",
+    "snippet/procedural-furniture/storybook/hearth-seats",
+    {
+      "at": "WALL",
+      "row": [
+        1,
+        2
+      ],
+      "blocks": [
+        {
+          "role": "shelf"
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:potted_crimson_fungus"
+          }
+        }
+      ]
+    },
+    "snippet/procedural-furniture/home/plant-stand",
+    "snippet/procedural-furniture/storybook/sideboard",
+    "snippet/procedural-furniture/lamps/wall-torches",
+    "snippet/procedural-furniture/lamps/wall-torches"
+  ]
+}

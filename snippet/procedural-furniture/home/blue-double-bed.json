@@ -1,0 +1,46 @@
+{
+  "chance": 0.6,
+  "blocks": [
+    {
+      "right": -1,
+      "form": "SLAB",
+      "upper": true
+    },
+    {
+      "fixture": {
+        "block": "minecraft:smooth_quartz_stairs"
+      }
+    },
+    {
+      "out": 1,
+      "fixture": {
+        "block": "minecraft:warped_slab"
+      }
+    },
+    {
+      "right": 1,
+      "fixture": {
+        "block": "minecraft:smooth_quartz_stairs"
+      }
+    },
+    {
+      "right": 1,
+      "out": 1,
+      "fixture": {
+        "block": "minecraft:warped_slab"
+      }
+    },
+    {
+      "right": 2,
+      "form": "SLAB",
+      "upper": true
+    },
+    {
+      "right": 2,
+      "up": 1,
+      "fixture": {
+        "block": "minecraft:candle[candles=2,lit=true]"
+      }
+    }
+  ]
+}

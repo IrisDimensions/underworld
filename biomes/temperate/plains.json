@@ -30,9 +30,21 @@
   },
   "layers": [
     {
+      "minHeight": 1,
+      "maxHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:netherrack"
+          "block": "minecraft:crimson_nylium",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:netherrack",
+          "weight": 9
         }
       ]
     },
@@ -48,35 +60,90 @@
     "snippet/biome-palette/soil/netherrack-1-3",
     "snippet/biome-palette/wastes/netherrack-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/wastes/camp-1345-paint-c0-00975",
-    "snippet/object-placer/wastes/camp-2-paint-c0-00675",
-    "snippet/object-placer/wastes/oak-mix-c0-01",
-    "snippet/object-placer/wastes/obelisk-c0-005",
-    "snippet/object-placer/wastes/genericpeak-paint-c0-002",
-    "snippet/object-placer/wastes/oak-c0-07",
-    "snippet/object-placer/wastes/pumpkins-statue-paint-c0-008"
-  ],
-  "decorators": [
-    "snippet/decorator/wastes/fungus-sprouts-fire-c0-0026",
-    {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/field-oak"
+        ],
+        "chance": 0.035,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
         }
-      ]
-    },
+      },
+      {
+        "place": [
+          "procedural/rocks/meadow/boulder-nest"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/bare-rock"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/pumpkin-patch"
+        ],
+        "chance": 0.006,
+        "mode": "PAINT",
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/broken-cart"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/tent-camp"
+        ],
+        "chance": 0.005,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  },
+  "decorators": [
+    "snippet/decorator/roots/crimson-roots-mix-scatter-c0-4",
     {
-      "chance": 0.15,
+      "chance": 0.086,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:netherrack"
+        }
+      ],
       "palette": [
         {
           "block": "minecraft:fire"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
       ]
     },
-    "snippet/decorator/shared/leaf-litter",
-    "snippet/decorator/shared/bush",
     "snippet/decorator/shared/surface-quartz"
   ],
   "customDerivitives": [
@@ -86,7 +153,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#300A09",
-      "fogColor": "#330808",
+      "fogColor": "#35110D",
       "waterColor": "#CE5208",
       "waterFogColor": "#632108",
       "grassColor": "#7E2F1D",

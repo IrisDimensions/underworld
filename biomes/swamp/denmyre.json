@@ -45,129 +45,63 @@
     },
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    {
-      "mode": "PAINT",
-      "chance": 0.0025,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/warped/clutter/bincluster1"
-      ]
-    },
-    {
-      "chance": 0.7,
-      "density": 2,
-      "edit": [
-        "snippet/object-block-replacer/shared/warped-planks-to-stripped-warped-hyphae"
-      ],
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/warped/trees/acacia/denmyre1",
-        "underworld/warped/trees/acacia/denmyre2",
-        "underworld/warped/trees/acacia/denmyre3",
-        "underworld/warped/trees/acacia/denmyre4",
-        "underworld/warped/trees/acacia/denmyre5",
-        "underworld/warped/trees/acacia/denmyre6",
-        "underworld/warped/trees/acacia/denmyre7"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    },
-    {
-      "chance": 0.001,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/warped/clutter/obelisk1",
-        "underworld/warped/clutter/obelisk2",
-        "underworld/warped/clutter/obelisk3",
-        "underworld/warped/clutter/obelisk4",
-        "underworld/warped/clutter/obelisk5",
-        "underworld/warped/clutter/obelisk6",
-        "underworld/warped/clutter/obelisk7"
-      ]
-    },
-    {
-      "chance": 0.3,
-      "edit": [
-        "snippet/object-block-replacer/warped/warped-fence-to-warped-wart"
-      ],
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/warped/clutter/oakdenclutt1",
-        "underworld/warped/clutter/oakdenclutt2",
-        "underworld/warped/clutter/oakdenclutt3",
-        "underworld/warped/clutter/oakdenclutt4",
-        "underworld/warped/clutter/oakdenclutt5",
-        "underworld/warped/clutter/oakdenclutt6",
-        "underworld/warped/clutter/oakdenclutt7",
-        "underworld/warped/clutter/oakdenclutt8",
-        "underworld/warped/clutter/oakdenclutt9",
-        "underworld/warped/clutter/oakdenclutt10"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -1,
-        "z": 0
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:warped_fungus"
-        },
-        {
-          "block": "minecraft:warped_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.4,
+      "chance": 0.35,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
         }
       ]
     },
-    "snippet/decorator/warped/warped-buttons-c0-003",
+    {
+      "chance": 0.35,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:warped_roots",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:warped_wart_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.1,
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:warped_fungus"
+        }
+      ]
+    },
+    {
+      "chance": 0.008,
+      "palette": [
+        {
+          "block": "minecraft:twisting_vines"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:warped_button[face=floor]"
+        }
+      ]
+    },
     {
       "chance": 0.017,
       "palette": [
@@ -185,7 +119,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#071B20",
-      "fogColor": "#1A051A",
+      "fogColor": "#1C0A22",
       "waterColor": "#27968A",
       "waterFogColor": "#115D5E",
       "grassColor": "#2A9D87",
@@ -198,5 +132,101 @@
   ],
   "terrain3D": {
     "enabled": false
+  },
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/swamp/den-oak"
+        ],
+        "chance": 0.6,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/root-gripped-boulder"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/thorn-tangle"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/swamp/bog-stones"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/menhir"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/supply-cache"
+        ],
+        "chance": 0.002,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
   }
 }

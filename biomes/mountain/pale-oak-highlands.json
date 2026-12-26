@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#191515",
-      "fogColor": "#685F70",
+      "fogColor": "#5A646C",
       "waterColor": "#CB4F1E",
       "waterFogColor": "#58281B",
       "grassColor": "#655953",
@@ -114,78 +114,6 @@
   ],
   "objects": [
     {
-      "chance": 0.38,
-      "density": 2,
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:crimson_stem"
-            },
-            {
-              "block": "minecraft:crimson_hyphae"
-            },
-            {
-              "block": "minecraft:stripped_crimson_stem"
-            },
-            {
-              "block": "minecraft:stripped_crimson_hyphae"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:crimson_hyphae"
-              }
-            ]
-          }
-        },
-        {
-          "find": [
-            {
-              "block": "minecraft:nether_wart_block"
-            },
-            {
-              "block": "minecraft:crimson_fence"
-            },
-            {
-              "block": "minecraft:crimson_fence_gate"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:nether_wart_block"
-              }
-            ]
-          }
-        }
-      ],
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": -360,
-          "max": 360,
-          "interval": 90
-        }
-      },
-      "place": [
-        "underworld/basalt/trees/spruce/vgeneric1",
-        "underworld/basalt/trees/spruce/vgeneric2",
-        "underworld/basalt/trees/spruce/vgeneric3",
-        "underworld/basalt/trees/spruce/vgeneric4",
-        "underworld/basalt/trees/spruce/vgeneric5",
-        "underworld/basalt/trees/spruce/vgeneric6",
-        "underworld/basalt/trees/spruce/vgeneric7",
-        "underworld/basalt/trees/spruce/vgeneric8",
-        "underworld/basalt/trees/spruce/vgeneric9",
-        "underworld/basalt/trees/spruce/vgeneric10",
-        "underworld/basalt/trees/spruce/vgeneric11",
-        "underworld/basalt/trees/spruce/vgeneric12"
-      ]
-    },
-    {
       "chance": 0.1,
       "density": 1,
       "rotation": {
@@ -206,28 +134,34 @@
   ],
   "decorators": [
     {
-      "chance": 0.169,
+      "chance": 0.2,
       "palette": [
         {
-          "block": "minecraft:fire",
-          "weight": 15
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 50
+          "block": "minecraft:crimson_roots"
         }
       ]
     },
     {
-      "chance": 0.0057,
+      "chance": 0.03,
       "palette": [
         {
-          "block": "minecraft:fire",
-          "weight": 9
-        },
+          "block": "minecraft:crimson_fungus"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "palette": [
         {
-          "block": "minecraft:nether_sprouts",
-          "weight": 10
+          "block": "minecraft:bone_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:fire"
         }
       ]
     },
@@ -272,6 +206,75 @@
       "spacing": 26,
       "separation": 11,
       "salt": 7301
+    },
+    {
+      "placementId": "generated-mansions",
+      "structures": [
+        "generated/mansion/moss-mansion",
+        "generated/mansion/ash-mansion",
+        "generated/mansion/wine-mansion"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7334
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mountain/antler-oak"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/mountain/combed-pale-oak"
+        ],
+        "chance": 0.35,
+        "rotation": {
+          "enabled": false
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/pale/split-boulder"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/pale/outcrop"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/ground/pale-moss-bed"
+        ],
+        "chance": 0.2,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/pallid-grave"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

@@ -10,6 +10,10 @@
   "furniture": [
     {
       "at": "CEILING",
+      "count": [
+        3,
+        5
+      ],
       "blocks": [
         {
           "role": "light"
@@ -27,7 +31,7 @@
         {
           "right": 1,
           "fixture": {
-            "block": "minecraft:crafting_table"
+            "block": "minecraft:smoker"
           }
         },
         {
@@ -36,11 +40,33 @@
           "upper": true
         },
         {
+          "right": 3,
+          "fixture": {
+            "block": "minecraft:cauldron"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:flower_pot"
+          }
+        },
+        {
           "right": 2,
           "up": 1,
           "fixture": {
             "block": "minecraft:decorated_pot"
           }
+        },
+        {
+          "right": 1,
+          "up": 3,
+          "role": "shelf"
+        },
+        {
+          "right": 2,
+          "up": 3,
+          "role": "shelf"
         }
       ]
     },
@@ -59,8 +85,71 @@
     },
     {
       "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:crafting_table"
+          }
+        }
+      ]
+    },
+    {
+      "at": "MIDDLE",
+      "chance": 0.9,
+      "blocks": [
+        {
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:flower_pot"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:candle[candles=2,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]",
+            "loot": [
+              "buildings/kitchen"
+            ]
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
       "row": [
-        1,
+        2,
         3
       ],
       "blocks": [
@@ -83,55 +172,59 @@
         {
           "up": 1,
           "fixture": {
-            "block": "minecraft:crimson_shelf"
+            "block": "minecraft:bone_block"
           }
-        }
-      ]
-    },
-    {
-      "at": "MIDDLE",
-      "chance": 0.8,
-      "blocks": [
-        {
-          "form": "SLAB",
-          "upper": true
-        },
-        {
-          "up": 1,
-          "fixture": {
-            "block": "minecraft:candle[candles=2,lit=true]"
-          }
-        },
-        {
-          "out": 1,
-          "role": "rug"
-        },
-        {
-          "out": -1,
-          "role": "rug"
-        },
-        {
-          "right": -1,
-          "role": "rug"
-        },
-        {
-          "right": 1,
-          "role": "rug"
         }
       ]
     },
     {
       "at": "CORNER",
-      "chance": 0.4,
+      "chance": 0.7,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:cauldron"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "row": [
+        2,
+        3
+      ],
       "blocks": [
         {
           "form": "SLAB",
           "upper": true
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
         },
         {
           "up": 1,
+          "role": "plants"
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "row": [
+        1,
+        2
+      ],
+      "blocks": [
+        {
           "fixture": {
-            "block": "minecraft:candle[candles=3,lit=true]"
+            "block": "minecraft:barrel[facing=up]"
           }
         }
       ]
@@ -143,6 +236,19 @@
           "fixture": {
             "block": "minecraft:soul_wall_torch"
           }
+        }
+      ]
+    },
+    {
+      "at": "HIGH_ON_WALL",
+      "count": 1,
+      "row": [
+        2,
+        4
+      ],
+      "blocks": [
+        {
+          "role": "lattice"
         }
       ]
     }

@@ -1,0 +1,1114 @@
+{
+  "variants": 6,
+  "seed": 317,
+  "themes": [
+    "snippet/procedural-theme/buildings/plains"
+  ],
+  "materials": [
+    {
+      "role": "dirt",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:gravel",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:soul_sand",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "trim",
+      "takes": "masonry-trim",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "masonry",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "plants",
+      "block": "minecraft:potted_crimson_fungus"
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_nylium",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:warped_nylium",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 1,
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "y": -1
+                },
+                "role": "dirt",
+                "box": {
+                  "width": 13,
+                  "depth": 11,
+                  "height": 1
+                }
+              },
+              {
+                "role": "fence",
+                "box": {
+                  "width": 13,
+                  "depth": 11,
+                  "height": 1,
+                  "walls": 1,
+                  "floor": false,
+                  "form": "FENCE"
+                }
+              },
+              {
+                "offset": {
+                  "z": 5
+                },
+                "role": "fence",
+                "blocks": [
+                  {
+                    "role": "fence",
+                    "form": "FENCE_GATE"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 0,
+                  "z": 0
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:cauldron"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "role": "masonry",
+                    "form": "SLAB"
+                  },
+                  {
+                    "right": 1,
+                    "role": "masonry",
+                    "form": "SLAB"
+                  },
+                  {
+                    "out": 1,
+                    "role": "masonry",
+                    "form": "SLAB"
+                  },
+                  {
+                    "out": -1,
+                    "role": "masonry",
+                    "form": "SLAB"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -4,
+                  "z": -2
+                },
+                "role": "soil",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -4,
+                  "y": 1,
+                  "z": -2
+                },
+                "role": "soil",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:crimson_fungus"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:crimson_fungus"
+                    }
+                  },
+                  {
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:warped_roots"
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:crimson_fungus"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 4,
+                  "z": -2
+                },
+                "role": "soil",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 4,
+                  "y": 1,
+                  "z": -2
+                },
+                "role": "soil",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_roots"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:nether_sprouts"
+                    }
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:nether_sprouts"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_roots"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:warped_roots"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -4,
+                  "z": 2
+                },
+                "role": "soil",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -4,
+                  "y": 1,
+                  "z": 2
+                },
+                "role": "soil",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:wither_rose"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:wither_rose"
+                    }
+                  },
+                  {
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:crimson_fungus"
+                    }
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:wither_rose"
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:crimson_fungus"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:wither_rose"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 4,
+                  "z": 2
+                },
+                "role": "soil",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 4,
+                  "y": 1,
+                  "z": 2
+                },
+                "role": "soil",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:crimson_fungus"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:crimson_fungus"
+                    }
+                  },
+                  {
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:warped_roots"
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:crimson_fungus"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "z": -4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {},
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  },
+                  {
+                    "right": 1
+                  },
+                  {
+                    "right": 1,
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "z": -4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:composter[level=7]"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "buildings/farm"
+                      ]
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "up": 1,
+                    "role": "plants"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -2,
+                  "z": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "role": "masonry",
+                    "form": "WALL"
+                  },
+                  {
+                    "up": 1,
+                    "role": "light"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 2,
+                  "z": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "role": "masonry",
+                    "form": "WALL"
+                  },
+                  {
+                    "up": 1,
+                    "role": "light"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -2,
+                  "z": -4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "form": "STAIRS"
+                  }
+                ],
+                "chance": 0.6
+              }
+            ]
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "y": -1
+                },
+                "role": "dirt",
+                "box": {
+                  "width": 13,
+                  "depth": 11,
+                  "height": 1
+                }
+              },
+              {
+                "role": "fence",
+                "box": {
+                  "width": 13,
+                  "depth": 11,
+                  "height": 1,
+                  "walls": 1,
+                  "floor": false,
+                  "form": "FENCE"
+                }
+              },
+              {
+                "offset": {
+                  "z": 5
+                },
+                "role": "fence",
+                "blocks": [
+                  {
+                    "role": "fence",
+                    "form": "FENCE_GATE"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 0,
+                  "z": 0
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "role": "masonry"
+                  },
+                  {
+                    "up": 1,
+                    "role": "masonry",
+                    "form": "WALL"
+                  },
+                  {
+                    "up": 2,
+                    "role": "trim"
+                  },
+                  {
+                    "up": 3,
+                    "fixture": {
+                      "block": "minecraft:candle[candles=4,lit=true]"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -4,
+                  "z": -2
+                },
+                "role": "soil",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -4,
+                  "y": 1,
+                  "z": -2
+                },
+                "role": "soil",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_roots"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:nether_sprouts"
+                    }
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:nether_sprouts"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_roots"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:warped_roots"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 4,
+                  "z": -2
+                },
+                "role": "soil",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 4,
+                  "y": 1,
+                  "z": -2
+                },
+                "role": "soil",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:wither_rose"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:wither_rose"
+                    }
+                  },
+                  {
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:crimson_fungus"
+                    }
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:wither_rose"
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:crimson_fungus"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:wither_rose"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -4,
+                  "z": 2
+                },
+                "role": "soil",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": -4,
+                  "y": 1,
+                  "z": 2
+                },
+                "role": "soil",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:crimson_fungus"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:crimson_fungus"
+                    }
+                  },
+                  {
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:warped_roots"
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:crimson_fungus"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 4,
+                  "z": 2
+                },
+                "role": "soil",
+                "box": {
+                  "width": 3,
+                  "depth": 3,
+                  "height": 1
+                }
+              },
+              {
+                "offset": {
+                  "x": 4,
+                  "y": 1,
+                  "z": 2
+                },
+                "role": "soil",
+                "blocks": [
+                  {
+                    "right": -1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_roots"
+                    }
+                  },
+                  {
+                    "right": -1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:nether_sprouts"
+                    }
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:crimson_roots"
+                    }
+                  },
+                  {
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:nether_sprouts"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:warped_roots"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:warped_fungus"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "fixture": {
+                      "block": "minecraft:warped_roots"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -1,
+                  "z": -4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {},
+                  {
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  },
+                  {
+                    "right": 1
+                  },
+                  {
+                    "right": 1,
+                    "up": 1,
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "z": -4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:composter[level=7]"
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "fixture": {
+                      "block": "minecraft:barrel[facing=up]",
+                      "loot": [
+                        "buildings/farm"
+                      ]
+                    }
+                  },
+                  {
+                    "right": 1,
+                    "up": 1,
+                    "role": "plants"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -2,
+                  "z": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "role": "masonry",
+                    "form": "WALL"
+                  },
+                  {
+                    "up": 1,
+                    "role": "light"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": 2,
+                  "z": 4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "role": "masonry",
+                    "form": "WALL"
+                  },
+                  {
+                    "up": 1,
+                    "role": "light"
+                  }
+                ]
+              },
+              {
+                "offset": {
+                  "x": -2,
+                  "z": -4
+                },
+                "role": "furniture",
+                "blocks": [
+                  {
+                    "form": "STAIRS"
+                  }
+                ],
+                "chance": 0.6
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "anchor": "entrance",
+      "offset": {
+        "z": 6
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "foundation"
+    ],
+    "rubble": 0.3,
+    "overgrowth": [
+      {
+        "at": "SIDE",
+        "chance": 0.45,
+        "block": "minecraft:vine",
+        "on": [
+          "fence",
+          "frame",
+          "wall"
+        ],
+        "takes": "climber",
+        "pattern": "PATCHES",
+        "scale": 3
+      },
+      {
+        "at": "ABOVE",
+        "chance": 0.5,
+        "block": "minecraft:moss_carpet",
+        "on": [
+          "fence",
+          "foundation",
+          "wall"
+        ],
+        "takes": "moss",
+        "pattern": "PATCHES",
+        "scale": 3
+      }
+    ]
+  }
+}

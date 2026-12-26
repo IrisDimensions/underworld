@@ -1,0 +1,149 @@
+{
+  "variants": 10,
+  "seed": 6841,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "goods",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "sail",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "role": "drift",
+      "block": "minecraft:soul_sand"
+    },
+    {
+      "role": "mast",
+      "block": "minecraft:stripped_warped_stem"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/remains/beached-boat"
+              },
+              {
+                "offset": {
+                  "x": 6,
+                  "z": 1
+                },
+                "children": [
+                  {
+                    "drawing": "snippet/procedural-drawing/remains/strewn-cargo"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "turn": 90,
+                "drawing": "snippet/procedural-drawing/remains/stove-in-boat"
+              },
+              {
+                "offset": {
+                  "x": 1,
+                  "z": 5
+                },
+                "children": [
+                  {
+                    "drawing": "snippet/procedural-drawing/remains/strewn-cargo"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/remains/strewn-cargo"
+              },
+              {
+                "role": "mast",
+                "offset": {
+                  "x": -3,
+                  "z": -3
+                },
+                "stem": {
+                  "length": [
+                    6,
+                    9
+                  ],
+                  "pitch": [
+                    8,
+                    20
+                  ],
+                  "azimuth": 70
+                }
+              },
+              {
+                "role": "sail",
+                "offset": {
+                  "x": 2,
+                  "z": -3
+                },
+                "box": {
+                  "width": 4,
+                  "height": 1,
+                  "depth": 2
+                }
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "cluster": {
+        "layout": "RING",
+        "count": [
+          2,
+          3
+        ],
+        "radius": [
+          4.5,
+          6
+        ],
+        "facing": 240,
+        "part": {
+          "role": "drift",
+          "blob": {
+            "radius": [
+              1.1,
+              1.9
+            ],
+            "height": 0.6,
+            "depth": 0
+          },
+          "mode": "FILL"
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:warped_roots",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.05
+    }
+  ]
+}

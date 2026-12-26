@@ -1297,7 +1297,7 @@
             "out": 18,
             "rows": [
               "r                    >&",
-              "&                    >a",
+              "&                    >&",
               "&",
               "&",
               "&"
@@ -1533,7 +1533,7 @@
           {
             "symbol": "m",
             "fixture": {
-              "block": "minecraft:smoker"
+              "block": "minecraft:smoker[lit=true]"
             },
             "turn": 180
           },
@@ -1556,60 +1556,177 @@
           {
             "symbol": "P",
             "role": "plants"
+          },
+          {
+            "symbol": "ÀÁÂÃ",
+            "fixture": {
+              "block": "minecraft:ladder[facing=south]"
+            }
+          },
+          {
+            "symbol": "ÄÅÆÇ",
+            "fixture": {
+              "block": "minecraft:skeleton_skull[rotation=0]"
+            }
+          },
+          {
+            "symbol": "b",
+            "role": "inner"
+          },
+          {
+            "symbol": "ÈÉÊË",
+            "fixture": {
+              "block": "minecraft:chest",
+              "loot": [
+                "crooked/master"
+              ]
+            }
+          },
+          {
+            "symbol": "g",
+            "fixture": {
+              "block": "minecraft:black_candle[candles=3,lit=true]"
+            }
+          },
+          {
+            "symbol": "j",
+            "role": "trim"
+          },
+          {
+            "symbol": "ÌÍÎÏ",
+            "fixture": {
+              "block": "minecraft:soul_campfire[facing=south,lit=true]"
+            }
+          },
+          {
+            "symbol": "q",
+            "role": "trim",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "u",
+            "fixture": {
+              "block": "minecraft:orange_candle[candles=3,lit=true]"
+            }
+          },
+          {
+            "symbol": "x",
+            "fixture": {
+              "block": "minecraft:yellow_candle[candles=3,lit=true]"
+            }
+          },
+          {
+            "symbol": "ÐÑÒÓ",
+            "fixture": {
+              "block": "minecraft:red_wall_banner"
+            }
+          },
+          {
+            "symbol": "y",
+            "role": "cask"
+          },
+          {
+            "symbol": "ÔÕÖØ",
+            "role": "sconce"
+          },
+          {
+            "symbol": "z",
+            "fixture": {
+              "block": "minecraft:orange_candle[candles=4,lit=true]"
+            }
+          },
+          {
+            "symbol": "A",
+            "role": "light"
+          },
+          {
+            "symbol": "B",
+            "fixture": {
+              "block": "minecraft:red_candle[candles=4,lit=true]"
+            }
+          },
+          {
+            "symbol": "D",
+            "role": "trim",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "E",
+            "role": "hem"
           }
         ],
         "layers": [
           {
-            "right": 7,
-            "out": 2,
+            "right": 9,
+            "out": 4,
             "rows": [
               "          ↑↑↑↑↑△△",
-              "    >>^^^^f←f→",
-              "╣←f→>>^^^^↓←f→fff",
-              "⇐←f→  ^^←f→←f→",
+              "    EEEEEEf←f→z",
+              "╣←f→E^^^^^↓←f→fff",
+              "⇐←f→EEEE←f→←f→",
               " afm↓   ←f→↑↑   ▷",
-              "        ←f→ff^^^▷",
+              "        ←f→ffEEE▷",
               "        ←f→↓↓^^^→",
-              "      ◁     ^^^^→",
-              "      ◁  ↓↓╦    ⇒"
+              "      ◁     EEEE→",
+              "      ◁  ↓↓╦ jÎj⇒"
             ]
           },
           {
-            "right": 7,
+            "right": 9,
             "out": 2,
             "rows": [
+              "               Ö",
+              "",
               "               △△",
-              "          ▴",
+              "          ▴       z",
               "  d         r  e",
               "⇦ k      r  ◂",
               "  n             ▷",
               "            r   ▷",
               "         r",
               "      ◁",
-              "      ◁         ┣"
+              "      ◁Ø     j j┣",
+              "",
+              "              Ô"
             ]
           },
           {
-            "right": 7,
-            "out": 2,
+            "right": 9,
+            "out": 4,
             "rows": [
               "                c",
               "c",
               "",
               "",
+              "                  h",
               "",
               "",
-              "",
-              "",
-              "      c         c"
+              "      z",
+              "      c      DqDc"
             ]
           },
           {
-            "height": 2
+            "right": 22,
+            "out": 8,
+            "rows": [
+              "     i",
+              "",
+              "",
+              "",
+              "u ÆÕ"
+            ]
           },
           {
-            "right": 7,
-            "out": 2,
+            "right": 27,
+            "out": 8,
+            "rows": [
+              "i"
+            ]
+          },
+          {
+            "right": 9,
+            "out": 4,
             "rows": [
               "                h",
               "h",
@@ -1624,123 +1741,168 @@
           },
           {},
           {
-            "right": 4,
+            "right": 6,
             "out": 1,
             "rows": [
+              "              z",
+              "",
               "       ⇐",
-              "⇐  ^^^",
-              "   ^^^   ^^^         →",
-              "   ^↓^   ^^^^    ←f→ →",
-              "   ←f→   ^^^←f→ ↑↑↑↑ →",
-              "    ↑       ←f→↑ffff →",
+              "⇐  EEE                 z",
+              "   E^E   EEE         →",
+              "j  E↓E   E^E     ←f→ →",
+              "Ï  ←f→   EEE←f→ ↑↑↑↑ →",
+              "j   ↑       ←f→↑ffff →",
               "         ◁ ↑↑↑↑f↓↓↓↓ ╠",
               "⇓          ffff↓↑↑",
               "       ⇐   ↓↓↓↓ ff",
-              "         ←   ^^^↓↓fff",
-              "         ←   ^^^^",
-              "         ↓↓  ^^^^ ▽▽    ⇑",
+              "         ←   EEE↓↓fff",
+              "         ←   E^^^E",
+              "         ↓↓  EEEEE▽▽    ⇑",
               "                    ▽ f",
-              "                      f ▷",
+              "             z        f ▷",
               "                      f ▷"
             ]
           },
           {
-            "right": 4,
+            "right": 6,
             "out": 1,
             "rows": [
+              "           Ö",
+              "",
               "       p",
               "p",
-              "",
-              "                  ◂",
+              "                        h",
+              "j                 ◂",
               "    t",
-              "             r  r r",
+              "j            r  r r",
               "         ◁     ▴",
               "p           rr",
               "       p        r",
               "                   e",
               "",
-              "                  ▽▽    ┻",
+              "                 Õ▽▽    ┻",
               "                    ▽",
               "                      e ▷",
               "                        ▷"
             ]
           },
           {
-            "right": 4,
-            "out": 1,
+            "right": 6,
+            "out": 3,
             "rows": [
               "         c           c",
               "c",
+              "                        i",
+              "D",
+              "q                    Õ",
+              "D",
               "",
-              "",
-              "",
-              "",
-              "",
-              "c",
+              "c                      h",
               "",
               "",
               "                      c",
-              "                        c",
+              "         Ø              c",
               "",
               "",
               "                        c"
             ]
           },
           {
-            "height": 2
+            "right": 6,
+            "out": 4,
+            "rows": [
+              "     h       h",
+              "                        i",
+              "u",
+              "",
+              "Ç",
+              "",
+              "    h                  i",
+              "",
+              "",
+              "",
+              "               h",
+              "",
+              "",
+              "                       h"
+            ]
           },
           {
-            "right": 4,
-            "out": 1,
+            "right": 5,
+            "out": 4,
             "rows": [
-              "         h           h",
+              "      i       i",
+              "                         i",
+              "",
+              "h",
+              "",
+              "",
+              "     i",
               "",
               "",
               "",
+              "                i",
               "",
               "",
+              "                        i"
+            ]
+          },
+          {
+            "right": 5,
+            "out": 3,
+            "rows": [
+              "          h           h",
+              "      i       i",
+              "                         i",
               "",
-              "h               h",
-              "       h",
+              "i",
               "",
               "",
+              " h   i           h",
+              "        h",
               "",
               "",
+              "                i",
+              "                            Ô",
               "",
-              "                        h"
+              "                        ih"
             ]
           },
           {},
           {
-            "right": 2,
+            "right": 4,
             "rows": [
-              "         f       ⇑ ↑↑↑ ↑↑↑P",
-              "◃^^        >>",
-              " ^^        >>       >>",
-              "               ⇒ ⇐  >>",
-              "               ⇣ ⇐        ⇒",
-              "               ↡ ⇐ ↓      ⇒",
-              "                 ⇐ f ^^   ⇒",
-              "↞⇠       ◃⇑⇑⇑      ↑ ^^  ⇢↠",
-              "           ^^^   ↓→f←     →",
-              "f          ^^^   f→f←^^   →",
-              "         ⇐ ^^^   ↑  ^^^   →",
-              "         ⇐          ^^^>>> f",
-              "         ⇐  >>>        >>>   f",
-              "         ↞⇠ >>>  ⇣     >>>",
-              "         f  >>⇓⇓ ↡    ⇓↓↓↓",
+              "           z",
+              "",
+              "         f       ⇑ ↑↑↑z↑↑↑P",
+              "◃EE       EEE       EEE",
+              "E^E       ⇐^E       E^E",
+              "EEE       ⇑⇒E  ⇒ ⇐  E^E   z",
+              "           ⇒   ⇣ ⇐  E^E   ⇒",
+              "         Ëf⇒   ↡ ⇐ ↓E^E   ⇒",
+              "                 ⇐ fE^E   ⇒",
+              "↞⇠       ◃⇑⇑⇑      ↑E^E  ⇢↠",
+              "           EEE   ↓→f←^E   →",
+              "f          E^E   f→f←EE   →",
+              "         ⇐ E^E   ↑        → A",
+              "         ⇐ E^E       EEEEE f",
+              "         ⇐ E^E       E^^^E   f",
+              "         ↞⇠E^E   ⇣   EEEEE",
+              "         fAEEE⇓⇓A↡   z⇓↓↓↓",
               "                          f ⇢↠"
             ]
           },
           {
-            "right": 2,
+            "right": 4,
             "rows": [
-              "         w       s",
+              "                       Ö",
               "",
+              "         w Ô     s",
               "",
-              "               ⇨ ⇐",
-              "                 ⇐        ⇒",
-              "                 ⇐        ⇒",
+              "          ⇐",
+              "          ⇑⇒   ⇨ ⇐",
+              "           ⇒     ⇐        ⇒",
+              "          g⇒     ⇐        ⇒",
               "                 ⇐ e      ⇒",
               "          ⇑⇑⇑",
               "                   e",
@@ -1749,118 +1911,198 @@
               "         ⇐                 w",
               "         ⇐                   w",
               "",
-              "         w    ⇩⇩      ⇩",
+              "         w    ⇩⇩  Ö   ⇩",
               "                          w"
             ]
           },
           {
-            "right": 11,
+            "out": 2,
             "rows": [
-              "                 c",
+              "                              c",
+              "",
+              "              ⇐",
+              "              ⇑⇒",
+              "             c ⇒",
+              "             c ⇒   c",
+              "",
+              "             c",
+              "B",
               "",
               "",
               "",
               "",
-              "c     c",
               "",
-              "c",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "c",
-              "                 c"
+              "             c",
+              "                              c"
             ]
           },
           {
-            "height": 2
+            "right": 6,
+            "out": 2,
+            "rows": [
+              "           h        h",
+              "",
+              "        b",
+              "        bb              h",
+              "         b",
+              "         b",
+              "",
+              "",
+              "",
+              "h",
+              "",
+              "",
+              "",
+              "",
+              "       Ø          h"
+            ]
           },
           {
             "right": 2,
+            "out": 2,
             "rows": [
-              "         h       h        h",
-              "  h",
+              "     h         i        i",
+              "h",
+              "            b",
+              "            bb              i",
+              "             b",
+              "             b",
+              "h",
+              "         Õ",
+              "",
+              "    i",
               "",
               "",
-              "                       h",
               "",
               "",
-              "h          h",
-              "                   h      h",
-              "",
-              "              h",
+              "                      i",
               "",
               "",
-              "",
-              "         h      h      h",
               "                             h"
+            ]
+          },
+          {
+            "right": 2,
+            "out": 2,
+            "rows": [
+              "     i     h   i   h    i   h",
+              "i   h",
+              "            b",
+              "            bb              i",
+              "             b           h",
+              "             b",
+              "i",
+              "  h          h              h",
+              "                     h      h",
+              "   hi",
+              "                h",
+              "",
+              "",
+              "",
+              "           h      h   i  h",
+              "                               h",
+              "",
+              "                             i"
             ]
           },
           {},
           {
+            "right": 2,
+            "out": 2,
             "rows": [
-              "     ^^↟ f   ⇑⇑ ⇧→ ⇧⇑⇧⇑ lf",
-              "     ^^⇡                ⇡↓",
-              "",
-              "   >>",
-              "   >>",
-              "⇐",
-              "                       ^^",
-              "                       ^^",
-              "   ⇣            ^^ ^^  ^^",
-              "f  ↡            ^^ ^^",
-              "        ▿       ^^ ^^",
-              "                        >>>",
-              "                        >>>   fc",
-              "                              ↓",
-              "                   ⇩⇩  ← ⇓⇓",
+              "⇧  EEE ↟ f À ⇑⇑ ⇧→ ⇧⇑⇧⇑ lf",
+              "   E^E ⇡                ⇡↓",
+              "   E^E C →",
+              "⇐  E^E   f           EEE",
+              "   EEE               E^E",
+              "⇐          y ←f→     EEE",
+              "y        ⇒",
+              "         ⇒               ⇧",
+              "   ⇣     ⇒ ←    EEEEE     ⇑",
+              "f  ↡ ↓f    f    E^^^E",
+              "        ▿       EEEEE   EEE",
+              "         j              E^E",
+              "            ↑           EEE y fc",
+              "            f                 ↓",
+              "           ⇩↓      ⇩⇩⇓⇓← ⇓⇓",
               "                            c  C"
             ]
           },
           {
+            "right": 2,
+            "out": 2,
             "rows": [
-              "         w   ⇑⇑     ⇑ ⇑  ⇧",
+              "         w À ⇑⇑     ⇑ ⇑  ⇧",
               "",
+              "       C",
+              "⇐        d",
               "",
+              "⇦          P  x",
+              "P        ⇒",
+              "         ⇒",
+              "         ⇒                ⇑",
+              "w  Â  d    d",
               "",
+              "         Ç",
+              "                            P ⇧",
+              "            x",
+              "                     ⇓⇓  ⇓⇓",
               "",
-              "⇦",
-              "",
-              "",
-              "",
-              "w",
-              "",
-              "",
-              "                              ⇧",
-              "",
-              "                         ⇓⇓"
+              "              A  B"
             ]
           },
           {
+            "right": 2,
+            "out": 2,
             "rows": [
-              "c",
+              "c   Ð      À",
+              "",
+              "       ^",
               "",
               "",
               "",
               "",
+              "Ø",
               "",
-              "",
-              "",
-              "",
-              "c                        h",
+              "c  Â                     h",
               "         h",
               "",
               "                               c",
-              "",
+              "                                 h",
               "                         h",
-              "                            c  c"
+              "                            cÒ c"
             ]
           },
-          {},
           {
+            "right": 9,
+            "out": 1,
             "rows": [
+              "⇑⇧     ⇒",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "nÅ",
+              "",
+              "",
+              "                          i",
+              "",
+              "",
+              "",
+              "                      h"
+            ]
+          },
+          {
+            "right": 2,
+            "out": 1,
+            "rows": [
+              "           c",
               "h            h",
               "",
               "",
@@ -1880,6 +2122,8 @@
             ]
           },
           {
+            "right": 2,
+            "out": 2,
             "rows": [
               "i            i",
               "",
@@ -1900,14 +2144,37 @@
             ]
           },
           {
-            "height": 2,
+            "right": 1,
+            "out": 2,
+            "rows": [
+              " i            i",
+              "",
+              "",
+              "                  i",
+              "              i",
+              "      ih",
+              "",
+              "                 i",
+              "",
+              "",
+              "c             i",
+              "",
+              "",
+              "                     i",
+              "               i                i",
+              "                                i"
+            ]
+          },
+          {
+            "right": 2,
+            "out": 2,
             "rows": [
               "i            i",
-              "",
+              "                   h",
               "",
               "                 i",
               "             i",
-              "     i",
+              "     ii",
               "",
               "                i",
               "",
@@ -1921,13 +2188,15 @@
             ]
           },
           {
+            "right": 2,
+            "out": 2,
             "rows": [
               "i            i",
-              "",
+              "                   i",
               "",
               "                 i",
               "             i",
-              "     i",
+              "     ii",
               "",
               "                i",
               "",
@@ -1941,7 +2210,8 @@
             ]
           },
           {
-            "right": 13,
+            "right": 15,
+            "out": 2,
             "rows": [
               "i",
               "",
@@ -1962,9 +2232,8 @@
             ]
           },
           {
-            "height": 2,
-            "right": 13,
-            "out": 3,
+            "right": 15,
+            "out": 5,
             "rows": [
               "    i",
               "i",
@@ -1979,11 +2248,12 @@
               "",
               " i                i",
               "                  i"
-            ]
+            ],
+            "height": 2
           },
           {
-            "right": 13,
-            "out": 4,
+            "right": 15,
+            "out": 6,
             "rows": [
               "i",
               "",
@@ -2000,8 +2270,8 @@
             ]
           },
           {
-            "right": 13,
-            "out": 4,
+            "right": 15,
+            "out": 6,
             "rows": [
               "i",
               "",
@@ -2017,20 +2287,20 @@
             ]
           },
           {
-            "height": 2,
-            "right": 13,
-            "out": 10,
+            "right": 15,
+            "out": 12,
             "rows": [
               "i",
               "",
               "",
               "",
               " i                i"
-            ]
+            ],
+            "height": 2
           },
           {
-            "right": 14,
-            "out": 14,
+            "right": 16,
+            "out": 16,
             "rows": [
               "i                i"
             ]

@@ -38,6 +38,89 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/cavern/deepslate-rubble"
+        ],
+        "chance": 0.4,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/deepslate-slab"
+        ],
+        "chance": 0.3,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/cavern/deepslate-spikes"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "mode": "CEILING_HANG",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "headroom": {
+          "min": 9
+        }
+      }
+    ]
+  },
   "caveCeilingLayers": [
     {
       "maxHeight": 2,
@@ -54,11 +137,6 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/soul/stoneclutt-carve-c0-21-d6",
-    "snippet/object-placer/soul/rock-rubble-carve-c0-20625",
-    "snippet/object-placer/soul/rock-rubble-carve-c0-12636"
-  ],
   "caves": [
     "noise/biomes/carving/deepslate-child",
     "shapes/stone/slate-stacks"
@@ -72,7 +150,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10191D",
-      "fogColor": "#1B4745",
+      "fogColor": "#204553",
       "waterColor": "#6A9CA2",
       "waterFogColor": "#28454B",
       "grassColor": "#68797E",

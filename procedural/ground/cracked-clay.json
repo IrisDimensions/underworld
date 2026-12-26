@@ -1,0 +1,40 @@
+{
+  "variants": 10,
+  "seed": 63934,
+  "joined": true,
+  "materials": [
+    {
+      "role": "rock",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "rubble",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "soil",
+      "block": "minecraft:gravel"
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/ground/red-clay"
+  ],
+  "parts": [
+    "snippet/procedural-part/ground/cracked-plates"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "ABOVE",
+      "chance": 0.04,
+      "on": [
+        "soil"
+      ],
+      "takes": "tuft"
+    }
+  ]
+}

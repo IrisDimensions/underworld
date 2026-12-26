@@ -1,0 +1,131 @@
+{
+  "name": "mesa-clay",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 9,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:quartz_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:magma_block"
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          }
+        ]
+      },
+      "bands": 1,
+      "rules": [
+        {
+          "block": "minecraft:netherrack",
+          "face": "UP",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": [
+            [
+              0,
+              0.6
+            ],
+            [
+              0.2,
+              0.2
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:quartz_bricks"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gravel"
+          },
+          {
+            "block": "minecraft:soul_soil"
+          }
+        ]
+      }
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "trail",
+      "block": "minecraft:air"
+    },
+    {
+      "role": "tuft",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_roots"
+          },
+          {
+            "block": "minecraft:air",
+            "weight": 5
+          }
+        ]
+      }
+    }
+  ]
+}

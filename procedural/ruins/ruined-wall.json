@@ -1,5 +1,5 @@
 {
-  "variants": 16,
+  "variants": 12,
   "seed": 9102,
   "materials": [
     {
@@ -11,10 +11,22 @@
           "pattern": "PATCHES",
           "scale": 3,
           "chance": [
-            [0, 0.7],
-            [0.3, 0.4],
-            [0.7, 0.1],
-            [1, 0]
+            [
+              0,
+              0.7
+            ],
+            [
+              0.3,
+              0.4
+            ],
+            [
+              0.7,
+              0.1
+            ],
+            [
+              1,
+              0
+            ]
           ]
         },
         {
@@ -44,6 +56,101 @@
           "chance": 0.4
         }
       ]
+    },
+    {
+      "role": "apse",
+      "block": "minecraft:polished_blackstone_bricks",
+      "rules": [
+        {
+          "block": "minecraft:blackstone",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": [
+            [
+              0,
+              0.7
+            ],
+            [
+              0.3,
+              0.4
+            ],
+            [
+              0.7,
+              0.1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        },
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "role": "upper",
+      "block": "minecraft:blackstone",
+      "rules": [
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.35
+        }
+      ]
+    },
+    {
+      "role": "gable",
+      "block": "minecraft:blackstone",
+      "rules": [
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:warped_stem"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "chimney",
+      "block": "minecraft:blackstone",
+      "rules": [
+        {
+          "block": "minecraft:polished_blackstone_bricks",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.25
+        }
+      ]
+    },
+    {
+      "role": "window",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "role": "water",
+      "block": "minecraft:lava"
     }
   ],
   "themes": [
@@ -60,10 +167,22 @@
               "pattern": "PATCHES",
               "scale": 3,
               "chance": [
-                [0, 0.7],
-                [0.3, 0.4],
-                [0.7, 0.1],
-                [1, 0]
+                [
+                  0,
+                  0.7
+                ],
+                [
+                  0.3,
+                  0.4
+                ],
+                [
+                  0.7,
+                  0.1
+                ],
+                [
+                  1,
+                  0
+                ]
               ]
             },
             {
@@ -109,9 +228,18 @@
               "pattern": "PATCHES",
               "scale": 3,
               "chance": [
-                [0, 0.6],
-                [0.3, 0.3],
-                [0.6, 0]
+                [
+                  0,
+                  0.6
+                ],
+                [
+                  0.3,
+                  0.3
+                ],
+                [
+                  0.6,
+                  0
+                ]
               ]
             },
             {
@@ -163,12 +291,142 @@
         {
           "weight": 3,
           "part": "snippet/procedural-part/buildings/ruin-corner"
+        },
+        {
+          "weight": 3,
+          "part": "snippet/procedural-part/buildings/ruin-house"
+        },
+        {
+          "part": "snippet/procedural-part/buildings/ruin-well"
+        },
+        {
+          "part": "snippet/procedural-part/buildings/ruin-chapel"
+        },
+        {
+          "part": "snippet/procedural-part/buildings/ruin-watchtower"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 3,
+        "z": 3
+      },
+      "chance": 0.8,
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-table"
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-stores"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bones"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-dig"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bed"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-shelves"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -3,
+        "z": 2
+      },
+      "chance": 0.5,
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-table"
+            ]
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-stores"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bones"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-dig"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-bed"
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              "snippet/procedural-part/sites/ruin-shelves"
+            ]
+          }
         }
       ]
     }
   ],
   "wear": {
-    "decay": [0.25, 0.45],
+    "decay": [
+      0.25,
+      0.45
+    ],
     "keep": [
       "foundation"
     ],

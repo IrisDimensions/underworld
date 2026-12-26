@@ -1,0 +1,151 @@
+{
+  "variants": 10,
+  "seed": 72602,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:bone_block"
+    },
+    {
+      "role": "needles",
+      "block": "minecraft:warped_wart_block"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": [
+          8,
+          12
+        ],
+        "radius": 0.6,
+        "taper": [
+          [
+            0,
+            1.2
+          ],
+          [
+            1,
+            0.7
+          ]
+        ],
+        "bend": [
+          60,
+          120
+        ],
+        "bendCurve": [
+          [
+            0,
+            0
+          ],
+          [
+            0.6,
+            0.05
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "facing": 0
+      },
+      "children": [
+        {
+          "role": "needles",
+          "mode": "FILL",
+          "at": 0.95,
+          "blob": {
+            "radius": [
+              1.5,
+              1.9
+            ],
+            "height": 1.4,
+            "depth": 1.2,
+            "roughness": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "role": "needles",
+      "mode": "FILL",
+      "offset": {
+        "y": [
+          1.4,
+          2.2
+        ],
+        "z": -0.4
+      },
+      "blob": {
+        "radius": [
+          2.4,
+          3
+        ],
+        "height": [
+          7,
+          8.5
+        ],
+        "depth": 0,
+        "shell": 1,
+        "open": true,
+        "profile": [
+          [
+            0,
+            1
+          ],
+          [
+            0.5,
+            0.72
+          ],
+          [
+            0.8,
+            0.55
+          ],
+          [
+            1,
+            0.3
+          ]
+        ],
+        "roughness": 0.2
+      }
+    },
+    {
+      "mode": "CARVE",
+      "offset": {
+        "y": [
+          4,
+          5
+        ],
+        "z": 1.5
+      },
+      "stem": {
+        "length": 4,
+        "radius": [
+          1,
+          1.2
+        ],
+        "pitch": 0,
+        "azimuth": 0
+      }
+    }
+  ],
+  "rootRole": "wood",
+  "rootExtension": 4,
+  "canopyRole": "needles",
+  "joined": true,
+  "decorations": [
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "needles"
+      ],
+      "at": "BELOW",
+      "chance": 0.35,
+      "length": [
+        1,
+        3
+      ]
+    }
+  ]
+}

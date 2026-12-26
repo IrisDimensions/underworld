@@ -1,0 +1,102 @@
+{
+  "variants": 8,
+  "seed": 6011,
+  "joined": true,
+  "sink": 0.1,
+  "params": [
+    {
+      "name": "high",
+      "value": [
+        5.5,
+        9
+      ]
+    },
+    {
+      "name": "long",
+      "value": [
+        13,
+        22
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "bone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:tuff",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:warped_wart_block",
+          "face": "UP",
+          "chance": 0.35,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "chance": 0.2,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "tooth",
+      "block": "minecraft:andesite"
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/remains/ribs"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "bone"
+      ],
+      "at": "SIDE",
+      "length": [
+        1,
+        3
+      ],
+      "chance": 0.03
+    },
+    {
+      "block": "minecraft:weeping_vines",
+      "at": "BELOW",
+      "length": 1,
+      "chance": 0.06
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:warped_fungus",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.16
+    }
+  ]
+}

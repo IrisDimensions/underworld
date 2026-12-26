@@ -1,0 +1,140 @@
+{
+  "variants": 12,
+  "seed": 4401,
+  "joined": true,
+  "materials": [
+    {
+      "role": "knee",
+      "block": "minecraft:warped_hyphae",
+      "rules": [
+        {
+          "block": "minecraft:warped_wart_block",
+          "face": "UP",
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "role": "mud",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:warped_nylium",
+            "weight": 2
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "GOLDEN",
+        "count": [
+          7,
+          12
+        ],
+        "radius": [
+          4,
+          6
+        ],
+        "part": {
+          "children": [
+            {
+              "role": "knee",
+              "stem": {
+                "length": [
+                  1.4,
+                  6.5
+                ],
+                "radius": [
+                  0.65,
+                  1.15
+                ],
+                "taper": [
+                  [
+                    0,
+                    1.3
+                  ],
+                  [
+                    0.35,
+                    0.85
+                  ],
+                  [
+                    1,
+                    0.35
+                  ]
+                ],
+                "lean": [
+                  -6,
+                  14
+                ],
+                "sway": 0.5
+              }
+            },
+            {
+              "role": "knee",
+              "chance": 0.6,
+              "stem": {
+                "length": [
+                  2,
+                  4
+                ],
+                "pitch": 0,
+                "azimuth": [
+                  0,
+                  360
+                ]
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "role": "mud",
+      "offset": {
+        "y": -1
+      },
+      "blob": {
+        "radius": [
+          3.4,
+          5
+        ],
+        "height": 0,
+        "depth": 0
+      },
+      "density": 0.7,
+      "pattern": "PATCHES"
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 2
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.12
+    }
+  ]
+}

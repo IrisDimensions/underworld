@@ -1,5 +1,125 @@
 {
-  "proceduralObjects": "snippet/procedural-objects/glass/glass-spikes",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/formations/glass/glass-needle"
+        ],
+        "chance": 0.24,
+        "density": 3,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/formations/glass/leaning-glass-lance"
+        ],
+        "chance": 0.16,
+        "density": 3,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/formations/glass/glass-shard-fan"
+        ],
+        "chance": 0.13,
+        "density": 2,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/geode"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/rose-quartz-seam"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/amethyst-shards"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        }
+      }
+    ]
+  },
   "entitySpawners": [
     "nether/surface/basalt-deltas",
     "nether/cave"
@@ -91,48 +211,6 @@
           "block": "minecraft:blackstone"
         }
       ]
-    }
-  ],
-  "objects": [
-    {
-      "place": [
-        "underworld/basalt/clutter/amethyst-cluster1",
-        "underworld/basalt/clutter/amethyst-cluster2",
-        "underworld/basalt/clutter/amethyst-cluster3",
-        "underworld/basalt/clutter/amethyst-cluster4",
-        "underworld/basalt/clutter/amethyst-cluster5"
-      ],
-      "chance": 0.12,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    },
-    {
-      "place": [
-        "underworld/basalt/clutter/stoneboulder1",
-        "underworld/basalt/clutter/stoneboulder2",
-        "underworld/basalt/clutter/stoneboulder3",
-        "underworld/basalt/clutter/stoneboulder4",
-        "underworld/basalt/clutter/stoneboulder5"
-      ],
-      "chance": 0.05,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
     }
   ],
   "decorators": [
@@ -234,42 +312,37 @@
       "topObjectOverrides": [
         {
           "place": [
-            "underworld/basalt/clutter/amethyst-cluster1",
-            "underworld/basalt/clutter/amethyst-cluster2",
-            "underworld/basalt/clutter/amethyst-cluster3",
-            "underworld/basalt/clutter/amethyst-cluster4",
-            "underworld/basalt/clutter/amethyst-cluster5"
+            "procedural/crystals/surface/amethyst-cluster"
           ],
           "chance": 0.8,
+          "density": 3,
           "mode": "CENTER_HEIGHT",
-          "density": 10,
           "rotation": {
+            "enabled": true,
             "yAxis": {
+              "enabled": true,
               "min": 0,
               "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          },
-          "edit": [
-            "snippet/object-block-replacer/basalt/blackstone-to-crying-obsidian",
-            {
-              "find": [
-                {
-                  "block": "minecraft:blackstone"
-                }
-              ],
-              "replace": {
-                "palette": [
-                  {
-                    "block": "minecraft:glowstone"
-                  }
-                ]
-              }
-            },
-            "snippet/object-block-replacer/basalt/blackstone-to-crying-obsidian"
-          ]
+              "interval": 90
+            }
+          }
+        },
+        {
+          "place": [
+            "procedural/crystals/geodes/amethyst-shards"
+          ],
+          "chance": 0.7,
+          "density": 2,
+          "mode": "CENTER_HEIGHT",
+          "rotation": {
+            "enabled": true,
+            "yAxis": {
+              "enabled": true,
+              "min": 0,
+              "max": 270,
+              "interval": 90
+            }
+          }
         }
       ],
       "bottomObjectMode": "REPLACE",
@@ -283,7 +356,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#191415",
-      "fogColor": "#685F70",
+      "fogColor": "#486A79",
       "waterColor": "#CC562B",
       "waterFogColor": "#4C1E12",
       "grassColor": "#5F524E",

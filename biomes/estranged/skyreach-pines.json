@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#071C21",
-      "fogColor": "#1A051A",
+      "fogColor": "#190922",
       "waterColor": "#22A19A",
       "waterFogColor": "#034C4D",
       "grassColor": "#238B88",
@@ -82,20 +82,67 @@
             "interval": 90
           }
         }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/slate-fins"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/needles"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/creeping-pine"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   },
   "decorators": [
     {
       "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.8
+      },
       "palette": [
         {
-          "block": "minecraft:nether_sprouts",
-          "weight": 2
-        },
-        {
-          "block": "minecraft:nether_sprouts",
-          "weight": 2
+          "block": "minecraft:nether_sprouts"
         }
       ]
     },
@@ -103,12 +150,36 @@
       "chance": 0.05,
       "palette": [
         {
+          "block": "minecraft:twisting_vines_plant"
+        }
+      ],
+      "stackMin": 3,
+      "stackMax": 10
+    },
+    {
+      "chance": 0.04,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
           "block": "minecraft:warped_fungus"
         }
       ]
     },
-    "snippet/decorator/warped/leaf-litter",
-    "snippet/decorator/warped/bush",
+    {
+      "chance": 0.06,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": {

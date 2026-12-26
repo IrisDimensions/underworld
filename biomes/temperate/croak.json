@@ -8,13 +8,7 @@
   "vanillaDerivative": "minecraft:nether_wastes",
   "rarity": 1,
   "layers": [
-    {
-      "palette": [
-        {
-          "block": "minecraft:netherrack"
-        }
-      ]
-    },
+    "snippet/biome-palette/wastes/crimson-nylium-patches-b",
     {
       "palette": [
         {
@@ -25,159 +19,113 @@
       "minHeight": 2
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/sheaf-oak"
+        ],
+        "chance": 0.7,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/split-sheaf-oak"
+        ],
+        "chance": 0.35,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/cloud-azalea"
+        ],
+        "chance": 0.45
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/bare-rock"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/meadow/outcrop"
+        ],
+        "chance": 0.02
+      }
+    ]
+  },
   "decorators": [
     {
-      "stackMin": 1,
-      "stackMax": 7,
-      "chance": 0.005,
-      "forcePlace": false,
+      "chance": 0.4,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:crimson_stem"
+          "block": "minecraft:crimson_roots",
+          "weight": 8
         },
         {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
+          "block": "minecraft:crimson_fungus"
         }
       ]
     },
     {
-      "palette": [
+      "chance": 0.086,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55,
+        "exponent": 2
+      },
+      "whitelist": [
         {
-          "block": "minecraft:fire",
-          "weight": 6
+          "block": "minecraft:crimson_nylium"
         },
         {
-          "block": "minecraft:crimson_fungus",
-          "weight": 10
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
         }
       ],
-      "style": {
-        "style": "STATIC",
-        "zoom": 1
-      },
-      "chance": 0.106666666667
-    },
-    {
       "palette": [
         {
-          "block": "minecraft:crimson_fungus",
-          "weight": 20
+          "block": "minecraft:crimson_fungus"
         },
         {
-          "block": "minecraft:crimson_fungus",
-          "weight": 20
-        },
-        {
-          "block": "minecraft:fire",
-          "weight": 6
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 700
+          "block": "minecraft:air"
         }
-      ],
-      "style": {
-        "style": "CELLULAR",
-        "zoom": 0.4
-      },
-      "chance": 0.196315789474
+      ]
     },
-    "snippet/decorator/shared/leaf-litter",
-    "snippet/decorator/shared/bush",
+    "snippet/decorator/fire/fire-patches-c0-071",
     "snippet/decorator/shared/surface-quartz"
-  ],
-  "objects": [
-    {
-      "place": [
-        "underworld/wastes/trees/oak/croak1",
-        "underworld/wastes/trees/oak/croak2",
-        "underworld/wastes/trees/oak/croak3",
-        "underworld/wastes/trees/oak/croak4",
-        "underworld/wastes/trees/oak/croak5",
-        "underworld/wastes/trees/oak/croak6",
-        "underworld/wastes/trees/oak/croak7",
-        "underworld/wastes/trees/oak/croak8",
-        "underworld/wastes/trees/oak/croak9",
-        "underworld/wastes/trees/oak/croak10",
-        "underworld/wastes/trees/oak/croak11",
-        "underworld/wastes/trees/oak/croak12",
-        "underworld/wastes/trees/oak/croak13",
-        "underworld/wastes/trees/oak/croak14",
-        "underworld/wastes/trees/oak/croak15",
-        "underworld/wastes/trees/oak/croak16",
-        "underworld/wastes/trees/oak/croak17",
-        "underworld/wastes/trees/oak/croak18",
-        "underworld/wastes/trees/oak/croak19"
-      ],
-      "edit": [
-        "snippet/object-block-replacer/shared/crimson-stem-to-crimson-hyphae"
-      ],
-      "mode": "MIN_HEIGHT",
-      "chance": 0.49,
-      "density": 2,
-      "carvingSupport": "SURFACE_ONLY",
-      "rotation": {
-        "yAxis": {
-          "max": 270,
-          "min": 0,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    },
-    {
-      "place": [
-        "underworld/wastes/clutter/arbusto1",
-        "underworld/wastes/clutter/arbusto2",
-        "underworld/wastes/clutter/arbusto3",
-        "underworld/wastes/clutter/arbusto4",
-        "underworld/wastes/clutter/arbusto5"
-      ],
-      "mode": "PAINT",
-      "chance": 0.5,
-      "density": 2,
-      "carvingSupport": "SURFACE_ONLY",
-      "rotation": {
-        "yAxis": {
-          "max": 360,
-          "min": 0,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    }
   ],
   "generators": [
     {
@@ -194,7 +142,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2E080A",
-      "fogColor": "#330808",
+      "fogColor": "#341206",
       "waterColor": "#C35912",
       "waterFogColor": "#5F1E05",
       "grassColor": "#783D1D",

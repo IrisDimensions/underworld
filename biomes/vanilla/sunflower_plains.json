@@ -16,22 +16,26 @@
   ],
   "layers": [
     {
-      "palette": [
-        {
-          "block": "minecraft:netherrack"
-        },
-        {
-          "block": "minecraft:netherrack"
-        }
-      ],
-      "style": {
-        "style": "IRIS"
-      },
-      "maxHeight": 4,
       "minHeight": 3,
+      "maxHeight": 4,
       "slopeCondition": {
         "maximumSlope": 4
-      }
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
+      "palette": [
+        {
+          "block": "minecraft:crimson_nylium",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:netherrack",
+          "weight": 6
+        }
+      ]
     }
   ],
   "wall": {
@@ -54,7 +58,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2E0B0A",
-      "fogColor": "#330808",
+      "fogColor": "#3D1A10",
       "waterColor": "#C1390A",
       "waterFogColor": "#751000",
       "grassColor": "#71371A",
@@ -66,7 +70,84 @@
     }
   ],
   "decorators": [
+    {
+      "chance": 0.45,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:crimson_fungus"
+        }
+      ]
+    },
+    {
+      "chance": 0.134,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6,
+        "exponent": 2
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:warped_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 4
+        }
+      ]
+    },
+    "snippet/decorator/fire/fire-patches-c0-067",
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448"
+  "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/undergrowth/savanna/hay-stooks"
+        ],
+        "chance": 0.03,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/fieldstones"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/hedgerow"
+        ],
+        "chance": 0.04
+      }
+    ]
+  }
 }

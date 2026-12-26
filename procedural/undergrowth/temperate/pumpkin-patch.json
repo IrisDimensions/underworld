@@ -1,0 +1,149 @@
+{
+  "variants": 12,
+  "seed": 4801,
+  "params": [
+    {
+      "name": "big",
+      "value": [
+        1.8,
+        3.3
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "small",
+      "block": "minecraft:resin_block"
+    },
+    {
+      "role": "gourd",
+      "block": "minecraft:resin_block",
+      "rules": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "face": "SIDE",
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "role": "vine",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "stalk",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:crimson_nylium",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "post",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "shirt",
+      "block": "minecraft:nether_wart_block"
+    }
+  ],
+  "parts": [
+    {
+      "role": "soil",
+      "offset": {
+        "y": -1
+      },
+      "blob": {
+        "radius": [
+          4,
+          5.5
+        ],
+        "height": 0,
+        "depth": 0
+      },
+      "density": 0.7,
+      "pattern": "PATCHES"
+    },
+    "snippet/procedural-part/undergrowth/gourd-patch",
+    {
+      "role": "post",
+      "offset": {
+        "x": [
+          -4,
+          -3
+        ],
+        "z": [
+          -3,
+          3
+        ]
+      },
+      "chance": 0.4,
+      "blocks": [
+        {
+          "form": "FENCE"
+        },
+        {
+          "up": 1,
+          "form": "FENCE"
+        },
+        {
+          "role": "shirt",
+          "up": 2,
+          "form": "FULL"
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "form": "FENCE"
+        },
+        {
+          "right": -1,
+          "up": 2,
+          "form": "FENCE"
+        },
+        {
+          "up": 3,
+          "fixture": {
+            "block": "minecraft:wither_skeleton_skull[rotation=8]"
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:pumpkin",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:crimson_roots",
+            "weight": 3
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.08
+    }
+  ]
+}

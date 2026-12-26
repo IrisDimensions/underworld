@@ -8,15 +8,26 @@
   "vanillaDerivative": "minecraft:nether_wastes",
   "layers": [
     {
-      "palette": [
-        {
-          "block": "minecraft:netherrack"
-        }
-      ],
       "maxHeight": 1,
       "slopeCondition": {
         "maximumSlope": 4
-      }
+      },
+      "minHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
+      "palette": [
+        {
+          "block": "minecraft:crimson_nylium",
+          "weight": 5
+        },
+        {
+          "block": "minecraft:netherrack",
+          "weight": 6
+        }
+      ]
     },
     {
       "minHeight": 2,
@@ -65,70 +76,59 @@
       }
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/meadow/boulder-nest"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/bare-rock"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/dolmen"
+        ],
+        "chance": 0.002
+      }
+    ]
+  },
   "decorators": [
-    "snippet/decorator/shared/fungus-sprouts-fire-c0-13-simplex",
     {
-      "chance": 0.01,
+      "chance": 0.45,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
+          "block": "minecraft:crimson_roots",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:crimson_fungus",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 2
         }
       ]
     },
-    {
-      "chance": 0.15,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "stackMin": 1,
-      "stackMax": 7,
-      "chance": 0.015,
-      "forcePlace": false,
-      "palette": [
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        },
-        {
-          "block": "minecraft:crimson_stem"
-        }
-      ]
-    },
-    "snippet/decorator/shared/leaf-litter",
-    "snippet/decorator/shared/bush",
+    "snippet/decorator/plants/crimson-stem-scatter-c0-012",
+    "snippet/decorator/fire/fire-patches-c0-062",
     "snippet/decorator/shared/surface-quartz"
   ],
   "generators": [
@@ -146,7 +146,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#280A09",
-      "fogColor": "#330808",
+      "fogColor": "#37140C",
       "waterColor": "#EC712C",
       "waterFogColor": "#611703",
       "grassColor": "#713C1B",

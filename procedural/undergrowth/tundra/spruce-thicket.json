@@ -1,0 +1,50 @@
+{
+  "variants": 10,
+  "seed": 4361,
+  "rootRole": "wood",
+  "canopyRole": "leaves",
+  "params": [
+    {
+      "name": "tall",
+      "value": [
+        5.5,
+        10
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:warped_stem"
+    },
+    {
+      "role": "leaves",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 8
+          },
+          {
+            "block": "minecraft:shroomlight",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/spruce-thicket"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:nether_sprouts",
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.16
+    }
+  ]
+}

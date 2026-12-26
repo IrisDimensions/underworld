@@ -1,0 +1,86 @@
+{
+  "variants": 14,
+  "seed": 6071,
+  "joined": true,
+  "materials": [
+    {
+      "role": "bone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:tuff",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:andesite",
+            "weight": 1
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:netherrack",
+          "face": "UP",
+          "chance": 0.3,
+          "pattern": "PATCHES"
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "chance": 0.2,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "tooth",
+      "block": "minecraft:andesite"
+    },
+    {
+      "role": "thorn",
+      "block": "minecraft:crimson_planks"
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/remains/loose-bones",
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "bone",
+        "face": "SIDE",
+        "count": [
+          4,
+          8
+        ],
+        "spacing": 2,
+        "part": {
+          "role": "thorn",
+          "mode": "FILL",
+          "blocks": [
+            {
+              "form": "FENCE"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "on": [
+        "bone"
+      ],
+      "at": "ABOVE",
+      "chance": 0.5
+    },
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.3
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "variants": 8,
+  "seed": 4338,
+  "joined": true,
+  "params": [
+    {
+      "name": "long",
+      "value": [
+        17,
+        26
+      ]
+    },
+    {
+      "name": "thick",
+      "value": [
+        3.1,
+        4
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "log",
+      "block": "minecraft:warped_stem",
+      "rules": [
+        {
+          "block": "minecraft:warped_wart_block",
+          "face": "UP",
+          "chance": 0.3,
+          "pattern": "PATCHES"
+        }
+      ]
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:warped_nylium",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "inside",
+      "block": "minecraft:warped_stem"
+    },
+    {
+      "role": "shelf",
+      "block": "minecraft:shroomlight"
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/hollow-giant"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:barrel[facing=up]",
+      "on": [
+        "floor"
+      ],
+      "at": "ABOVE",
+      "chance": 0.4,
+      "max": 1,
+      "loot": [
+        "sites/camp",
+        "global-tools"
+      ]
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_fungus",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:warped_roots",
+            "weight": 2
+          }
+        ]
+      },
+      "on": [
+        "floor"
+      ],
+      "at": "ABOVE",
+      "chance": 0.3
+    },
+    {
+      "block": "minecraft:weeping_vines",
+      "on": [
+        "log"
+      ],
+      "at": "BELOW",
+      "chance": 0.05
+    },
+    {
+      "block": "minecraft:nether_sprouts",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.14
+    }
+  ]
+}

@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10171A",
-      "fogColor": "#1B4745",
+      "fogColor": "#254F56",
       "waterColor": "#5A878C",
       "waterFogColor": "#233E43",
       "grassColor": "#5E7072",
@@ -64,97 +64,41 @@
       ]
     }
   ],
-  "objects": [
+  "decorators": [
     {
-      "mode": "MIN_HEIGHT",
-      "place": [
-        "underworld/soul/trees/mixed/pollup1",
-        "underworld/soul/trees/mixed/pollup2",
-        "underworld/soul/trees/mixed/pollup3",
-        "underworld/soul/trees/mixed/pollup4",
-        "underworld/soul/trees/mixed/pollup5",
-        "underworld/soul/trees/mixed/pollup6",
-        "underworld/soul/trees/mixed/pollup7",
-        "underworld/soul/trees/mixed/pollup8",
-        "underworld/soul/trees/mixed/pollup9",
-        "underworld/soul/trees/mixed/pollup10",
-        "underworld/soul/trees/mixed/pollup11",
-        "underworld/soul/trees/mixed/pollup12",
-        "underworld/soul/trees/mixed/pollup13"
-      ],
-      "chance": 0.6,
-      "density": 2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 45,
-          "min": 0,
-          "max": 360
+      "chance": 0.02,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:warped_roots"
+        },
+        {
+          "block": "minecraft:crimson_roots"
         }
-      }
+      ]
     },
     {
-      "chance": 0.3,
-      "density": 3,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/clutter/shrub1",
-        "underworld/soul/clutter/shrub2",
-        "underworld/soul/clutter/shrub3",
-        "underworld/soul/clutter/shrub4",
-        "underworld/soul/clutter/shrub5",
-        "underworld/soul/clutter/shrub6",
-        "underworld/soul/clutter/shrub7",
-        "underworld/soul/clutter/shrub8",
-        "underworld/soul/clutter/shrub9",
-        "underworld/soul/clutter/shrub10"
-      ],
-      "edit": [
+      "chance": 0.004,
+      "palette": [
         {
-          "find": [
-            {
-              "block": "minecraft:warped_wart_block"
-            },
-            {
-              "block": "minecraft:warped_wart_block"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:warped_wart_block"
-              }
-            ]
-          }
-        },
+          "block": "minecraft:soul_fire"
+        }
+      ]
+    },
+    {
+      "chance": 0.012,
+      "palette": [
         {
-          "find": [
-            {
-              "block": "minecraft:warped_fence"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:warped_hyphae"
-              }
-            ]
+          "block": "minecraft:dead_horn_coral",
+          "data": {
+            "waterlogged": false
           }
         }
-      ],
-      "mode": "CENTER_HEIGHT"
-    }
-  ],
-  "decorators": [
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/rugged/amp30-perlin-crack448",
@@ -168,6 +112,132 @@
       "spacing": 40,
       "separation": 16,
       "salt": 7307
+    },
+    {
+      "placementId": "generated-snow-houses",
+      "structures": [
+        "generated/snow-house/snow-house"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 36,
+      "separation": 15,
+      "salt": 7321
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/terralost/ice-bound-fir"
+        ],
+        "chance": 0.55,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/terralost/buried-fir"
+        ],
+        "chance": 0.7,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/terralost/bowed-fir"
+        ],
+        "chance": 0.35,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/erratic"
+        ],
+        "chance": 0.05,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/pressure-ridge"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/rime-brush"
+        ],
+        "chance": 0.25,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/frozen/creeping-pine"
+        ],
+        "chance": 0.35,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

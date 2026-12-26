@@ -1,0 +1,748 @@
+{
+  "variants": 2,
+  "seed": 322,
+  "themes": [
+    "snippet/procedural-theme/sites/sandstone-dungeon"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 12
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:gilded_blackstone"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "ceiling",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "painted",
+      "block": "minecraft:waxed_oxidized_cut_copper"
+    },
+    {
+      "role": "ochre",
+      "block": "minecraft:orange_terracotta"
+    },
+    {
+      "role": "dark",
+      "block": "minecraft:black_terracotta"
+    }
+  ],
+  "parts": [
+    {
+      "offset": {
+        "y": -1
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": ".",
+            "clear": true
+          },
+          {
+            "symbol": "=",
+            "role": "ceiling"
+          },
+          {
+            "symbol": "_",
+            "role": "floor"
+          },
+          {
+            "symbol": "#",
+            "role": "wall"
+          },
+          {
+            "symbol": "A",
+            "role": "foundation"
+          },
+          {
+            "symbol": "B",
+            "role": "ochre"
+          },
+          {
+            "symbol": "C",
+            "role": "painted"
+          },
+          {
+            "symbol": "D",
+            "role": "pillar"
+          },
+          {
+            "symbol": "E",
+            "role": "trim"
+          },
+          {
+            "symbol": "F",
+            "fixture": {
+              "block": "minecraft:soul_wall_torch[facing=east]"
+            }
+          },
+          {
+            "symbol": "G",
+            "fixture": {
+              "block": "minecraft:soul_wall_torch[facing=north]"
+            }
+          },
+          {
+            "symbol": "H",
+            "fixture": {
+              "block": "minecraft:soul_wall_torch[facing=south]"
+            }
+          },
+          {
+            "symbol": "I",
+            "fixture": {
+              "block": "minecraft:soul_wall_torch[facing=west]"
+            }
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "_________________",
+              "_______EEE_______",
+              "_______EEE_______",
+              "_______EEE_______",
+              "_______EEE_______",
+              "_______EEE_______",
+              "_______EAE_______",
+              "_______EAE_______",
+              "_______EAE_______",
+              "_______EAE_______",
+              "_______EAE_______",
+              "_______EEE_______",
+              "_______EEE_______",
+              "_______EEE_______",
+              "_______EEE_______",
+              "_______EEE_______",
+              "_________________"
+            ]
+          },
+          {
+            "rows": [
+              "#################",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...E.......E...#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...E.......E...#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#################"
+            ]
+          },
+          {
+            "rows": [
+              "#################",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...D.......D...#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...D.......D...#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#################"
+            ]
+          },
+          {
+            "rows": [
+              "BBBBBBBBBBBBBBBBB",
+              "B...............B",
+              "B...............B",
+              "B...............B",
+              "B...D.......D...B",
+              "B...............B",
+              "B...............B",
+              "B...............B",
+              "B...............B",
+              "B...............B",
+              "B...............B",
+              "B...............B",
+              "B...D.......D...B",
+              "B...............B",
+              "B...............B",
+              "B...............B",
+              "BBBBBBBBBBBBBBBBB"
+            ]
+          },
+          {
+            "rows": [
+              "BCBCBCBCBCBCBCBCB",
+              "C...............C",
+              "B...............B",
+              "C...............C",
+              "B...C.......C...B",
+              "C...............C",
+              "B...............B",
+              "C...............C",
+              "B...............B",
+              "C...............C",
+              "B...............B",
+              "C...............C",
+              "B...C.......C...B",
+              "C...............C",
+              "B...............B",
+              "C...............C",
+              "BCBCBCBCBCBCBCBCB"
+            ]
+          },
+          {
+            "rows": [
+              "BBBBBBBBBBBBBBBBB",
+              "B....H.....H....B",
+              "B...............B",
+              "BF.............IB",
+              "B...B.......B...B",
+              "B...............B",
+              "B...............B",
+              "B...............B",
+              "B...............B",
+              "B...............B",
+              "BF.............IB",
+              "B...............B",
+              "B...B.......B...B",
+              "BF.............IB",
+              "B...............B",
+              "B....G.....G....B",
+              "BBBBBBBBBBBBBBBBB"
+            ]
+          },
+          {
+            "rows": [
+              "#################",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#EEEEEEEEEEEEEEE#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#EEEEEEEEEEEEEEE#",
+              "#...............#",
+              "#...............#",
+              "#...............#",
+              "#################"
+            ]
+          },
+          {
+            "rows": [
+              "=================",
+              "=================",
+              "=================",
+              "=================",
+              "=================",
+              "=================",
+              "=================",
+              "=================",
+              "=================",
+              "=================",
+              "=================",
+              "=================",
+              "=================",
+              "=================",
+              "=================",
+              "=================",
+              "================="
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "offset": {
+        "x": -2
+      },
+      "blocks": [
+        {
+          "out": -1,
+          "role": "trim"
+        },
+        {
+          "role": "trim"
+        },
+        {
+          "out": 1,
+          "role": "trim"
+        },
+        {
+          "up": 1,
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:bone_block[axis=z]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:white_wool"
+          }
+        },
+        {
+          "up": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:white_wool"
+          }
+        },
+        {
+          "up": 2,
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:white_carpet"
+          }
+        },
+        {
+          "right": 1,
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:candle[candles=3,lit=true]"
+          }
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 2
+      },
+      "blocks": [
+        {
+          "out": -1,
+          "role": "trim"
+        },
+        {
+          "role": "trim"
+        },
+        {
+          "out": 1,
+          "role": "trim"
+        },
+        {
+          "up": 1,
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:bone_block[axis=z]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:white_wool"
+          }
+        },
+        {
+          "up": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:light_gray_wool"
+          }
+        },
+        {
+          "up": 2,
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:wither_skeleton_skull[rotation=0]"
+          }
+        },
+        {
+          "right": 1,
+          "out": -1,
+          "fixture": {
+            "block": "minecraft:candle[candles=3,lit=true]"
+          }
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -5,
+        "z": -7
+      },
+      "blocks": [
+        {
+          "right": -1,
+          "role": "furniture",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "role": "furniture",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "role": "furniture",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": -1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:crimson_shelf[facing=south]"
+          }
+        },
+        {
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:crimson_shelf[facing=south]"
+          }
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:crimson_shelf[facing=south]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 5,
+        "z": -7
+      },
+      "blocks": [
+        {
+          "right": -1,
+          "fixture": {
+            "block": "minecraft:lava_cauldron"
+          }
+        },
+        {
+          "role": "furniture",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:brewing_stand"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:candle[candles=2,lit=true]"
+          }
+        },
+        {
+          "right": -1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:crimson_shelf[facing=south]"
+          }
+        },
+        {
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:crimson_shelf[facing=south]"
+          }
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:crimson_shelf[facing=south]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -7,
+        "z": 5
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "right": -1,
+          "fixture": {
+            "block": "minecraft:white_wool"
+          }
+        },
+        {
+          "fixture": {
+            "block": "minecraft:white_wool"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:white_wool"
+          }
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:white_wool"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 7,
+        "z": 5
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "right": -1,
+          "fixture": {
+            "block": "minecraft:loom[facing=south]"
+          }
+        },
+        {
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]",
+            "loot": [
+              "sites/dungeon"
+            ]
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:cauldron"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 5,
+        "z": 7
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "right": -1,
+          "role": "trim",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "role": "trim",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "role": "trim",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:bone_block[axis=x]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:white_wool"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:white_wool"
+          }
+        },
+        {
+          "right": -1,
+          "up": 2,
+          "role": "trim",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "up": 2,
+          "role": "trim",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "role": "trim",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": -1,
+          "up": 3,
+          "fixture": {
+            "block": "minecraft:bone_block[axis=x]"
+          }
+        },
+        {
+          "up": 3,
+          "fixture": {
+            "block": "minecraft:white_wool"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -5,
+        "z": 7
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "right": -1,
+          "role": "trim",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "role": "trim",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": 1,
+          "role": "trim",
+          "form": "SLAB",
+          "upper": true
+        },
+        {
+          "right": -1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:bone_block[axis=x]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:white_wool"
+          }
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:cobweb"
+          }
+        }
+      ]
+    }
+  ]
+}

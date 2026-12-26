@@ -1,0 +1,71 @@
+{
+  "name": "pale",
+  "materials": [
+    {
+      "role": "rock",
+      "block": "minecraft:bone_block"
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:bone_block"
+          },
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:bone_block"
+          }
+        ]
+      }
+    },
+    {
+      "role": "tuft",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:air",
+            "weight": 2
+          }
+        ]
+      }
+    }
+  ]
+}

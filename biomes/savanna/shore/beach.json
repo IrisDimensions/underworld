@@ -37,10 +37,6 @@
     "snippet/biome-palette/soil/blackstone-1-3",
     "snippet/biome-palette/stone/blackstone-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/basalt/obelisk-c0-001",
-    "snippet/object-placer/basalt/literalgarbage-c0-001"
-  ],
   "decorators": [
     {
       "chance": 0.105,
@@ -61,7 +57,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#181313",
-      "fogColor": "#685F70",
+      "fogColor": "#42696E",
       "waterColor": "#C34613",
       "waterFogColor": "#4C1712",
       "grassColor": "#554947",
@@ -71,5 +67,62 @@
         "rarity": 45
       }
     }
-  ]
+  ],
+  "structures": [
+    {
+      "placementId": "generated-caches",
+      "structures": [
+        "generated/buried-cache/warm-shore-cache"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7325,
+      "allowWater": true
+    },
+    {
+      "placementId": "generated-shipwrecks",
+      "structures": [
+        "generated/shipwreck/stranded-junk",
+        "generated/shipwreck/stranded-galleon",
+        "generated/shipwreck/stranded-cog"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 20,
+      "separation": 8,
+      "salt": 7341,
+      "allowWater": true
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/rocks/coast/beach-stones"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/shore/driftwood"
+        ],
+        "chance": 0.08
+      },
+      {
+        "place": [
+          "procedural/rocks/coast/tide-pool"
+        ],
+        "chance": 0.03
+      },
+      {
+        "place": [
+          "procedural/remains/washed-up-cargo"
+        ],
+        "chance": 0.003,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

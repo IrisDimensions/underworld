@@ -1,0 +1,150 @@
+{
+  "variants": 12,
+  "seed": 6401,
+  "materials": [
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "chance": 0.25
+        }
+      ]
+    },
+    {
+      "role": "soil",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:warped_planks"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/grave-cross"
+          }
+        },
+        {
+          "weight": 3,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/grave-slab"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/grave-tomb"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/grave-fenced"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/remains/grave-open"
+              },
+              {
+                "role": "soil",
+                "offset": {
+                  "x": [
+                    4,
+                    5
+                  ]
+                },
+                "blob": {
+                  "radius": [
+                    1.2,
+                    1.8
+                  ],
+                  "height": 0.9,
+                  "depth": 0
+                }
+              },
+              {
+                "offset": {
+                  "y": 0
+                },
+                "blocks": [
+                  {
+                    "fixture": {
+                      "block": "minecraft:decorated_pot"
+                    }
+                  },
+                  {
+                    "out": -1,
+                    "fixture": {
+                      "block": "minecraft:skeleton_skull[rotation=9]"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "x": -3
+                },
+                "drawing": "snippet/procedural-drawing/remains/grave-cross"
+              },
+              {
+                "offset": {
+                  "x": 3
+                },
+                "drawing": "snippet/procedural-drawing/remains/grave-slab"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": [
+      0,
+      0.25
+    ],
+    "rubble": 0.4,
+    "keep": [
+      "soil"
+    ]
+  },
+  "decorations": [
+    {
+      "block": "minecraft:nether_sprouts",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.14
+    }
+  ]
+}

@@ -27,38 +27,24 @@
     "snippet/biome-palette/basalt/basalt-1-1-slope4",
     "snippet/biome-palette/basalt/blackstone-3-3-slope3"
   ],
-  "objects": [
-    {
-      "mode": "CENTER_HEIGHT",
-      "chance": 0.05,
-      "place": [
-        "underworld/basalt/trees/sproak/sp1",
-        "underworld/basalt/trees/sproak/sp2",
-        "underworld/basalt/trees/sproak/sp3",
-        "underworld/basalt/trees/sproak/sp4",
-        "underworld/basalt/trees/sproak/sp5",
-        "underworld/basalt/trees/sproak/sp6"
-      ]
-    },
-    "snippet/object-placer/basalt/sbush-paint-c0-1",
-    "snippet/object-placer/basalt/sbush-paint-c0-1",
-    "snippet/object-placer/basalt/sbush-paint-c0-1"
-  ],
   "decorators": [
-    "snippet/decorator/basalt/fungus-sprouts-fire-c0-13-trioctave-z0-3",
     {
-      "chance": 0.01,
+      "chance": 0.36,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
+      },
+      "forceBlock": {
+        "block": "minecraft:crimson_nylium"
+      },
       "palette": [
         {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.15,
-      "palette": [
+          "block": "minecraft:crimson_roots",
+          "weight": 3
+        },
         {
-          "block": "minecraft:fire"
+          "block": "minecraft:air",
+          "weight": 3
         }
       ]
     },
@@ -94,7 +80,14 @@
         }
       ]
     },
-    "snippet/decorator/shared/bush",
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:fire"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "childStyle": {
@@ -108,7 +101,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#181414",
-      "fogColor": "#685F70",
+      "fogColor": "#456273",
       "waterColor": "#CD4814",
       "waterFogColor": "#4D2010",
       "grassColor": "#5D504D",
@@ -132,5 +125,65 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mountain/pollard-ash"
+        ],
+        "chance": 0.06,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/mountain/cut-pollard-ash"
+        ],
+        "chance": 0.03,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/gorse"
+        ],
+        "chance": 0.25
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/heath-cushions"
+        ],
+        "chance": 0.25
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/balanced-rock"
+        ],
+        "chance": 0.012
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/stone-circle"
+        ],
+        "chance": 0.002
+      }
+    ]
+  }
 }

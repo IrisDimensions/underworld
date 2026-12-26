@@ -16,16 +16,29 @@
     }
   ],
   "wall": {
+    "style": {
+      "style": "MARBLE",
+      "zoom": 0.6
+    },
     "palette": [
       {
+        "block": "minecraft:blue_terracotta"
+      },
+      {
         "block": "minecraft:warped_wart_block"
+      },
+      {
+        "block": "minecraft:blue_wool"
+      },
+      {
+        "block": "minecraft:blue_stained_glass"
       }
     ]
   },
   "layers": [
     {
       "minHeight": 2,
-      "maxHeight": 3,
+      "maxHeight": 4,
       "palette": [
         {
           "block": "minecraft:warped_wart_block"
@@ -33,21 +46,60 @@
       ]
     },
     {
-      "minHeight": 4,
-      "maxHeight": 8,
+      "minHeight": 1,
+      "maxHeight": 1,
       "palette": [
+        {
+          "block": "minecraft:blue_stained_glass"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:blue_terracotta"
+        },
         {
           "block": "minecraft:warped_wart_block"
         }
       ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:blue_glazed_terracotta",
+          "data": {
+            "facing": "north"
+          }
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 3,
+      "palette": [
+        {
+          "block": "minecraft:blue_wool"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "palette": [
+        {
+          "block": "minecraft:blue_stained_glass"
+        }
+      ]
     }
-  ],
-  "objects": [
-    "snippet/object-placer/basalt/concretelith-c0-032-wart",
-    "snippet/object-placer/basalt/concretelith-c0-032-wart-x0-5-0-75",
-    "snippet/object-placer/basalt/concretelith-c0-032-wart-x2-4",
-    "snippet/object-placer/basalt/bone-c0-006",
-    "snippet/object-placer/basalt/bonespire-c0-003"
   ],
   "lockLayers": true,
   "customDerivitives": [
@@ -57,7 +109,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#161212",
-      "fogColor": "#685F70",
+      "fogColor": "#2A3D6C",
       "waterColor": "#AB481F",
       "waterFogColor": "#561F10",
       "grassColor": "#524744",
@@ -69,7 +121,134 @@
     }
   ],
   "decorators": [
+    {
+      "chance": 0.06,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:sculk_vein",
+          "data": {
+            "down": true
+          }
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "style": {
+        "style": "VASCULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:blue_carpet"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "palette": [
+        {
+          "block": "minecraft:blue_candle",
+          "data": {
+            "candles": 1,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:blue_candle",
+          "data": {
+            "candles": 2,
+            "lit": true
+          }
+        },
+        {
+          "block": "minecraft:blue_candle",
+          "data": {
+            "candles": 3,
+            "lit": true
+          }
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392"
+  "terrain3D": "snippet/terrain-3d/rugged/amp32-hexagon-crack392",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/prismatics/crook-bell"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/prismatics/bell-shoot"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/blue-prisms"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/prismatic/blue-rubble"
+        ],
+        "chance": 0.08,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        }
+      }
+    ]
+  }
 }

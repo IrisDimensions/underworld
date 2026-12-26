@@ -1,0 +1,93 @@
+{
+  "variants": 8,
+  "seed": 6821,
+  "themes": [
+    {
+      "name": "orange",
+      "materials": [
+        {
+          "role": "tarp",
+          "block": "minecraft:nether_wart_block"
+        }
+      ]
+    },
+    {
+      "name": "white",
+      "materials": [
+        {
+          "role": "tarp",
+          "block": "minecraft:red_nether_bricks"
+        }
+      ]
+    },
+    {
+      "name": "red",
+      "materials": [
+        {
+          "role": "tarp",
+          "block": "minecraft:crimson_planks"
+        }
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "tarp",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "goods",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_gold_ore"
+          },
+          {
+            "block": "minecraft:netherrack"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 1,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/crates-under-tarpaulin"
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/crates-under-awning"
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "mirror": true,
+            "turn": 90,
+            "drawing": "snippet/procedural-drawing/remains/crates-under-tarpaulin"
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.07
+    }
+  ]
+}

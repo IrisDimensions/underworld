@@ -1,0 +1,1468 @@
+{
+  "variants": 6,
+  "seed": 5120,
+  "joined": true,
+  "themes": [
+    "snippet/procedural-theme/sunken-palace/tide",
+    "snippet/procedural-theme/sunken-palace/coral-king",
+    "snippet/procedural-theme/sunken-palace/abyss"
+  ],
+  "materials": [
+    {
+      "role": "base",
+      "rules": [
+        {
+          "block": "minecraft:polished_blackstone",
+          "pattern": "PATCHES",
+          "scale": 4,
+          "chance": 0.3
+        },
+        {
+          "block": "minecraft:basalt",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.2
+        }
+      ],
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "wall",
+      "rules": [
+        {
+          "block": "minecraft:cracked_polished_blackstone_bricks",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.3
+        }
+      ],
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "trim",
+      "rules": [
+        {
+          "block": "minecraft:polished_basalt",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.4
+        }
+      ],
+      "block": "minecraft:gilded_blackstone"
+    },
+    {
+      "role": "roof",
+      "rules": [
+        {
+          "block": "minecraft:nether_bricks",
+          "pattern": "PATCHES",
+          "scale": 4,
+          "chance": 0.35
+        }
+      ],
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "fin",
+      "rules": [
+        {
+          "block": "minecraft:polished_cinnabar",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.4
+        }
+      ],
+      "block": "minecraft:cinnabar_bricks"
+    },
+    {
+      "role": "crown",
+      "block": "minecraft:gold_block"
+    },
+    {
+      "role": "glass",
+      "block": "minecraft:orange_stained_glass"
+    },
+    {
+      "role": "paving",
+      "rules": [
+        {
+          "block": "minecraft:nether_bricks",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.3
+        }
+      ],
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "accent",
+      "rules": [
+        {
+          "block": "minecraft:resin_bricks",
+          "pattern": "PATCHES",
+          "scale": 1,
+          "chance": 0.4
+        }
+      ],
+      "block": "minecraft:orange_glazed_terracotta"
+    },
+    {
+      "role": "column",
+      "rules": [
+        {
+          "block": "minecraft:basalt",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.2
+        }
+      ],
+      "block": "minecraft:polished_basalt"
+    },
+    {
+      "role": "floor",
+      "rules": [
+        {
+          "block": "minecraft:stripped_crimson_hyphae",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.2
+        }
+      ],
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "statue",
+      "rules": [
+        {
+          "block": "minecraft:gilded_blackstone",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.3
+        }
+      ],
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "dark",
+      "rules": [
+        {
+          "block": "minecraft:crying_obsidian",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.25
+        }
+      ],
+      "block": "minecraft:obsidian"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "rug",
+      "block": "minecraft:red_wool"
+    },
+    {
+      "role": "sponge",
+      "block": "minecraft:sponge"
+    },
+    {
+      "role": "lamp",
+      "block": "minecraft:waxed_copper_bulb[lit=true]"
+    },
+    {
+      "role": "bars",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "role": "gold",
+      "block": "minecraft:gold_block"
+    },
+    {
+      "role": "shelf",
+      "rules": [
+        {
+          "block": "minecraft:chiseled_bookshelf",
+          "pattern": "PATCHES",
+          "scale": 1,
+          "chance": 0.2
+        }
+      ],
+      "block": "minecraft:bookshelf"
+    },
+    {
+      "role": "treasure",
+      "rules": [
+        {
+          "block": "minecraft:raw_gold_block",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.3
+        },
+        {
+          "block": "minecraft:gilded_blackstone",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.3
+        },
+        {
+          "block": "minecraft:quartz_block",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.12
+        },
+        {
+          "block": "minecraft:ancient_debris",
+          "pattern": "PATCHES",
+          "scale": 1,
+          "chance": 0.012
+        }
+      ],
+      "block": "minecraft:gold_block"
+    },
+    {
+      "role": "coral",
+      "rules": [
+        {
+          "block": "minecraft:magma_block",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.35
+        },
+        {
+          "block": "minecraft:nether_wart_block",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.3
+        },
+        {
+          "block": "minecraft:warped_wart_block",
+          "pattern": "PATCHES",
+          "scale": 2,
+          "chance": 0.25
+        }
+      ],
+      "block": "minecraft:resin_block"
+    },
+    {
+      "role": "silt",
+      "rules": [
+        {
+          "block": "minecraft:blackstone",
+          "pattern": "PATCHES",
+          "scale": 6,
+          "chance": 0.5
+        },
+        {
+          "block": "minecraft:magma_block",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": 0.1
+        }
+      ],
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "growth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_mushroom",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:brown_mushroom",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:soul_fire"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "role": "silt",
+      "offset": {
+        "y": -1
+      },
+      "blob": {
+        "radius": [
+          37,
+          38
+        ],
+        "stretchX": 1.02,
+        "height": [
+          0,
+          0.6
+        ],
+        "depth": 4,
+        "roughness": 0.3
+      }
+    },
+    {
+      "drawing": "snippet/procedural-drawing/sunken-palace/hall",
+      "offset": {
+        "y": -16
+      }
+    },
+    {
+      "drawing": "snippet/procedural-drawing/sunken-palace/gate",
+      "offset": {
+        "x": 29,
+        "y": -14
+      }
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/treasury",
+                "offset": {
+                  "y": -14,
+                  "z": 25
+                },
+                "turn": 90
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/library",
+                "offset": {
+                  "x": -26,
+                  "y": -14
+                },
+                "turn": 180
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/sponge-hall",
+                "offset": {
+                  "y": -14,
+                  "z": -26
+                },
+                "turn": 270
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/coral-court",
+                "offset": {
+                  "y": -14,
+                  "z": 26
+                },
+                "turn": 90
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/treasury",
+                "offset": {
+                  "x": -25,
+                  "y": -14
+                },
+                "turn": 180
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/sponge-hall",
+                "offset": {
+                  "y": -14,
+                  "z": -26
+                },
+                "turn": 270
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/sponge-hall",
+                "offset": {
+                  "y": -14,
+                  "z": 26
+                },
+                "turn": 90
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/quarters",
+                "offset": {
+                  "x": -26,
+                  "y": -14
+                },
+                "turn": 180
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/treasury",
+                "offset": {
+                  "y": -14,
+                  "z": -25
+                },
+                "turn": 270
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/library",
+                "offset": {
+                  "y": -14,
+                  "z": 26
+                },
+                "turn": 90
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/sponge-hall",
+                "offset": {
+                  "x": -26,
+                  "y": -14
+                },
+                "turn": 180
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/treasury",
+                "offset": {
+                  "y": -14,
+                  "z": -25
+                },
+                "turn": 270
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/treasury",
+                "offset": {
+                  "y": -14,
+                  "z": 25
+                },
+                "turn": 90
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/sponge-hall",
+                "offset": {
+                  "x": -26,
+                  "y": -14
+                },
+                "turn": 180
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/coral-court",
+                "offset": {
+                  "y": -14,
+                  "z": -26
+                },
+                "turn": 270
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/quarters",
+                "offset": {
+                  "y": -14,
+                  "z": 26
+                },
+                "turn": 90
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/treasury",
+                "offset": {
+                  "x": -25,
+                  "y": -14
+                },
+                "turn": 180
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/sponge-hall",
+                "offset": {
+                  "y": -14,
+                  "z": -26
+                },
+                "turn": 270
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/sponge-hall",
+                "offset": {
+                  "y": -14,
+                  "z": 26
+                },
+                "turn": 90
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/coral-court",
+                "offset": {
+                  "x": -26,
+                  "y": -14
+                },
+                "turn": 180
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/treasury",
+                "offset": {
+                  "y": -14,
+                  "z": -25
+                },
+                "turn": 270
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/treasury",
+                "offset": {
+                  "y": -14,
+                  "z": 25
+                },
+                "turn": 90
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/library",
+                "offset": {
+                  "x": -26,
+                  "y": -14
+                },
+                "turn": 180
+              },
+              {
+                "drawing": "snippet/procedural-drawing/sunken-palace/sponge-hall",
+                "offset": {
+                  "y": -14,
+                  "z": -26
+                },
+                "turn": 270
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "drawing": "snippet/procedural-drawing/sunken-palace/spiral-tower",
+            "offset": {
+              "x": 20,
+              "y": -14,
+              "z": 20
+            }
+          },
+          "weight": 3
+        },
+        {
+          "part": {
+            "drawing": "snippet/procedural-drawing/sunken-palace/lamp-tower",
+            "offset": {
+              "x": 20,
+              "y": -14,
+              "z": 20
+            }
+          },
+          "weight": 2
+        },
+        {
+          "part": {
+            "drawing": "snippet/procedural-drawing/sunken-palace/broken-tower",
+            "offset": {
+              "x": 24,
+              "y": -14,
+              "z": 20
+            }
+          },
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "drawing": "snippet/procedural-drawing/sunken-palace/spiral-tower",
+            "offset": {
+              "x": -20,
+              "y": -14,
+              "z": 20
+            },
+            "turn": 90
+          },
+          "weight": 3
+        },
+        {
+          "part": {
+            "drawing": "snippet/procedural-drawing/sunken-palace/lamp-tower",
+            "offset": {
+              "x": -20,
+              "y": -14,
+              "z": 20
+            },
+            "turn": 90
+          },
+          "weight": 2
+        },
+        {
+          "part": {
+            "drawing": "snippet/procedural-drawing/sunken-palace/broken-tower",
+            "offset": {
+              "x": -20,
+              "y": -14,
+              "z": 24
+            },
+            "turn": 90
+          },
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "drawing": "snippet/procedural-drawing/sunken-palace/spiral-tower",
+            "offset": {
+              "x": -20,
+              "y": -14,
+              "z": -20
+            },
+            "turn": 180
+          },
+          "weight": 3
+        },
+        {
+          "part": {
+            "drawing": "snippet/procedural-drawing/sunken-palace/lamp-tower",
+            "offset": {
+              "x": -20,
+              "y": -14,
+              "z": -20
+            },
+            "turn": 180
+          },
+          "weight": 2
+        },
+        {
+          "part": {
+            "drawing": "snippet/procedural-drawing/sunken-palace/broken-tower",
+            "offset": {
+              "x": -24,
+              "y": -14,
+              "z": -20
+            },
+            "turn": 180
+          },
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "choose": [
+        {
+          "part": {
+            "drawing": "snippet/procedural-drawing/sunken-palace/spiral-tower",
+            "offset": {
+              "x": 20,
+              "y": -14,
+              "z": -20
+            },
+            "turn": 270
+          },
+          "weight": 3
+        },
+        {
+          "part": {
+            "drawing": "snippet/procedural-drawing/sunken-palace/lamp-tower",
+            "offset": {
+              "x": 20,
+              "y": -14,
+              "z": -20
+            },
+            "turn": 270
+          },
+          "weight": 2
+        },
+        {
+          "part": {
+            "drawing": "snippet/procedural-drawing/sunken-palace/broken-tower",
+            "offset": {
+              "x": 20,
+              "y": -14,
+              "z": -24
+            },
+            "turn": 270
+          },
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": [
+          -38,
+          -36
+        ],
+        "z": [
+          -14,
+          -12
+        ]
+      },
+      "chance": 0.85,
+      "cluster": {
+        "count": 1,
+        "radius": 0,
+        "part": {
+          "role": "column",
+          "offset": {
+            "y": -14
+          },
+          "mode": "FILL",
+          "stem": {
+            "length": [
+              19,
+              28
+            ],
+            "pitch": [
+              84,
+              90
+            ],
+            "azimuth": [
+              0,
+              360
+            ],
+            "radius": [
+              1,
+              1.4
+            ],
+            "taper": 0.9
+          }
+        }
+      }
+    },
+    {
+      "offset": {
+        "x": [
+          -38,
+          -36
+        ],
+        "z": [
+          12,
+          14
+        ]
+      },
+      "chance": 0.85,
+      "cluster": {
+        "count": 1,
+        "radius": 0,
+        "part": {
+          "role": "column",
+          "offset": {
+            "y": -14
+          },
+          "mode": "FILL",
+          "stem": {
+            "length": [
+              19,
+              28
+            ],
+            "pitch": [
+              84,
+              90
+            ],
+            "azimuth": [
+              0,
+              360
+            ],
+            "radius": [
+              1,
+              1.4
+            ],
+            "taper": 0.9
+          }
+        }
+      }
+    },
+    {
+      "offset": {
+        "x": [
+          -14,
+          -12
+        ],
+        "z": [
+          -38,
+          -36
+        ]
+      },
+      "chance": 0.85,
+      "cluster": {
+        "count": 1,
+        "radius": 0,
+        "part": {
+          "role": "column",
+          "offset": {
+            "y": -14
+          },
+          "mode": "FILL",
+          "stem": {
+            "length": [
+              19,
+              28
+            ],
+            "pitch": [
+              84,
+              90
+            ],
+            "azimuth": [
+              0,
+              360
+            ],
+            "radius": [
+              1,
+              1.4
+            ],
+            "taper": 0.9
+          }
+        }
+      }
+    },
+    {
+      "offset": {
+        "x": [
+          -14,
+          -12
+        ],
+        "z": [
+          36,
+          38
+        ]
+      },
+      "chance": 0.85,
+      "cluster": {
+        "count": 1,
+        "radius": 0,
+        "part": {
+          "role": "column",
+          "offset": {
+            "y": -14
+          },
+          "mode": "FILL",
+          "stem": {
+            "length": [
+              19,
+              28
+            ],
+            "pitch": [
+              84,
+              90
+            ],
+            "azimuth": [
+              0,
+              360
+            ],
+            "radius": [
+              1,
+              1.4
+            ],
+            "taper": 0.9
+          }
+        }
+      }
+    },
+    {
+      "offset": {
+        "x": [
+          12,
+          14
+        ],
+        "z": [
+          -38,
+          -36
+        ]
+      },
+      "chance": 0.85,
+      "cluster": {
+        "count": 1,
+        "radius": 0,
+        "part": {
+          "role": "column",
+          "offset": {
+            "y": -14
+          },
+          "mode": "FILL",
+          "stem": {
+            "length": [
+              19,
+              28
+            ],
+            "pitch": [
+              84,
+              90
+            ],
+            "azimuth": [
+              0,
+              360
+            ],
+            "radius": [
+              1,
+              1.4
+            ],
+            "taper": 0.9
+          }
+        }
+      }
+    },
+    {
+      "offset": {
+        "x": [
+          12,
+          14
+        ],
+        "z": [
+          36,
+          38
+        ]
+      },
+      "chance": 0.85,
+      "cluster": {
+        "count": 1,
+        "radius": 0,
+        "part": {
+          "role": "column",
+          "offset": {
+            "y": -14
+          },
+          "mode": "FILL",
+          "stem": {
+            "length": [
+              19,
+              28
+            ],
+            "pitch": [
+              84,
+              90
+            ],
+            "azimuth": [
+              0,
+              360
+            ],
+            "radius": [
+              1,
+              1.4
+            ],
+            "taper": 0.9
+          }
+        }
+      }
+    },
+    {
+      "mode": "FILL",
+      "offset": {
+        "x": 28,
+        "z": 28
+      },
+      "cluster": {
+        "count": [
+          3,
+          6
+        ],
+        "radius": 9,
+        "part": {
+          "children": [
+            {
+              "role": "base",
+              "offset": {
+                "y": -14
+              },
+              "box": {
+                "width": 1,
+                "height": 14,
+                "depth": 1
+              }
+            },
+            {
+              "choose": [
+                {
+                  "weight": 4,
+                  "part": {
+                    "role": "wall",
+                    "box": {
+                      "width": [
+                        1,
+                        3
+                      ],
+                      "height": [
+                        1,
+                        2
+                      ],
+                      "depth": [
+                        1,
+                        2
+                      ]
+                    }
+                  }
+                },
+                {
+                  "weight": 3,
+                  "part": {
+                    "role": "trim",
+                    "box": {
+                      "width": 1,
+                      "height": 1,
+                      "depth": [
+                        1,
+                        3
+                      ]
+                    }
+                  }
+                },
+                {
+                  "weight": 3,
+                  "part": {
+                    "role": "coral",
+                    "blob": {
+                      "radius": [
+                        1,
+                        1.8
+                      ],
+                      "height": [
+                        1,
+                        3
+                      ],
+                      "depth": 1,
+                      "roughness": 0.5
+                    }
+                  }
+                },
+                {
+                  "weight": 2,
+                  "part": {
+                    "role": "column",
+                    "joined": true,
+                    "stem": {
+                      "length": [
+                        3,
+                        7
+                      ],
+                      "pitch": 0,
+                      "azimuth": [
+                        0,
+                        360
+                      ],
+                      "radius": 0.9
+                    }
+                  }
+                },
+                {
+                  "weight": 1,
+                  "part": {
+                    "blocks": [
+                      {
+                        "fixture": {
+                          "block": "minecraft:decorated_pot",
+                          "loot": [
+                            "minecraft:archaeology/trail_ruins_rare"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "FILL",
+      "offset": {
+        "x": -28,
+        "z": 28
+      },
+      "cluster": {
+        "count": [
+          3,
+          6
+        ],
+        "radius": 9,
+        "part": {
+          "children": [
+            {
+              "role": "base",
+              "offset": {
+                "y": -14
+              },
+              "box": {
+                "width": 1,
+                "height": 14,
+                "depth": 1
+              }
+            },
+            {
+              "choose": [
+                {
+                  "weight": 4,
+                  "part": {
+                    "role": "wall",
+                    "box": {
+                      "width": [
+                        1,
+                        3
+                      ],
+                      "height": [
+                        1,
+                        2
+                      ],
+                      "depth": [
+                        1,
+                        2
+                      ]
+                    }
+                  }
+                },
+                {
+                  "weight": 3,
+                  "part": {
+                    "role": "trim",
+                    "box": {
+                      "width": 1,
+                      "height": 1,
+                      "depth": [
+                        1,
+                        3
+                      ]
+                    }
+                  }
+                },
+                {
+                  "weight": 3,
+                  "part": {
+                    "role": "coral",
+                    "blob": {
+                      "radius": [
+                        1,
+                        1.8
+                      ],
+                      "height": [
+                        1,
+                        3
+                      ],
+                      "depth": 1,
+                      "roughness": 0.5
+                    }
+                  }
+                },
+                {
+                  "weight": 2,
+                  "part": {
+                    "role": "column",
+                    "joined": true,
+                    "stem": {
+                      "length": [
+                        3,
+                        7
+                      ],
+                      "pitch": 0,
+                      "azimuth": [
+                        0,
+                        360
+                      ],
+                      "radius": 0.9
+                    }
+                  }
+                },
+                {
+                  "weight": 1,
+                  "part": {
+                    "blocks": [
+                      {
+                        "fixture": {
+                          "block": "minecraft:decorated_pot",
+                          "loot": [
+                            "minecraft:archaeology/trail_ruins_rare"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "FILL",
+      "offset": {
+        "x": 28,
+        "z": -28
+      },
+      "cluster": {
+        "count": [
+          3,
+          6
+        ],
+        "radius": 9,
+        "part": {
+          "children": [
+            {
+              "role": "base",
+              "offset": {
+                "y": -14
+              },
+              "box": {
+                "width": 1,
+                "height": 14,
+                "depth": 1
+              }
+            },
+            {
+              "choose": [
+                {
+                  "weight": 4,
+                  "part": {
+                    "role": "wall",
+                    "box": {
+                      "width": [
+                        1,
+                        3
+                      ],
+                      "height": [
+                        1,
+                        2
+                      ],
+                      "depth": [
+                        1,
+                        2
+                      ]
+                    }
+                  }
+                },
+                {
+                  "weight": 3,
+                  "part": {
+                    "role": "trim",
+                    "box": {
+                      "width": 1,
+                      "height": 1,
+                      "depth": [
+                        1,
+                        3
+                      ]
+                    }
+                  }
+                },
+                {
+                  "weight": 3,
+                  "part": {
+                    "role": "coral",
+                    "blob": {
+                      "radius": [
+                        1,
+                        1.8
+                      ],
+                      "height": [
+                        1,
+                        3
+                      ],
+                      "depth": 1,
+                      "roughness": 0.5
+                    }
+                  }
+                },
+                {
+                  "weight": 2,
+                  "part": {
+                    "role": "column",
+                    "joined": true,
+                    "stem": {
+                      "length": [
+                        3,
+                        7
+                      ],
+                      "pitch": 0,
+                      "azimuth": [
+                        0,
+                        360
+                      ],
+                      "radius": 0.9
+                    }
+                  }
+                },
+                {
+                  "weight": 1,
+                  "part": {
+                    "blocks": [
+                      {
+                        "fixture": {
+                          "block": "minecraft:decorated_pot",
+                          "loot": [
+                            "minecraft:archaeology/trail_ruins_rare"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "mode": "FILL",
+      "offset": {
+        "x": -28,
+        "z": -28
+      },
+      "cluster": {
+        "count": [
+          3,
+          6
+        ],
+        "radius": 9,
+        "part": {
+          "children": [
+            {
+              "role": "base",
+              "offset": {
+                "y": -14
+              },
+              "box": {
+                "width": 1,
+                "height": 14,
+                "depth": 1
+              }
+            },
+            {
+              "choose": [
+                {
+                  "weight": 4,
+                  "part": {
+                    "role": "wall",
+                    "box": {
+                      "width": [
+                        1,
+                        3
+                      ],
+                      "height": [
+                        1,
+                        2
+                      ],
+                      "depth": [
+                        1,
+                        2
+                      ]
+                    }
+                  }
+                },
+                {
+                  "weight": 3,
+                  "part": {
+                    "role": "trim",
+                    "box": {
+                      "width": 1,
+                      "height": 1,
+                      "depth": [
+                        1,
+                        3
+                      ]
+                    }
+                  }
+                },
+                {
+                  "weight": 3,
+                  "part": {
+                    "role": "coral",
+                    "blob": {
+                      "radius": [
+                        1,
+                        1.8
+                      ],
+                      "height": [
+                        1,
+                        3
+                      ],
+                      "depth": 1,
+                      "roughness": 0.5
+                    }
+                  }
+                },
+                {
+                  "weight": 2,
+                  "part": {
+                    "role": "column",
+                    "joined": true,
+                    "stem": {
+                      "length": [
+                        3,
+                        7
+                      ],
+                      "pitch": 0,
+                      "azimuth": [
+                        0,
+                        360
+                      ],
+                      "radius": 0.9
+                    }
+                  }
+                },
+                {
+                  "weight": 1,
+                  "part": {
+                    "blocks": [
+                      {
+                        "fixture": {
+                          "block": "minecraft:decorated_pot",
+                          "loot": [
+                            "minecraft:archaeology/trail_ruins_rare"
+                          ]
+                        }
+                      }
+                    ]
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:red_mushroom",
+      "takes": "growth",
+      "on": [
+        "base",
+        "silt"
+      ],
+      "at": "ABOVE",
+      "chance": 0.012
+    }
+  ]
+}

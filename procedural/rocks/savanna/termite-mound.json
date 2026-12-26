@@ -1,0 +1,46 @@
+{
+  "variants": 10,
+  "seed": 8060,
+  "joined": true,
+  "materials": [
+    {
+      "role": "rock",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "rubble",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "soil",
+      "block": "minecraft:gravel"
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:crimson_roots"
+    },
+    {
+      "role": "trail",
+      "block": "minecraft:twisting_vines"
+    }
+  ],
+  "themes": [
+    "snippet/procedural-theme/rocks/termite-earth"
+  ],
+  "parts": [
+    "snippet/procedural-part/rocks/termite-mound"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "chance": 0.3,
+      "takes": "tuft",
+      "radius": 4
+    }
+  ]
+}

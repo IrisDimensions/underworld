@@ -1,0 +1,99 @@
+{
+  "name": "light-blue",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:basalt"
+          }
+        ]
+      }
+    },
+    {
+      "role": "seam",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "role": "rubble",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "zoom": 2,
+        "palette": [
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "soil",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:gravel"
+          }
+        ]
+      }
+    },
+    {
+      "role": "crystal",
+      "block": "minecraft:light_blue_stained_glass",
+      "rules": [
+        {
+          "block": "minecraft:warped_wart_block",
+          "along": {
+            "from": 0,
+            "to": 0.5
+          }
+        },
+        {
+          "block": "minecraft:warped_wart_block",
+          "along": {
+            "from": 0.5,
+            "to": 0.64
+          },
+          "pattern": "PATCHES",
+          "scale": 1.5,
+          "chance": 0.5
+        }
+      ]
+    },
+    {
+      "role": "core",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "role": "shell",
+      "block": "minecraft:blackstone"
+    }
+  ]
+}

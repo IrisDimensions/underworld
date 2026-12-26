@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:piglin_brute",
+  "surface": "LAND",
+  "mainHand": {
+    "type": "golden_axe"
+  },
+  "helmet": {
+    "type": "golden_helmet"
+  },
+  "attributes": [
+    {
+      "attribute": "minecraft:scale",
+      "name": "size",
+      "operation": "ADD_NUMBER",
+      "minAmount": 0.15,
+      "maxAmount": 0.15
+    }
+  ],
+  "customName": "Piglin Captain",
+  "loot": {
+    "mode": "ADD",
+    "tables": [
+      "raiders/captain-drop"
+    ]
+  },
+  "fireproof": true,
+  "keepEntity": true
+}

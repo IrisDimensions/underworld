@@ -1,0 +1,77 @@
+{
+  "variants": 8,
+  "seed": 6801,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "log",
+      "block": "minecraft:stripped_crimson_stem"
+    },
+    {
+      "role": "wheel",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "hub",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "cargo",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "goods",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:resin_block",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "weight": 3,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/broken-cart"
+          }
+        },
+        {
+          "weight": 2,
+          "part": {
+            "drawing": "snippet/procedural-drawing/remains/laden-cart"
+          }
+        },
+        {
+          "weight": 1,
+          "part": {
+            "mirror": true,
+            "drawing": "snippet/procedural-drawing/remains/broken-cart"
+          }
+        }
+      ]
+    }
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 2,
+      "chance": 0.12
+    }
+  ]
+}

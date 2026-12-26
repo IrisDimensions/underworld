@@ -16,7 +16,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10191C",
-      "fogColor": "#1B4745",
+      "fogColor": "#1D484F",
       "waterColor": "#6696A1",
       "waterFogColor": "#284549",
       "grassColor": "#728589",
@@ -53,9 +53,61 @@
     "snippet/biome-palette/soul/soul-soil-basalt-3-3-slope3"
   ],
   "objects": [
-    "snippet/object-placer/soul/sbush-paint-c0-1"
+    {
+      "place": [
+        "procedural/rocks/frost/boulder-nest"
+      ],
+      "chance": 0.04
+    },
+    {
+      "place": [
+        "procedural/undergrowth/frozen/creeping-pine"
+      ],
+      "chance": 0.12
+    },
+    {
+      "place": [
+        "procedural/ground/stone-rings"
+      ],
+      "chance": 0.08,
+      "mode": "PAINT"
+    }
   ],
   "decorators": [
+    {
+      "chance": 0.08,
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts"
+        }
+      ]
+    },
+    {
+      "chance": 0.006,
+      "stackMin": 1,
+      "stackMax": 2,
+      "palette": [
+        {
+          "block": "minecraft:bone_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.01,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:soul_fire"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": {

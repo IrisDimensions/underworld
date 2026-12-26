@@ -1,0 +1,145 @@
+{
+  "name": "weapon-room",
+  "weight": 2,
+  "furniture": [
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:smithing_table"
+          }
+        },
+        {
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:crimson_shelf"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]",
+            "loot": [
+              "fortress/armory"
+            ]
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "MIDDLE",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:anvil"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "row": 2,
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:crimson_shelf"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:crimson_shelf"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "count": 2,
+      "blocks": [
+        {
+          "form": "FENCE",
+          "role": "fence"
+        },
+        {
+          "up": 1,
+          "form": "FENCE",
+          "role": "fence"
+        },
+        {
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:skeleton_skull"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "chance": 0.5,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:lava_cauldron"
+          }
+        }
+      ]
+    },
+    {
+      "at": "HIGH_ON_WALL",
+      "count": 1,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:red_wall_banner"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CEILING",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern[hanging=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "HIGH_ON_WALL",
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_wall_torch"
+          }
+        }
+      ]
+    }
+  ]
+}

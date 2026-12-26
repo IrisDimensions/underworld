@@ -1,0 +1,1005 @@
+{
+  "variants": 4,
+  "seed": 349,
+  "themes": [
+    "snippet/procedural-theme/sites/mossy-dungeon"
+  ],
+  "materials": [
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "chance": 0.12,
+          "pattern": "PATCHES",
+          "scale": 3
+        }
+      ]
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:chiseled_nether_bricks"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "boards",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "face",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "brow",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:tuff",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:polished_tuff"
+          }
+        ]
+      }
+    },
+    {
+      "role": "carved",
+      "block": "minecraft:chiseled_polished_blackstone"
+    },
+    {
+      "role": "green",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:waxed_oxidized_cut_copper",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:cyan_terracotta"
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "drawing": {
+        "legend": [
+          {
+            "symbol": ".",
+            "clear": true
+          },
+          {
+            "symbol": "_",
+            "role": "floor"
+          },
+          {
+            "symbol": "A",
+            "role": "boards"
+          },
+          {
+            "symbol": "B",
+            "role": "brow",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "C",
+            "role": "brow"
+          },
+          {
+            "symbol": "D",
+            "role": "carved",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "E",
+            "role": "carved",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "F",
+            "role": "carved"
+          },
+          {
+            "symbol": "G",
+            "role": "face"
+          },
+          {
+            "symbol": "H",
+            "role": "green"
+          },
+          {
+            "symbol": "I",
+            "role": "pillar"
+          },
+          {
+            "symbol": "J",
+            "role": "trim",
+            "form": "WALL"
+          },
+          {
+            "symbol": "K",
+            "role": "trim"
+          },
+          {
+            "symbol": "L",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]",
+              "loot": [
+                "sites/dungeon"
+              ]
+            }
+          },
+          {
+            "symbol": "M",
+            "fixture": {
+              "block": "minecraft:warped_fungus"
+            }
+          },
+          {
+            "symbol": "N",
+            "fixture": {
+              "block": "minecraft:soul_campfire"
+            }
+          },
+          {
+            "symbol": "O",
+            "fixture": {
+              "block": "minecraft:candle[candles=3,lit=true]"
+            }
+          },
+          {
+            "symbol": "P",
+            "fixture": {
+              "block": "minecraft:candle[candles=4,lit=true]"
+            }
+          },
+          {
+            "symbol": "Q",
+            "fixture": {
+              "block": "minecraft:chest[facing=east]",
+              "loot": [
+                "sites/dungeon"
+              ]
+            }
+          },
+          {
+            "symbol": "R",
+            "fixture": {
+              "block": "minecraft:cobweb"
+            }
+          },
+          {
+            "symbol": "S",
+            "fixture": {
+              "block": "minecraft:decorated_pot"
+            }
+          },
+          {
+            "symbol": "T",
+            "fixture": {
+              "block": "minecraft:warped_roots"
+            }
+          },
+          {
+            "symbol": "U",
+            "fixture": {
+              "block": "minecraft:gold_block"
+            }
+          },
+          {
+            "symbol": "V",
+            "fixture": {
+              "block": "minecraft:crimson_hyphae[axis=y]"
+            }
+          },
+          {
+            "symbol": "W",
+            "fixture": {
+              "block": "minecraft:ladder[facing=west]"
+            }
+          },
+          {
+            "symbol": "X",
+            "fixture": {
+              "block": "minecraft:red_carpet"
+            }
+          },
+          {
+            "symbol": "Y",
+            "fixture": {
+              "block": "minecraft:potted_warped_roots"
+            }
+          },
+          {
+            "symbol": "Z",
+            "fixture": {
+              "block": "minecraft:red_terracotta"
+            }
+          },
+          {
+            "symbol": "a",
+            "fixture": {
+              "block": "minecraft:wither_skeleton_skull[rotation=0]"
+            }
+          },
+          {
+            "symbol": "b",
+            "fixture": {
+              "block": "minecraft:soul_wall_torch[facing=east]"
+            }
+          },
+          {
+            "symbol": "c",
+            "fixture": {
+              "block": "minecraft:soul_wall_torch[facing=west]"
+            }
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V                ",
+              "      _____________      ",
+              "      _____________      ",
+              "      _____________      ",
+              "      _____________      ",
+              "      _____________G     ",
+              "   VVG_____________G     ",
+              "     G_____________G     ",
+              "     G_____________G     ",
+              "    GG_____________G     ",
+              "    GG_____________G     ",
+              "     G_____________G     ",
+              "     G_____________G     ",
+              "     G_____________G     ",
+              "      GGG_______GGGG     ",
+              "      GGG__ZZZ__GGG      ",
+              "       GG__ZZZ__GG       ",
+              "         __ZZZ__         ",
+              "         __ZZZ__         ",
+              "         __ZZZ__         ",
+              "         __ZZZ__         ",
+              "      _  __ZZZ__  _      ",
+              "         ___Z___         ",
+              "         _______         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V              ",
+              "        V V              ",
+              "       I.........I       ",
+              "      G...........G      ",
+              "      G...........GG     ",
+              "     GGR..........GG     ",
+              "   VGGG...........GGG    ",
+              "    GGG..........WCGG    ",
+              "    GGG...........GGG    ",
+              "    GGG...........GGG    ",
+              "    GGGS.........SGGG    ",
+              "    GGGL.........YGGG    ",
+              "    GGGXT........MGGG    ",
+              "    GGGI........XIGGG    ",
+              "     GGGG.......GGGG     ",
+              "     GGGG.......GGGG     ",
+              "      GCC.......CCG      ",
+              "       CC.......CC       ",
+              "       CC.......CC       ",
+              "       CCF.....FCC       ",
+              "         .......         ",
+              "      J  .......  J      ",
+              "         .......         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V              ",
+              "        VGGGGGGG         ",
+              "       I.........I       ",
+              "      G...........G      ",
+              "     GG...........GG     ",
+              "    GGG...........GGG    ",
+              "   VGGG...........GGG    ",
+              "    GGG..........WCGG    ",
+              "    GGG...........GGG    ",
+              "  VVGGG...........GGGG   ",
+              "    GGG...........GGG    ",
+              "    GGG...........GGG    ",
+              "    GGG...........GGG    ",
+              "    GGGI.........IGGG    ",
+              "    GGGGG.......GGGGG    ",
+              "     GGGG.......GGGG     ",
+              "     GGCC.......CCGG     ",
+              "       CC.......CC       ",
+              "       CC.......CC       ",
+              "       CCD.....DCC       ",
+              "         .......         ",
+              "      N  .......  N      ",
+              "         .......         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V              ",
+              "        GGGGGGGGG        ",
+              "      GI.........IG      ",
+              "     GG...........GG     ",
+              "     GG...........GGG    ",
+              "    GGG...........GGG    ",
+              "  VVGGG...........GGGV   ",
+              "    GGG..........WCGG    ",
+              "   GGGG...........GGGG   ",
+              "  VGGGGb.........cGGGG   ",
+              "  HGGGG...........GGGGH  ",
+              "   GGGG...........GGG    ",
+              "    GGG...........GGG    ",
+              "    GGGI.........IGGG    ",
+              "    GGGGG.......GGGGG    ",
+              "    GGGGG.......GGGG     ",
+              "     GGCC.......CCGG     ",
+              "      GCC.......CCG      ",
+              "       CC.......CC       ",
+              "       CCE.....ECC       ",
+              "         .......         ",
+              "         .......         ",
+              "         .......         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V              ",
+              "       GGGGGGGGGG        ",
+              "      GI.........IG      ",
+              "     GG...........GG     ",
+              "    GGG...........GGG    ",
+              "    GGG...........GGG    ",
+              "  VGGGG...........GGGVV  ",
+              "   GGGG..........WCGGG   ",
+              "   GGGG...........GGGG   ",
+              "  VGGGG...........GGGG   ",
+              "  FGGGG...........GGGGF  ",
+              "   GGGG...........GGGG   ",
+              "   GGGG...........GGGG   ",
+              "    GGGI.........IGGG    ",
+              "    GGGGG.......GGGGG    ",
+              "    GGGGG.......GGGG     ",
+              "     GGCC.......CCGG     ",
+              "      GCC.......CCG      ",
+              "      CCC.......CCC      ",
+              "       CCF.F.F.FCC       ",
+              "         .......         ",
+              "         .......         ",
+              "         .......         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V              ",
+              "       GGGGGGGGGGG       ",
+              "      GI.........IG      ",
+              "     GG...........GG     ",
+              "    GGG...........GGG    ",
+              "    GGG...........GGG    ",
+              "  VGGGG...........GGGGV  ",
+              "   GGGG..........WCGGG   ",
+              "   GGGG...........GGGG   ",
+              " VVGGGG...........GGGG   ",
+              "  HGGGG...........GGGGH  ",
+              "   GGGG...........GGGG   ",
+              "   GGGGR..........GGGG   ",
+              "    GGGI.........IGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "     GGCCCCCCCCCCCGG     ",
+              "      GCCCCCCCCCCCG      ",
+              "       CCCCCCCCCCC       ",
+              "       CCCCCCCCCCC       ",
+              "         CCCCCCC         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V  G           ",
+              "       GGGGGGGGGGG       ",
+              "      GGGGGGGGGGGGG      ",
+              "     GGGGGGGGGGGGGGG     ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "  VGGGGGGGGGGGGGGGGGGGV  ",
+              "   GGGGGGGGGGGGGGWCGGG   ",
+              "  CGGGGGGGGGGGGGGGGGGGC  ",
+              " VCGGGGGGGGGGGGGGGGGGGC  ",
+              "  CGGGGGGGGGGGGGGGGGGGC  ",
+              "  CGGGGGGGGGGGGGGGGGGGC  ",
+              "  CGGGGGGGGGGGGGGGGGGGC  ",
+              "   GGGGGGGGGGGGGGGGGGG   ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "     GGGGCCCCCCCGGGG     ",
+              "      GGGCCCCCCCGGG      ",
+              "       GGCCCCCCCGG       ",
+              "         CCCCCCC         ",
+              "         CCCCCCC         ",
+              "            C            ",
+              "                         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V              ",
+              "       GGGGGGGGGGG       ",
+              "      GGGGGGGGGGGGG      ",
+              "     GGGGGGGGGGGGGGG     ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "  VGGGAAAAAAAAAAAAAGGGV  ",
+              "   GGGAAAAAAAAAAAWCGGG   ",
+              "  CGGGAAAAAAAAAAAAAGGGC  ",
+              " VHGGGAAAAAAAAAAAAAGGGH  ",
+              "  HGGGAAAAAAAAAAAAAGGGH  ",
+              "  HGGGAAAAAAAAAAAAAGGGH  ",
+              "  CGGGAAAAAAAAAAAAAGGGC  ",
+              "    GGAAAAAAAAAAAAAGGG   ",
+              "    GGAAAAAAAAAAAAAGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "     GGGGGGGGGGGGGGG     ",
+              "     GGGGGGCCCGGGGGG     ",
+              "        GGGCCCGGGG       ",
+              "           CCC           ",
+              "           CCC           ",
+              "            C            ",
+              "                         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V              ",
+              "       GGGGGGGGGGG       ",
+              "      GGGGGGGGGGGGG      ",
+              "     GGGGGGGGGGGGGGG     ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "  VGGGGGGGGGGGGGGGGGGGV  ",
+              "   GGGQ...J.X.J....GGG   ",
+              "  CGGGS............GGGC  ",
+              " VHGGG.............GGGH  ",
+              "  FGGG.............GGGF  ",
+              "  HGGGK........R...GGGH  ",
+              "  CGGG............LGGGC  ",
+              "    GG............SGG    ",
+              "    GG..P.......P..GG    ",
+              "    GGFFGGGGGGGGGFFGG    ",
+              "     GFFFFGGGGGFFFFG     ",
+              "     GFFFFGCCCGFFFFG     ",
+              "       GFFGCCCGFF        ",
+              "           CCC           ",
+              "           CCC           ",
+              "            C            ",
+              "                         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V              ",
+              "        GGGGGGGGGG       ",
+              "      GGGGGGGGGGGGG      ",
+              "     GGGGGGGGGGGGGGG     ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "  VGGGGGGGGGGGGGGGGGGGV  ",
+              "   GGG....a...O....GGG   ",
+              "  CGGG.............GGGC  ",
+              " VHGGG.............GGGH  ",
+              "  HGGG.............GGGH  ",
+              "  HGGGU............GGGH  ",
+              "  CGGG.............GGGC  ",
+              "   GGG.............GG    ",
+              "    GG.............GG    ",
+              "    GG....GGGGG....GG    ",
+              "     G.P..GGGGG..P.G     ",
+              "     G....GGCGG....G     ",
+              "      ....GGCGG....      ",
+              "      ....  C  ....      ",
+              "      ....  C  ....      ",
+              "      ....     ....      ",
+              "      ....     ....      ",
+              "      ....     ....      ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V              ",
+              "        GGGGGGGGGG       ",
+              "      GGGGGGGGGGGGG      ",
+              "     GGGGGGGGGGGGGGG     ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "  V GGGGGGGGGGGGGGGGG V  ",
+              "   GGG.............GGG   ",
+              "  CGGG.............GGGC  ",
+              " VCGGG.............GGGC  ",
+              "  CGGG.............GGGC  ",
+              "  CGGG.............GGGC  ",
+              "  CGGG.............GGGC  ",
+              "   GGG.............GGG   ",
+              "    GG.............GG    ",
+              "    GG....GGGGG....GG    ",
+              "     G....GGGGG....G     ",
+              "     G....GGCGG....G     ",
+              "      ....GGCGG....      ",
+              "      ....  C  ....      ",
+              "      ....  C  ....      ",
+              "      ....     ....      ",
+              "      ....     ....      ",
+              "      ....     ....      ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V              ",
+              "        GGGGGGGGG        ",
+              "      GGGGGGGGGGGGG      ",
+              "     GGGGGGGGGGGGGGG     ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "  V GGGGGGGGGGGGGGGGG V  ",
+              "   GGG..R..........GGG   ",
+              "   GGG.............GGG   ",
+              " VVGGG.............GGG   ",
+              "   GGG.............GGG   ",
+              "   GGG.............GGG   ",
+              "   GGG.............GGG   ",
+              "    GG.............GG    ",
+              "    GG.............GG    ",
+              "    GG....GGGGG....GG    ",
+              "     G....GGGGG....G     ",
+              "     G....GGCGG....G     ",
+              "      ....GGCGG....      ",
+              "      ....  C  ....      ",
+              "      ....     ....      ",
+              "      ....     ....      ",
+              "      ....     ....      ",
+              "      ....     ....      ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V              ",
+              "        GGGGGGGGG        ",
+              "      GGGGGGGGGGGGG      ",
+              "     GGGGGGGGGGGGGGG     ",
+              "    GGGGGGGGGGGGGGGG     ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "  V GGGGGGGGGGGGGGGGG V  ",
+              "    GGGGGGGGGGGGGGGGGG   ",
+              "   GGGG...........GGGG   ",
+              "  VGGGG...........GGG    ",
+              "   GGGG...........GGGG   ",
+              "   GGGG...........GGGG   ",
+              "    GGG...........GGGG   ",
+              "    GGG...........GGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "     CGGGGGGGGGGGGGC     ",
+              "     CCCGGGGGGGGGCCC     ",
+              "     CCCCCCGCGCCCCCC     ",
+              "      CCCCCGCGCCCCC      ",
+              "        CCC C CCC        ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V              ",
+              "         GGGGGG          ",
+              "       GGGGGGGGGGG       ",
+              "      GGGGGGGGGGGGG      ",
+              "     GGGGGGGGGGGGGGG     ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "  V GGGGGGGGGGGGGGGGG V  ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "  V GGGGGGGGGGGGGGGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "    GGGGGGGGGGGGGGGGG    ",
+              "     GGGGGGGGGGGGGGG     ",
+              "     GGCGGGGGGGGGCG      ",
+              "       CCCCGCGCCCC       ",
+              "       CCCCGCGCCCC       ",
+              "        CCC C CCC        ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V C            ",
+              "        CCCCGCCCC        ",
+              "      CCGGGGGGGGGCC      ",
+              "     CGGGGGGGGGGGGGC     ",
+              "    CGGGGGGGGGGGGGGGC    ",
+              "    CGGGGGGGGGGGGGGGC    ",
+              "  VCGGGGGGGGGGGGGGGGGCV  ",
+              "   CGGGGGGGGGGGGGGGGGC   ",
+              "   CGGGGGGGGGGGGGGGGGC   ",
+              "  VCGGGGGGGGGGGGGGGGGC   ",
+              "   CGGGGGGGGGGGGGGGGGC   ",
+              "   CGGGGGGGGGGGGGGGGGC   ",
+              "   CGGGGGGGGGGGGGGGGGC   ",
+              "   CGGGGGGGGGGGGGGGGC    ",
+              "    CGGGGGGGGGGGGGGGC    ",
+              "    CGGGGGGGGGGGGGGGC    ",
+              "     CGGGGGGGGGGGGGC     ",
+              "      CGGGGGGGGGGGC      ",
+              "       CCCGCCCGCCC       ",
+              "          C   C          ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "        V V              ",
+              "        VHFFHFF          ",
+              "       FFGGGGGGHFF       ",
+              "      HGGGGGGGGGGGH      ",
+              "     FGGGGGGGGGGGGGF     ",
+              "    FGGGGGGGGGGGGGGGF    ",
+              "  VVFGGGGGGGGGGGGGGGFVV  ",
+              "    FGGGGGGGGGGGGGGGF    ",
+              "    HGGGGGGGGGGGGGGGH    ",
+              "  VVFGGGGGGGGGGGGGGGF    ",
+              "   FGGGGGGGGGGGGGGGGF    ",
+              "    HGGGGGGGGGGGGGGGH    ",
+              "    FGGGGGGGGGGGGGGGF    ",
+              "    FGGGGGGGGGGGGGGGF    ",
+              "    HGGGGGGGGGGGGGGGH    ",
+              "     FGGGGGGGGGGGGGF     ",
+              "      HGGGGGGGGGGGH      ",
+              "       FFGGGGGGHFF       ",
+              "         HFFHFF          ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "          V              ",
+              "        V V              ",
+              "        VBBBBBB          ",
+              "       BBGGGGGGBBB       ",
+              "      BGGGGGGGGGGGB      ",
+              "      BGGGGGGGGGGGGB     ",
+              "   VVBGGGGGGGGGGGGGBVV   ",
+              "    BGGGGGGGGGGGGGGB     ",
+              "    BGGGGGGGGGGGGGGB     ",
+              "   VVBGGGGGGGGGGGGGGB    ",
+              "     BGGGGGGGGGGGGGGB    ",
+              "    BGGGGGGGGGGGGGGGB    ",
+              "    BGGGGGGGGGGGGGGB     ",
+              "     BGGGGGGGGGGGGGB     ",
+              "    ZCBGGGGGGGGGGGGBZ    ",
+              "      BGGGGGGGGGGBB      ",
+              "       BBGGGGGGGB        ",
+              "         BBBBBBB         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "                         ",
+              "          V              ",
+              "        V V              ",
+              "        V V              ",
+              "        V GG  G          ",
+              "        VGGGGGGG         ",
+              "    VVVVGGGGGGGGGVVVV    ",
+              "       GGGGGGGGGGG       ",
+              "       GGGGGGGGGGG       ",
+              "    VVVGGGGGGGGGGGG      ",
+              "       GGGGGGGGGGG       ",
+              "       GGGGGGGGGGG       ",
+              "       GGGGGGGGGGG       ",
+              "       GGGGGGGGGG        ",
+              "    ZCHZCGGGGGGGCZHCZ    ",
+              "           G             ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "          V              ",
+              "          V              ",
+              "         VV              ",
+              "        VVVVVVVVVV       ",
+              "       VVV  G            ",
+              "          G  GG          ",
+              "          GG GG          ",
+              "          GGGGG          ",
+              "           GG            ",
+              "                         ",
+              "                         ",
+              "     CHZCHZCHCZHCZHC     ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "        VV               ",
+              "        VV               ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "       ZCHZCHCZHCZ       ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "rows": [
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "        VV               ",
+              "        VV               ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "         HZCHCZH         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         "
+            ]
+          },
+          {
+            "height": 2,
+            "rows": [
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         ",
+              "                         "
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "floor",
+      "trim",
+      "face",
+      "brow",
+      "carved",
+      "green",
+      "boards",
+      "pillar"
+    ],
+    "rubble": 0.25
+  },
+  "decorations": [
+    {
+      "at": "BELOW",
+      "on": [
+        "face",
+        "brow"
+      ],
+      "block": "minecraft:weeping_vines",
+      "chance": 0.4,
+      "pattern": "PATCHES",
+      "length": [
+        1,
+        3
+      ]
+    }
+  ]
+}

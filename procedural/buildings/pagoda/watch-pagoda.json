@@ -35,7 +35,7 @@
     },
     {
       "role": "glow",
-      "block": "minecraft:shroomlight"
+      "block": "minecraft:waxed_exposed_copper_bulb[lit=true]"
     },
     {
       "role": "horn",
@@ -51,6 +51,33 @@
     {
       "role": "shelf",
       "block": "minecraft:crimson_shelf"
+    },
+    {
+      "role": "cloth",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "bough",
+      "block": "minecraft:crimson_hyphae",
+      "forms": {
+        "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "cushion",
+      "block": "minecraft:resin_bricks"
+    },
+    {
+      "role": "banner",
+      "block": "minecraft:black_wall_banner"
+    },
+    {
+      "role": "lattice",
+      "block": "minecraft:crimson_trapdoor[open=true]"
     }
   ],
   "parts": [
@@ -867,6 +894,19 @@
                     }
                   },
                   {
+                    "role": "upper",
+                    "box": {
+                      "width": 9,
+                      "height": 8,
+                      "depth": 9,
+                      "walls": 1,
+                      "floor": false
+                    },
+                    "offset": {
+                      "y": 34
+                    }
+                  },
+                  {
                     "building": {
                       "width": 11,
                       "depth": 11,
@@ -875,19 +915,21 @@
                       ],
                       "storeyHeight": 5,
                       "frames": [
-                        "CORNERS"
+                        "TIMBER"
                       ],
                       "bay": 4,
                       "windows": [
                         {
                           "width": 1,
                           "height": 2,
-                          "sills": false
+                          "sills": false,
+                          "chance": 0.8
                         },
                         {
                           "width": 2,
                           "height": 1,
-                          "sills": false
+                          "sills": false,
+                          "chance": 0.8
                         }
                       ],
                       "doors": [
@@ -902,27 +944,22 @@
                           "parapet": 0
                         }
                       ],
-                      "storeys": 6,
-                      "taper": 0,
+                      "storeys": 7,
+                      "taper": 0.1667,
                       "rooms": [
-                        "snippet/procedural-room/pagoda/guard-mats",
-                        "snippet/procedural-room/pagoda/pagoda-landing",
+                        "snippet/procedural-room/pagoda/watch-porch",
+                        "snippet/procedural-room/pagoda/watch-mats",
+                        "snippet/procedural-room/pagoda/watch-mess",
+                        "snippet/procedural-room/pagoda/blade-room",
+                        "snippet/procedural-room/pagoda/drum-room",
+                        "snippet/procedural-room/pagoda/map-room",
+                        "snippet/procedural-room/pagoda/attic-store",
+                        "snippet/procedural-room/pagoda/bath-room",
                         "snippet/procedural-room/pagoda/pagoda-lookout"
                       ]
                     },
                     "offset": {
                       "y": 4
-                    }
-                  },
-                  {
-                    "role": "upper",
-                    "box": {
-                      "width": 9,
-                      "height": 8,
-                      "depth": 9
-                    },
-                    "offset": {
-                      "y": 34
                     }
                   },
                   {
@@ -1088,6 +1125,57 @@
                     "offset": {
                       "x": 4,
                       "z": 14
+                    }
+                  },
+                  {
+                    "role": "frame",
+                    "drawing": {
+                      "legend": [
+                        {
+                          "symbol": ".",
+                          "clear": true
+                        },
+                        {
+                          "symbol": "#",
+                          "role": "lamp"
+                        },
+                        {
+                          "symbol": "+",
+                          "role": "frame",
+                          "turn": 0
+                        },
+                        {
+                          "symbol": "=",
+                          "role": "frame",
+                          "turn": 90
+                        }
+                      ],
+                      "layers": [
+                        {
+                          "rows": [
+                            "",
+                            " ..#..",
+                            " .....",
+                            " #...#",
+                            " .....",
+                            " ..#.."
+                          ]
+                        },
+                        {
+                          "rows": [
+                            "...+...",
+                            "...+...",
+                            "...+...",
+                            "=======",
+                            "...+...",
+                            "...+...",
+                            "...+..."
+                          ]
+                        }
+                      ]
+                    },
+                    "offset": {
+                      "y": 37
                     }
                   }
                 ],
@@ -1908,6 +1996,19 @@
                     }
                   },
                   {
+                    "role": "upper",
+                    "box": {
+                      "width": 9,
+                      "height": 8,
+                      "depth": 9,
+                      "walls": 1,
+                      "floor": false
+                    },
+                    "offset": {
+                      "y": 38
+                    }
+                  },
+                  {
                     "building": {
                       "width": 11,
                       "depth": 11,
@@ -1916,19 +2017,21 @@
                       ],
                       "storeyHeight": 5,
                       "frames": [
-                        "CORNERS"
+                        "TIMBER"
                       ],
                       "bay": 4,
                       "windows": [
                         {
                           "width": 1,
                           "height": 2,
-                          "sills": false
+                          "sills": false,
+                          "chance": 0.8
                         },
                         {
                           "width": 2,
                           "height": 1,
-                          "sills": false
+                          "sills": false,
+                          "chance": 0.8
                         }
                       ],
                       "doors": [
@@ -1943,27 +2046,22 @@
                           "parapet": 0
                         }
                       ],
-                      "storeys": 7,
-                      "taper": 0,
+                      "storeys": 8,
+                      "taper": 0.143,
                       "rooms": [
-                        "snippet/procedural-room/pagoda/guard-mats",
-                        "snippet/procedural-room/pagoda/pagoda-landing",
+                        "snippet/procedural-room/pagoda/watch-porch",
+                        "snippet/procedural-room/pagoda/watch-mats",
+                        "snippet/procedural-room/pagoda/watch-mess",
+                        "snippet/procedural-room/pagoda/blade-room",
+                        "snippet/procedural-room/pagoda/drum-room",
+                        "snippet/procedural-room/pagoda/map-room",
+                        "snippet/procedural-room/pagoda/attic-store",
+                        "snippet/procedural-room/pagoda/bath-room",
                         "snippet/procedural-room/pagoda/pagoda-lookout"
                       ]
                     },
                     "offset": {
                       "y": 3
-                    }
-                  },
-                  {
-                    "role": "upper",
-                    "box": {
-                      "width": 9,
-                      "height": 8,
-                      "depth": 9
-                    },
-                    "offset": {
-                      "y": 38
                     }
                   },
                   {
@@ -2129,6 +2227,57 @@
                     "offset": {
                       "x": -3,
                       "z": 14
+                    }
+                  },
+                  {
+                    "role": "frame",
+                    "drawing": {
+                      "legend": [
+                        {
+                          "symbol": ".",
+                          "clear": true
+                        },
+                        {
+                          "symbol": "#",
+                          "role": "lamp"
+                        },
+                        {
+                          "symbol": "+",
+                          "role": "frame",
+                          "turn": 0
+                        },
+                        {
+                          "symbol": "=",
+                          "role": "frame",
+                          "turn": 90
+                        }
+                      ],
+                      "layers": [
+                        {
+                          "rows": [
+                            "",
+                            " ..#..",
+                            " .....",
+                            " #...#",
+                            " .....",
+                            " ..#.."
+                          ]
+                        },
+                        {
+                          "rows": [
+                            "...+...",
+                            "...+...",
+                            "...+...",
+                            "=======",
+                            "...+...",
+                            "...+...",
+                            "...+..."
+                          ]
+                        }
+                      ]
+                    },
+                    "offset": {
+                      "y": 41
                     }
                   }
                 ],
@@ -3103,6 +3252,19 @@
                     }
                   },
                   {
+                    "role": "upper",
+                    "box": {
+                      "width": 9,
+                      "height": 8,
+                      "depth": 9,
+                      "walls": 1,
+                      "floor": false
+                    },
+                    "offset": {
+                      "y": 44
+                    }
+                  },
+                  {
                     "building": {
                       "width": 11,
                       "depth": 11,
@@ -3111,19 +3273,21 @@
                       ],
                       "storeyHeight": 5,
                       "frames": [
-                        "CORNERS"
+                        "TIMBER"
                       ],
                       "bay": 4,
                       "windows": [
                         {
                           "width": 1,
                           "height": 2,
-                          "sills": false
+                          "sills": false,
+                          "chance": 0.8
                         },
                         {
                           "width": 2,
                           "height": 1,
-                          "sills": false
+                          "sills": false,
+                          "chance": 0.8
                         }
                       ],
                       "doors": [
@@ -3138,27 +3302,22 @@
                           "parapet": 0
                         }
                       ],
-                      "storeys": 8,
-                      "taper": 0,
+                      "storeys": 9,
+                      "taper": 0.1251,
                       "rooms": [
-                        "snippet/procedural-room/pagoda/guard-mats",
-                        "snippet/procedural-room/pagoda/pagoda-landing",
+                        "snippet/procedural-room/pagoda/watch-porch",
+                        "snippet/procedural-room/pagoda/watch-mats",
+                        "snippet/procedural-room/pagoda/watch-mess",
+                        "snippet/procedural-room/pagoda/blade-room",
+                        "snippet/procedural-room/pagoda/drum-room",
+                        "snippet/procedural-room/pagoda/map-room",
+                        "snippet/procedural-room/pagoda/attic-store",
+                        "snippet/procedural-room/pagoda/bath-room",
                         "snippet/procedural-room/pagoda/pagoda-lookout"
                       ]
                     },
                     "offset": {
                       "y": 4
-                    }
-                  },
-                  {
-                    "role": "upper",
-                    "box": {
-                      "width": 9,
-                      "height": 8,
-                      "depth": 9
-                    },
-                    "offset": {
-                      "y": 44
                     }
                   },
                   {
@@ -3324,6 +3483,57 @@
                     "offset": {
                       "x": 4,
                       "z": 14
+                    }
+                  },
+                  {
+                    "role": "frame",
+                    "drawing": {
+                      "legend": [
+                        {
+                          "symbol": ".",
+                          "clear": true
+                        },
+                        {
+                          "symbol": "#",
+                          "role": "lamp"
+                        },
+                        {
+                          "symbol": "+",
+                          "role": "frame",
+                          "turn": 0
+                        },
+                        {
+                          "symbol": "=",
+                          "role": "frame",
+                          "turn": 90
+                        }
+                      ],
+                      "layers": [
+                        {
+                          "rows": [
+                            "",
+                            " ..#..",
+                            " .....",
+                            " #...#",
+                            " .....",
+                            " ..#.."
+                          ]
+                        },
+                        {
+                          "rows": [
+                            "...+...",
+                            "...+...",
+                            "...+...",
+                            "=======",
+                            "...+...",
+                            "...+...",
+                            "...+..."
+                          ]
+                        }
+                      ]
+                    },
+                    "offset": {
+                      "y": 47
                     }
                   }
                 ],

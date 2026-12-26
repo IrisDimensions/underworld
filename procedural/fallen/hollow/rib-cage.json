@@ -1,0 +1,50 @@
+{
+  "variants": 9,
+  "seed": 5143,
+  "params": [
+    {
+      "name": "size",
+      "value": [13, 22]
+    },
+    {
+      "name": "arm",
+      "value": {
+        "param": "size",
+        "times": [0.86, 1.14]
+      }
+    },
+    {
+      "name": "curl",
+      "value": [-1, 1]
+    },
+    {
+      "name": "grip",
+      "value": [-1, 1]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/hollow/bone",
+    "snippet/procedural-material/fallen/hollow/joint",
+    "snippet/procedural-material/fallen/hollow/strand",
+    "snippet/procedural-material/fallen/hollow/soil"
+  ],
+  "parts": [
+    "snippet/procedural-part/fallen/rib-cage"
+  ],
+  "joined": true,
+  "leafDecay": false,
+  "decorations": [
+    {
+      "on": [
+        "bone",
+        "strand"
+      ],
+      "at": "BELOW",
+      "block": "minecraft:weeping_vines",
+      "chance": 0.05,
+      "pattern": "PATCHES",
+      "scale": 4,
+      "length": [1, 4]
+    }
+  ]
+}

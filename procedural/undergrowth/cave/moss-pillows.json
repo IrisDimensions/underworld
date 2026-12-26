@@ -1,0 +1,96 @@
+{
+  "variants": 12,
+  "seed": 5041,
+  "materials": [
+    {
+      "role": "pillow",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:warped_wart_block",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "lamp",
+      "block": "minecraft:shroomlight"
+    }
+  ],
+  "parts": [
+    {
+      "cluster": {
+        "layout": "RANDOM",
+        "count": [
+          3,
+          6
+        ],
+        "radius": [
+          2.5,
+          4.5
+        ],
+        "part": {
+          "role": "pillow",
+          "blob": {
+            "radius": [
+              1.2,
+              3
+            ],
+            "height": [
+              1,
+              2.4
+            ],
+            "depth": 0,
+            "roughness": 0.2
+          }
+        }
+      }
+    }
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_sprouts",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:warped_fungus",
+            "weight": 1
+          }
+        ]
+      },
+      "on": [
+        "pillow"
+      ],
+      "at": "ABOVE",
+      "chance": 0.3
+    },
+    {
+      "block": "minecraft:glow_lichen",
+      "on": [
+        "pillow"
+      ],
+      "at": "SIDE",
+      "chance": 0.14
+    },
+    {
+      "block": "minecraft:nether_sprouts",
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.16
+    }
+  ]
+}

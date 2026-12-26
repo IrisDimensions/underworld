@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#0A2326",
-      "fogColor": "#1A051A",
+      "fogColor": "#19051B",
       "waterColor": "#33ABAB",
       "waterFogColor": "#0B5152",
       "grassColor": "#329B96",
@@ -94,41 +94,109 @@
             "interval": 90
           }
         }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bramble-thicket"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/split-boulder"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/erratic"
+        ],
+        "chance": 0.02,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.35,
+      "chance": 0.3,
       "palette": [
         {
-          "block": "minecraft:nether_sprouts",
-          "weight": 2
+          "block": "minecraft:warped_roots"
         },
         {
-          "block": "minecraft:nether_sprouts",
-          "weight": 3
+          "block": "minecraft:crimson_roots"
+        },
+        {
+          "block": "minecraft:nether_sprouts"
+        }
+      ],
+      "variance": {
+        "style": "CELLULAR",
+        "zoom": 0.3
+      }
+    },
+    {
+      "chance": 0.06,
+      "palette": [
+        {
+          "block": "minecraft:twisting_vines_plant"
+        }
+      ],
+      "stackMin": 1,
+      "stackMax": 4
+    },
+    {
+      "chance": 0.05,
+      "style": {
+        "style": "CELLULAR",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:warped_fungus"
+        },
+        {
+          "block": "minecraft:crimson_fungus"
         }
       ]
     },
     {
-      "chance": 0.04,
+      "chance": 0.006,
       "palette": [
         {
-          "block": "minecraft:warped_fungus"
+          "block": "minecraft:cobweb"
         }
       ]
     },
-    {
-      "chance": 0.04,
-      "palette": [
-        {
-          "block": "minecraft:warped_fungus"
-        }
-      ]
-    },
-    "snippet/decorator/warped/leaf-litter",
-    "snippet/decorator/warped/bush",
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/hilly/amp18-iris-half-crack416"

@@ -1,0 +1,172 @@
+{
+  "variants": 12,
+  "seed": 72101,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:basalt"
+    },
+    {
+      "role": "spine",
+      "block": "minecraft:bone_block"
+    },
+    {
+      "role": "needles",
+      "block": "minecraft:warped_wart_block"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wood",
+      "stem": {
+        "length": [
+          17,
+          28
+        ],
+        "radius": 0.5,
+        "lean": [
+          2,
+          6
+        ],
+        "facing": 90,
+        "leanCurve": [
+          [
+            0,
+            0
+          ],
+          [
+            0.5,
+            0.2
+          ],
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "children": [
+        {
+          "branches": {
+            "count": [
+              20,
+              28
+            ],
+            "along": {
+              "from": 0.14,
+              "to": 0.84
+            },
+            "azimuth": "WHORL",
+            "pitch": 0,
+            "whorl": 4,
+            "part": {
+              "role": "spine",
+              "stem": {
+                "length": [
+                  [
+                    0,
+                    1.6
+                  ],
+                  [
+                    0.3,
+                    5
+                  ],
+                  [
+                    1,
+                    2.2
+                  ]
+                ],
+                "radius": 0.5
+              }
+            }
+          }
+        },
+        {
+          "at": 0.93,
+          "branches": {
+            "count": [
+              4,
+              6
+            ],
+            "along": {
+              "from": 0,
+              "to": 1
+            },
+            "azimuth": "GOLDEN",
+            "pitch": [
+              10,
+              50
+            ],
+            "azimuthOffset": [
+              0,
+              360
+            ],
+            "part": {
+              "role": "wood",
+              "stem": {
+                "length": [
+                  1.4,
+                  2.4
+                ],
+                "radius": 0.5,
+                "bend": [
+                  10,
+                  30
+                ]
+              },
+              "children": [
+                {
+                  "role": "needles",
+                  "mode": "FILL",
+                  "blob": {
+                    "radius": [
+                      1,
+                      1.5
+                    ],
+                    "height": 1,
+                    "depth": 0.5,
+                    "jitter": 0.2
+                  }
+                }
+              ]
+            }
+          }
+        },
+        {
+          "role": "needles",
+          "mode": "FILL",
+          "blob": {
+            "radius": [
+              1.2,
+              1.6
+            ],
+            "height": 2,
+            "depth": 1,
+            "jitter": 0.2
+          }
+        }
+      ]
+    },
+    {
+      "role": "wood",
+      "stem": {
+        "length": 2,
+        "radius": 0.9,
+        "lean": 0,
+        "taper": [
+          [
+            0,
+            1.3
+          ],
+          [
+            1,
+            0.6
+          ]
+        ]
+      }
+    }
+  ],
+  "rootRole": "wood",
+  "rootExtension": 4,
+  "canopyRole": "needles",
+  "joined": true
+}

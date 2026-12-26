@@ -1,0 +1,29 @@
+{
+  "blocks": [
+    {
+      "fixture": {
+        "block": "minecraft:smooth_quartz_stairs",
+        "marker": "buildings/guard",
+        "when": {
+          "decay": {
+            "to": 0.2
+          }
+        }
+      }
+    },
+    {
+      "out": 1,
+      "fixture": {
+        "block": "minecraft:nether_brick_slab"
+      }
+    },
+    {
+      "right": 1
+    },
+    {
+      "right": 1,
+      "up": 1,
+      "role": "light"
+    }
+  ]
+}

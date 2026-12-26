@@ -1,0 +1,39 @@
+{
+  "variants": 10,
+  "seed": 4111,
+  "joined": true,
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:crimson_hyphae"
+    },
+    {
+      "role": "shoot",
+      "block": "minecraft:crimson_fence"
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:nether_wart_block"
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/coppice-stool"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "on": [
+        "wood"
+      ],
+      "at": "ABOVE",
+      "chance": 0.3,
+      "max": 4
+    },
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 2.5,
+      "chance": 0.14
+    }
+  ]
+}

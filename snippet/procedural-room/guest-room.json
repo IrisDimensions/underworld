@@ -8,7 +8,6 @@
   "smallest": 6,
   "furniture": [
     {
-      "at": "WALL",
       "blocks": [
         {
           "fixture": {
@@ -18,54 +17,16 @@
         {
           "out": 1,
           "fixture": {
-            "block": "minecraft:crimson_slab"
+            "block": "minecraft:red_nether_brick_slab"
           }
-        }
-      ]
-    },
-    {
-      "at": "CORNER",
-      "blocks": [
+        },
         {
+          "right": 1,
           "form": "SLAB",
           "upper": true
         },
         {
-          "up": 1,
-          "role": "light"
-        }
-      ]
-    },
-    {
-      "at": "WALL",
-      "chance": 0.7,
-      "blocks": [
-        {
-          "fixture": {
-            "block": "minecraft:smooth_quartz_stairs"
-          }
-        },
-        {
-          "out": 1,
-          "fixture": {
-            "block": "minecraft:crimson_slab"
-          }
-        }
-      ]
-    },
-    {
-      "at": "WALL",
-      "blocks": [
-        {
-          "out": 1,
-          "form": "STAIRS",
-          "turn": 180
-        },
-        {
-          "form": "SLAB",
-          "upper": true
-        },
-        {
+          "right": 1,
           "up": 1,
           "fixture": {
             "block": "minecraft:candle[candles=2,lit=true]"
@@ -73,44 +34,13 @@
         }
       ]
     },
-    {
-      "at": "CEILING",
-      "blocks": [
-        {
-          "role": "light"
-        }
-      ]
-    },
-    {
-      "at": "FLOOR",
-      "chance": 0.8,
-      "blocks": [
-        {
-          "role": "rug"
-        },
-        {
-          "out": 1,
-          "role": "rug"
-        },
-        {
-          "right": 1,
-          "role": "rug"
-        },
-        {
-          "right": 1,
-          "out": 1,
-          "role": "rug"
-        },
-        {
-          "right": 2,
-          "role": "rug"
-        },
-        {
-          "right": 2,
-          "out": 1,
-          "role": "rug"
-        }
-      ]
-    }
+    "snippet/procedural-furniture/home/bunk-bed",
+    "snippet/procedural-furniture/home/wardrobe",
+    "snippet/procedural-furniture/home/desk",
+    "snippet/procedural-furniture/home/flowers",
+    "snippet/procedural-furniture/walls/hooks",
+    "snippet/procedural-furniture/walls/red-banners",
+    "snippet/procedural-furniture/lamps/lamp",
+    "snippet/procedural-furniture/rugs/rug"
   ]
 }

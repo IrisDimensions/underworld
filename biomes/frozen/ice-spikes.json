@@ -1,5 +1,7 @@
 {
-  "caves": ["shapes/frozen/blue-ice"],
+  "caves": [
+    "shapes/frozen/blue-ice"
+  ],
   "proceduralObjects": "snippet/procedural-objects/ice/large-ice-formations",
   "entitySpawners": [
     "nether/surface/soul-sand-valley",
@@ -17,7 +19,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#111A1D",
-      "fogColor": "#1B4745",
+      "fogColor": "#265252",
       "waterColor": "#547881",
       "waterFogColor": "#20383C",
       "grassColor": "#6B7F81",
@@ -53,7 +55,14 @@
     "snippet/biome-palette/soul/soul-soil-3-3-slope3",
     "snippet/biome-palette/soul/soul-soil-basalt-3-3-slope3"
   ],
-  "objects": [],
+  "objects": [
+    {
+      "place": [
+        "procedural/rocks/frost/pressure-ridge"
+      ],
+      "chance": 0.1
+    }
+  ],
   "decorators": [
     "snippet/decorator/shared/surface-quartz",
     "snippet/decorator/soul/bone-spike-overhang-c0-03",

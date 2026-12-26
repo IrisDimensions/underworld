@@ -1,0 +1,70 @@
+{
+  "variants": 10,
+  "seed": 4101,
+  "joined": true,
+  "materials": [
+    {
+      "role": "cane",
+      "block": "minecraft:crimson_hyphae",
+      "rules": [
+        {
+          "block": "minecraft:nether_wart_block",
+          "along": {
+            "from": 0.5,
+            "to": 1
+          },
+          "chance": 0.4
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:crimson_hyphae",
+            "weight": 1
+          }
+        ]
+      }
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/arching-canes"
+  ],
+  "decorations": [
+    {
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_roots",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:crimson_fungus",
+            "weight": 1
+          }
+        ]
+      },
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.22
+    },
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 2.5,
+      "chance": 0.15
+    }
+  ]
+}

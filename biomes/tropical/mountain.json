@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#151111",
-      "fogColor": "#685F70",
+      "fogColor": "#3E656B",
       "waterColor": "#A9450D",
       "waterFogColor": "#5A2917",
       "grassColor": "#655853",
@@ -58,63 +58,53 @@
     },
     "snippet/biome-palette/basalt/blackstone-1-1"
   ],
-  "objects": [
-    {
-      "mode": "PAINT",
-      "place": [
-        "underworld/basalt/clutter/sbush1",
-        "underworld/basalt/clutter/sbush2",
-        "underworld/basalt/clutter/sbush3"
-      ],
-      "chance": 0.25,
-      "density": 5
-    },
-    {
-      "place": [
-        "underworld/basalt/trees/jungle/lgeneric1",
-        "underworld/basalt/trees/jungle/lgeneric2",
-        "underworld/basalt/trees/jungle/lgeneric3",
-        "underworld/basalt/trees/jungle/lgeneric4",
-        "underworld/basalt/trees/jungle/lgeneric5",
-        "underworld/basalt/trees/jungle/lgeneric6",
-        "underworld/basalt/trees/jungle/lgeneric7",
-        "underworld/basalt/trees/jungle/lgeneric8",
-        "underworld/basalt/trees/jungle/lgeneric9"
-      ],
-      "mode": "CENTER_STILT",
-      "chance": 0.63,
-      "density": 2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
-        }
-      },
-      "translate": {
-        "y": -2
-      }
-    },
-    "snippet/object-placer/basalt/melons-paint-c0-008"
-  ],
   "decorators": [
-    "snippet/decorator/basalt/fire-fungus-c0-373",
-    "snippet/decorator/basalt/fungus-sprouts-fire-c0-039",
     {
-      "chance": 0.01,
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "forceBlock": {
+        "block": "minecraft:crimson_nylium"
+      },
       "palette": [
         {
+          "block": "minecraft:crimson_roots",
+          "weight": 3
+        },
+        {
           "block": "minecraft:crimson_fungus"
+        },
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.15,
+      "chance": 0.03,
       "palette": [
         {
           "block": "minecraft:fire"
+        }
+      ]
+    },
+    {
+      "chance": 0.006,
+      "stackMin": 1,
+      "stackMax": 3,
+      "palette": [
+        {
+          "block": "minecraft:basalt"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:polished_blackstone_button[face=floor]"
         }
       ]
     },
@@ -132,5 +122,103 @@
       "separation": 16,
       "salt": 7307
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/ridge-streamer"
+        ],
+        "chance": 0.63,
+        "density": 2,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/tree-fern"
+        ],
+        "chance": 0.5,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/highland/slate-fins"
+        ],
+        "chance": 0.03,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/karst-tower"
+        ],
+        "chance": 0.012,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/moss-bed"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/melon-patch"
+        ],
+        "chance": 0.01,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

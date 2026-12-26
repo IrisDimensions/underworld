@@ -1,0 +1,101 @@
+{
+  "children": [
+    {
+      "offset": {
+        "z": 1
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "post",
+            "turn": 90
+          },
+          {
+            "symbol": "%",
+            "role": "wood",
+            "form": "FENCE"
+          },
+          {
+            "symbol": "&",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]",
+              "loot": [
+                "sites/snow-house"
+              ]
+            }
+          },
+          {
+            "symbol": "@",
+            "fixture": {
+              "block": "minecraft:red_wall_banner[facing=south]"
+            }
+          },
+          {
+            "symbol": "=",
+            "fixture": {
+              "block": "minecraft:brown_wall_banner[facing=south]"
+            }
+          },
+          {
+            "symbol": "+",
+            "fixture": {
+              "block": "minecraft:black_wall_banner[facing=south]"
+            }
+          },
+          {
+            "symbol": "*",
+            "fixture": {
+              "block": "minecraft:red_carpet"
+            }
+          },
+          {
+            "symbol": "o",
+            "fixture": {
+              "block": "minecraft:wither_skeleton_skull[rotation=0]"
+            }
+          },
+          {
+            "symbol": "x",
+            "fixture": {
+              "block": "minecraft:red_carpet"
+            }
+          }
+        ],
+        "layers": [
+          {
+            "right": 1,
+            "rows": [
+              " ##",
+              "%  %  %",
+              "",
+              "    &"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "%  %  %"
+            ],
+            "height": 3
+          },
+          {
+            "out": 1,
+            "rows": [
+              "#########",
+              "  @= +@ ="
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "*  o x"
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -16,7 +16,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#131A1E",
-      "fogColor": "#1B4745",
+      "fogColor": "#1F4A4F",
       "waterColor": "#548486",
       "waterFogColor": "#2B434B",
       "grassColor": "#6E7E84",
@@ -75,191 +75,73 @@
   ],
   "objects": [
     {
-      "mode": "PAINT",
-      "density": 1,
       "place": [
-        "underworld/soul/clutter/boulder1",
-        "underworld/soul/clutter/boulder2",
-        "underworld/soul/clutter/boulder3",
-        "underworld/soul/clutter/boulder4",
-        "underworld/soul/clutter/boulder5",
-        "underworld/soul/clutter/boulder6",
-        "underworld/soul/clutter/boulder7",
-        "underworld/soul/clutter/boulder8",
-        "underworld/soul/clutter/boulder9",
-        "underworld/soul/clutter/boulder10"
+        "procedural/trees/frozen/hoarfrost-oak"
       ],
-      "chance": 0.4,
+      "chance": 0.5,
       "rotation": {
         "enabled": true,
         "yAxis": {
           "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
+          "min": 0,
+          "max": 270,
+          "interval": 90
         }
       },
-      "translate": {
-        "x": 0,
-        "y": -3,
-        "z": 0
-      }
+      "mirror": "RANDOM"
     },
     {
-      "mode": "PAINT",
-      "density": 1,
       "place": [
-        "underworld/soul/clutter/sbush1",
-        "underworld/soul/clutter/sbush2",
-        "underworld/soul/clutter/sbush3"
+        "procedural/trees/frozen/hoarfrost-birch"
       ],
       "chance": 0.6,
       "rotation": {
         "enabled": true,
         "yAxis": {
           "enabled": true,
-          "interval": 90,
-          "min": -360,
-          "max": 360
+          "min": 0,
+          "max": 270,
+          "interval": 90
         }
-      }
+      },
+      "mirror": "RANDOM"
     },
     {
-      "chance": 0.35,
-      "density": 1,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
       "place": [
-        "underworld/soul/trees/mixed/tredwood1",
-        "underworld/soul/trees/mixed/tredwood2",
-        "underworld/soul/trees/mixed/tredwood3",
-        "underworld/soul/trees/mixed/tredwood4",
-        "underworld/soul/trees/mixed/tredwood5",
-        "underworld/soul/trees/mixed/tredwood6",
-        "underworld/soul/trees/mixed/tredwood7",
-        "underworld/soul/trees/mixed/tredwood8",
-        "underworld/soul/trees/mixed/tredwood9",
-        "underworld/soul/trees/mixed/tredwood10"
+        "procedural/undergrowth/frozen/rime-brush"
       ],
-      "translate": {
-        "x": 0,
-        "y": -12,
-        "z": 0
-      }
-    },
-    "snippet/object-placer/soul/srock-paint-c0-32",
-    {
-      "chance": 0.45,
-      "density": 1,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/trees/mixed/tredwoodsmol1",
-        "underworld/soul/trees/mixed/tredwoodsmol2",
-        "underworld/soul/trees/mixed/tredwoodsmol3",
-        "underworld/soul/trees/mixed/tredwoodsmol1",
-        "underworld/soul/trees/mixed/tredwoodsmol2",
-        "underworld/soul/trees/mixed/tredwoodsmol3",
-        "underworld/soul/trees/mixed/tredwoodsmol4",
-        "underworld/soul/trees/mixed/tredwoodsmol5"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
+      "chance": 0.2
     },
     {
-      "chance": 0.35,
-      "density": 1,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
       "place": [
-        "underworld/soul/clutter/spruceclutt1",
-        "underworld/soul/clutter/spruceclutt2",
-        "underworld/soul/clutter/spruceclutt3",
-        "underworld/soul/clutter/spruceclutt4",
-        "underworld/soul/clutter/spruceclutt5"
+        "procedural/rocks/taiga/river-stones"
       ],
-      "translate": {
-        "x": 0,
-        "y": -8,
-        "z": 0
-      }
+      "chance": 0.05
     },
-    "snippet/object-placer/soul/rshrub-c0-15-wart-inexact",
-    "snippet/object-placer/soul/tredwoodbee-c0-01-wart-inexact",
-    "snippet/object-placer/soul/stump-paint-c0-075-stem-edit",
-    "snippet/object-placer/soul/pumpkins-paint-c0-008"
+    {
+      "place": [
+        "procedural/undergrowth/tundra/windthrown-spruce"
+      ],
+      "chance": 0.05
+    },
+    {
+      "place": [
+        "procedural/rocks/frost/erratic"
+      ],
+      "chance": 0.03
+    }
   ],
   "decorators": [
     {
-      "chance": 0.001425,
+      "chance": 0.12,
       "palette": [
         {
-          "block": "minecraft:soul_fire",
-          "weight": 3
-        },
-        {
-          "block": "minecraft:soul_fire",
-          "weight": 3
-        },
-        {
-          "block": "minecraft:nether_sprouts",
-          "weight": 10
-        },
-        {
-          "block": "minecraft:soul_fire",
-          "weight": 3
-        }
-      ]
-    },
-    "snippet/decorator/soul/soul-fire-c0-003",
-    {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:polished_blackstone_button",
-          "data": {
-            "face": "floor"
-          }
+          "block": "minecraft:crimson_roots"
         }
       ]
     },
     {
-      "chance": 0.01,
-      "palette": [
-        {
-          "block": "minecraft:polished_blackstone_button",
-          "data": {
-            "face": "floor"
-          }
-        }
-      ]
-    },
-    {
-      "chance": 0.06,
+      "chance": 0.09,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -267,34 +149,28 @@
       ]
     },
     {
-      "chance": 0.075,
+      "chance": 0.012,
+      "stackMin": 1,
+      "stackMax": 2,
+      "palette": [
+        {
+          "block": "minecraft:bone_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.006,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
       "palette": [
         {
           "block": "minecraft:soul_fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.018,
-      "palette": [
-        {
-          "block": "minecraft:soul_fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.1,
-      "palette": [
-        {
-          "block": "minecraft:nether_sprouts"
-        }
-      ]
-    },
-    {
-      "chance": 0.05,
-      "palette": [
-        {
-          "block": "minecraft:blackstone_slab"
         }
       ]
     },

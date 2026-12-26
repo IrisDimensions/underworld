@@ -1,0 +1,165 @@
+{
+  "name": "war-room",
+  "weight": 3,
+  "least": 1,
+  "furniture": [
+    {
+      "at": "MIDDLE",
+      "blocks": [
+        {
+          "form": "FENCE"
+        },
+        {
+          "up": 1,
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "form": "FENCE"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:gold_block"
+          }
+        },
+        {
+          "out": -1,
+          "form": "STAIRS"
+        },
+        {
+          "out": 1,
+          "form": "STAIRS",
+          "turn": 180
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "row": [
+        2,
+        3
+      ],
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:crimson_shelf"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:crimson_shelf"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]",
+            "loot": [
+              "bastion/armory"
+            ]
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "count": 2,
+      "blocks": [
+        {
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "up": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "up": 2,
+          "fixture": {
+            "block": "minecraft:piglin_head"
+          }
+        }
+      ]
+    },
+    {
+      "at": "WALL",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:smithing_table"
+          }
+        }
+      ]
+    },
+    {
+      "at": "HIGH_ON_WALL",
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:orange_wall_banner"
+          }
+        }
+      ]
+    },
+    {
+      "at": "FLOOR",
+      "chance": 0,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:blackstone",
+            "marker": "bastion/piglin"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CEILING",
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:iron_chain[axis=y]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern[hanging=true]"
+          }
+        }
+      ]
+    },
+    {
+      "at": "HIGH_ON_WALL",
+      "count": 2,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:soul_wall_torch"
+          }
+        }
+      ]
+    }
+  ]
+}

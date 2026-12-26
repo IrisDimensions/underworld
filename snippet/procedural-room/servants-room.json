@@ -1,0 +1,97 @@
+{
+  "name": "servants",
+  "levels": [
+    "UPPER",
+    "GROUND",
+    "BASEMENT"
+  ],
+  "weight": 2,
+  "entrance": false,
+  "most": 1,
+  "smallest": 9,
+  "furniture": [
+    {
+      "count": [
+        2,
+        3
+      ],
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:smooth_quartz_stairs"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:nether_brick_slab"
+          }
+        },
+        {
+          "right": 1
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:candle[candles=1,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "form": "STAIRS",
+          "upper": true
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:bone_block"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:cauldron"
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "chance": 0.6,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:chest",
+            "loot": [
+              "buildings/home"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "at": "CORNER",
+      "blocks": [
+        {
+          "form": "FENCE"
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:brown_mushroom_block"
+          }
+        }
+      ]
+    },
+    "snippet/procedural-furniture/home/small-table",
+    "snippet/procedural-furniture/store/sacks",
+    "snippet/procedural-furniture/walls/hooks",
+    "snippet/procedural-furniture/walls/shelves",
+    "snippet/procedural-furniture/lamps/lamp",
+    "snippet/procedural-furniture/rugs/mat"
+  ]
+}

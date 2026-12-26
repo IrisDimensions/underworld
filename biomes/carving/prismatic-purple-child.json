@@ -58,6 +58,122 @@
       ]
     }
   ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/crystals/prismatic/purple-shards"
+        ],
+        "chance": 0.5,
+        "density": 2,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/purple-shards"
+        ],
+        "chance": 0.35,
+        "density": 2,
+        "mode": "CEILING_HANG",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "headroom": {
+          "min": 9
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/prismatic/purple-prisms"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -1
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 18
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/geode"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "mode": "ORGANIC_STILT",
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "translate": {
+          "y": -3
+        },
+        "stiltSettings": {
+          "organicMaxScan": 3,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "headroom": {
+          "min": 9
+        }
+      }
+    ]
+  },
   "caveCeilingLayers": [
     {
       "minHeight": 2,
@@ -113,14 +229,6 @@
     "shapes/prismatic/violet-chimes"
   ],
   "caveMinDepthBelowSurface": 18,
-  "objects": [
-    "snippet/object-placer/soul/rock-rubble-carve-c0-18",
-    "snippet/object-placer/soul/amethyst-cluster-carve-c0-14",
-    "snippet/object-placer/soul/crystal-7-9-carve-c0-06",
-    "snippet/object-placer/soul/concretelith-carve-c0-1-x0-75",
-    "snippet/object-placer/soul/concretelith-carve-c0-1-x0-5-0-75",
-    "snippet/object-placer/soul/concretelith-carve-c0-1-x2-4"
-  ],
   "color": "#697C82",
   "customDerivitives": [
     {
@@ -129,7 +237,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10171B",
-      "fogColor": "#1B4745",
+      "fogColor": "#341D44",
       "waterColor": "#5F8890",
       "waterFogColor": "#253C43",
       "grassColor": "#5F7076",

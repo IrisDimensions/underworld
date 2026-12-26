@@ -1,5 +1,117 @@
 {
-  "proceduralObjects": "snippet/procedural-objects/glass/glass-spikes",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/vanilla/grove-cherry"
+        ],
+        "chance": 0.8,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/formations/glass/glass-needle"
+        ],
+        "chance": 0.24,
+        "density": 3,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/formations/glass/leaning-glass-lance"
+        ],
+        "chance": 0.16,
+        "density": 3,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/formations/glass/glass-shard-fan"
+        ],
+        "chance": 0.13,
+        "density": 2,
+        "mode": "CENTER_HEIGHT",
+        "carvingSupport": "SURFACE_ONLY",
+        "surfaceSupportBuffer": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "translate": {
+          "y": -2
+        }
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/geode"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/rose-quartz-seam"
+        ],
+        "chance": 0.04
+      },
+      {
+        "place": [
+          "procedural/crystals/geodes/amethyst-shards"
+        ],
+        "chance": 0.1,
+        "translate": {
+          "y": -1
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/chalk/needles"
+        ],
+        "chance": 0.012
+      }
+    ]
+  },
   "entitySpawners": [
     "nether/surface/soul-sand-valley",
     "nether/cave"
@@ -35,12 +147,24 @@
   "layers": [
     {
       "maxHeight": 1,
+      "minHeight": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "zoom": 0.8,
       "palette": [
         {
-          "block": "minecraft:basalt"
+          "block": "minecraft:warped_nylium",
+          "weight": 7
         },
         {
-          "block": "minecraft:smooth_quartz"
+          "block": "minecraft:basalt",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:smooth_quartz",
+          "weight": 3
         }
       ]
     },
@@ -93,55 +217,45 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "place": [
-        "underworld/soul/clutter/amethyst-cluster1",
-        "underworld/soul/clutter/amethyst-cluster2",
-        "underworld/soul/clutter/amethyst-cluster3",
-        "underworld/soul/clutter/amethyst-cluster4",
-        "underworld/soul/clutter/amethyst-cluster5"
-      ],
-      "chance": 0.12,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    },
-    {
-      "place": [
-        "underworld/soul/clutter/stoneboulder1",
-        "underworld/soul/clutter/stoneboulder2",
-        "underworld/soul/clutter/stoneboulder3",
-        "underworld/soul/clutter/stoneboulder4",
-        "underworld/soul/clutter/stoneboulder5"
-      ],
-      "chance": 0.05,
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.02,
+      "chance": 0.4,
+      "whitelist": [
+        {
+          "block": "minecraft:crimson_nylium"
+        },
+        {
+          "block": "minecraft:warped_nylium"
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:glowstone"
+          "block": "minecraft:warped_roots",
+          "weight": 5
         },
+        {
+          "block": "minecraft:warped_fungus"
+        },
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 5
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "whitelist": [
+        {
+          "block": "minecraft:basalt"
+        },
+        {
+          "block": "minecraft:smooth_quartz"
+        }
+      ],
+      "palette": [
         {
           "block": "minecraft:glowstone"
         }
@@ -227,68 +341,16 @@
       "topObjectOverrides": [
         {
           "place": [
-            "underworld/soul/clutter/amethyst-cluster1",
-            "underworld/soul/clutter/amethyst-cluster2",
-            "underworld/soul/clutter/amethyst-cluster3",
-            "underworld/soul/clutter/amethyst-cluster4",
-            "underworld/soul/clutter/amethyst-cluster5"
+            "procedural/crystals/surface/amethyst-cluster"
           ],
           "chance": 0.8,
-          "mode": "CENTER_HEIGHT",
-          "density": 10,
-          "rotation": {
-            "yAxis": {
-              "min": 0,
-              "max": 270,
-              "interval": 90,
-              "enabled": true
-            },
-            "enabled": true
-          },
-          "edit": [
-            {
-              "find": [
-                {
-                  "block": "minecraft:soul_soil"
-                }
-              ],
-              "replace": {
-                "palette": [
-                  {
-                    "block": "minecraft:crying_obsidian"
-                  }
-                ]
-              }
-            },
-            {
-              "find": [
-                {
-                  "block": "minecraft:soul_soil"
-                }
-              ],
-              "replace": {
-                "palette": [
-                  {
-                    "block": "minecraft:glowstone"
-                  }
-                ]
-              }
-            },
-            {
-              "find": [
-                {
-                  "block": "minecraft:soul_soil"
-                }
-              ],
-              "replace": {
-                "palette": [
-                  {
-                    "block": "minecraft:crying_obsidian"
-                  }
-                ]
-              }
-            }
-          ]
+          "density": 6
+        },
+        {
+          "place": [
+            "procedural/crystals/geodes/amethyst-shards"
+          ],
+          "chance": 0.2
         }
       ],
       "bottomObjectMode": "REPLACE",
@@ -302,7 +364,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10161A",
-      "fogColor": "#1B4745",
+      "fogColor": "#244E48",
       "waterColor": "#528488",
       "waterFogColor": "#223940",
       "grassColor": "#5E6C71",
@@ -389,8 +451,7 @@
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
         "generated/camp/plains-camp",
-        "generated/temple/pagoda-shrine",
-        "generated/cottage/gingerbread-house"
+        "generated/temple/pagoda-shrine"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,

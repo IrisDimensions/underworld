@@ -11,7 +11,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#2D0A09",
-      "fogColor": "#330808",
+      "fogColor": "#310F08",
       "waterColor": "#CA6121",
       "waterFogColor": "#651A0D",
       "grassColor": "#864323",
@@ -207,34 +207,6 @@
           "minecraft:shroomlight"
         ]
       }
-    },
-    {
-      "chance": 0.07,
-      "density": 1,
-      "place": [
-        "underworld/wastes/clutter/stoneclutt5",
-        "underworld/wastes/clutter/stoneclutt6",
-        "underworld/wastes/clutter/stoneclutt7"
-      ],
-      "mode": "CENTER_HEIGHT",
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "min": 0,
-          "max": 270,
-          "interval": 90
-        }
-      },
-      "translate": {
-        "y": -2
-      },
-      "carvingSupport": "SURFACE_ONLY",
-      "surfaceSupportBuffer": 1,
-      "surfaceSupportDepth": 2,
-      "slopeCondition": {
-        "maximumSlope": 1.5
-      }
     }
   ],
   "proceduralObjects": {
@@ -350,6 +322,25 @@
             "minecraft:shroomlight"
           ]
         }
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/fieldstones"
+        ],
+        "chance": 0.07
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/boulder-nest"
+        ],
+        "chance": 0.02
+      },
+      {
+        "place": [
+          "procedural/ground/forest-floor"
+        ],
+        "chance": 0.25,
+        "mode": "PAINT"
       }
     ]
   },

@@ -1,0 +1,89 @@
+{
+  "name": "lagoon",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_basalt"
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:warped_wart_block",
+          "face": "UP",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": [
+            [
+              0,
+              0
+            ],
+            [
+              0.4,
+              0.13999999999999999
+            ],
+            [
+              0.75,
+              0.2
+            ],
+            [
+              1,
+              0.5
+            ]
+          ]
+        },
+        {
+          "block": "minecraft:soul_sand",
+          "face": "UP",
+          "pattern": "PATCHES",
+          "scale": 3,
+          "chance": [
+            [
+              0,
+              0.5
+            ],
+            [
+              0.4,
+              0.1
+            ],
+            [
+              1,
+              0
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "role": "coral",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "role": "crest",
+      "block": "minecraft:shroomlight"
+    },
+    {
+      "role": "third",
+      "block": "minecraft:warped_hyphae"
+    },
+    {
+      "role": "fan",
+      "block": "minecraft:air"
+    }
+  ]
+}

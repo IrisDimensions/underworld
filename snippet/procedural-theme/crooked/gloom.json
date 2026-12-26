@@ -94,7 +94,7 @@
     },
     {
       "role": "floor",
-      "block": "minecraft:crimson_planks"
+      "block": "minecraft:polished_blackstone_bricks"
     },
     {
       "role": "roof",
@@ -154,20 +154,7 @@
     },
     {
       "role": "window",
-      "palette": {
-        "style": {
-          "style": "STATIC"
-        },
-        "palette": [
-          {
-            "block": "minecraft:orange_stained_glass",
-            "weight": 3
-          },
-          {
-            "block": "minecraft:red_stained_glass"
-          }
-        ]
-      },
+      "block": "minecraft:orange_stained_glass",
       "rules": [
         {
           "block": "minecraft:crimson_planks",
@@ -176,10 +163,10 @@
           "scale": 3
         },
         {
-          "block": "minecraft:shroomlight",
-          "chance": 0.5,
+          "block": "minecraft:red_stained_glass",
+          "chance": 0.2,
           "pattern": "PATCHES",
-          "scale": 3
+          "scale": 8
         }
       ]
     },
@@ -302,7 +289,25 @@
     },
     {
       "role": "skull",
-      "block": "minecraft:quartz_block"
+      "block": "minecraft:tuff",
+      "rules": [
+        {
+          "block": "minecraft:smooth_basalt",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 4
+        },
+        {
+          "block": "minecraft:dead_brain_coral_block",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 3
+        },
+        {
+          "block": "minecraft:bone_block",
+          "chance": 0.08
+        }
+      ]
     },
     {
       "role": "pit",
@@ -342,7 +347,7 @@
     },
     {
       "role": "lit_gourd",
-      "block": "minecraft:shroomlight"
+      "block": "minecraft:jack_o_lantern[facing=south]"
     },
     {
       "role": "finial",
@@ -354,7 +359,7 @@
     },
     {
       "role": "shelf",
-      "block": "minecraft:crimson_shelf"
+      "block": "minecraft:bookshelf"
     },
     {
       "role": "shutter",
@@ -362,7 +367,7 @@
     },
     {
       "role": "furniture",
-      "block": "minecraft:crimson_planks"
+      "block": "minecraft:warped_planks"
     },
     {
       "role": "fence",
@@ -370,7 +375,11 @@
     },
     {
       "role": "rug",
-      "block": "minecraft:crimson_trapdoor"
+      "block": "minecraft:red_carpet"
+    },
+    {
+      "role": "hem",
+      "block": "minecraft:gray_carpet"
     },
     {
       "role": "cloth",
@@ -417,12 +426,8 @@
       "block": "minecraft:polished_blackstone"
     },
     {
-      "role": "spot",
-      "block": "minecraft:shroomlight"
-    },
-    {
-      "role": "gill",
-      "block": "minecraft:bone_block"
+      "role": "sconce",
+      "block": "minecraft:soul_wall_torch"
     }
   ]
 }

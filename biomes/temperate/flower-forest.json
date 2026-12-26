@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#31090B",
-      "fogColor": "#330808",
+      "fogColor": "#3C1618",
       "waterColor": "#ED7312",
       "waterFogColor": "#68270C",
       "grassColor": "#893E20",
@@ -41,22 +41,7 @@
   },
   "wall": "snippet/biome-palette/wall/netherrack-basalt",
   "layers": [
-    {
-      "zoom": 0.656,
-      "palette": [
-        {
-          "weight": 19,
-          "block": "minecraft:netherrack"
-        },
-        {
-          "block": "minecraft:gravel"
-        },
-        {
-          "weight": 26,
-          "block": "minecraft:netherrack"
-        }
-      ]
-    },
+    "snippet/biome-palette/wastes/crimson-nylium-warped-nylium-patches-b",
     {
       "palette": [
         {
@@ -67,109 +52,12 @@
     "snippet/biome-palette/soil/netherrack-1-3",
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/wastes/oak-mix-c0-07",
-    "snippet/object-placer/wastes/camp-1-paint-c0-00975",
-    {
-      "mode": "PAINT",
-      "chance": 0.33,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/wastes/clutter/hive1"
-      ]
-    },
-    {
-      "chance": 0.77,
-      "density": 2,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
-      },
-      "place": [
-        "underworld/wastes/trees/oak/antioch3",
-        "underworld/wastes/trees/oak/antioch4",
-        "underworld/wastes/trees/oak/antioch5",
-        "underworld/wastes/trees/oak/antioch6",
-        "underworld/wastes/trees/oak/antioch7",
-        "underworld/wastes/trees/oak/antioch8",
-        "underworld/wastes/trees/oak/antioch9",
-        "underworld/wastes/trees/oak/antioch10",
-        "underworld/wastes/trees/oak/antioch11",
-        "underworld/wastes/trees/oak/antioch12",
-        "underworld/wastes/trees/oak/antioch13"
-      ]
-    },
-    "snippet/object-placer/wastes/antioch-birch-c0-07",
-    "snippet/object-placer/wastes/antioch-birch-c1",
-    "snippet/object-placer/wastes/thoak-c0-18",
-    "snippet/object-placer/wastes/obelisk-c0-01",
-    "snippet/object-placer/wastes/literalgarbage-c0-001",
-    "snippet/object-placer/wastes/stoneclutt-boulder-paint-c0-4",
-    "snippet/object-placer/wastes/rock-paint-c0-2-raised1",
-    "snippet/object-placer/wastes/rock-paint-c0-2",
-    "snippet/object-placer/wastes/pumpkins-paint-c0-008"
-  ],
   "decorators": [
-    "snippet/decorator/wastes/fungus-fire-sprouts-c0-187",
-    "snippet/decorator/wastes/fire-fungus-sprouts-c0-06",
-    {
-      "chance": 0.04,
-      "palette": [
-        {
-          "block": "minecraft:nether_wart_block"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.15,
-      "palette": [
-        {
-          "block": "minecraft:fire"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.03,
-      "palette": [
-        {
-          "block": "minecraft:blackstone_slab"
-        }
-      ]
-    },
-    "snippet/decorator/shared/leaf-litter",
-    "snippet/decorator/wastes/wildflowers",
-    "snippet/decorator/shared/bush",
-    "snippet/decorator/shared/surface-quartz",
-    "snippet/decorator/wastes/crimson-fungus-nylium-c0-0008"
+    "snippet/decorator/roots/crimson-roots-mix-scatter-c0-34",
+    "snippet/decorator/roots/crimson-roots-mix-scatter-c0-2",
+    "snippet/decorator/roots/warped-fungus-patches-c0-086",
+    "snippet/decorator/wastes/crimson-fungus-nylium-c0-0008",
+    "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
   "structures": [
@@ -180,13 +68,87 @@
         "generated/henge/plains-henge",
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
-        "generated/camp/plains-camp",
-        "generated/cottage/gingerbread-house"
+        "generated/camp/plains-camp"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/temperate/flowering-dogwood"
+        ],
+        "chance": 0.9,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/honey-linden"
+        ],
+        "chance": 0.7,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bee-tree"
+        ],
+        "chance": 0.1,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/meadow/boulder-nest"
+        ],
+        "chance": 0.06
+      },
+      {
+        "place": [
+          "procedural/rocks/woodland/river-stones"
+        ],
+        "chance": 0.07
+      },
+      {
+        "place": [
+          "procedural/fungi/surface/fairy-ring"
+        ],
+        "chance": 0.015,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/tent-camp"
+        ],
+        "chance": 0.006,
+        "slopeCondition": {
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

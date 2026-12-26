@@ -1,0 +1,564 @@
+{
+  "variants": 10,
+  "seed": 6158,
+  "themes": [
+    "snippet/procedural-theme/crooked/mildew",
+    "snippet/procedural-theme/crooked/soot",
+    "snippet/procedural-theme/crooked/gloom",
+    "snippet/procedural-theme/crooked/striped",
+    "snippet/procedural-theme/crooked/rot"
+  ],
+  "materials": [
+    {
+      "role": "stone",
+      "takes": "masonry",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:quartz_bricks",
+      "forms": {
+        "stairs": "minecraft:quartz_stairs",
+        "slab": "minecraft:quartz_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "coffin",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "earth",
+      "block": "minecraft:soul_soil"
+    },
+    {
+      "role": "bars",
+      "block": "minecraft:iron_bars"
+    },
+    {
+      "role": "hung_light",
+      "block": "minecraft:soul_lantern[hanging=true]"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    }
+  ],
+  "parts": [
+    {
+      "offset": {
+        "x": [
+          -4.6,
+          -3.4
+        ],
+        "z": [
+          -4.6,
+          -3.4
+        ]
+      },
+      "choose": [
+        {
+          "weight": 8,
+          "part": "snippet/procedural-part/crooked/street/grave"
+        },
+        {
+          "weight": 1,
+          "part": {
+            "children": [
+              {
+                "role": "earth",
+                "offset": {
+                  "y": -1
+                },
+                "blocks": [
+                  {
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "out": 2,
+                    "role": "earth"
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "right": 1,
+                    "out": 2,
+                    "role": "earth"
+                  }
+                ]
+              },
+              {
+                "role": "coffin",
+                "blocks": [
+                  {
+                    "out": 1,
+                    "role": "coffin",
+                    "form": "SLAB"
+                  },
+                  {
+                    "out": 2,
+                    "role": "coffin",
+                    "form": "SLAB"
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:cobweb"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "chance": 0.7
+    },
+    {
+      "offset": {
+        "x": [
+          -0.6,
+          0.6
+        ],
+        "z": [
+          -4.6,
+          -3.4
+        ]
+      },
+      "choose": [
+        {
+          "weight": 8,
+          "part": "snippet/procedural-part/crooked/street/grave"
+        },
+        {
+          "weight": 1,
+          "part": {
+            "children": [
+              {
+                "role": "earth",
+                "offset": {
+                  "y": -1
+                },
+                "blocks": [
+                  {
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "out": 2,
+                    "role": "earth"
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "right": 1,
+                    "out": 2,
+                    "role": "earth"
+                  }
+                ]
+              },
+              {
+                "role": "coffin",
+                "blocks": [
+                  {
+                    "out": 1,
+                    "role": "coffin",
+                    "form": "SLAB"
+                  },
+                  {
+                    "out": 2,
+                    "role": "coffin",
+                    "form": "SLAB"
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:cobweb"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": [
+          3.4,
+          4.6
+        ],
+        "z": [
+          -4.6,
+          -3.4
+        ]
+      },
+      "choose": [
+        {
+          "weight": 8,
+          "part": "snippet/procedural-part/crooked/street/grave"
+        },
+        {
+          "weight": 1,
+          "part": {
+            "children": [
+              {
+                "role": "earth",
+                "offset": {
+                  "y": -1
+                },
+                "blocks": [
+                  {
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "out": 2,
+                    "role": "earth"
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "right": 1,
+                    "out": 2,
+                    "role": "earth"
+                  }
+                ]
+              },
+              {
+                "role": "coffin",
+                "blocks": [
+                  {
+                    "out": 1,
+                    "role": "coffin",
+                    "form": "SLAB"
+                  },
+                  {
+                    "out": 2,
+                    "role": "coffin",
+                    "form": "SLAB"
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:cobweb"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": [
+          -4.6,
+          -3.4
+        ],
+        "z": [
+          1.4,
+          2.6
+        ]
+      },
+      "choose": [
+        {
+          "weight": 8,
+          "part": "snippet/procedural-part/crooked/street/grave"
+        },
+        {
+          "weight": 1,
+          "part": {
+            "children": [
+              {
+                "role": "earth",
+                "offset": {
+                  "y": -1
+                },
+                "blocks": [
+                  {
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "out": 2,
+                    "role": "earth"
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "right": 1,
+                    "out": 2,
+                    "role": "earth"
+                  }
+                ]
+              },
+              {
+                "role": "coffin",
+                "blocks": [
+                  {
+                    "out": 1,
+                    "role": "coffin",
+                    "form": "SLAB"
+                  },
+                  {
+                    "out": 2,
+                    "role": "coffin",
+                    "form": "SLAB"
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:cobweb"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": [
+          -0.6,
+          0.6
+        ],
+        "z": [
+          1.4,
+          2.6
+        ]
+      },
+      "choose": [
+        {
+          "weight": 8,
+          "part": "snippet/procedural-part/crooked/street/grave"
+        },
+        {
+          "weight": 1,
+          "part": {
+            "children": [
+              {
+                "role": "earth",
+                "offset": {
+                  "y": -1
+                },
+                "blocks": [
+                  {
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "out": 2,
+                    "role": "earth"
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "right": 1,
+                    "out": 2,
+                    "role": "earth"
+                  }
+                ]
+              },
+              {
+                "role": "coffin",
+                "blocks": [
+                  {
+                    "out": 1,
+                    "role": "coffin",
+                    "form": "SLAB"
+                  },
+                  {
+                    "out": 2,
+                    "role": "coffin",
+                    "form": "SLAB"
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:cobweb"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": [
+          3.4,
+          4.6
+        ],
+        "z": [
+          1.4,
+          2.6
+        ]
+      },
+      "choose": [
+        {
+          "weight": 8,
+          "part": "snippet/procedural-part/crooked/street/grave"
+        },
+        {
+          "weight": 1,
+          "part": {
+            "children": [
+              {
+                "role": "earth",
+                "offset": {
+                  "y": -1
+                },
+                "blocks": [
+                  {
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "out": 2,
+                    "role": "earth"
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "right": 1,
+                    "out": 2,
+                    "role": "earth"
+                  }
+                ]
+              },
+              {
+                "role": "coffin",
+                "blocks": [
+                  {
+                    "out": 1,
+                    "role": "coffin",
+                    "form": "SLAB"
+                  },
+                  {
+                    "out": 2,
+                    "role": "coffin",
+                    "form": "SLAB"
+                  },
+                  {
+                    "right": 1,
+                    "out": 1,
+                    "role": "earth"
+                  },
+                  {
+                    "fixture": {
+                      "block": "minecraft:cobweb"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ],
+      "chance": 0.7
+    },
+    {
+      "chance": 0.5,
+      "role": "fence",
+      "offset": {
+        "x": [
+          -3,
+          3
+        ],
+        "z": -1
+      },
+      "blocks": [
+        {
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "up": 1,
+          "role": "fence",
+          "form": "FENCE"
+        },
+        {
+          "up": 2,
+          "role": "light"
+        }
+      ]
+    }
+  ]
+}

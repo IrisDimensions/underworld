@@ -1,0 +1,53 @@
+{
+  "variants": 10,
+  "seed": 4499,
+  "params": [
+    {
+      "name": "size",
+      "value": [20, 30]
+    },
+    {
+      "name": "arm",
+      "value": {
+        "param": "size",
+        "times": [0.86, 1.14]
+      }
+    },
+    {
+      "name": "curl",
+      "value": [-1, 1]
+    },
+    {
+      "name": "grip",
+      "value": [-1, 1]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/valley/leaf",
+    "snippet/procedural-material/fallen/valley/crown",
+    "snippet/procedural-material/fallen/valley/skull",
+    "snippet/procedural-material/fallen/valley/tooth",
+    "snippet/procedural-material/fallen/valley/hollow",
+    "snippet/procedural-material/fallen/valley/crack",
+    "snippet/procedural-material/fallen/valley/trunk",
+    "snippet/procedural-material/fallen/valley/soil"
+  ],
+  "parts": [
+    "snippet/procedural-part/fallen/beast-skull"
+  ],
+  "joined": true,
+  "leafDecay": false,
+  "decorations": [
+    {
+      "on": [
+        "leaf"
+      ],
+      "at": "BELOW",
+      "block": "minecraft:weeping_vines",
+      "chance": 0.05,
+      "pattern": "PATCHES",
+      "scale": 4,
+      "length": [1, 4]
+    }
+  ]
+}

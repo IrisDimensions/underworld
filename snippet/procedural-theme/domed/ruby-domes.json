@@ -11,7 +11,7 @@
     },
     {
       "role": "cupola",
-      "block": "minecraft:shroomlight"
+      "block": "minecraft:resin_bricks"
     },
     {
       "role": "gold",
@@ -23,15 +23,33 @@
     },
     {
       "role": "spike",
-      "block": "minecraft:glowstone"
+      "block": "minecraft:waxed_cut_copper"
     },
     {
       "role": "glow",
-      "block": "minecraft:shroomlight"
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:waxed_copper_bulb[lit=true]",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:red_stained_glass",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:orange_stained_glass",
+            "weight": 2
+          }
+        ]
+      }
     },
     {
       "role": "light",
-      "block": "minecraft:lantern"
+      "block": "minecraft:soul_lantern"
     },
     {
       "role": "plants",
@@ -121,7 +139,7 @@
         "zoom": 1,
         "palette": [
           {
-            "block": "minecraft:shroomlight"
+            "block": "minecraft:resin_bricks"
           },
           {
             "block": "minecraft:red_nether_bricks"
@@ -217,7 +235,7 @@
             "weight": 2
           },
           {
-            "block": "minecraft:shroomlight"
+            "block": "minecraft:resin_bricks"
           },
           {
             "block": "minecraft:warped_planks",
@@ -231,7 +249,7 @@
             "weight": 2
           },
           {
-            "block": "minecraft:shroomlight"
+            "block": "minecraft:resin_bricks"
           },
           {
             "block": "minecraft:warped_planks",
@@ -252,7 +270,7 @@
         "zoom": 1,
         "palette": [
           {
-            "block": "minecraft:shroomlight",
+            "block": "minecraft:chiseled_resin_bricks",
             "weight": 2
           },
           {

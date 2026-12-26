@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#37060A",
-      "fogColor": "#330303",
+      "fogColor": "#3D150E",
       "waterColor": "#C23D2D",
       "waterFogColor": "#6C0F10",
       "grassColor": "#AC3B49",
@@ -53,38 +53,83 @@
     },
     "snippet/biome-palette/stone/netherrack-basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/crimson/bincluster-paint-c0-0025",
-    "snippet/object-placer/crimson/camp-c0-00375",
-    "snippet/object-placer/crimson/jungle-coco-large-organic-stilt-c0-4",
-    "snippet/object-placer/crimson/jungle-small-organic-stilt-c0-45",
-    "snippet/object-placer/crimson/boulder-c0-06",
-    "snippet/object-placer/crimson/jungle-large-paint-c0-01",
-    "snippet/object-placer/crimson/melons-paint-c0-008"
-  ],
   "decorators": [
-    "snippet/decorator/basalt/wart-block-fungus-sprouts-c0-45",
     {
-      "chance": 0.1,
-      "variance": {
-        "style": "NOWHERE"
+      "chance": 0.55,
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:crimson_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.3,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
       },
       "palette": [
         {
-          "weight": 3,
-          "block": "minecraft:crimson_hyphae"
+          "block": "minecraft:crimson_roots",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:nether_wart_block"
+        },
+        {
+          "block": "minecraft:crimson_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
         }
-      ],
-      "heightVariance": {
-        "style": "NOWHERE"
-      }
+      ]
     },
     {
-      "chance": 0.5,
+      "chance": 0.02,
       "palette": [
         {
-          "block": "minecraft:nether_sprouts"
+          "block": "minecraft:crimson_hyphae[axis=x]"
         },
+        {
+          "block": "minecraft:crimson_hyphae[axis=z]"
+        },
+        {
+          "block": "minecraft:crimson_hyphae[axis=y]"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:nether_wart_block"
+        }
+      ]
+    },
+    {
+      "chance": 0.1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_fungus"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "chance": 0.03,
+      "palette": [
         {
           "block": "minecraft:crimson_fungus"
         }
@@ -115,5 +160,133 @@
       "particleCount": 0
     }
   ],
-  "terrain3D": "snippet/terrain-3d/hilly/amp24-nowhere-crack448"
+  "terrain3D": "snippet/terrain-3d/hilly/amp24-nowhere-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tropical/banyan"
+        ],
+        "chance": 0.6,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tropical/screw-pine"
+        ],
+        "chance": 0.5,
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/jungle-stones"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/jungle/root-gripped-boulder"
+        ],
+        "chance": 0.04,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/moss-bed"
+        ],
+        "chance": 0.12,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/melon-patch"
+        ],
+        "chance": 0.01,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/jungle-cache"
+        ],
+        "chance": 0.002,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      },
+      {
+        "place": [
+          "procedural/remains/jungle-lean-to"
+        ],
+        "chance": 0.003,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 1
+        }
+      }
+    ]
+  }
 }

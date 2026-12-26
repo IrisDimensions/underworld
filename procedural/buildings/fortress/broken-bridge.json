@@ -1,0 +1,1548 @@
+{
+  "variants": 3,
+  "seed": 9127,
+  "materials": [
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 7
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "steps",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "roof",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:nether_wart_block",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:red_nether_brick_stairs",
+        "slab": "minecraft:red_nether_brick_slab",
+        "wall": "minecraft:red_nether_brick_wall"
+      }
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:nether_bricks",
+      "forms": {
+        "fence": "minecraft:nether_brick_fence",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "horn",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "wall": "minecraft:blackstone_wall",
+        "slab": "minecraft:blackstone_slab",
+        "stairs": "minecraft:blackstone_stairs",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "window",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:red_stained_glass",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:orange_stained_glass",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "finial",
+      "block": "minecraft:nether_bricks",
+      "forms": {
+        "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "inner",
+      "block": "minecraft:nether_bricks"
+    },
+    {
+      "role": "light",
+      "block": "minecraft:soul_lantern"
+    },
+    {
+      "role": "bone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:tuff",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:dead_brain_coral_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:dripstone_block",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:dead_bubble_coral_block",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:tuff_stairs",
+        "slab": "minecraft:tuff_slab",
+        "wall": "minecraft:tuff_wall"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": -30,
+              "z": 1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "foundation"
+                },
+                {
+                  "symbol": "=",
+                  "role": "trim"
+                },
+                {
+                  "symbol": "+",
+                  "role": "pillar"
+                },
+                {
+                  "symbol": "%",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "&",
+                  "role": "floor"
+                },
+                {
+                  "symbol": "$",
+                  "fixture": {
+                    "block": "minecraft:red_nether_bricks",
+                    "marker": "fortress/wither-skeleton"
+                  }
+                },
+                {
+                  "symbol": "@",
+                  "role": "fence",
+                  "form": "FENCE"
+                },
+                {
+                  "symbol": "*",
+                  "role": "wall",
+                  "form": "WALL"
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:soul_lantern[hanging=false]"
+                  }
+                },
+                {
+                  "symbol": "x",
+                  "fixture": {
+                    "block": "minecraft:chest[facing=east]",
+                    "loot": [
+                      "minecraft:chests/nether_bridge"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "0",
+                  "fixture": {
+                    "block": "minecraft:soul_campfire"
+                  }
+                },
+                {
+                  "symbol": "1",
+                  "role": "bone"
+                },
+                {
+                  "symbol": "2",
+                  "fixture": {
+                    "block": "minecraft:skeleton_skull[rotation=13]"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "height": 2,
+                  "out": 1,
+                  "rows": [
+                    "     #",
+                    "    ###",
+                    "   #####",
+                    "  #######",
+                    " #########",
+                    "###########",
+                    " #########",
+                    "  #######",
+                    "   #####",
+                    "    ###",
+                    "     #"
+                  ]
+                },
+                {
+                  "height": 3,
+                  "right": 1,
+                  "out": 2,
+                  "rows": [
+                    "   ###",
+                    "   ###",
+                    "  #####",
+                    "#########",
+                    "#########",
+                    "#########",
+                    "  #####",
+                    "   ###",
+                    "   ###"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 2,
+                  "rows": [
+                    "    =",
+                    "   ===",
+                    "  =====",
+                    " =======",
+                    "=========",
+                    " =======",
+                    "  =====",
+                    "   ===",
+                    "    ="
+                  ]
+                },
+                {
+                  "out": 1,
+                  "rows": [
+                    "     =",
+                    "    ===",
+                    "   =====",
+                    "  =======",
+                    " =========",
+                    "===========",
+                    " =========",
+                    "  =======",
+                    "   =====",
+                    "    ===",
+                    "     ="
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 2,
+                  "rows": [
+                    "    #",
+                    "   ###",
+                    "  #####",
+                    " #######",
+                    "#########",
+                    " #######",
+                    "  #####",
+                    "   ###",
+                    "    #"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 2,
+                  "out": 3,
+                  "rows": [
+                    "  ###",
+                    "  ###",
+                    "#######",
+                    "#######",
+                    "#######",
+                    "  ###",
+                    "  ###"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 3,
+                  "rows": [
+                    "   #",
+                    "  ###",
+                    " #####",
+                    "#######",
+                    " #####",
+                    "  ###",
+                    "   #"
+                  ]
+                },
+                {
+                  "height": 3,
+                  "right": 3,
+                  "out": 4,
+                  "rows": [
+                    "  +",
+                    " %%%",
+                    "+%%%+",
+                    " %%%",
+                    "  +"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 3,
+                  "out": 4,
+                  "rows": [
+                    "  =",
+                    " ===",
+                    "=====",
+                    " ===",
+                    "  ="
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 3,
+                  "out": 4,
+                  "rows": [
+                    "  +",
+                    " %%%",
+                    "+%%%+",
+                    " %%%",
+                    "  +"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 5,
+                  "rows": [
+                    " %%%",
+                    "+%%%+",
+                    " %%%",
+                    "  +"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 5,
+                  "rows": [
+                    " %",
+                    "+%%%+",
+                    " %%%",
+                    "  +"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 3,
+                  "out": 5,
+                  "rows": [
+                    " %%%",
+                    "+%%%+",
+                    " %%%",
+                    "  +"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 4,
+                  "rows": [
+                    "   +",
+                    "  %%%",
+                    "=+%%%+=",
+                    "  %%%",
+                    "   +"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 5,
+                  "rows": [
+                    "=%%%%%=",
+                    "%+%%%+%",
+                    "=%%%%%=",
+                    "   +"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 5,
+                  "rows": [
+                    "%%%%%%%",
+                    "%+%%%+%",
+                    "%%%%%%%",
+                    "   +"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 4,
+                  "rows": [
+                    "=%   %=",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "=%   %="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 3,
+                  "rows": [
+                    "=%   %=",
+                    "%%% %%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "=%   %="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "=%   %=",
+                    "%%%  %%",
+                    "%%%% %%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "=%   %="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 1,
+                  "rows": [
+                    " %",
+                    " %    %",
+                    "%%% %%%",
+                    "%%%% %%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "=%   %="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 1,
+                  "rows": [
+                    " %%  %%",
+                    "%%%   %",
+                    "%%%  %%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "=%%%%%="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "rows": [
+                    "      =",
+                    " &    =",
+                    "=&   &=",
+                    "=&&  &=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&$&&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&&&&="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "      %",
+                    "      %",
+                    "%     %",
+                    "%    2%",
+                    "%    0%",
+                    "%x    %",
+                    "%    1%",
+                    "%     %",
+                    "%     %",
+                    "%     %",
+                    "%     %"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "      %",
+                    "      @",
+                    "@     @",
+                    "@     @",
+                    "@     @",
+                    "%     %",
+                    "@     @",
+                    "@     @",
+                    "@     @",
+                    "@     @",
+                    "%     %"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "      *",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "*     *",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "*     *"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "      o",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "o     o",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "o     o"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -30,
+              "z": 2
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "foundation"
+                },
+                {
+                  "symbol": "=",
+                  "role": "trim"
+                },
+                {
+                  "symbol": "+",
+                  "role": "pillar"
+                },
+                {
+                  "symbol": "%",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "&",
+                  "role": "floor"
+                },
+                {
+                  "symbol": "$",
+                  "fixture": {
+                    "block": "minecraft:red_nether_bricks",
+                    "marker": "fortress/wither-skeleton"
+                  }
+                },
+                {
+                  "symbol": "@",
+                  "role": "fence",
+                  "form": "FENCE"
+                },
+                {
+                  "symbol": "*",
+                  "role": "wall",
+                  "form": "WALL"
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:soul_lantern[hanging=false]"
+                  }
+                },
+                {
+                  "symbol": "x",
+                  "fixture": {
+                    "block": "minecraft:chest[facing=east]",
+                    "loot": [
+                      "minecraft:chests/nether_bridge"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "0",
+                  "role": "bone"
+                },
+                {
+                  "symbol": "1",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": "2",
+                  "fixture": {
+                    "block": "minecraft:skeleton_skull[rotation=13]"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "height": 2,
+                  "rows": [
+                    "     #",
+                    "    ###",
+                    "   #####",
+                    "  #######",
+                    " #########",
+                    "###########",
+                    " #########",
+                    "  #######",
+                    "   #####",
+                    "    ###",
+                    "     #"
+                  ]
+                },
+                {
+                  "height": 3,
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "   ###",
+                    "   ###",
+                    "  #####",
+                    "#########",
+                    "#########",
+                    "#########",
+                    "  #####",
+                    "   ###",
+                    "   ###"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "    =",
+                    "   ===",
+                    "  =====",
+                    " =======",
+                    "=========",
+                    " =======",
+                    "  =====",
+                    "   ===",
+                    "    ="
+                  ]
+                },
+                {
+                  "rows": [
+                    "     =",
+                    "    ===",
+                    "   =====",
+                    "  =======",
+                    " =========",
+                    "===========",
+                    " =========",
+                    "  =======",
+                    "   =====",
+                    "    ===",
+                    "     ="
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "    #",
+                    "   ###",
+                    "  #####",
+                    " #######",
+                    "#########",
+                    " #######",
+                    "  #####",
+                    "   ###",
+                    "    #"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "  ###",
+                    "  ###",
+                    "#######",
+                    "#######",
+                    "#######",
+                    "  ###",
+                    "  ###"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "   #",
+                    "  ###",
+                    " #####",
+                    "#######",
+                    " #####",
+                    "  ###",
+                    "   #"
+                  ]
+                },
+                {
+                  "height": 3,
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "  +",
+                    " %%%",
+                    "+%%%+",
+                    " %%%",
+                    "  +"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "  =",
+                    " ===",
+                    "=====",
+                    " ===",
+                    "  ="
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 3,
+                  "out": 3,
+                  "rows": [
+                    "  +",
+                    " %%%",
+                    "+%%%+",
+                    " %%%",
+                    "  +"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 5,
+                  "rows": [
+                    "+% %+",
+                    " %%%",
+                    "  +"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 5,
+                  "rows": [
+                    "+  %+",
+                    "  %%",
+                    "  +"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 4,
+                  "rows": [
+                    "   %",
+                    "+% %+",
+                    " % %",
+                    "  +"
+                  ]
+                },
+                {
+                  "right": 3,
+                  "out": 4,
+                  "rows": [
+                    "   %",
+                    "+ %%+",
+                    " %%%",
+                    "  +"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 4,
+                  "rows": [
+                    "    %",
+                    "=+% %+=",
+                    "  % %",
+                    "   +"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 4,
+                  "rows": [
+                    "=%  %%=",
+                    "%+% %+%",
+                    "=%%%%%=",
+                    "   +"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 4,
+                  "rows": [
+                    "%%  %%%",
+                    "%+% %+%",
+                    "%%%%%%%",
+                    "   +"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 3,
+                  "rows": [
+                    "=%   %",
+                    "%%% %%%",
+                    "%%% %%%",
+                    "%%%%%%%",
+                    "=%   %="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "=",
+                    "%%   %%",
+                    "%%% %%%",
+                    "%%  %%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "=%   %="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "%    %",
+                    "%%   %%",
+                    "%%  %%%",
+                    "%%% %%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "=%   %="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 1,
+                  "rows": [
+                    "     %",
+                    "%%   %",
+                    "%%   %%",
+                    "%%  %%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "=%   %="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 1,
+                  "rows": [
+                    "%    %",
+                    "%",
+                    "%%   %",
+                    "%%  %%%",
+                    "%%% %%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "=%%%%%="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 1,
+                  "rows": [
+                    "=",
+                    "=    &",
+                    "=&  &&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&$&&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&&&&="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 3,
+                  "rows": [
+                    "%",
+                    "%    2%",
+                    "%    0%",
+                    "%x    %",
+                    "%    1%",
+                    "%     %",
+                    "%     %",
+                    "%     %",
+                    "%     %"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 3,
+                  "rows": [
+                    "@",
+                    "@",
+                    "@     @",
+                    "%     %",
+                    "@     @",
+                    "@     @",
+                    "@     @",
+                    "@     @",
+                    "%     %"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 6,
+                  "rows": [
+                    "*     *",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "*     *"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 6,
+                  "rows": [
+                    "o     o",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "o     o"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -30,
+              "z": 1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "foundation"
+                },
+                {
+                  "symbol": "=",
+                  "role": "trim"
+                },
+                {
+                  "symbol": "+",
+                  "role": "pillar"
+                },
+                {
+                  "symbol": "%",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "&",
+                  "role": "floor"
+                },
+                {
+                  "symbol": "$",
+                  "fixture": {
+                    "block": "minecraft:red_nether_bricks",
+                    "marker": "fortress/wither-skeleton"
+                  }
+                },
+                {
+                  "symbol": "@",
+                  "role": "fence",
+                  "form": "FENCE"
+                },
+                {
+                  "symbol": "*",
+                  "role": "wall",
+                  "form": "WALL"
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:soul_lantern[hanging=false]"
+                  }
+                },
+                {
+                  "symbol": "x",
+                  "fixture": {
+                    "block": "minecraft:chest[facing=east]",
+                    "loot": [
+                      "minecraft:chests/nether_bridge"
+                    ]
+                  }
+                },
+                {
+                  "symbol": "0",
+                  "role": "bone"
+                },
+                {
+                  "symbol": "1",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": "2",
+                  "fixture": {
+                    "block": "minecraft:skeleton_skull[rotation=13]"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "height": 2,
+                  "out": 2,
+                  "rows": [
+                    "     #",
+                    "    ###",
+                    "   #####",
+                    "  #######",
+                    " #########",
+                    "###########",
+                    " #########",
+                    "  #######",
+                    "   #####",
+                    "    ###",
+                    "     #"
+                  ]
+                },
+                {
+                  "height": 3,
+                  "right": 1,
+                  "out": 3,
+                  "rows": [
+                    "   ###",
+                    "   ###",
+                    "  #####",
+                    "#########",
+                    "#########",
+                    "#########",
+                    "  #####",
+                    "   ###",
+                    "   ###"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 3,
+                  "rows": [
+                    "    =",
+                    "   ===",
+                    "  =====",
+                    " =======",
+                    "=========",
+                    " =======",
+                    "  =====",
+                    "   ===",
+                    "    ="
+                  ]
+                },
+                {
+                  "out": 2,
+                  "rows": [
+                    "     =",
+                    "    ===",
+                    "   =====",
+                    "  =======",
+                    " =========",
+                    "===========",
+                    " =========",
+                    "  =======",
+                    "   =====",
+                    "    ===",
+                    "     ="
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 3,
+                  "rows": [
+                    "    #",
+                    "   ###",
+                    "  #####",
+                    " #######",
+                    "#########",
+                    " #######",
+                    "  #####",
+                    "   ###",
+                    "    #"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 2,
+                  "out": 4,
+                  "rows": [
+                    "  ###",
+                    "  ###",
+                    "#######",
+                    "#######",
+                    "#######",
+                    "  ###",
+                    "  ###"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 4,
+                  "rows": [
+                    "   #",
+                    "  ###",
+                    " #####",
+                    "#######",
+                    " #####",
+                    "  ###",
+                    "   #"
+                  ]
+                },
+                {
+                  "height": 3,
+                  "right": 3,
+                  "out": 5,
+                  "rows": [
+                    "  +",
+                    " %%%",
+                    "+%%%+",
+                    " %%%",
+                    "  +"
+                  ]
+                },
+                {
+                  "height": 2,
+                  "right": 3,
+                  "out": 5,
+                  "rows": [
+                    "  =",
+                    " ===",
+                    "=====",
+                    " ===",
+                    "  ="
+                  ]
+                },
+                {
+                  "height": 6,
+                  "right": 3,
+                  "out": 5,
+                  "rows": [
+                    "  +",
+                    " %%%",
+                    "+%%%+",
+                    " %%%",
+                    "  +"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 5,
+                  "rows": [
+                    "   +",
+                    "  %%%",
+                    "=+%%%+=",
+                    "  %%%",
+                    "   +"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 5,
+                  "rows": [
+                    "   +",
+                    "=%%%%%=",
+                    "%+%%%+%",
+                    "=%%%%%=",
+                    "   +"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 5,
+                  "rows": [
+                    "   +",
+                    "%%%%%%%",
+                    "%+%%%+%",
+                    "%%%%%%%",
+                    "   +"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 5,
+                  "rows": [
+                    "=%   %=",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "=%   %="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 4,
+                  "rows": [
+                    "=%   %=",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "=%   %="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 3,
+                  "rows": [
+                    "=%   %=",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "=%   %="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "=    %",
+                    "%% %%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "=%   %="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "rows": [
+                    "=   %%",
+                    "=  %%%",
+                    "%% %%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "%%%%%%%",
+                    "=%%%%%="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "rows": [
+                    "=   &",
+                    "=   &&",
+                    "=& &&&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&$&&=",
+                    "=&&&&&=",
+                    "=&&&&&=",
+                    "=&&&&&="
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "%",
+                    "%",
+                    "%     %",
+                    "%     %",
+                    "%    2%",
+                    "%    0%",
+                    "%x    %",
+                    "%    1%",
+                    "%     %",
+                    "%     %",
+                    "%     %",
+                    "%     %"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 2,
+                  "rows": [
+                    "@",
+                    "%",
+                    "@     @",
+                    "@     @",
+                    "@     @",
+                    "@     @",
+                    "%     %",
+                    "@     @",
+                    "@     @",
+                    "@     @",
+                    "@     @",
+                    "%     %"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 3,
+                  "rows": [
+                    "*",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "*     *",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "*     *"
+                  ]
+                },
+                {
+                  "right": 2,
+                  "out": 3,
+                  "rows": [
+                    "o",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "o     o",
+                    "",
+                    "",
+                    "",
+                    "",
+                    "o     o"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

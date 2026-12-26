@@ -14,7 +14,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#151111",
-      "fogColor": "#685F70",
+      "fogColor": "#4B5951",
       "waterColor": "#C64E2E",
       "waterFogColor": "#522619",
       "grassColor": "#544944",
@@ -90,70 +90,110 @@
       ]
     }
   ],
-  "objects": [
-    {
-      "mode": "MIN_STILT",
-      "onwater": true,
-      "chance": 0.45,
-      "waterloggable": false,
-      "clamp": {
-        "maximumHeight": 225
-      },
-      "density": 3,
-      "place": [
-        "underworld/basalt/trees/mangrove/mangrove1",
-        "underworld/basalt/trees/mangrove/mangrove2",
-        "underworld/basalt/trees/mangrove/mangrove3",
-        "underworld/basalt/trees/mangrove/mangrove4",
-        "underworld/basalt/trees/mangrove/mangrove5",
-        "underworld/basalt/trees/mangrove/mangrove6",
-        "underworld/basalt/trees/mangrove/mangrove7",
-        "underworld/basalt/trees/mangrove/mangrove8",
-        "underworld/basalt/trees/mangrove/mangrove9",
-        "underworld/basalt/trees/mangrove/mangrove10",
-        "underworld/basalt/trees/mangrove/mangrove11",
-        "underworld/basalt/trees/mangrove/mangrove12",
-        "underworld/basalt/trees/mangrove/mangrove13",
-        "underworld/basalt/trees/mangrove/mangrove14",
-        "underworld/basalt/trees/mangrove/mangrove15",
-        "underworld/basalt/trees/mangrove/mangrove16",
-        "underworld/basalt/trees/mangrove/mangrove17",
-        "underworld/basalt/trees/mangrove/mangrove18",
-        "underworld/basalt/trees/mangrove/mangrove19",
-        "underworld/basalt/trees/mangrove/mangrove20"
-      ],
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": 0,
-          "max": 270
-        }
-      },
-      "translate": {
-        "y": -8
-      },
-      "edit": [
-        {
-          "find": [
-            {
-              "block": "minecraft:crimson_fence"
-            }
-          ],
-          "replace": {
-            "palette": [
-              {
-                "block": "minecraft:air"
-              }
-            ]
-          }
-        }
-      ]
-    }
-  ],
   "color": "#544C49",
   "decorators": [
+    {
+      "chance": 0.15,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "partOf": "SEA_SURFACE",
+      "palette": [
+        {
+          "block": "minecraft:magma_block"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 12
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:magma_block"
+        }
+      ]
+    },
     "snippet/decorator/shared/surface-quartz"
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/swamp/striding-mangrove"
+        ],
+        "chance": 0.5,
+        "onwater": true,
+        "translate": {
+          "y": -2
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/cage-mangrove"
+        ],
+        "chance": 0.4,
+        "density": 2,
+        "onwater": true,
+        "translate": {
+          "y": -2
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/mangrove-stilts"
+        ],
+        "chance": 0.25,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/ground/cracked-mud"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "mode": "PAINT",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/giant-lilies"
+        ],
+        "chance": 0.1,
+        "density": 1,
+        "onwater": true,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }

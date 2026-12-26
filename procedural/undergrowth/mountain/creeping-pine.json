@@ -1,0 +1,41 @@
+{
+  "variants": 10,
+  "seed": 4221,
+  "joined": true,
+  "params": [
+    {
+      "name": "reach",
+      "value": [
+        4.5,
+        9
+      ]
+    }
+  ],
+  "materials": [
+    {
+      "role": "wood",
+      "block": "minecraft:basalt",
+      "rules": [
+        {
+          "block": "minecraft:blackstone",
+          "chance": 0.3
+        }
+      ]
+    },
+    {
+      "role": "leaves",
+      "block": "minecraft:nether_wart_block"
+    }
+  ],
+  "parts": [
+    "snippet/procedural-part/undergrowth/creeping-pine"
+  ],
+  "decorations": [
+    {
+      "block": "minecraft:crimson_roots",
+      "at": "GROUND",
+      "radius": 1.5,
+      "chance": 0.12
+    }
+  ]
+}

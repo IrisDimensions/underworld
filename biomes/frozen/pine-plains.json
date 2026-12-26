@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#11181D",
-      "fogColor": "#1B4745",
+      "fogColor": "#275256",
       "waterColor": "#588087",
       "waterFogColor": "#243D44",
       "grassColor": "#607174",
@@ -76,39 +76,33 @@
     },
     "snippet/biome-palette/soul/basalt-6-18"
   ],
-  "objects": [
-    {
-      "place": [
-        "underworld/soul/trees/spruce/pine1",
-        "underworld/soul/trees/spruce/pine2",
-        "underworld/soul/trees/spruce/pine3",
-        "underworld/soul/trees/spruce/pine4",
-        "underworld/soul/trees/spruce/pine5",
-        "underworld/soul/trees/spruce/pine6",
-        "underworld/soul/trees/spruce/pine7",
-        "underworld/soul/trees/spruce/pine8",
-        "underworld/soul/trees/spruce/pine9"
-      ],
-      "chance": 0.2,
-      "rotation": {
-        "enabled": true,
-        "yAxis": {
-          "enabled": true,
-          "interval": 90,
-          "min": 0,
-          "max": 270
-        }
-      },
-      "warp": {
-        "style": "IRIS",
-        "exponent": 1.2,
-        "zoom": 0.328
-      }
-    }
-  ],
   "decorators": [
     {
-      "chance": 0.003,
+      "chance": 0.12,
+      "palette": [
+        {
+          "block": "minecraft:warped_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.06,
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.004,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
+        },
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
       "palette": [
         {
           "block": "minecraft:soul_fire"
@@ -117,5 +111,47 @@
     },
     "snippet/decorator/shared/surface-quartz"
   ],
-  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392"
+  "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/frozen/plate-pine"
+        ],
+        "chance": 0.22,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/frost/erratic"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/ground/stone-rings"
+        ],
+        "chance": 0.1,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/remains/snowed-grave"
+        ],
+        "chance": 0.002,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

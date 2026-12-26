@@ -73,19 +73,19 @@
     },
     {
       "role": "light",
-      "block": "minecraft:lantern"
+      "block": "minecraft:soul_lantern"
     },
     {
       "role": "lamp",
-      "block": "minecraft:lantern[hanging=true]"
+      "block": "minecraft:soul_lantern[hanging=true]"
     },
     {
       "role": "glow",
-      "block": "minecraft:shroomlight"
+      "block": "minecraft:magma_block"
     },
     {
       "role": "star",
-      "block": "minecraft:shroomlight"
+      "block": "minecraft:waxed_exposed_copper_bulb[lit=true]"
     },
     {
       "role": "foundation",
@@ -1174,7 +1174,7 @@
           "up": 5,
           "out": -7,
           "fixture": {
-            "block": "minecraft:iron_chain"
+            "block": "minecraft:iron_chain[axis=y]"
           }
         },
         {
@@ -1182,7 +1182,7 @@
           "up": 4,
           "out": -7,
           "fixture": {
-            "block": "minecraft:iron_chain"
+            "block": "minecraft:iron_chain[axis=y]"
           }
         },
         {
@@ -1190,7 +1190,7 @@
           "up": 3,
           "out": -7,
           "fixture": {
-            "block": "minecraft:iron_chain"
+            "block": "minecraft:iron_chain[axis=y]"
           }
         },
         {
@@ -1235,7 +1235,7 @@
           {
             "symbol": "i",
             "fixture": {
-              "block": "minecraft:iron_chain"
+              "block": "minecraft:iron_chain[axis=y]"
             }
           },
           {
@@ -1304,6 +1304,497 @@
             "block": "minecraft:polished_blackstone",
             "marker": "deep/cistern-swimmer"
           }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 4,
+        "z": 11
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "role": "jar"
+        },
+        {
+          "up": 1,
+          "role": "jar"
+        },
+        {
+          "up": 2,
+          "role": "jar",
+          "form": "WALL"
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:candle[candles=1,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -16,
+        "z": -11
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 1,
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 2,
+          "role": "light"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -4,
+        "z": -11
+      },
+      "blocks": [
+        {
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 1,
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 2,
+          "role": "light"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 16,
+        "z": 11
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 1,
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 2,
+          "role": "light"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -16,
+        "z": 11
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 1,
+          "role": "trim",
+          "form": "WALL"
+        },
+        {
+          "up": 2,
+          "role": "light"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 12,
+        "z": 11
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "role": "furniture",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "role": "furniture",
+          "form": "SLAB"
+        },
+        {
+          "right": 2,
+          "role": "furniture",
+          "form": "SLAB"
+        },
+        {
+          "right": -1,
+          "role": "furniture",
+          "form": "STAIRS",
+          "turn": 270
+        },
+        {
+          "right": 3,
+          "role": "furniture",
+          "form": "STAIRS",
+          "turn": 90
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": 2,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:light_weighted_pressure_plate"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -19,
+        "z": 8
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "role": "furniture",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "role": "furniture",
+          "form": "SLAB"
+        },
+        {
+          "right": 2,
+          "role": "furniture",
+          "form": "SLAB"
+        },
+        {
+          "right": -1,
+          "role": "furniture",
+          "form": "STAIRS",
+          "turn": 270
+        },
+        {
+          "right": 3,
+          "role": "furniture",
+          "form": "STAIRS",
+          "turn": 90
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": 2,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:light_weighted_pressure_plate"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -11,
+        "z": 11
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "role": "trim"
+        },
+        {
+          "right": 1,
+          "role": "trim",
+          "form": "SLAB"
+        },
+        {
+          "right": 2,
+          "role": "trim",
+          "form": "SLAB"
+        },
+        {
+          "right": 1,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:white_carpet"
+          }
+        },
+        {
+          "up": 1,
+          "role": "turban"
+        },
+        {
+          "right": 2,
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:potted_crimson_roots"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -6,
+        "z": 11
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=south]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -19,
+        "z": 11
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=south]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -19,
+        "z": -11
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=south]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 19,
+        "z": 11
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "role": "gold"
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:raw_gold_block"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:light_weighted_pressure_plate"
+          }
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:light_weighted_pressure_plate"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:candle[candles=2,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=south]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 3,
+        "z": 5
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=south]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -6,
+        "z": 2
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=south]"
+          }
+        },
+        {
+          "up": 1,
+          "fixture": {
+            "block": "minecraft:soul_lantern"
+          }
+        },
+        {
+          "out": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -3
+      },
+      "blocks": [
+        {
+          "role": "rug"
+        },
+        {
+          "right": 1,
+          "role": "rug"
+        },
+        {
+          "out": 1,
+          "role": "rug"
+        },
+        {
+          "right": 1,
+          "out": 1,
+          "role": "cloth"
         }
       ]
     }

@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#10171B",
-      "fogColor": "#1B4745",
+      "fogColor": "#1D4948",
       "waterColor": "#64959B",
       "waterFogColor": "#233B42",
       "grassColor": "#718289",
@@ -57,94 +57,70 @@
     },
     "snippet/biome-palette/soul/basalt-6-18"
   ],
-  "objects": [
-    "snippet/object-placer/soul/gravelsplotch-paint-c0-75",
+  "decorators": [
     {
-      "chance": 0.8,
-      "density": 1,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
-        },
-        "enabled": true
+      "chance": 0.42,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.55
       },
-      "place": [
-        "underworld/soul/trees/spruce/levergreen1",
-        "underworld/soul/trees/spruce/levergreen2",
-        "underworld/soul/trees/spruce/levergreen1",
-        "underworld/soul/trees/spruce/levergreen2",
-        "underworld/soul/trees/spruce/levergreen1",
-        "underworld/soul/trees/spruce/levergreen2",
-        "underworld/soul/trees/spruce/levergreen3",
-        "underworld/soul/trees/spruce/levergreen4",
-        "underworld/soul/trees/spruce/levergreen5",
-        "underworld/soul/trees/spruce/levergreen6",
-        "underworld/soul/trees/spruce/mevergreen1",
-        "underworld/soul/trees/spruce/mevergreen2",
-        "underworld/soul/trees/spruce/mevergreen3"
-      ],
-      "translate": {
-        "x": 0,
-        "y": -2,
-        "z": 0
-      }
+      "forceBlock": {
+        "block": "minecraft:warped_nylium"
+      },
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:warped_roots"
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.1,
+      "palette": [
+        {
+          "block": "minecraft:warped_roots"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots"
+        }
+      ]
     },
     {
       "chance": 0.01,
-      "rotation": {
-        "yAxis": {
-          "min": 0,
-          "max": 270,
-          "interval": 90,
-          "enabled": true
+      "palette": [
+        {
+          "block": "minecraft:warped_fungus"
+        }
+      ]
+    },
+    {
+      "chance": 0.006,
+      "whitelist": [
+        {
+          "block": "minecraft:soul_soil"
         },
-        "enabled": true
-      },
-      "place": [
-        "underworld/soul/clutter/obelisk1",
-        "underworld/soul/clutter/obelisk2",
-        "underworld/soul/clutter/obelisk3",
-        "underworld/soul/clutter/obelisk4",
-        "underworld/soul/clutter/obelisk5",
-        "underworld/soul/clutter/obelisk6",
-        "underworld/soul/clutter/obelisk7"
-      ]
-    },
-    {
-      "chance": 0.35,
-      "place": [
-        "underworld/soul/trees/spruce/pine1",
-        "underworld/soul/trees/spruce/pine2",
-        "underworld/soul/trees/spruce/pine3",
-        "underworld/soul/trees/spruce/pine4",
-        "underworld/soul/trees/spruce/pine5",
-        "underworld/soul/trees/spruce/pine6",
-        "underworld/soul/trees/spruce/pine7",
-        "underworld/soul/trees/spruce/pine8",
-        "underworld/soul/trees/spruce/pine9",
-        "underworld/soul/trees/spruce/pine10",
-        "underworld/soul/trees/spruce/pine11",
-        "underworld/soul/trees/spruce/pine12"
-      ]
-    },
-    "snippet/object-placer/soul/pumpkins-paint-c0-008"
-  ],
-  "decorators": [
-    "snippet/decorator/soul/soul-fire-roots-c0-0077",
-    "snippet/decorator/soul/soul-fire-c0-0003",
-    {
-      "chance": 0.06,
+        {
+          "block": "minecraft:soul_sand"
+        }
+      ],
       "palette": [
         {
           "block": "minecraft:soul_fire"
         }
       ]
     },
-    "snippet/decorator/soul/leaf-litter",
-    "snippet/decorator/soul/bush",
     "snippet/decorator/shared/surface-quartz"
   ],
   "childShrinkFactor": 2.4,
@@ -206,13 +182,116 @@
         "generated/stone-circle/northern-stone-circle",
         "generated/henge/northern-henge",
         "generated/graveyard/northern-graveyard",
-        "generated/temple/mountain-temple",
-        "generated/cottage/gingerbread-house"
+        "generated/temple/mountain-temple"
       ],
       "distribution": "RANDOM_SPREAD",
       "spacing": 26,
       "separation": 11,
       "salt": 7301
+    },
+    {
+      "placementId": "generated-outposts",
+      "structures": [
+        "generated/outpost/plains-outpost",
+        "generated/outpost/taiga-outpost"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 44,
+      "separation": 18,
+      "salt": 7331
+    },
+    {
+      "placementId": "generated-mansions",
+      "structures": [
+        "generated/mansion/moss-mansion",
+        "generated/mansion/ash-mansion",
+        "generated/mansion/wine-mansion"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 56,
+      "separation": 24,
+      "salt": 7334
     }
-  ]
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/tundra/black-spruce"
+        ],
+        "chance": 0.95,
+        "density": 3,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/leaning-black-spruce"
+        ],
+        "chance": 0.7,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/tundra/black-spruce-clump"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/ground/scree"
+        ],
+        "chance": 0.3,
+        "mode": "PAINT"
+      },
+      {
+        "place": [
+          "procedural/rocks/taiga/outcrop"
+        ],
+        "chance": 0.05
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tundra/spruce-thicket"
+        ],
+        "chance": 0.12
+      },
+      {
+        "place": [
+          "procedural/remains/supply-cache"
+        ],
+        "chance": 0.0025,
+        "slopeCondition": {
+          "maximumSlope": 2
+        }
+      }
+    ]
+  }
 }

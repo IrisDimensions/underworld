@@ -15,7 +15,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#062425",
-      "fogColor": "#1A051A",
+      "fogColor": "#0E0924",
       "waterColor": "#269B90",
       "waterFogColor": "#0E514C",
       "grassColor": "#228C80",
@@ -63,18 +63,10 @@
       ]
     }
   ],
-  "objects": [
-    "snippet/object-placer/warped/mushclut-c0-21",
-    "snippet/object-placer/warped/mushclut-c0-21",
-    "snippet/object-placer/warped/mushroom-red-brown-c0-5",
-    "snippet/object-placer/warped/mushroom-red-brown-c0-5",
-    "snippet/object-placer/warped/smolshroom-c0-1-hyphae",
-    "snippet/object-placer/warped/smolshroom-c0-1-hyphae"
-  ],
   "decorators": [
     "snippet/decorator/warped/blackstone-warped-buttons-c0-009",
     {
-      "chance": 0.05,
+      "chance": 0.03,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -82,22 +74,26 @@
       ]
     },
     {
-      "chance": 0.11,
+      "chance": 0.16,
+      "style": {
+        "style": "VASCULAR",
+        "zoom": 0.4
+      },
       "palette": [
         {
-          "block": "minecraft:warped_roots"
+          "block": "minecraft:nether_sprouts"
         }
       ]
     },
     {
-      "chance": 0.03,
-      "stackMax": 7,
+      "chance": 0.07,
       "palette": [
         {
           "block": "minecraft:twisting_vines_plant"
         }
       ],
-      "stackMin": 3
+      "stackMin": 3,
+      "stackMax": 9
     },
     "snippet/decorator/shared/surface-quartz"
   ],
@@ -120,5 +116,73 @@
       }
     ]
   },
-  "terrain3D": "snippet/terrain-3d/hilly/amp22-nowhere-crack448"
+  "terrain3D": "snippet/terrain-3d/hilly/amp22-nowhere-crack448",
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/trees/mushroom/warped-corkscrew"
+        ],
+        "chance": 0.75,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/trees/mushroom/warped-trumpet"
+        ],
+        "chance": 0.2,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mushroom/warped-boulder-nest"
+        ],
+        "chance": 0.06,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/rocks/mushroom/warped-split-boulder"
+        ],
+        "chance": 0.02,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        }
+      }
+    ]
+  }
 }
