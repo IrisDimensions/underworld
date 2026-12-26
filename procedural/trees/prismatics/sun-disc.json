@@ -11,15 +11,15 @@
   "materials": [
     {
       "role": "stalk",
-      "block": "minecraft:polished_basalt"
+      "block": "minecraft:bamboo_block"
     },
     {
       "role": "disc",
-      "block": "minecraft:gilded_blackstone"
+      "block": "minecraft:stripped_bamboo_block"
     },
     {
       "role": "ray",
-      "block": "minecraft:glowstone",
+      "block": "minecraft:oak_leaves",
       "rules": [
         {
           "block": "minecraft:shroomlight",
@@ -32,11 +32,21 @@
     },
     {
       "role": "seeds",
-      "block": "minecraft:magma_block"
+      "palette": {
+        "palette": [
+          {
+            "block": "minecraft:spruce_wood",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:dark_oak_wood"
+          }
+        ]
+      }
     },
     {
       "role": "leaf",
-      "block": "minecraft:blackstone"
+      "block": "minecraft:azalea_leaves"
     }
   ],
   "parts": [

@@ -10,30 +10,19 @@
   "materials": [
     {
       "role": "stone",
-      "palette": {
-        "palette": [
-          {
-            "block": "minecraft:quartz_bricks"
-          },
-          {
-            "block": "minecraft:polished_basalt",
-            "weight": 1
-          }
-        ]
-      }
+      "block": "minecraft:pale_oak_leaves",
+      "rules": [
+        {
+          "block": "minecraft:oak_leaves",
+          "chance": 0.35,
+          "pattern": "PATCHES",
+          "scale": 3
+        }
+      ]
     },
     {
       "role": "pale",
-      "palette": {
-        "palette": [
-          {
-            "block": "minecraft:smooth_quartz"
-          },
-          {
-            "block": "minecraft:chiseled_quartz_block"
-          }
-        ]
-      }
+      "block": "minecraft:pale_oak_wood"
     }
   ],
   "parts": [

@@ -11,40 +11,30 @@
   "materials": [
     {
       "role": "cane",
-      "palette": {
-        "palette": [
-          {
-            "block": "minecraft:blackstone"
-          },
-          {
-            "block": "minecraft:polished_blackstone",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:basalt",
-            "weight": 1
-          }
-        ]
-      }
+      "block": "minecraft:dark_oak_wood",
+      "rules": [
+        {
+          "block": "minecraft:spruce_wood",
+          "chance": 0.12,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
     },
     {
       "role": "thorn",
-      "block": "minecraft:polished_basalt"
+      "block": "minecraft:dark_oak_leaves"
     },
     {
       "role": "berry",
       "palette": {
         "palette": [
           {
-            "block": "minecraft:obsidian"
+            "block": "minecraft:dark_oak_leaves",
+            "weight": 2
           },
           {
-            "block": "minecraft:crying_obsidian",
-            "weight": 1
-          },
-          {
-            "block": "minecraft:gilded_blackstone",
-            "weight": 1
+            "block": "minecraft:nether_wart_block"
           }
         ]
       }
@@ -54,13 +44,10 @@
       "palette": {
         "palette": [
           {
-            "block": "minecraft:blackstone"
+            "block": "minecraft:stripped_dark_oak_wood"
           },
           {
-            "block": "minecraft:gilded_blackstone"
-          },
-          {
-            "block": "minecraft:basalt"
+            "block": "minecraft:dark_oak_wood"
           }
         ]
       }

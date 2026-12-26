@@ -14,38 +14,29 @@
       "palette": {
         "palette": [
           {
-            "block": "minecraft:basalt"
+            "block": "minecraft:stripped_spruce_wood"
           },
           {
-            "block": "minecraft:soul_soil"
+            "block": "minecraft:stripped_oak_wood"
           }
         ]
       }
     },
     {
       "role": "core",
-      "block": "minecraft:magma_block"
+      "block": "minecraft:dark_oak_wood"
     },
     {
       "role": "cap",
-      "palette": {
-        "style": {
-          "style": "SIMPLEX"
-        },
-        "zoom": 3,
-        "palette": [
-          {
-            "block": "minecraft:soul_soil"
-          },
-          {
-            "block": "minecraft:soul_sand",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:brown_mushroom_block"
-          }
-        ]
-      }
+      "block": "minecraft:brown_mushroom_block",
+      "rules": [
+        {
+          "block": "minecraft:stripped_spruce_wood",
+          "chance": 0.25,
+          "pattern": "PATCHES",
+          "scale": 2
+        }
+      ]
     }
   ],
   "parts": [
