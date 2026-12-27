@@ -61,15 +61,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.3,
+      "chance": 0.298,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.35,
-        "fracture": {
-          "style": "STATIC",
-          "multiplier": 14
-        }
+        "zoom": 0.8
       },
+      "patchFill": 0.35,
       "palette": [
         {
           "block": "minecraft:amethyst_cluster",
@@ -104,11 +101,12 @@
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.196,
       "style": {
-        "style": "CELLULAR",
+        "style": "SIMPLEX",
         "zoom": 0.6
       },
+      "patchFill": 0.25,
       "palette": [
         {
           "block": "minecraft:purple_candle",

@@ -134,7 +134,11 @@
   ],
   "decorators": [
     {
-      "chance": 0.2,
+      "chance": 0.325,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.05
+      },
       "palette": [
         {
           "block": "minecraft:crimson_roots"
@@ -142,7 +146,12 @@
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.188,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.8
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
@@ -150,7 +159,7 @@
       ]
     },
     {
-      "chance": 0.004,
+      "chance": 0.002,
       "palette": [
         {
           "block": "minecraft:bone_block"
@@ -158,7 +167,7 @@
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.0076,
       "palette": [
         {
           "block": "minecraft:fire"
@@ -176,36 +185,9 @@
         "generated/mine/deep-mine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 40,
-      "separation": 16,
+      "spacing": 67,
+      "separation": 29,
       "salt": 7307
-    },
-    {
-      "placementId": "generated-hamlets",
-      "structures": [
-        "generated/hamlet/northern-hamlet",
-        "generated/hamlet/crooked-hamlet"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 56,
-      "separation": 24,
-      "salt": 7302
-    },
-    {
-      "placementId": "generated-sites",
-      "structures": [
-        "generated/stone-circle/northern-stone-circle",
-        "generated/henge/northern-henge",
-        "generated/graveyard/northern-graveyard",
-        "generated/temple/mountain-temple",
-        "generated/camp/plains-camp",
-        "generated/manor/haunted-manor",
-        "generated/graveyard/crooked-graveyard"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 26,
-      "separation": 11,
-      "salt": 7301
     },
     {
       "placementId": "generated-mansions",
@@ -215,9 +197,75 @@
         "generated/mansion/wine-mansion"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 56,
-      "separation": 24,
+      "spacing": 119,
+      "separation": 51,
       "salt": 7334
+    },
+    {
+      "placementId": "generated-sparse-ruins",
+      "structures": [
+        "generated/graveyard/pallid-graves",
+        "generated/gibbet/pallid-gibbet",
+        "generated/ruin/house-ruins",
+        "generated/pillars/old-pillars",
+        "generated/menhir/pale-menhir",
+        "generated/watchtower/old-watchtower",
+        "generated/ruin/fallen-watchtower",
+        "generated/well/old-well",
+        "generated/cache/supply-cache",
+        "generated/cairn/old-cairn"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 22,
+      "separation": 9,
+      "salt": 7411
+    },
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/crooked-hamlet",
+        "generated/hamlet/plains-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 87,
+      "separation": 37,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/crooked-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-castles",
+      "structures": [
+        "generated/castle/crooked-castle"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 135,
+      "separation": 58,
+      "salt": 7309
+    },
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/stone-circle/plains-stone-circle",
+        "generated/henge/plains-henge",
+        "generated/graveyard/plains-graveyard",
+        "generated/temple/plains-temple",
+        "generated/camp/plains-camp",
+        "generated/manor/haunted-manor",
+        "generated/graveyard/crooked-graveyard"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 42,
+      "separation": 18,
+      "salt": 7301
     }
   ],
   "proceduralObjects": {
@@ -265,15 +313,6 @@
         ],
         "chance": 0.2,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/remains/pallid-grave"
-        ],
-        "chance": 0.003,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
       }
     ]
   }

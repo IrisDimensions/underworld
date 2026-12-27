@@ -16,92 +16,141 @@
     }
   ],
   "wall": {
+    "zoom": 1,
     "style": {
-      "style": "MARBLE",
-      "zoom": 0.6
+      "style": "SIMPLEX",
+      "zoom": 0.6,
+      "octaves": 2,
+      "fracture": {
+        "style": "STATIC",
+        "multiplier": 2
+      }
     },
     "palette": [
       {
-        "block": "minecraft:green_terracotta"
+        "block": "minecraft:moss_block",
+        "weight": 3
       },
       {
-        "block": "minecraft:warped_nylium"
+        "block": "minecraft:green_terracotta",
+        "weight": 6
       },
       {
-        "block": "minecraft:warped_hyphae"
+        "block": "minecraft:moss_block",
+        "weight": 2
       },
       {
-        "block": "minecraft:green_stained_glass"
+        "block": "minecraft:soul_soil"
       }
     ]
   },
   "layers": [
     {
-      "minHeight": 2,
-      "maxHeight": 4,
-      "palette": [
-        {
-          "block": "minecraft:warped_nylium"
-        }
-      ]
-    },
-    {
       "minHeight": 1,
       "maxHeight": 1,
-      "palette": [
-        {
-          "block": "minecraft:green_stained_glass"
-        }
-      ]
-    },
-    {
-      "minHeight": 2,
-      "maxHeight": 4,
+      "zoom": 1,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.6,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
       },
       "palette": [
         {
-          "block": "minecraft:green_terracotta"
+          "block": "minecraft:green_terracotta",
+          "weight": 3
         },
         {
-          "block": "minecraft:warped_nylium"
-        }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 2,
-      "palette": [
+          "block": "minecraft:moss_block",
+          "weight": 3
+        },
         {
-          "block": "minecraft:green_glazed_terracotta",
-          "data": {
-            "facing": "north"
-          }
+          "block": "minecraft:grass_block",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:moss_block",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:green_terracotta",
+          "weight": 2
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 3,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:warped_hyphae"
+          "block": "minecraft:green_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:moss_block"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
+      "palette": [
+        {
+          "block": "minecraft:green_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:soul_soil"
         }
       ]
     },
     {
       "minHeight": 1,
-      "maxHeight": 2,
+      "maxHeight": 3,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:green_stained_glass"
+          "block": "minecraft:green_terracotta",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:moss_block"
         }
       ]
     }
   ],
-  "lockLayers": true,
   "customDerivitives": [
     {
       "id": "underworld_prismatics_green_70cd70fa",
@@ -112,8 +161,8 @@
       "fogColor": "#325033",
       "waterColor": "#CB4211",
       "waterFogColor": "#5C291C",
-      "grassColor": "#584B48",
-      "foliageColor": "#675E5B",
+      "grassColor": "#1FB43C",
+      "foliageColor": "#4FC24A",
       "ambientParticle": {
         "particle": "minecraft:ash",
         "rarity": 45
@@ -121,6 +170,41 @@
     }
   ],
   "decorators": [
+    {
+      "chance": 0.25,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 2.2,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 30
+        }
+      },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
+      "palette": [
+        {
+          "block": "minecraft:fern",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:short_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 2
+        }
+      ]
+    },
     {
       "chance": 0.14,
       "style": {
@@ -142,32 +226,6 @@
       ],
       "stackMin": 1,
       "stackMax": 5
-    },
-    {
-      "chance": 0.004,
-      "palette": [
-        {
-          "block": "minecraft:green_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:green_candle",
-          "data": {
-            "candles": 2,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:green_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        }
-      ]
     },
     "snippet/decorator/shared/surface-quartz"
   ],

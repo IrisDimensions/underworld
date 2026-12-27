@@ -10,22 +10,22 @@
         "zoom": 0.16,
         "palette": [
           {
-            "block": "minecraft:nether_wart_block",
+            "block": "minecraft:magenta_terracotta",
             "weight": 5
           },
           {
-            "block": "minecraft:blackstone",
+            "block": "minecraft:purple_terracotta",
             "weight": 2
           },
           {
-            "block": "minecraft:basalt"
+            "block": "minecraft:nether_wart_block"
           }
         ]
       }
     },
     {
       "role": "seam",
-      "block": "minecraft:nether_wart_block"
+      "block": "minecraft:purple_terracotta"
     },
     {
       "role": "rubble",
@@ -36,11 +36,11 @@
         "zoom": 2,
         "palette": [
           {
-            "block": "minecraft:nether_wart_block",
+            "block": "minecraft:magenta_terracotta",
             "weight": 3
           },
           {
-            "block": "minecraft:blackstone",
+            "block": "minecraft:purple_terracotta",
             "weight": 2
           }
         ]
@@ -55,28 +55,28 @@
         "zoom": 0.16,
         "palette": [
           {
-            "block": "minecraft:nether_wart_block",
+            "block": "minecraft:magenta_terracotta",
             "weight": 3
           },
           {
-            "block": "minecraft:gravel"
+            "block": "minecraft:nether_wart_block"
           }
         ]
       }
     },
     {
       "role": "crystal",
-      "block": "minecraft:magenta_stained_glass",
+      "block": "minecraft:amethyst_block",
       "rules": [
         {
-          "block": "minecraft:nether_wart_block",
+          "block": "minecraft:magenta_terracotta",
           "along": {
             "from": 0,
             "to": 0.5
           }
         },
         {
-          "block": "minecraft:nether_wart_block",
+          "block": "minecraft:magenta_terracotta",
           "along": {
             "from": 0.5,
             "to": 0.64
@@ -89,7 +89,7 @@
     },
     {
       "role": "shell",
-      "block": "minecraft:blackstone"
+      "block": "minecraft:purple_terracotta"
     }
   ]
 }

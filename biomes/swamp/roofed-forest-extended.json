@@ -26,7 +26,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.3,
+      "chance": 0.371,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.25
+      },
+      "patchFill": 0.45,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -37,8 +42,9 @@
       "chance": 0.35,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.3
+        "zoom": 0.95
       },
+      "patchFill": 0.35,
       "palette": [
         {
           "block": "minecraft:nether_sprouts",
@@ -51,7 +57,7 @@
       ]
     },
     {
-      "chance": 0.06,
+      "chance": 0.025,
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -59,7 +65,12 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.194,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.8
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -67,7 +78,12 @@
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.183,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.65
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -75,7 +91,7 @@
       ]
     },
     {
-      "chance": 0.008,
+      "chance": 0.0035,
       "palette": [
         {
           "block": "minecraft:twisting_vines"
@@ -181,26 +197,6 @@
           "procedural/fungi/surface/fairy-ring"
         ],
         "chance": 0.02,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "slopeCondition": {
-          "minimumSlope": 0,
-          "maximumSlope": 2
-        }
-      },
-      {
-        "place": [
-          "procedural/remains/old-grave"
-        ],
-        "chance": 0.003,
         "density": 1,
         "rotation": {
           "enabled": true,

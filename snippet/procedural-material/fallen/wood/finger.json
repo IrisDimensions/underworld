@@ -1,0 +1,38 @@
+{
+  "role": "finger",
+  "palette": {
+    "style": {
+      "style": "SIMPLEX"
+    },
+    "zoom": 0.16,
+    "palette": [
+      {
+        "block": "minecraft:crimson_hyphae",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:warped_hyphae"
+      }
+    ]
+  },
+  "rules": [
+    {
+      "block": "minecraft:warped_nylium",
+      "face": "UP",
+      "chance": 0.34,
+      "pattern": "PATCHES",
+      "scale": 5
+    },
+    {
+      "block": "minecraft:crimson_hyphae",
+      "face": "DOWN",
+      "chance": 0.65
+    },
+    {
+      "block": "minecraft:crimson_hyphae",
+      "chance": 0.14,
+      "pattern": "PATCHES",
+      "scale": 4
+    }
+  ]
+}

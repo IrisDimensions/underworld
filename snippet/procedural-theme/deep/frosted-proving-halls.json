@@ -200,6 +200,64 @@
     {
       "role": "path",
       "block": "minecraft:gravel"
+    },
+    {
+      "role": "ruin",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "ground",
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.16,
+        "palette": [
+          {
+            "block": "minecraft:gravel",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:smooth_quartz",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 1
+          }
+        ]
+      }
     }
   ]
 }

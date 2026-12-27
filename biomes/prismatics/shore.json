@@ -18,20 +18,41 @@
   "wall": {
     "style": {
       "style": "CELLULAR",
-      "zoom": 0.014
+      "zoom": 0.014,
+      "fracture": {
+        "style": "SIMPLEX",
+        "zoom": 0.4,
+        "octaves": 3,
+        "multiplier": 3
+      }
     },
     "palette": [
       {
-        "block": "minecraft:bone_block"
+        "block": "minecraft:calcite"
+      },
+      {
+        "block": "minecraft:diorite"
       },
       {
         "block": "minecraft:orange_terracotta"
       },
       {
-        "block": "minecraft:nether_wart_block"
+        "block": "minecraft:red_sandstone"
+      },
+      {
+        "block": "minecraft:magenta_terracotta"
+      },
+      {
+        "block": "minecraft:amethyst_block"
+      },
+      {
+        "block": "minecraft:clay"
       },
       {
         "block": "minecraft:packed_ice"
+      },
+      {
+        "block": "minecraft:yellow_terracotta"
       },
       {
         "block": "minecraft:sulfur"
@@ -40,13 +61,28 @@
         "block": "minecraft:lime_terracotta"
       },
       {
-        "block": "minecraft:crimson_nylium"
+        "block": "minecraft:moss_block"
+      },
+      {
+        "block": "minecraft:pink_terracotta"
+      },
+      {
+        "block": "minecraft:white_terracotta"
+      },
+      {
+        "block": "minecraft:tuff"
       },
       {
         "block": "minecraft:smooth_basalt"
       },
       {
-        "block": "minecraft:smooth_basalt"
+        "block": "minecraft:andesite"
+      },
+      {
+        "block": "minecraft:diorite"
+      },
+      {
+        "block": "minecraft:prismarine"
       },
       {
         "block": "minecraft:warped_wart_block"
@@ -55,158 +91,81 @@
         "block": "minecraft:amethyst_block"
       },
       {
+        "block": "minecraft:purple_terracotta"
+      },
+      {
         "block": "minecraft:blue_terracotta"
+      },
+      {
+        "block": "minecraft:light_blue_terracotta"
       },
       {
         "block": "minecraft:soul_soil"
       },
       {
+        "block": "minecraft:packed_mud"
+      },
+      {
+        "block": "minecraft:moss_block"
+      },
+      {
         "block": "minecraft:green_terracotta"
       },
       {
-        "block": "minecraft:red_nether_bricks"
+        "block": "minecraft:red_terracotta"
+      },
+      {
+        "block": "minecraft:nether_wart_block"
       },
       {
         "block": "minecraft:blackstone"
+      },
+      {
+        "block": "minecraft:basalt"
       }
     ]
   },
   "layers": [
     {
-      "minHeight": 3,
-      "maxHeight": 5,
+      "minHeight": 5,
+      "maxHeight": 9,
       "style": {
         "style": "CELLULAR",
-        "zoom": 0.014
-      },
-      "palette": [
-        {
-          "block": "minecraft:quartz_block"
-        },
-        {
-          "block": "minecraft:magma_block"
-        },
-        {
-          "block": "minecraft:nether_wart_block"
-        },
-        {
-          "block": "minecraft:warped_wart_block"
-        },
-        {
-          "block": "minecraft:glowstone"
-        },
-        {
-          "block": "minecraft:warped_nylium"
-        },
-        {
-          "block": "minecraft:crimson_nylium"
-        },
-        {
-          "block": "minecraft:polished_blackstone"
-        },
-        {
-          "block": "minecraft:quartz_bricks"
-        },
-        {
-          "block": "minecraft:warped_nylium"
-        },
-        {
-          "block": "minecraft:crying_obsidian"
-        },
-        {
-          "block": "minecraft:warped_wart_block"
-        },
-        {
-          "block": "minecraft:soul_soil"
-        },
-        {
-          "block": "minecraft:warped_nylium"
-        },
-        {
-          "block": "minecraft:nether_bricks"
-        },
-        {
-          "block": "minecraft:blackstone"
+        "zoom": 0.014,
+        "fracture": {
+          "style": "SIMPLEX",
+          "zoom": 0.4,
+          "octaves": 3,
+          "multiplier": 3
         }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 1,
-      "style": {
-        "style": "CELLULAR",
-        "zoom": 0.014
       },
       "palette": [
         {
-          "block": "minecraft:white_stained_glass"
+          "block": "minecraft:calcite"
         },
         {
-          "block": "minecraft:orange_stained_glass"
-        },
-        {
-          "block": "minecraft:magenta_stained_glass"
-        },
-        {
-          "block": "minecraft:light_blue_stained_glass"
-        },
-        {
-          "block": "minecraft:yellow_stained_glass"
-        },
-        {
-          "block": "minecraft:lime_stained_glass"
-        },
-        {
-          "block": "minecraft:pink_stained_glass"
-        },
-        {
-          "block": "minecraft:gray_stained_glass"
-        },
-        {
-          "block": "minecraft:light_gray_stained_glass"
-        },
-        {
-          "block": "minecraft:cyan_stained_glass"
-        },
-        {
-          "block": "minecraft:purple_stained_glass"
-        },
-        {
-          "block": "minecraft:blue_stained_glass"
-        },
-        {
-          "block": "minecraft:brown_stained_glass"
-        },
-        {
-          "block": "minecraft:green_stained_glass"
-        },
-        {
-          "block": "minecraft:red_stained_glass"
-        },
-        {
-          "block": "minecraft:black_stained_glass"
-        }
-      ]
-    },
-    {
-      "minHeight": 2,
-      "maxHeight": 5,
-      "style": {
-        "style": "CELLULAR",
-        "zoom": 0.014
-      },
-      "palette": [
-        {
-          "block": "minecraft:bone_block"
+          "block": "minecraft:diorite"
         },
         {
           "block": "minecraft:orange_terracotta"
         },
         {
-          "block": "minecraft:nether_wart_block"
+          "block": "minecraft:red_sandstone"
+        },
+        {
+          "block": "minecraft:magenta_terracotta"
+        },
+        {
+          "block": "minecraft:amethyst_block"
+        },
+        {
+          "block": "minecraft:clay"
         },
         {
           "block": "minecraft:packed_ice"
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
         },
         {
           "block": "minecraft:sulfur"
@@ -215,13 +174,28 @@
           "block": "minecraft:lime_terracotta"
         },
         {
-          "block": "minecraft:crimson_nylium"
+          "block": "minecraft:moss_block"
+        },
+        {
+          "block": "minecraft:pink_terracotta"
+        },
+        {
+          "block": "minecraft:white_terracotta"
+        },
+        {
+          "block": "minecraft:tuff"
         },
         {
           "block": "minecraft:smooth_basalt"
         },
         {
-          "block": "minecraft:smooth_basalt"
+          "block": "minecraft:andesite"
+        },
+        {
+          "block": "minecraft:diorite"
+        },
+        {
+          "block": "minecraft:prismarine"
         },
         {
           "block": "minecraft:warped_wart_block"
@@ -230,19 +204,37 @@
           "block": "minecraft:amethyst_block"
         },
         {
+          "block": "minecraft:purple_terracotta"
+        },
+        {
           "block": "minecraft:blue_terracotta"
+        },
+        {
+          "block": "minecraft:light_blue_terracotta"
         },
         {
           "block": "minecraft:soul_soil"
         },
         {
+          "block": "minecraft:packed_mud"
+        },
+        {
+          "block": "minecraft:moss_block"
+        },
+        {
           "block": "minecraft:green_terracotta"
         },
         {
-          "block": "minecraft:red_nether_bricks"
+          "block": "minecraft:red_terracotta"
+        },
+        {
+          "block": "minecraft:nether_wart_block"
         },
         {
           "block": "minecraft:blackstone"
+        },
+        {
+          "block": "minecraft:basalt"
         }
       ]
     }
@@ -266,235 +258,6 @@
     }
   ],
   "decorators": [
-    {
-      "chance": 0.005,
-      "palette": [
-        {
-          "block": "minecraft:white_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:white_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:orange_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:orange_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:magenta_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:magenta_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:light_blue_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:light_blue_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:yellow_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:yellow_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:lime_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:lime_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:pink_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:pink_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:gray_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:gray_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:light_gray_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:light_gray_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:cyan_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:cyan_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:purple_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:purple_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:blue_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:blue_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:brown_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:brown_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:green_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:green_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:red_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:red_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:black_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:black_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
-        }
-      ]
-    },
     "snippet/decorator/shared/surface-quartz"
   ],
   "structures": [
@@ -506,10 +269,9 @@
         "generated/shipwreck/stranded-whaler"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 20,
-      "separation": 8,
-      "salt": 7341,
-      "allowWater": true
+      "spacing": 28,
+      "separation": 12,
+      "salt": 7341
     }
   ],
   "proceduralObjects": {

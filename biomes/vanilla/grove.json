@@ -105,7 +105,12 @@
   },
   "decorators": [
     {
-      "chance": 0.3,
+      "chance": 0.384,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -129,12 +134,12 @@
       ]
     },
     {
-      "chance": 0.08,
+      "chance": 0.209,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.5,
-        "exponent": 2
+        "zoom": 0.65
       },
+      "patchFill": 0.25,
       "whitelist": [
         {
           "block": "minecraft:soul_soil"
@@ -146,10 +151,6 @@
         },
         {
           "block": "minecraft:soul_fire"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 5
         }
       ]
     },

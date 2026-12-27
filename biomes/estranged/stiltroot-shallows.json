@@ -131,7 +131,12 @@
   },
   "decorators": [
     {
-      "chance": 0.22,
+      "chance": 0.345,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.0
+      },
+      "patchFill": 0.35,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -152,10 +157,10 @@
       "stackMax": 5
     },
     {
-      "chance": 0.05,
+      "chance": 0.23,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.5
+        "style": "SIMPLEX",
+        "zoom": 0.65
       },
       "palette": [
         {
@@ -183,8 +188,8 @@
         "generated/bog-hut/bog-hut"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 36,
-      "separation": 15,
+      "spacing": 52,
+      "separation": 22,
       "salt": 7322,
       "allowWater": true
     }

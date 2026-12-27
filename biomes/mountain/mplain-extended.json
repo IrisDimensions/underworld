@@ -46,11 +46,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.4,
+      "chance": 0.3,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55
+        "zoom": 1.05
       },
+      "patchFill": 0.2,
       "forceBlock": {
         "block": "minecraft:crimson_nylium"
       },
@@ -61,15 +62,11 @@
         },
         {
           "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 4
         }
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.0171,
       "palette": [
         {
           "block": "minecraft:polished_blackstone_button",
@@ -90,7 +87,7 @@
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.026,
       "palette": [
         {
           "block": "minecraft:fire"
@@ -156,19 +153,13 @@
         "place": [
           "procedural/undergrowth/mountain/gorse"
         ],
-        "chance": 0.2
+        "chance": 0.34
       },
       {
         "place": [
           "procedural/rocks/woodland/bare-rock"
         ],
         "chance": 0.05
-      },
-      {
-        "place": [
-          "procedural/rocks/megalith/dolmen"
-        ],
-        "chance": 0.002
       }
     ]
   }

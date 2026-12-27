@@ -1,0 +1,56 @@
+{
+  "role": "finger",
+  "palette": {
+    "style": {
+      "style": "SIMPLEX"
+    },
+    "zoom": 0.16,
+    "palette": [
+      {
+        "block": "minecraft:blackstone",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:basalt",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:tuff",
+        "weight": 2
+      }
+    ]
+  },
+  "rules": [
+    {
+      "block": "minecraft:crimson_nylium",
+      "face": "UP",
+      "chance": 0.42,
+      "pattern": "PATCHES",
+      "scale": 5
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.25,
+        "palette": [
+          {
+            "block": "minecraft:blackstone"
+          },
+          {
+            "block": "minecraft:deepslate"
+          }
+        ]
+      },
+      "face": "DOWN",
+      "chance": 0.65
+    },
+    {
+      "block": "minecraft:basalt",
+      "chance": 0.14,
+      "pattern": "PATCHES",
+      "scale": 4
+    }
+  ]
+}

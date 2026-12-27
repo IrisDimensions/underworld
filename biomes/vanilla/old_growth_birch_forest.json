@@ -56,7 +56,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.42,
+      "chance": 0.446,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.25
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -83,12 +88,12 @@
       ]
     },
     {
-      "chance": 0.086,
+      "chance": 0.216,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.5,
-        "exponent": 2
+        "zoom": 0.7
       },
+      "patchFill": 0.2,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -103,10 +108,6 @@
       "palette": [
         {
           "block": "minecraft:warped_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },
@@ -132,22 +133,6 @@
     }
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
-  "structures": [
-    {
-      "placementId": "generated-sites",
-      "structures": [
-        "generated/stone-circle/plains-stone-circle",
-        "generated/henge/plains-henge",
-        "generated/graveyard/plains-graveyard",
-        "generated/temple/plains-temple",
-        "generated/camp/plains-camp"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 26,
-      "separation": 11,
-      "salt": 7301
-    }
-  ],
   "proceduralObjects": {
     "recipes": [
       {
@@ -207,15 +192,6 @@
         ],
         "chance": 0.2,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/remains/woodland-lean-to"
-        ],
-        "chance": 0.003,
-        "slopeCondition": {
-          "maximumSlope": 1
-        }
       }
     ]
   }

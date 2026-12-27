@@ -1,0 +1,207 @@
+{
+  "name": "plains",
+  "materials": [
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      },
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.3,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall"
+      }
+    },
+    {
+      "role": "pave",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "beam",
+      "block": "minecraft:warped_stem"
+    },
+    {
+      "role": "plank",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:crimson_planks",
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.12,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "earth",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "trail",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gravel",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "turf",
+      "block": "minecraft:crimson_nylium"
+    },
+    {
+      "role": "bark",
+      "block": "minecraft:warped_hyphae"
+    },
+    {
+      "role": "leaf",
+      "block": "minecraft:warped_wart_block"
+    },
+    {
+      "role": "boulder",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      },
+      "rules": [
+        {
+          "block": "minecraft:moss_block",
+          "chance": 0.4,
+          "pattern": "PATCHES",
+          "scale": 2,
+          "face": "UP"
+        }
+      ]
+    },
+    {
+      "role": "sprig",
+      "block": "minecraft:warped_roots"
+    }
+  ]
+}

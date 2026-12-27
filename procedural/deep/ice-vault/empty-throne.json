@@ -1,0 +1,221 @@
+{
+  "variants": 1,
+  "seed": 846,
+  "themes": [
+    "snippet/procedural-theme/deep/ice-vault"
+  ],
+  "materials": [
+    {
+      "role": "stone",
+      "block": "minecraft:quartz_bricks",
+      "forms": {
+        "stairs": "minecraft:quartz_stairs",
+        "slab": "minecraft:quartz_slab"
+      }
+    },
+    {
+      "role": "shard",
+      "block": "minecraft:white_stained_glass"
+    },
+    {
+      "role": "icicle",
+      "block": "minecraft:calcite"
+    },
+    {
+      "role": "boards",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:diorite",
+      "forms": {
+        "fence": "minecraft:diorite_wall"
+      }
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:polished_diorite"
+    },
+    {
+      "role": "gown",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "inner",
+      "block": "minecraft:calcite"
+    }
+  ],
+  "parts": [
+    {
+      "offset": {
+        "x": -1,
+        "z": -1
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "floor"
+          },
+          {
+            "symbol": "%",
+            "fixture": {
+              "block": "minecraft:red_carpet"
+            }
+          },
+          {
+            "symbol": "&",
+            "role": "gown"
+          },
+          {
+            "symbol": "@",
+            "role": "stone"
+          },
+          {
+            "symbol": "=",
+            "role": "stone",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "+",
+            "role": "inner"
+          },
+          {
+            "symbol": "*",
+            "role": "icicle"
+          },
+          {
+            "symbol": "o",
+            "role": "shard"
+          },
+          {
+            "symbol": "x",
+            "role": "frame",
+            "turn": 0
+          },
+          {
+            "symbol": "$",
+            "role": "boards",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "A",
+            "role": "boards"
+          },
+          {
+            "symbol": "B",
+            "role": "fence",
+            "form": "WALL"
+          },
+          {
+            "symbol": "D",
+            "role": "stone",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "E",
+            "role": "frame"
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              " ####",
+              " #####",
+              "##########",
+              "#############",
+              "########### #",
+              " ###########",
+              " ###########",
+              "     ### #  #",
+              "  #       #"
+            ]
+          },
+          {
+            "rows": [
+              " %%%%",
+              " %&&&%",
+              "%&&&&@@@@@",
+              "%&&&=@@@@@=+*",
+              "%&&&@@@@@@= o",
+              " %&&=@@@@@=x",
+              " %%%%@@@@@@x",
+              "     @@= =  $",
+              "  =       ="
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              " %%",
+              "%%%%+++",
+              "%&&++AAA+* B",
+              "%%&%x@@@x",
+              " %% xDDDx"
+            ]
+          },
+          {
+            "right": 2,
+            "out": 2,
+            "rows": [
+              "   ooo",
+              "%%BEAA++",
+              "   x   x",
+              "   $"
+            ]
+          },
+          {
+            "right": 5,
+            "out": 3,
+            "rows": [
+              "EA++"
+            ]
+          },
+          {
+            "right": 5,
+            "out": 3,
+            "rows": [
+              "++A"
+            ]
+          },
+          {
+            "right": 6,
+            "out": 3,
+            "rows": [
+              "A+"
+            ]
+          },
+          {
+            "right": 6,
+            "out": 3,
+            "rows": [
+              "+"
+            ]
+          },
+          {
+            "right": 6,
+            "out": 3,
+            "rows": [
+              "B"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "inner",
+      "floor",
+      "stone",
+      "icicle",
+      "shard"
+    ]
+  }
+}

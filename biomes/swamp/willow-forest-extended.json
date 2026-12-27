@@ -23,7 +23,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.35,
+      "chance": 0.413,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.05
+      },
+      "patchFill": 0.45,
       "palette": [
         {
           "block": "minecraft:nether_sprouts",
@@ -35,10 +40,10 @@
       ]
     },
     {
-      "chance": 0.35,
+      "chance": 0.328,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 1.15
       },
       "palette": [
         {
@@ -47,14 +52,16 @@
         },
         {
           "block": "minecraft:warped_fungus"
-        },
-        {
-          "block": "minecraft:air"
         }
       ]
     },
     {
-      "chance": 0.1,
+      "chance": 0.267,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.25
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -62,7 +69,12 @@
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.191,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -70,7 +82,7 @@
       ]
     },
     {
-      "chance": 0.012,
+      "chance": 0.0045,
       "stackMin": 1,
       "stackMax": 4,
       "palette": [
@@ -199,26 +211,6 @@
             "max": 270,
             "interval": 90
           }
-        }
-      },
-      {
-        "place": [
-          "procedural/remains/old-grave"
-        ],
-        "chance": 0.003,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "slopeCondition": {
-          "minimumSlope": 0,
-          "maximumSlope": 2
         }
       }
     ]

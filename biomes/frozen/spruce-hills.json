@@ -83,11 +83,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.36,
+      "chance": 0.304,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55
+        "zoom": 1.1
       },
+      "patchFill": 0.25,
       "forceBlock": {
         "block": "minecraft:warped_nylium"
       },
@@ -98,15 +99,11 @@
         },
         {
           "block": "minecraft:warped_roots"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.0174,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -131,8 +128,8 @@
         "generated/mine/northern-mine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 40,
-      "separation": 16,
+      "spacing": 67,
+      "separation": 29,
       "salt": 7307
     }
   ],

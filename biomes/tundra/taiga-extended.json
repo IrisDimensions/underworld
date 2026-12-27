@@ -53,7 +53,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.1,
+      "chance": 0.271,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -61,11 +66,12 @@
       ]
     },
     {
-      "chance": 0.34,
+      "chance": 0.268,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55
+        "zoom": 1.25
       },
+      "patchFill": 0.2,
       "forceBlock": {
         "block": "minecraft:warped_nylium"
       },
@@ -73,15 +79,11 @@
         {
           "block": "minecraft:warped_roots",
           "weight": 2
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.006,
+      "chance": 0.0038,
       "stackMin": 1,
       "stackMax": 2,
       "palette": [
@@ -91,23 +93,20 @@
       ]
     },
     {
-      "chance": 0.2,
+      "chance": 0.178,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.35
+        "zoom": 1.05
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.008,
+      "chance": 0.0048,
       "whitelist": [
         {
           "block": "minecraft:soul_soil"
@@ -193,12 +192,6 @@
         ],
         "chance": 0.05,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/remains/cairn"
-        ],
-        "chance": 0.004
       }
     ]
   }

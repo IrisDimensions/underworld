@@ -100,26 +100,16 @@
         ],
         "chance": 0.1,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/remains/toppled-statue"
-        ],
-        "chance": 0.003,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
       }
     ]
   },
   "decorators": [
     "snippet/decorator/roots/crimson-roots-mix-scatter-c0-36",
     {
-      "chance": 0.092,
+      "chance": 0.232,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.5,
-        "exponent": 2
+        "zoom": 0.85
       },
       "whitelist": [
         {
@@ -129,10 +119,6 @@
       "palette": [
         {
           "block": "minecraft:fire"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },

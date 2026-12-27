@@ -93,11 +93,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.34,
+      "chance": 0.291,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55
+        "zoom": 1.1
       },
+      "patchFill": 0.2,
       "forceBlock": {
         "block": "minecraft:crimson_nylium"
       },
@@ -108,10 +109,6 @@
         },
         {
           "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
@@ -156,8 +153,8 @@
         "generated/mine/deep-mine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 40,
-      "separation": 16,
+      "spacing": 67,
+      "separation": 29,
       "salt": 7307
     }
   ],
@@ -213,12 +210,6 @@
         ],
         "chance": 0.35,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/remains/cairn"
-        ],
-        "chance": 0.003
       }
     ]
   }

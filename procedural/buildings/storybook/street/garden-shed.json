@@ -1,0 +1,412 @@
+{
+  "variants": 1,
+  "seed": 408,
+  "themes": [
+    "snippet/procedural-theme/storybook/honey",
+    "snippet/procedural-theme/storybook/moss",
+    "snippet/procedural-theme/storybook/blossom"
+  ],
+  "materials": [
+    {
+      "role": "foundation",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "roof_tile",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_planks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:stripped_crimson_hyphae",
+            "weight": 1
+          },
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab"
+      }
+    },
+    {
+      "role": "door",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "fence",
+      "block": "minecraft:nether_bricks",
+      "forms": {
+        "fence": "minecraft:nether_brick_fence",
+        "gate": "minecraft:crimson_fence_gate"
+      }
+    },
+    {
+      "role": "floor",
+      "block": "minecraft:polished_blackstone"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:bone_block",
+      "forms": {
+        "stairs": "minecraft:smooth_quartz_stairs",
+        "slab": "minecraft:smooth_quartz_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:warped_planks"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:bone_block",
+      "forms": {
+        "stairs": "minecraft:smooth_quartz_stairs",
+        "slab": "minecraft:smooth_quartz_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:stripped_crimson_hyphae"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab",
+        "fence": "minecraft:crimson_fence"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "offset": {
+        "y": -1,
+        "z": 1
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "fixture": {
+              "block": "minecraft:soul_soil"
+            }
+          },
+          {
+            "symbol": "%",
+            "role": "foundation"
+          },
+          {
+            "symbol": "&",
+            "role": "floor"
+          },
+          {
+            "symbol": "@",
+            "fixture": {
+              "block": "minecraft:crimson_stem[axis=x]"
+            }
+          },
+          {
+            "symbol": "=",
+            "fixture": {
+              "block": "minecraft:nether_wart_block"
+            }
+          },
+          {
+            "symbol": "+",
+            "fixture": {
+              "block": "minecraft:composter[level=7]"
+            }
+          },
+          {
+            "symbol": "*",
+            "role": "foundation",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "o",
+            "fixture": {
+              "block": "minecraft:crimson_trapdoor[half=bottom,open=false,facing=east]"
+            }
+          },
+          {
+            "symbol": "x",
+            "role": "furniture",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "$",
+            "role": "fence",
+            "form": "FENCE"
+          },
+          {
+            "symbol": "A",
+            "fixture": {
+              "block": "minecraft:warped_wart_block"
+            }
+          },
+          {
+            "symbol": "B",
+            "fixture": {
+              "block": "minecraft:crimson_roots"
+            }
+          },
+          {
+            "symbol": "D",
+            "role": "frame"
+          },
+          {
+            "symbol": "E",
+            "role": "wall"
+          },
+          {
+            "symbol": "G",
+            "fixture": {
+              "block": "minecraft:chest[facing=south]",
+              "loot": [
+                "buildings/farm"
+              ]
+            }
+          },
+          {
+            "symbol": "H",
+            "role": "furniture"
+          },
+          {
+            "symbol": "I",
+            "fixture": {
+              "block": "minecraft:composter[level=4]"
+            }
+          },
+          {
+            "symbol": "J",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]"
+            }
+          },
+          {
+            "symbol": "K",
+            "role": "door",
+            "form": "DOOR"
+          },
+          {
+            "symbol": "L",
+            "fixture": {
+              "block": "minecraft:soul_lantern"
+            }
+          },
+          {
+            "symbol": "M",
+            "fixture": {
+              "block": "minecraft:flower_pot"
+            }
+          },
+          {
+            "symbol": "N",
+            "fixture": {
+              "block": "minecraft:glass_pane[north=true,south=true]"
+            }
+          },
+          {
+            "symbol": "P",
+            "fixture": {
+              "block": "minecraft:glass_pane[east=true,west=true]"
+            }
+          },
+          {
+            "symbol": "Q",
+            "role": "roof_tile",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "R",
+            "role": "roof_tile",
+            "form": "STAIRS",
+            "turn": 270
+          },
+          {
+            "symbol": "S",
+            "role": "roof_tile"
+          },
+          {
+            "symbol": "T",
+            "fixture": {
+              "block": "minecraft:soul_lantern[hanging=true]"
+            }
+          },
+          {
+            "symbol": "U",
+            "role": "trim"
+          },
+          {
+            "symbol": "V",
+            "fixture": {
+              "block": "minecraft:stripped_crimson_stem[axis=x]"
+            }
+          },
+          {
+            "symbol": "W",
+            "role": "roof_tile",
+            "form": "SLAB"
+          }
+        ],
+        "layers": [
+          {
+            "right": 1,
+            "out": 9,
+            "rows": [
+              " ######  ##",
+              "",
+              "###########"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "  %%%%%%",
+              "  %&&&&%@@",
+              "  %&&&&%@@",
+              "  %&&&&%@@",
+              "  %&&&&%  ==",
+              "  %%%%%%",
+              " +   *   =ox",
+              "$           $",
+              "$AB     =   $",
+              "            $",
+              "$   ==  =B=A$",
+              "$           $",
+              "$$$$ $$$$$ $$"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "  DEEEED",
+              "  EG  =E",
+              "  EH  IE@",
+              "  E=  JE@",
+              "  E    E  =",
+              "  DEEKED",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "L"
+            ]
+          },
+          {
+            "right": 2,
+            "out": 1,
+            "rows": [
+              "DEEEED",
+              "E   =E",
+              "EM   N",
+              "E    E",
+              "E    E",
+              "DPE ED"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "Q       R",
+              "QEDEEEEDR",
+              "QEE   EER",
+              "SEE   EES",
+              " EET  EE",
+              " EE   EE",
+              " EDEEEED"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              " Q     R",
+              " QDUUUUD",
+              " QU    U",
+              "QSU    UR",
+              "Q VVVVVUR",
+              "Q U    UR",
+              "QEDUUUUDR",
+              "Q       R"
+            ]
+          },
+          {
+            "right": 2,
+            "rows": [
+              " Q   R",
+              " QEEE",
+              " Q   R",
+              "QS   SR",
+              "Q     R",
+              "Q     R",
+              "QEEEEER",
+              "Q     R"
+            ]
+          },
+          {
+            "right": 3,
+            "rows": [
+              " Q R",
+              " QPR",
+              " Q R",
+              "QS SR",
+              "Q   R",
+              "Q   R",
+              "QEPER",
+              "Q   R"
+            ]
+          },
+          {
+            "right": 4,
+            "rows": [
+              " W",
+              " W",
+              " W",
+              "QSR",
+              "Q R",
+              "Q R",
+              "QER",
+              "Q R"
+            ]
+          },
+          {
+            "right": 5,
+            "out": 3,
+            "rows": [
+              "W",
+              "W",
+              "W",
+              "W",
+              "W"
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "rubble": 0
+  }
+}

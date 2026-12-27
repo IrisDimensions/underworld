@@ -38,16 +38,8 @@
       "block": "minecraft:white_stained_glass"
     },
     {
-      "role": "coat",
-      "block": "minecraft:polished_blackstone_bricks"
-    },
-    {
       "role": "armour",
       "block": "minecraft:polished_blackstone"
-    },
-    {
-      "role": "skin",
-      "block": "minecraft:bone_block[axis=y]"
     },
     {
       "role": "pillar",
@@ -59,6 +51,18 @@
       "forms": {
         "fence": "minecraft:diorite_wall"
       }
+    },
+    {
+      "role": "boards",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "gown",
+      "block": "minecraft:red_nether_bricks"
     }
   ],
   "parts": [
@@ -406,15 +410,24 @@
       "drawing": {
         "legend": [
           {
-            "symbol": "s",
+            "symbol": "#",
             "role": "steps",
             "form": "STAIRS"
+          },
+          {
+            "symbol": "%",
+            "role": "steps",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "&",
+            "role": "gown"
           }
         ],
         "layers": [
           {
             "rows": [
-              "sssssssssssssssss"
+              "###%####%%&###&&%"
             ]
           }
         ]
@@ -444,199 +457,16 @@
         "x": 12,
         "y": 1,
         "z": -6
-      }
-    },
-    {
-      "role": "floor",
-      "mode": "FILL",
-      "box": {
-        "width": 31,
-        "height": 2,
-        "depth": 16
-      },
-      "offset": {
-        "y": 1,
-        "z": -15
-      }
-    },
-    {
-      "offset": {
-        "y": 2,
-        "z": -7
-      },
-      "drawing": {
-        "legend": [
-          {
-            "symbol": "s",
-            "role": "steps",
-            "form": "STAIRS"
-          }
-        ],
-        "layers": [
-          {
-            "rows": [
-              "sssssssssssssssss"
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "role": "stone",
-      "box": {
-        "width": 7,
-        "height": 2,
-        "depth": 1
-      },
-      "offset": {
-        "x": -12,
-        "y": 1,
-        "z": -7
-      }
-    },
-    {
-      "role": "stone",
-      "box": {
-        "width": 7,
-        "height": 2,
-        "depth": 1
-      },
-      "offset": {
-        "x": 12,
-        "y": 1,
-        "z": -7
-      }
-    },
-    {
-      "role": "floor",
-      "mode": "FILL",
-      "box": {
-        "width": 31,
-        "height": 3,
-        "depth": 15
-      },
-      "offset": {
-        "y": 1,
-        "z": -16
-      }
-    },
-    {
-      "offset": {
-        "y": 3,
-        "z": -8
-      },
-      "drawing": {
-        "legend": [
-          {
-            "symbol": "s",
-            "role": "steps",
-            "form": "STAIRS"
-          }
-        ],
-        "layers": [
-          {
-            "rows": [
-              "sssssssssssssssss"
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "role": "stone",
-      "box": {
-        "width": 7,
-        "height": 3,
-        "depth": 1
-      },
-      "offset": {
-        "x": -12,
-        "y": 1,
-        "z": -8
-      }
-    },
-    {
-      "role": "stone",
-      "box": {
-        "width": 7,
-        "height": 3,
-        "depth": 1
-      },
-      "offset": {
-        "x": 12,
-        "y": 1,
-        "z": -8
-      }
-    },
-    {
-      "role": "floor",
-      "mode": "FILL",
-      "box": {
-        "width": 31,
-        "height": 4,
-        "depth": 14
-      },
-      "offset": {
-        "y": 1,
-        "z": -16
-      }
-    },
-    {
-      "offset": {
-        "y": 4,
-        "z": -9
-      },
-      "drawing": {
-        "legend": [
-          {
-            "symbol": "s",
-            "role": "steps",
-            "form": "STAIRS"
-          }
-        ],
-        "layers": [
-          {
-            "rows": [
-              "sssssssssssssssss"
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "role": "stone",
-      "box": {
-        "width": 7,
-        "height": 4,
-        "depth": 1
-      },
-      "offset": {
-        "x": -12,
-        "y": 1,
-        "z": -9
-      }
-    },
-    {
-      "role": "stone",
-      "box": {
-        "width": 7,
-        "height": 4,
-        "depth": 1
-      },
-      "offset": {
-        "x": 12,
-        "y": 1,
-        "z": -9
       }
     },
     {
       "object": {
         "place": [
-          "procedural/deep/ice-vault/frozen-king"
+          "procedural/deep/ice-vault/empty-throne"
         ]
       },
       "offset": {
-        "y": 4,
+        "y": 1,
         "z": -15
       }
     },
@@ -961,7 +791,7 @@
       },
       "offset": {
         "x": 12,
-        "y": 5,
+        "y": 2,
         "z": -12
       }
     },
@@ -969,7 +799,7 @@
       "blocks": [
         {
           "right": 12,
-          "up": 6,
+          "up": 3,
           "out": -12,
           "fixture": {
             "block": "minecraft:chest[facing=west]",
@@ -980,7 +810,7 @@
         },
         {
           "right": 12,
-          "up": 5,
+          "up": 2,
           "out": -12,
           "role": "stone"
         }
@@ -990,7 +820,7 @@
       "blocks": [
         {
           "right": 12,
-          "up": 8,
+          "up": 5,
           "out": -12,
           "fixture": {
             "block": "minecraft:soul_lantern"
@@ -1007,7 +837,7 @@
       },
       "offset": {
         "x": 12,
-        "y": 5,
+        "y": 2,
         "z": -18
       }
     },
@@ -1015,7 +845,7 @@
       "blocks": [
         {
           "right": 12,
-          "up": 6,
+          "up": 3,
           "out": -18,
           "fixture": {
             "block": "minecraft:chest[facing=west]",
@@ -1026,7 +856,7 @@
         },
         {
           "right": 12,
-          "up": 5,
+          "up": 2,
           "out": -18,
           "role": "stone"
         }
@@ -1036,7 +866,7 @@
       "blocks": [
         {
           "right": 12,
-          "up": 8,
+          "up": 5,
           "out": -18,
           "fixture": {
             "block": "minecraft:soul_lantern"
@@ -1369,317 +1199,264 @@
       ]
     },
     {
-      "blocks": [
-        {
-          "right": 13,
-          "up": 1,
-          "role": "coat"
-        },
-        {
-          "right": 13,
-          "up": 2,
-          "role": "coat"
-        },
-        {
-          "right": 13,
-          "up": 3,
-          "role": "armour"
-        },
-        {
-          "right": 13,
-          "up": 4,
-          "role": "armour"
-        },
-        {
-          "right": 13,
-          "up": 5,
-          "role": "skin"
-        },
-        {
-          "right": 13,
-          "up": 4,
-          "out": -1,
-          "role": "armour"
-        },
-        {
-          "right": 13,
-          "up": 4,
-          "out": 1,
-          "role": "armour"
-        },
-        {
-          "right": 13,
-          "up": 3,
-          "out": 1,
-          "role": "icicle"
-        },
-        {
-          "right": 12,
-          "up": 1,
-          "out": 1,
-          "fixture": {
-            "block": "minecraft:iron_bars"
+      "offset": {
+        "x": 13,
+        "y": 1
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "boards"
+          },
+          {
+            "symbol": "%",
+            "role": "icicle"
+          },
+          {
+            "symbol": "&",
+            "role": "frame"
+          },
+          {
+            "symbol": "@",
+            "role": "boards",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "=",
+            "role": "fence",
+            "form": "WALL"
+          },
+          {
+            "symbol": "+",
+            "role": "shard"
+          },
+          {
+            "symbol": "*",
+            "role": "frame",
+            "turn": 0
+          },
+          {
+            "symbol": "o",
+            "fixture": {
+              "block": "minecraft:red_carpet"
+            }
           }
-        },
-        {
-          "right": 12,
-          "up": 2,
-          "out": 1,
-          "fixture": {
-            "block": "minecraft:iron_bars"
+        ],
+        "layers": [
+          {
+            "rows": [
+              " #",
+              "%&",
+              " %"
+            ]
+          },
+          {
+            "rows": [
+              " @",
+              "=&",
+              " +"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "&"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "=",
+              "&"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "*",
+              "&"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "o"
+            ]
           }
-        },
-        {
-          "right": 12,
-          "up": 3,
-          "out": 1,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": 12,
-          "up": 4,
-          "out": 1,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": 12,
-          "up": 5,
-          "out": 1,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": 12,
-          "up": 6,
-          "out": 1,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": 12,
-          "up": 7,
-          "out": 1,
-          "role": "icicle"
-        }
-      ]
+        ]
+      }
     },
     {
-      "blocks": [
-        {
-          "right": 13,
-          "up": 1,
-          "out": 7,
-          "role": "coat"
-        },
-        {
-          "right": 13,
-          "up": 2,
-          "out": 7,
-          "role": "coat"
-        },
-        {
-          "right": 13,
-          "up": 3,
-          "out": 7,
-          "role": "armour"
-        },
-        {
-          "right": 13,
-          "up": 4,
-          "out": 7,
-          "role": "armour"
-        },
-        {
-          "right": 13,
-          "up": 5,
-          "out": 7,
-          "role": "skin"
-        },
-        {
-          "right": 13,
-          "up": 4,
-          "out": 6,
-          "role": "armour"
-        },
-        {
-          "right": 13,
-          "up": 4,
-          "out": 8,
-          "role": "armour"
-        },
-        {
-          "right": 13,
-          "up": 3,
-          "out": 8,
-          "role": "icicle"
-        },
-        {
-          "right": 12,
-          "up": 1,
-          "out": 8,
-          "fixture": {
-            "block": "minecraft:iron_bars"
+      "offset": {
+        "x": 13,
+        "y": 1,
+        "z": 8
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "boards"
+          },
+          {
+            "symbol": "%",
+            "role": "icicle"
+          },
+          {
+            "symbol": "&",
+            "role": "frame"
+          },
+          {
+            "symbol": "@",
+            "role": "boards",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "=",
+            "role": "fence",
+            "form": "WALL"
+          },
+          {
+            "symbol": "+",
+            "role": "frame",
+            "turn": 0
+          },
+          {
+            "symbol": "*",
+            "fixture": {
+              "block": "minecraft:red_carpet"
+            }
           }
-        },
-        {
-          "right": 12,
-          "up": 2,
-          "out": 8,
-          "fixture": {
-            "block": "minecraft:iron_bars"
+        ],
+        "layers": [
+          {
+            "rows": [
+              " #",
+              "%&",
+              " %"
+            ]
+          },
+          {
+            "right": 1,
+            "rows": [
+              "@",
+              "&",
+              "%"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "&"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "&",
+              "%",
+              "="
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "&",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "&"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "*"
+            ]
           }
-        },
-        {
-          "right": 12,
-          "up": 3,
-          "out": 8,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": 12,
-          "up": 4,
-          "out": 8,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": 12,
-          "up": 5,
-          "out": 8,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": 12,
-          "up": 6,
-          "out": 8,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": 12,
-          "up": 7,
-          "out": 8,
-          "role": "icicle"
-        }
-      ]
+        ]
+      }
     },
     {
-      "blocks": [
-        {
-          "right": 13,
-          "up": 1,
-          "out": 14,
-          "role": "coat"
-        },
-        {
-          "right": 13,
-          "up": 2,
-          "out": 14,
-          "role": "coat"
-        },
-        {
-          "right": 13,
-          "up": 3,
-          "out": 14,
-          "role": "armour"
-        },
-        {
-          "right": 13,
-          "up": 4,
-          "out": 14,
-          "role": "armour"
-        },
-        {
-          "right": 13,
-          "up": 5,
-          "out": 14,
-          "role": "skin"
-        },
-        {
-          "right": 13,
-          "up": 4,
-          "out": 13,
-          "role": "armour"
-        },
-        {
-          "right": 13,
-          "up": 4,
-          "out": 15,
-          "role": "armour"
-        },
-        {
-          "right": 13,
-          "up": 3,
-          "out": 15,
-          "role": "icicle"
-        },
-        {
-          "right": 12,
-          "up": 1,
-          "out": 15,
-          "fixture": {
-            "block": "minecraft:iron_bars"
+      "offset": {
+        "x": 13,
+        "y": 1,
+        "z": 15
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "gown"
+          },
+          {
+            "symbol": "%",
+            "role": "icicle"
+          },
+          {
+            "symbol": "&",
+            "role": "frame"
+          },
+          {
+            "symbol": "@",
+            "role": "frame",
+            "turn": 0
+          },
+          {
+            "symbol": "=",
+            "fixture": {
+              "block": "minecraft:red_carpet"
+            }
+          },
+          {
+            "symbol": "+",
+            "role": "shard"
           }
-        },
-        {
-          "right": 12,
-          "up": 2,
-          "out": 15,
-          "fixture": {
-            "block": "minecraft:iron_bars"
+        ],
+        "layers": [
+          {
+            "rows": [
+              " #",
+              "%&",
+              " %",
+              "@@"
+            ]
+          },
+          {
+            "rows": [
+              " =",
+              "=&",
+              " +"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "&"
+            ]
+          },
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "="
+            ]
           }
-        },
-        {
-          "right": 12,
-          "up": 3,
-          "out": 15,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": 12,
-          "up": 4,
-          "out": 15,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": 12,
-          "up": 5,
-          "out": 15,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": 12,
-          "up": 6,
-          "out": 15,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": 12,
-          "up": 7,
-          "out": 15,
-          "role": "icicle"
-        }
-      ]
+        ]
+      }
     },
     {
       "role": "inner",
@@ -2002,7 +1779,7 @@
       },
       "offset": {
         "x": -12,
-        "y": 5,
+        "y": 2,
         "z": -12
       }
     },
@@ -2010,7 +1787,7 @@
       "blocks": [
         {
           "right": -12,
-          "up": 6,
+          "up": 3,
           "out": -12,
           "fixture": {
             "block": "minecraft:chest[facing=east]",
@@ -2021,7 +1798,7 @@
         },
         {
           "right": -12,
-          "up": 5,
+          "up": 2,
           "out": -12,
           "role": "stone"
         }
@@ -2031,7 +1808,7 @@
       "blocks": [
         {
           "right": -12,
-          "up": 8,
+          "up": 5,
           "out": -12,
           "fixture": {
             "block": "minecraft:soul_lantern"
@@ -2048,7 +1825,7 @@
       },
       "offset": {
         "x": -12,
-        "y": 5,
+        "y": 2,
         "z": -18
       }
     },
@@ -2056,7 +1833,7 @@
       "blocks": [
         {
           "right": -12,
-          "up": 6,
+          "up": 3,
           "out": -18,
           "fixture": {
             "block": "minecraft:chest[facing=east]",
@@ -2067,7 +1844,7 @@
         },
         {
           "right": -12,
-          "up": 5,
+          "up": 2,
           "out": -18,
           "role": "stone"
         }
@@ -2077,7 +1854,7 @@
       "blocks": [
         {
           "right": -12,
-          "up": 8,
+          "up": 5,
           "out": -18,
           "fixture": {
             "block": "minecraft:soul_lantern"
@@ -2410,317 +2187,252 @@
       ]
     },
     {
-      "blocks": [
-        {
-          "right": -13,
-          "up": 1,
-          "role": "coat"
-        },
-        {
-          "right": -13,
-          "up": 2,
-          "role": "coat"
-        },
-        {
-          "right": -13,
-          "up": 3,
-          "role": "armour"
-        },
-        {
-          "right": -13,
-          "up": 4,
-          "role": "armour"
-        },
-        {
-          "right": -13,
-          "up": 5,
-          "role": "skin"
-        },
-        {
-          "right": -13,
-          "up": 4,
-          "out": -1,
-          "role": "armour"
-        },
-        {
-          "right": -13,
-          "up": 4,
-          "out": 1,
-          "role": "armour"
-        },
-        {
-          "right": -13,
-          "up": 3,
-          "out": 1,
-          "role": "icicle"
-        },
-        {
-          "right": -12,
-          "up": 1,
-          "out": 1,
-          "fixture": {
-            "block": "minecraft:iron_bars"
+      "offset": {
+        "x": -12,
+        "y": 1
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "boards"
+          },
+          {
+            "symbol": "%",
+            "role": "frame"
+          },
+          {
+            "symbol": "&",
+            "role": "icicle"
+          },
+          {
+            "symbol": "@",
+            "role": "boards",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "=",
+            "role": "fence",
+            "form": "WALL"
+          },
+          {
+            "symbol": "+",
+            "role": "shard"
+          },
+          {
+            "symbol": "*",
+            "role": "frame",
+            "turn": 0
+          },
+          {
+            "symbol": "o",
+            "fixture": {
+              "block": "minecraft:red_carpet"
+            }
           }
-        },
-        {
-          "right": -12,
-          "up": 2,
-          "out": 1,
-          "fixture": {
-            "block": "minecraft:iron_bars"
+        ],
+        "layers": [
+          {
+            "rows": [
+              "#",
+              "%&",
+              "&"
+            ]
+          },
+          {
+            "rows": [
+              "@",
+              "%=",
+              "+"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "%"
+            ]
+          },
+          {
+            "rows": [
+              "=",
+              "%"
+            ]
+          },
+          {
+            "rows": [
+              "*",
+              "%"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "o"
+            ]
           }
-        },
-        {
-          "right": -12,
-          "up": 3,
-          "out": 1,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": -12,
-          "up": 4,
-          "out": 1,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": -12,
-          "up": 5,
-          "out": 1,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": -12,
-          "up": 6,
-          "out": 1,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": -12,
-          "up": 7,
-          "out": 1,
-          "role": "icicle"
-        }
-      ]
+        ]
+      }
     },
     {
-      "blocks": [
-        {
-          "right": -13,
-          "up": 1,
-          "out": 7,
-          "role": "coat"
-        },
-        {
-          "right": -13,
-          "up": 2,
-          "out": 7,
-          "role": "coat"
-        },
-        {
-          "right": -13,
-          "up": 3,
-          "out": 7,
-          "role": "armour"
-        },
-        {
-          "right": -13,
-          "up": 4,
-          "out": 7,
-          "role": "armour"
-        },
-        {
-          "right": -13,
-          "up": 5,
-          "out": 7,
-          "role": "skin"
-        },
-        {
-          "right": -13,
-          "up": 4,
-          "out": 6,
-          "role": "armour"
-        },
-        {
-          "right": -13,
-          "up": 4,
-          "out": 8,
-          "role": "armour"
-        },
-        {
-          "right": -13,
-          "up": 3,
-          "out": 8,
-          "role": "icicle"
-        },
-        {
-          "right": -12,
-          "up": 1,
-          "out": 8,
-          "fixture": {
-            "block": "minecraft:iron_bars"
+      "offset": {
+        "x": -12,
+        "y": 1,
+        "z": 8
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "boards"
+          },
+          {
+            "symbol": "%",
+            "role": "frame"
+          },
+          {
+            "symbol": "&",
+            "role": "icicle"
+          },
+          {
+            "symbol": "@",
+            "role": "boards",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "=",
+            "role": "fence",
+            "form": "WALL"
+          },
+          {
+            "symbol": "+",
+            "role": "frame",
+            "turn": 0
+          },
+          {
+            "symbol": "*",
+            "fixture": {
+              "block": "minecraft:red_carpet"
+            }
           }
-        },
-        {
-          "right": -12,
-          "up": 2,
-          "out": 8,
-          "fixture": {
-            "block": "minecraft:iron_bars"
+        ],
+        "layers": [
+          {
+            "rows": [
+              "#",
+              "%&",
+              "&"
+            ]
+          },
+          {
+            "rows": [
+              "@",
+              "%",
+              "&"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "%"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "%",
+              "&",
+              "="
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "%",
+              "+",
+              "+"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "%"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "*"
+            ]
           }
-        },
-        {
-          "right": -12,
-          "up": 3,
-          "out": 8,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": -12,
-          "up": 4,
-          "out": 8,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": -12,
-          "up": 5,
-          "out": 8,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": -12,
-          "up": 6,
-          "out": 8,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": -12,
-          "up": 7,
-          "out": 8,
-          "role": "icicle"
-        }
-      ]
+        ]
+      }
     },
     {
-      "blocks": [
-        {
-          "right": -13,
-          "up": 1,
-          "out": 14,
-          "role": "coat"
-        },
-        {
-          "right": -13,
-          "up": 2,
-          "out": 14,
-          "role": "coat"
-        },
-        {
-          "right": -13,
-          "up": 3,
-          "out": 14,
-          "role": "armour"
-        },
-        {
-          "right": -13,
-          "up": 4,
-          "out": 14,
-          "role": "armour"
-        },
-        {
-          "right": -13,
-          "up": 5,
-          "out": 14,
-          "role": "skin"
-        },
-        {
-          "right": -13,
-          "up": 4,
-          "out": 13,
-          "role": "armour"
-        },
-        {
-          "right": -13,
-          "up": 4,
-          "out": 15,
-          "role": "armour"
-        },
-        {
-          "right": -13,
-          "up": 3,
-          "out": 15,
-          "role": "icicle"
-        },
-        {
-          "right": -12,
-          "up": 1,
-          "out": 15,
-          "fixture": {
-            "block": "minecraft:iron_bars"
+      "offset": {
+        "x": -12,
+        "y": 1,
+        "z": 15
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "gown"
+          },
+          {
+            "symbol": "%",
+            "role": "frame"
+          },
+          {
+            "symbol": "&",
+            "role": "icicle"
+          },
+          {
+            "symbol": "@",
+            "role": "frame",
+            "turn": 0
+          },
+          {
+            "symbol": "=",
+            "fixture": {
+              "block": "minecraft:red_carpet"
+            }
+          },
+          {
+            "symbol": "+",
+            "role": "shard"
           }
-        },
-        {
-          "right": -12,
-          "up": 2,
-          "out": 15,
-          "fixture": {
-            "block": "minecraft:iron_bars"
+        ],
+        "layers": [
+          {
+            "rows": [
+              "#",
+              "%&",
+              "&",
+              "@@"
+            ]
+          },
+          {
+            "rows": [
+              "=",
+              "%=",
+              "+"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "%"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "="
+            ]
           }
-        },
-        {
-          "right": -12,
-          "up": 3,
-          "out": 15,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": -12,
-          "up": 4,
-          "out": 15,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": -12,
-          "up": 5,
-          "out": 15,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": -12,
-          "up": 6,
-          "out": 15,
-          "fixture": {
-            "block": "minecraft:iron_bars"
-          }
-        },
-        {
-          "right": -12,
-          "up": 7,
-          "out": 15,
-          "role": "icicle"
-        }
-      ]
+        ]
+      }
     },
     {
       "cluster": {
@@ -2754,7 +2466,7 @@
     {
       "blocks": [
         {
-          "up": 5,
+          "up": 2,
           "out": -8,
           "fixture": {
             "block": "minecraft:spawner",
@@ -3676,11 +3388,8 @@
       "icicle",
       "shard",
       "clear",
-      "coat",
       "armour",
-      "skin",
-      "glow",
-      "foundation"
+      "glow"
     ]
   }
 }

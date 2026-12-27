@@ -1,0 +1,57 @@
+{
+  "role": "rock",
+  "palette": {
+    "style": {
+      "style": "SIMPLEX"
+    },
+    "zoom": 0.16,
+    "palette": [
+      {
+        "block": "minecraft:soul_soil",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:basalt",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:blackstone",
+        "weight": 2
+      }
+    ]
+  },
+  "rules": [
+    {
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.25,
+        "palette": [
+          {
+            "block": "minecraft:soul_sand"
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 2
+          }
+        ]
+      },
+      "face": "UP",
+      "chance": 0.4,
+      "pattern": "PATCHES",
+      "scale": 6
+    },
+    {
+      "block": "minecraft:blackstone",
+      "face": "DOWN",
+      "chance": 0.65
+    },
+    {
+      "block": "minecraft:basalt",
+      "chance": 0.14,
+      "pattern": "PATCHES",
+      "scale": 4
+    }
+  ]
+}

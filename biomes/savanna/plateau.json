@@ -101,7 +101,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.35,
+      "chance": 0.411,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.0
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -136,8 +141,8 @@
         "generated/well/savanna-well"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 38,
-      "separation": 16,
+      "spacing": 64,
+      "separation": 28,
       "salt": 7323
     }
   ],
@@ -192,15 +197,6 @@
           "procedural/undergrowth/hot/agave"
         ],
         "chance": 0.08
-      },
-      {
-        "place": [
-          "procedural/remains/prospector-camp"
-        ],
-        "chance": 0.003,
-        "slopeCondition": {
-          "maximumSlope": 1
-        }
       }
     ]
   }

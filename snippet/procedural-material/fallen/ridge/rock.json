@@ -1,0 +1,56 @@
+{
+  "role": "rock",
+  "palette": {
+    "style": {
+      "style": "SIMPLEX"
+    },
+    "zoom": 0.16,
+    "palette": [
+      {
+        "block": "minecraft:blackstone",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:basalt",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:tuff"
+      }
+    ]
+  },
+  "rules": [
+    {
+      "block": "minecraft:crimson_nylium",
+      "face": "UP",
+      "chance": 0.36,
+      "pattern": "PATCHES",
+      "scale": 6
+    },
+    {
+      "palette": {
+        "style": {
+          "style": "SIMPLEX"
+        },
+        "zoom": 0.25,
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:deepslate"
+          }
+        ]
+      },
+      "face": "DOWN",
+      "chance": 0.65
+    },
+    {
+      "block": "minecraft:deepslate",
+      "chance": 0.14,
+      "pattern": "PATCHES",
+      "scale": 4
+    }
+  ]
+}

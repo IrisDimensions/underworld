@@ -56,7 +56,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.42,
+      "chance": 0.453,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.1
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -94,8 +99,8 @@
         "generated/well/savanna-well"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 38,
-      "separation": 16,
+      "spacing": 64,
+      "separation": 28,
       "salt": 7323
     }
   ],
@@ -134,12 +139,6 @@
           "procedural/undergrowth/savanna/thorn-parasol"
         ],
         "chance": 0.1
-      },
-      {
-        "place": [
-          "procedural/remains/overgrown-bones"
-        ],
-        "chance": 0.005
       }
     ]
   }

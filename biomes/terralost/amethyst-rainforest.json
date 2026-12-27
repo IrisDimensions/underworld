@@ -87,7 +87,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.3,
+      "chance": 0.391,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.9
+      },
+      "patchFill": 0.45,
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -95,17 +100,13 @@
         {
           "block": "minecraft:crimson_roots"
         }
-      ],
-      "variance": {
-        "style": "SIMPLEX",
-        "zoom": 0.5
-      }
+      ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.234,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.4
+        "style": "SIMPLEX",
+        "zoom": 0.65
       },
       "palette": [
         {
@@ -114,11 +115,12 @@
       ]
     },
     {
-      "chance": 0.04,
+      "chance": 0.219,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.3
+        "style": "SIMPLEX",
+        "zoom": 0.8
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:wither_rose"
@@ -126,10 +128,10 @@
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.197,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.4
+        "style": "SIMPLEX",
+        "zoom": 0.7
       },
       "palette": [
         {

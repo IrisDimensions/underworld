@@ -1,4 +1,40 @@
 {
+  "structures": [
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/northern-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 87,
+      "separation": 37,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/northern-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/stone-circle/northern-stone-circle",
+        "generated/henge/northern-henge",
+        "generated/graveyard/northern-graveyard",
+        "generated/temple/mountain-temple",
+        "generated/camp/plains-camp"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 42,
+      "separation": 18,
+      "salt": 7301
+    }
+  ],
   "entitySpawners": [
     "nether/surface/soul-sand-valley",
     "nether/cave"
@@ -94,7 +130,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.1,
+      "chance": 0.252,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -102,7 +143,7 @@
       ]
     },
     {
-      "chance": 0.06,
+      "chance": 0.033,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
@@ -110,11 +151,12 @@
       ]
     },
     {
-      "chance": 0.34,
+      "chance": 0.281,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.45
+        "zoom": 1.0
       },
+      "patchFill": 0.2,
       "forceBlock": {
         "block": "minecraft:warped_nylium"
       },
@@ -122,15 +164,11 @@
         {
           "block": "minecraft:nether_sprouts",
           "weight": 3
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.015,
+      "chance": 0.01,
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
@@ -138,7 +176,7 @@
       ]
     },
     {
-      "chance": 0.01,
+      "chance": 0.0071,
       "whitelist": [
         {
           "block": "minecraft:soul_soil"
@@ -181,8 +219,8 @@
         "place": [
           "procedural/trees/tundra/coast-redwood"
         ],
-        "chance": 0.24,
-        "separation": 24,
+        "chance": 0.4,
+        "separation": 17,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -214,8 +252,8 @@
         "place": [
           "procedural/trees/tundra/redwood-ring"
         ],
-        "chance": 0.09,
-        "separation": 44,
+        "chance": 0.1,
+        "separation": 36,
         "rotation": {
           "enabled": true,
           "yAxis": {

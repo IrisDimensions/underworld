@@ -105,11 +105,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.24,
+      "chance": 0.238,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.8
+        "zoom": 1.2
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -120,10 +121,10 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.233,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.3
+        "style": "SIMPLEX",
+        "zoom": 0.75
       },
       "palette": [
         {
@@ -132,11 +133,12 @@
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.196,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.5
+        "style": "SIMPLEX",
+        "zoom": 0.7
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:wither_rose"
@@ -172,8 +174,8 @@
         "generated/mine/plains-mine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 40,
-      "separation": 16,
+      "spacing": 67,
+      "separation": 29,
       "salt": 7307
     }
   ],
@@ -231,8 +233,8 @@
         "place": [
           "procedural/undergrowth/mountain/heath-cushions"
         ],
-        "chance": 0.5,
-        "density": 1,
+        "chance": 0.55,
+        "density": 2,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -247,8 +249,7 @@
         "place": [
           "procedural/undergrowth/mountain/gorse"
         ],
-        "chance": 0.3,
-        "density": 1,
+        "chance": 0.51,
         "rotation": {
           "enabled": true,
           "yAxis": {

@@ -10,15 +10,15 @@
         "zoom": 0.16,
         "palette": [
           {
-            "block": "minecraft:soul_soil",
+            "block": "minecraft:packed_mud",
             "weight": 5
           },
           {
-            "block": "minecraft:blackstone",
+            "block": "minecraft:soul_soil",
             "weight": 2
           },
           {
-            "block": "minecraft:basalt"
+            "block": "minecraft:dripstone_block"
           }
         ]
       }
@@ -36,11 +36,11 @@
         "zoom": 2,
         "palette": [
           {
-            "block": "minecraft:soul_soil",
+            "block": "minecraft:packed_mud",
             "weight": 3
           },
           {
-            "block": "minecraft:blackstone",
+            "block": "minecraft:soul_soil",
             "weight": 2
           }
         ]
@@ -55,28 +55,28 @@
         "zoom": 0.16,
         "palette": [
           {
-            "block": "minecraft:soul_soil",
+            "block": "minecraft:packed_mud",
             "weight": 3
           },
           {
-            "block": "minecraft:gravel"
+            "block": "minecraft:dripstone_block"
           }
         ]
       }
     },
     {
       "role": "crystal",
-      "block": "minecraft:brown_stained_glass",
+      "block": "minecraft:dripstone_block",
       "rules": [
         {
-          "block": "minecraft:soul_soil",
+          "block": "minecraft:brown_terracotta",
           "along": {
             "from": 0,
             "to": 0.5
           }
         },
         {
-          "block": "minecraft:soul_soil",
+          "block": "minecraft:brown_terracotta",
           "along": {
             "from": 0.5,
             "to": 0.64
@@ -89,7 +89,7 @@
     },
     {
       "role": "shell",
-      "block": "minecraft:blackstone"
+      "block": "minecraft:soul_soil"
     }
   ]
 }

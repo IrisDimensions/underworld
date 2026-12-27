@@ -45,7 +45,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.42,
+      "chance": 0.415,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.1
+      },
+      "patchFill": 0.45,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -53,11 +58,12 @@
       ]
     },
     {
-      "chance": 0.3,
+      "chance": 0.253,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 1.0
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:crimson_roots",
@@ -65,15 +71,16 @@
         },
         {
           "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.15,
+      "chance": 0.266,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.9
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -81,7 +88,7 @@
       ]
     },
     {
-      "chance": 0.04,
+      "chance": 0.0178,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
@@ -89,7 +96,7 @@
       ]
     },
     {
-      "chance": 0.008,
+      "chance": 0.0042,
       "palette": [
         {
           "block": "minecraft:crimson_fungus"

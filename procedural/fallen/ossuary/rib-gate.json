@@ -1,0 +1,29 @@
+{
+  "variants": 8,
+  "seed": 6607,
+  "params": [
+    {
+      "name": "size",
+      "value": [9, 13]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/pale/bone"
+  ],
+  "parts": [
+    "snippet/procedural-part/fallen/bones/rib-gate"
+  ],
+  "joined": true,
+  "leafDecay": false,
+  "decorations": [
+    {
+      "on": [
+        "bone"
+      ],
+      "at": "BELOW",
+      "block": "minecraft:weeping_vines",
+      "chance": 0.04,
+      "length": [1, 4]
+    }
+  ]
+}

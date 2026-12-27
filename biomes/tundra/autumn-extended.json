@@ -1,4 +1,51 @@
 {
+  "structures": [
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/northern-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 87,
+      "separation": 37,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/northern-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/stone-circle/northern-stone-circle",
+        "generated/henge/northern-henge",
+        "generated/graveyard/northern-graveyard",
+        "generated/temple/mountain-temple",
+        "generated/camp/plains-camp"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 42,
+      "separation": 18,
+      "salt": 7301
+    },
+    {
+      "placementId": "generated-dungeons",
+      "structures": [
+        "generated/dungeon/stone-dungeon",
+        "generated/dungeon/dwarven-hall"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 141,
+      "separation": 61,
+      "salt": 7310
+    }
+  ],
   "entitySpawners": [
     "nether/surface/soul-sand-valley",
     "nether/cave"
@@ -56,7 +103,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.18,
+      "chance": 0.291,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.15
+      },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
@@ -64,7 +116,12 @@
       ]
     },
     {
-      "chance": 0.07,
+      "chance": 0.203,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
@@ -72,7 +129,12 @@
       ]
     },
     {
-      "chance": 0.1,
+      "chance": 0.226,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -80,11 +142,12 @@
       ]
     },
     {
-      "chance": 0.2,
+      "chance": 0.191,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.45
+        "zoom": 1.25
       },
+      "patchFill": 0.2,
       "forceBlock": {
         "block": "minecraft:crimson_nylium"
       },
@@ -95,15 +158,11 @@
         },
         {
           "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.004,
+      "chance": 0.001,
       "whitelist": [
         {
           "block": "minecraft:soul_soil"

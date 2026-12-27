@@ -123,21 +123,17 @@
           "procedural/rocks/woodland/fieldstones"
         ],
         "chance": 0.04
-      },
-      {
-        "place": [
-          "procedural/remains/broken-cart"
-        ],
-        "chance": 0.003,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.4,
+      "chance": 0.435,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.0
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -164,11 +160,10 @@
       ]
     },
     {
-      "chance": 0.08,
+      "chance": 0.243,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55,
-        "exponent": 2
+        "zoom": 0.65
       },
       "whitelist": [
         {
@@ -184,9 +179,6 @@
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:air"
         }
       ]
     },

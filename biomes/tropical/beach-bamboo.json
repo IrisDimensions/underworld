@@ -62,18 +62,15 @@
       ]
     },
     {
-      "chance": 0.25,
+      "chance": 0.181,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.65
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:polished_blackstone_button[face=floor]"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 8
         }
       ]
     },
@@ -127,8 +124,8 @@
         "generated/buried-cache/warm-shore-cache"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 20,
-      "separation": 8,
+      "spacing": 28,
+      "separation": 12,
       "salt": 7325,
       "allowWater": true
     },
@@ -140,10 +137,9 @@
         "generated/shipwreck/stranded-cog"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 20,
-      "separation": 8,
-      "salt": 7341,
-      "allowWater": true
+      "spacing": 28,
+      "separation": 12,
+      "salt": 7341
     }
   ],
   "proceduralObjects": {

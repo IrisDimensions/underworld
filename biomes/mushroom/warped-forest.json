@@ -69,11 +69,12 @@
   "decorators": [
     "snippet/decorator/warped/blackstone-warped-buttons-c0-009",
     {
-      "chance": 0.05,
+      "chance": 0.231,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.5
+        "style": "SIMPLEX",
+        "zoom": 0.7
       },
+      "patchFill": 0.25,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -81,7 +82,12 @@
       ]
     },
     {
-      "chance": 0.11,
+      "chance": 0.28,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.05
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -89,11 +95,12 @@
       ]
     },
     {
-      "chance": 0.1,
+      "chance": 0.236,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.5
+        "zoom": 1.15
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -101,7 +108,7 @@
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.0103,
       "palette": [
         {
           "block": "minecraft:twisting_vines_plant"

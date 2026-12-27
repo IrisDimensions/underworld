@@ -1,4 +1,42 @@
 {
+  "structures": [
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/plains-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 87,
+      "separation": 37,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/plains-town",
+        "generated/town/grand-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/stone-circle/plains-stone-circle",
+        "generated/henge/plains-henge",
+        "generated/graveyard/plains-graveyard",
+        "generated/temple/plains-temple",
+        "generated/camp/plains-camp",
+        "generated/hamlet/abandoned-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 42,
+      "separation": 18,
+      "salt": 7301
+    }
+  ],
   "entitySpawners": [
     "nether/surface/nether-wastes",
     "nether/cave"
@@ -93,21 +131,17 @@
           "procedural/undergrowth/temperate/mossy-log"
         ],
         "chance": 0.1
-      },
-      {
-        "place": [
-          "procedural/remains/woodland-lean-to"
-        ],
-        "chance": 0.004,
-        "slopeCondition": {
-          "maximumSlope": 1
-        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.4,
+      "chance": 0.436,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"

@@ -125,32 +125,17 @@
             "interval": 90
           }
         }
-      },
-      {
-        "place": [
-          "procedural/remains/old-grave"
-        ],
-        "chance": 0.003,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "slopeCondition": {
-          "minimumSlope": 0,
-          "maximumSlope": 2
-        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.2,
+      "chance": 0.336,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.25
+      },
+      "patchFill": 0.35,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -161,11 +146,12 @@
       ]
     },
     {
-      "chance": 0.07,
+      "chance": 0.227,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.5
+        "zoom": 0.95
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
@@ -173,10 +159,10 @@
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.208,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.4
+        "style": "SIMPLEX",
+        "zoom": 0.7
       },
       "palette": [
         {
@@ -185,7 +171,12 @@
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.204,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.8
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:brown_mushroom"
@@ -193,7 +184,7 @@
       ]
     },
     {
-      "chance": 0.01,
+      "chance": 0.0051,
       "palette": [
         {
           "block": "minecraft:dead_brain_coral",
@@ -215,8 +206,8 @@
         "generated/bog-hut/bog-hut"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 36,
-      "separation": 15,
+      "spacing": 52,
+      "separation": 22,
       "salt": 7322,
       "allowWater": true
     }

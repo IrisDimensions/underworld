@@ -1,0 +1,277 @@
+{
+  "name": "Underworld Drowning Mire",
+  "color": "#6B5240",
+  "rarity": 2,
+  "derivative": "minecraft:soul_sand_valley",
+  "vanillaDerivative": "minecraft:soul_sand_valley",
+  "customDerivitives": [
+    {
+      "id": "underworld_fallen_drowning_mire",
+      "temperature": 2,
+      "humidity": 0,
+      "downfallType": "none",
+      "skyColor": "#160F0B",
+      "fogColor": "#33261E",
+      "waterColor": "#B0541C",
+      "waterFogColor": "#4C1E0E",
+      "grassColor": "#6B5240",
+      "foliageColor": "#745A46",
+      "ambientParticle": {
+        "particle": "minecraft:soul",
+        "rarity": 90
+      }
+    }
+  ],
+  "generators": [
+    {
+      "generator": "marsh",
+      "min": -5,
+      "max": 6
+    }
+  ],
+  "hydrologyPolicy": {
+    "rainfall": 2,
+    "pondDensity": 5,
+    "climateZones": false
+  },
+  "wall": {
+    "style": {
+      "style": "SIMPLEX"
+    },
+    "zoom": 0.8,
+    "palette": [
+      {
+        "block": "minecraft:soul_soil",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:basalt",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:blackstone",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:soul_sand",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:soul_soil",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:blackstone"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ]
+    },
+    {
+      "minHeight": 5,
+      "maxHeight": 12,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:soul_soil",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:basalt",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:blackstone",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/fallen/shore/fingertips"
+        ],
+        "chance": 0.02,
+        "separation": 80,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/swamp/shore-alder"
+        ],
+        "chance": 0.5,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/swamp/reed-bed"
+        ],
+        "chance": 0.7,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bramble-thicket"
+        ],
+        "chance": 0.06,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/fallen/bones/rib-hall",
+          "procedural/fallen/bones/rib-gate",
+          "procedural/fallen/bones/spine-ridge"
+        ],
+        "chance": 0.05,
+        "separation": 112,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM",
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        },
+        "requireSurfaceSupport": false
+      },
+      {
+        "place": [
+          "procedural/fallen/bones/lone-rib",
+          "procedural/fallen/bones/finger-bones"
+        ],
+        "chance": 0.03,
+        "separation": 72,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "chance": 0.012,
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts"
+        }
+      ]
+    }
+  ],
+  "entitySpawners": [
+    "nether/surface/soul-sand-valley",
+    "nether/cave"
+  ],
+  "effects": [
+    {
+      "interval": 24000,
+      "sound": "minecraft:ambient.soul_sand_valley.mood",
+      "soundDistance": 8,
+      "volume": 3,
+      "minPitch": 0.3,
+      "maxPitch": 0.5,
+      "chance": 5
+    },
+    {
+      "particleEffect": "minecraft:ash",
+      "interval": 420,
+      "particleOffset": 3,
+      "particleAltX": 0.01,
+      "particleAltY": -0.012,
+      "particleAltZ": 0.01,
+      "chance": 2,
+      "particleCount": 0
+    }
+  ],
+  "structures": [
+    {
+      "structures": [
+        "generated/fallen/sinking-hand"
+      ],
+      "placementId": "generated-fallen-hands",
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 22,
+      "separation": 11,
+      "salt": 7421,
+      "allowWater": true,
+      "underwater": true
+    }
+  ]
+}

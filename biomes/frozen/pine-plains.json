@@ -78,7 +78,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.12,
+      "chance": 0.273,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.1
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -86,7 +91,7 @@
       ]
     },
     {
-      "chance": 0.06,
+      "chance": 0.032,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
@@ -94,7 +99,7 @@
       ]
     },
     {
-      "chance": 0.004,
+      "chance": 0.0026,
       "whitelist": [
         {
           "block": "minecraft:soul_soil"
@@ -142,15 +147,6 @@
         ],
         "chance": 0.1,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/remains/snowed-grave"
-        ],
-        "chance": 0.002,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
       }
     ]
   }

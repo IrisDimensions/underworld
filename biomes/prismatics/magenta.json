@@ -16,92 +16,138 @@
     }
   ],
   "wall": {
+    "zoom": 1,
     "style": {
-      "style": "MARBLE",
-      "zoom": 0.6
+      "style": "SIMPLEX",
+      "zoom": 0.6,
+      "octaves": 2,
+      "fracture": {
+        "style": "STATIC",
+        "multiplier": 2
+      }
     },
     "palette": [
       {
-        "block": "minecraft:nether_wart_block"
+        "block": "minecraft:amethyst_block"
       },
       {
-        "block": "minecraft:stripped_crimson_hyphae"
+        "block": "minecraft:magenta_terracotta",
+        "weight": 6
       },
       {
-        "block": "minecraft:magenta_terracotta"
+        "block": "minecraft:purple_terracotta",
+        "weight": 2
       },
       {
-        "block": "minecraft:magenta_stained_glass"
+        "block": "minecraft:magenta_terracotta",
+        "weight": 2
       }
     ]
   },
   "layers": [
     {
-      "minHeight": 2,
-      "maxHeight": 4,
-      "palette": [
-        {
-          "block": "minecraft:nether_wart_block"
-        }
-      ]
-    },
-    {
       "minHeight": 1,
       "maxHeight": 1,
-      "palette": [
-        {
-          "block": "minecraft:magenta_stained_glass"
-        }
-      ]
-    },
-    {
-      "minHeight": 2,
-      "maxHeight": 4,
+      "zoom": 1,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.6,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
       },
       "palette": [
         {
           "block": "minecraft:nether_wart_block"
         },
         {
-          "block": "minecraft:stripped_crimson_hyphae"
+          "block": "minecraft:magenta_terracotta",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:grass_block",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:magenta_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:purple_terracotta"
+        }
+      ]
+    },
+    {
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
+      "palette": [
+        {
+          "block": "minecraft:magenta_terracotta",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:purple_terracotta"
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 2,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:magenta_glazed_terracotta",
-          "data": {
-            "facing": "north"
-          }
+          "block": "minecraft:purple_terracotta"
+        },
+        {
+          "block": "minecraft:nether_wart_block"
         }
       ]
     },
     {
-      "minHeight": 1,
-      "maxHeight": 3,
-      "palette": [
-        {
-          "block": "minecraft:magenta_terracotta"
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
         }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 2,
+      },
       "palette": [
         {
-          "block": "minecraft:magenta_stained_glass"
+          "block": "minecraft:magenta_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:pink_terracotta"
         }
       ]
     }
   ],
-  "lockLayers": true,
   "customDerivitives": [
     {
       "id": "underworld_prismatics_magenta_009af8c0",
@@ -112,8 +158,8 @@
       "fogColor": "#663660",
       "waterColor": "#B93F0D",
       "waterFogColor": "#501C13",
-      "grassColor": "#635550",
-      "foliageColor": "#655B58",
+      "grassColor": "#FF44DE",
+      "foliageColor": "#EC84DE",
       "ambientParticle": {
         "particle": "minecraft:ash",
         "rarity": 45
@@ -122,14 +168,35 @@
   ],
   "decorators": [
     {
-      "chance": 0.05,
-      "style": {
-        "style": "VASCULAR",
-        "zoom": 0.4
+      "chance": 0.2,
+      "variance": {
+        "style": "SIMPLEX",
+        "zoom": 2.2,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 30
+        }
       },
+      "whitelist": [
+        {
+          "block": "minecraft:grass_block"
+        }
+      ],
       "palette": [
         {
-          "block": "minecraft:magenta_carpet"
+          "block": "minecraft:short_grass",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:air",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:fern"
+        },
+        {
+          "block": "minecraft:air"
         }
       ]
     },
@@ -138,32 +205,6 @@
       "palette": [
         {
           "block": "minecraft:red_mushroom"
-        }
-      ]
-    },
-    {
-      "chance": 0.004,
-      "palette": [
-        {
-          "block": "minecraft:magenta_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:magenta_candle",
-          "data": {
-            "candles": 2,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:magenta_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
         }
       ]
     },

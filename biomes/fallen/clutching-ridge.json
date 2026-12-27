@@ -1,0 +1,373 @@
+{
+  "name": "Underworld Clutching Ridges",
+  "color": "#8E8674",
+  "rarity": 1,
+  "derivative": "minecraft:soul_sand_valley",
+  "vanillaDerivative": "minecraft:soul_sand_valley",
+  "customDerivitives": [
+    {
+      "id": "underworld_fallen_clutching_ridge",
+      "temperature": 2,
+      "humidity": 0,
+      "downfallType": "none",
+      "skyColor": "#14110E",
+      "fogColor": "#4A4238",
+      "waterColor": "#B85A20",
+      "waterFogColor": "#4E2210",
+      "grassColor": "#8A8068",
+      "foliageColor": "#948A70",
+      "ambientParticle": {
+        "particle": "minecraft:white_ash",
+        "rarity": 30
+      }
+    }
+  ],
+  "generators": [
+    {
+      "generator": "ridges",
+      "min": 14,
+      "max": 132
+    }
+  ],
+  "hydrologyPolicy": {
+    "rainfall": 2.2,
+    "pondDensity": 2,
+    "wetness": {
+      "min": 0.6
+    }
+  },
+  "wall": {
+    "style": {
+      "style": "SIMPLEX"
+    },
+    "zoom": 0.8,
+    "palette": [
+      {
+        "block": "minecraft:tuff",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:basalt",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 2
+      }
+    ]
+  },
+  "layers": [
+    {
+      "slopeCondition": {
+        "minimumSlope": 0,
+        "maximumSlope": 3
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:soul_soil",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:soul_sand"
+        },
+        {
+          "block": "minecraft:tuff",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:basalt"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 3,
+      "slopeCondition": {
+        "minimumSlope": 0,
+        "maximumSlope": 3
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ]
+    },
+    {
+      "minHeight": 8,
+      "maxHeight": 22,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:tuff",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 2
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/fallen/ridge/lone-finger",
+          "procedural/fallen/ridge/knuckles"
+        ],
+        "chance": 0.012,
+        "separation": 72,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/fallen/trees/knuckle-pine"
+        ],
+        "chance": 0.3,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/mountain/young-hemlock"
+        ],
+        "chance": 0.24,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/mountain/nodding-hemlock"
+        ],
+        "chance": 0.12,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/vanilla/wind-bent-oak"
+        ],
+        "chance": 0.12,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/mountain/boulder-spruce"
+        ],
+        "chance": 0.08,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/fallen/trees/crooked-sapling"
+        ],
+        "chance": 0.1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/mountain/creeping-pine"
+        ],
+        "chance": 0.16,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bramble-thicket"
+        ],
+        "chance": 0.08,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/fallen/bones/lone-rib",
+          "procedural/fallen/bones/shoulder-blade",
+          "procedural/fallen/bones/long-bone"
+        ],
+        "chance": 0.008,
+        "separation": 96,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM",
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts"
+        }
+      ]
+    }
+  ],
+  "entitySpawners": [
+    "nether/surface/soul-sand-valley",
+    "nether/cave"
+  ],
+  "effects": [
+    {
+      "interval": 24000,
+      "sound": "minecraft:ambient.soul_sand_valley.mood",
+      "soundDistance": 8,
+      "volume": 3,
+      "minPitch": 0.3,
+      "maxPitch": 0.5,
+      "chance": 5
+    },
+    {
+      "particleEffect": "minecraft:ash",
+      "interval": 420,
+      "particleOffset": 3,
+      "particleAltX": 0.01,
+      "particleAltY": -0.012,
+      "particleAltZ": 0.01,
+      "chance": 2,
+      "particleCount": 0
+    }
+  ],
+  "structures": [
+    {
+      "structures": [
+        "generated/fallen/great-hand",
+        "generated/fallen/clawing-hand",
+        "generated/fallen/holding-hand"
+      ],
+      "placementId": "generated-fallen-hands",
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 22,
+      "separation": 11,
+      "salt": 7421,
+      "allowWater": true
+    }
+  ],
+  "terrain3D": {
+    "enabled": true,
+    "seed": 41213,
+    "amplitude": 28,
+    "horizontalScale": 140,
+    "verticalScale": 36,
+    "densityStyle": {
+      "style": "SIMPLEX"
+    },
+    "crackDepth": 3,
+    "crackWidth": 2.5,
+    "crackScale": 380,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0.9,
+    "slopeFade": 0.6,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  }
+}

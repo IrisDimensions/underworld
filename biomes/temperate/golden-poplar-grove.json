@@ -1,4 +1,55 @@
 {
+  "structures": [
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/plains-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 87,
+      "separation": 37,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/plains-town",
+        "generated/town/grand-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/stone-circle/plains-stone-circle",
+        "generated/henge/plains-henge",
+        "generated/graveyard/plains-graveyard",
+        "generated/temple/plains-temple",
+        "generated/camp/plains-camp",
+        "generated/hamlet/abandoned-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 42,
+      "separation": 18,
+      "salt": 7301
+    },
+    {
+      "placementId": "generated-dungeons",
+      "structures": [
+        "generated/dungeon/stone-dungeon",
+        "generated/dungeon/goblin-den",
+        "generated/dungeon/old-prison",
+        "generated/dungeon/spider-nest"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 141,
+      "separation": 61,
+      "salt": 7310
+    }
+  ],
   "name": "Crimson Spire Grove",
   "color": "#A04729",
   "rarity": 3,
@@ -346,7 +397,12 @@
   },
   "decorators": [
     {
-      "chance": 0.14,
+      "chance": 0.292,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.15
+      },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
@@ -359,7 +415,12 @@
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.189,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.8
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
@@ -372,7 +433,7 @@
       ]
     },
     {
-      "chance": 0.015,
+      "chance": 0.0049,
       "palette": [
         {
           "block": "minecraft:warped_fungus"

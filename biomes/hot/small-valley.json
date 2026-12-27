@@ -119,11 +119,12 @@
       ]
     },
     {
-      "chance": 0.35,
+      "chance": 0.294,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 1.15
       },
+      "patchFill": 0.2,
       "forceBlock": {
         "block": "minecraft:crimson_nylium"
       },
@@ -135,10 +136,6 @@
         {
           "block": "minecraft:crimson_fungus",
           "weight": 2
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
@@ -181,8 +178,8 @@
         "generated/temple/domed-shrine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 26,
-      "separation": 11,
+      "spacing": 42,
+      "separation": 18,
       "salt": 7301
     },
     {
@@ -192,8 +189,8 @@
         "generated/hamlet/domed-hamlet"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 56,
-      "separation": 24,
+      "spacing": 87,
+      "separation": 37,
       "salt": 7302
     },
     {
@@ -203,8 +200,8 @@
         "generated/town/domed-town"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 96,
-      "separation": 42,
+      "spacing": 240,
+      "separation": 103,
       "salt": 7303
     },
     {
@@ -214,8 +211,8 @@
         "generated/ruined-walled-town/ruined-desert-walled-town"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 90,
-      "separation": 40,
+      "spacing": 175,
+      "separation": 75,
       "salt": 7304
     },
     {
@@ -225,8 +222,8 @@
         "generated/ruined-fort/ruined-desert-fort"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 66,
-      "separation": 28,
+      "spacing": 140,
+      "separation": 60,
       "salt": 7305
     },
     {
@@ -237,8 +234,8 @@
         "generated/town/domed-town"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 68,
-      "separation": 30,
+      "spacing": 168,
+      "separation": 72,
       "salt": 7308
     },
     {
@@ -249,8 +246,8 @@
         "generated/monastery/desert-monastery"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 36,
-      "separation": 16,
+      "spacing": 70,
+      "separation": 30,
       "salt": 7312
     },
     {
@@ -259,8 +256,8 @@
         "generated/crypt/desert-crypt"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 64,
-      "separation": 28,
+      "spacing": 108,
+      "separation": 46,
       "salt": 7306
     },
     {
@@ -270,8 +267,8 @@
         "generated/dungeon/sunken-cistern"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 80,
-      "separation": 34,
+      "spacing": 141,
+      "separation": 61,
       "salt": 7310
     },
     {
@@ -280,21 +277,18 @@
         "generated/outpost/desert-outpost"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 44,
-      "separation": 18,
+      "spacing": 107,
+      "separation": 46,
       "salt": 7331
     },
     {
       "placementId": "generated-pyramids",
       "structures": [
-        "generated/pyramid/desert-pyramid",
-        "generated/pyramid/white-desert-pyramid",
-        "generated/pyramid/mud-desert-pyramid",
         "generated/pyramid/red-desert-pyramid"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 24,
-      "separation": 10,
+      "spacing": 55,
+      "separation": 24,
       "salt": 7332
     },
     {
@@ -303,8 +297,8 @@
         "generated/well/desert-well"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 38,
-      "separation": 16,
+      "spacing": 64,
+      "separation": 28,
       "salt": 7323
     }
   ],
@@ -370,46 +364,6 @@
             "max": 270,
             "interval": 90
           }
-        }
-      },
-      {
-        "place": [
-          "procedural/remains/desert-cache"
-        ],
-        "chance": 0.008,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "slopeCondition": {
-          "minimumSlope": 0,
-          "maximumSlope": 2
-        }
-      },
-      {
-        "place": [
-          "procedural/remains/prospector-camp"
-        ],
-        "chance": 0.003,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "slopeCondition": {
-          "minimumSlope": 0,
-          "maximumSlope": 1
         }
       }
     ]

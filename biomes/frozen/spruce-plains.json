@@ -78,7 +78,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.12,
+      "chance": 0.281,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -86,7 +91,12 @@
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.192,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.75
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -163,12 +173,6 @@
         ],
         "chance": 0.08,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/remains/snowed-cairn"
-        ],
-        "chance": 0.003
       }
     ]
   }

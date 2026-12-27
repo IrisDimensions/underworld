@@ -64,11 +64,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.4,
+      "chance": 0.35,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 1.0
       },
+      "patchFill": 0.35,
       "forceBlock": {
         "block": "minecraft:crimson_nylium"
       },
@@ -79,10 +80,6 @@
         },
         {
           "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },
@@ -137,8 +134,8 @@
         "generated/mine/jungle-mine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 40,
-      "separation": 16,
+      "spacing": 67,
+      "separation": 29,
       "salt": 7307
     }
   ],

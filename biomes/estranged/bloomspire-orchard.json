@@ -111,36 +111,17 @@
             "interval": 90
           }
         }
-      },
-      {
-        "place": [
-          "procedural/remains/blossom-rest"
-        ],
-        "chance": 0.003,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "slopeCondition": {
-          "minimumSlope": 0,
-          "maximumSlope": 1
-        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.3,
+      "chance": 0.301,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.7
+        "zoom": 0.95
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
@@ -148,7 +129,11 @@
       ]
     },
     {
-      "chance": 0.2,
+      "chance": 0.334,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.25
+      },
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -156,11 +141,12 @@
       ]
     },
     {
-      "chance": 0.06,
+      "chance": 0.242,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.4
+        "style": "SIMPLEX",
+        "zoom": 0.6
       },
+      "patchFill": 0.25,
       "palette": [
         {
           "block": "minecraft:crimson_fungus"

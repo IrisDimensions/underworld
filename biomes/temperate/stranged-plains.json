@@ -90,31 +90,17 @@
         "slopeCondition": {
           "maximumSlope": 2
         }
-      },
-      {
-        "place": [
-          "procedural/rocks/megalith/menhir"
-        ],
-        "chance": 0.004
-      },
-      {
-        "place": [
-          "procedural/remains/gibbet"
-        ],
-        "chance": 0.003,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.36,
+      "chance": 0.302,
       "style": {
-        "style": "NOWHERE",
-        "zoom": 0.2
+        "style": "SIMPLEX",
+        "zoom": 0.6
       },
+      "patchFill": 0.35,
       "forceBlock": {
         "block": "minecraft:soul_sand"
       },
@@ -128,7 +114,12 @@
       ]
     },
     {
-      "chance": 0.36,
+      "chance": 0.419,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"

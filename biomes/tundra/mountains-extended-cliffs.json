@@ -102,11 +102,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.26,
+      "chance": 0.209,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.35
+        "zoom": 1.0
       },
+      "patchFill": 0.2,
       "forceBlock": {
         "block": "minecraft:crimson_nylium"
       },
@@ -114,10 +115,6 @@
         {
           "block": "minecraft:crimson_roots",
           "weight": 2
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
@@ -180,8 +177,8 @@
         "generated/mine/deep-mine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 40,
-      "separation": 16,
+      "spacing": 67,
+      "separation": 29,
       "salt": 7307
     }
   ],

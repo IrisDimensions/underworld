@@ -48,7 +48,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.16,
+      "chance": 0.308,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "patchFill": 0.25,
       "palette": [
         {
           "block": "minecraft:nether_sprouts",
@@ -60,34 +65,28 @@
       ]
     },
     {
-      "chance": 0.3,
+      "chance": 0.231,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55
+        "zoom": 1.25
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:warped_roots"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.2,
+      "chance": 0.181,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.35
+        "zoom": 1.15
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },
@@ -129,8 +128,8 @@
         "generated/outpost/taiga-outpost"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 44,
-      "separation": 18,
+      "spacing": 107,
+      "separation": 46,
       "salt": 7331
     }
   ],
@@ -201,15 +200,6 @@
           "procedural/undergrowth/tundra/windthrown-spruce"
         ],
         "chance": 0.03
-      },
-      {
-        "place": [
-          "procedural/remains/old-grave"
-        ],
-        "chance": 0.003,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
       }
     ]
   }

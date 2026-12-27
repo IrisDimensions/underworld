@@ -80,7 +80,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.09,
+      "chance": 0.271,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -109,7 +114,7 @@
       ]
     },
     {
-      "chance": 0.003,
+      "chance": 0.0015,
       "palette": [
         {
           "block": "minecraft:bone_block"
@@ -126,8 +131,8 @@
         "generated/mine/northern-mine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 40,
-      "separation": 16,
+      "spacing": 67,
+      "separation": 29,
       "salt": 7307
     }
   ],
@@ -193,15 +198,6 @@
           "procedural/rocks/frost/crag"
         ],
         "chance": 0.008
-      },
-      {
-        "place": [
-          "procedural/remains/snowbound-camp"
-        ],
-        "chance": 0.004,
-        "slopeCondition": {
-          "maximumSlope": 1
-        }
       }
     ]
   }

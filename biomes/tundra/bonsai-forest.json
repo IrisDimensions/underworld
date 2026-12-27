@@ -63,24 +63,21 @@
   ],
   "decorators": [
     {
-      "chance": 0.42,
+      "chance": 0.364,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.45
+        "zoom": 1.15
       },
+      "patchFill": 0.4,
       "palette": [
         {
           "block": "minecraft:nether_sprouts",
           "weight": 5
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.012,
+      "chance": 0.0103,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -88,23 +85,21 @@
       ]
     },
     {
-      "chance": 0.27,
+      "chance": 0.239,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.35
+        "zoom": 0.95
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:warped_roots",
           "weight": 2
-        },
-        {
-          "block": "minecraft:air"
         }
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.026,
       "palette": [
         {
           "block": "minecraft:polished_blackstone_button",
@@ -211,15 +206,6 @@
         ],
         "chance": 0.25,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/remains/woodland-lean-to"
-        ],
-        "chance": 0.004,
-        "slopeCondition": {
-          "maximumSlope": 1
-        }
       }
     ]
   }

@@ -46,21 +46,18 @@
   ],
   "decorators": [
     {
-      "chance": 0.26,
+      "chance": 0.197,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.45
+        "zoom": 1.1
       },
+      "patchFill": 0.2,
       "forceBlock": {
         "block": "minecraft:crimson_nylium"
       },
       "palette": [
         {
           "block": "minecraft:crimson_roots"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
@@ -150,19 +147,13 @@
         "place": [
           "procedural/undergrowth/mountain/heath-cushions"
         ],
-        "chance": 0.2
+        "chance": 0.44
       },
       {
         "place": [
           "procedural/rocks/highland/tor"
         ],
         "chance": 0.008
-      },
-      {
-        "place": [
-          "procedural/rocks/megalith/menhir"
-        ],
-        "chance": 0.003
       }
     ]
   }

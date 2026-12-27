@@ -65,7 +65,7 @@
   ],
   "decorators": [
     {
-      "chance": 0.07,
+      "chance": 0.051,
       "stackMin": 2,
       "stackMax": 12,
       "palette": [
@@ -75,35 +75,43 @@
       ]
     },
     {
-      "chance": 0.12,
-      "palette": [
-        {
-          "block": "minecraft:nether_sprouts",
-          "weight": 3
-        },
-        {
-          "block": "minecraft:crimson_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.4,
+      "chance": 0.286,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 1.05
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:nether_sprouts",
           "weight": 3
         },
         {
-          "block": "minecraft:air"
+          "block": "minecraft:crimson_fungus"
         }
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.356,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "patchFill": 0.4,
+      "palette": [
+        {
+          "block": "minecraft:nether_sprouts",
+          "weight": 3
+        }
+      ]
+    },
+    {
+      "chance": 0.195,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
@@ -111,7 +119,7 @@
       ]
     },
     {
-      "chance": 0.06,
+      "chance": 0.043,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
@@ -143,20 +151,40 @@
         "generated/temple/pagoda-shrine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 26,
-      "separation": 11,
+      "spacing": 42,
+      "separation": 18,
       "salt": 7301
     },
     {
       "placementId": "generated-hamlets",
       "structures": [
-        "generated/hamlet/jungle-hamlet",
-        "generated/hamlet/pagoda-hamlet"
+        "generated/hamlet/pagoda-hamlet",
+        "generated/hamlet/jungle-hamlet"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 56,
-      "separation": 24,
+      "spacing": 87,
+      "separation": 37,
       "salt": 7302
+    },
+    {
+      "placementId": "generated-walled-towns",
+      "structures": [
+        "generated/town/pagoda-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 168,
+      "separation": 72,
+      "salt": 7308
+    },
+    {
+      "placementId": "generated-castles",
+      "structures": [
+        "generated/castle/pagoda-castle"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 135,
+      "separation": 58,
+      "salt": 7309
     }
   ],
   "proceduralObjects": {

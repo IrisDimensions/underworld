@@ -29,21 +29,18 @@
   ],
   "decorators": [
     {
-      "chance": 0.36,
+      "chance": 0.296,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55
+        "zoom": 1.15
       },
+      "patchFill": 0.2,
       "forceBlock": {
         "block": "minecraft:crimson_nylium"
       },
       "palette": [
         {
           "block": "minecraft:crimson_roots",
-          "weight": 3
-        },
-        {
-          "block": "minecraft:air",
           "weight": 3
         }
       ]
@@ -55,25 +52,11 @@
       "slopeCondition": {
         "maximumSlope": 3.3
       },
-      "variance": {
-        "style": "CELLULAR",
-        "zoom": 0.3,
-        "fracture": {
-          "style": "SIMPLEX",
-          "zoom": 0.2,
-          "multiplier": 10
-        }
-      },
       "style": {
         "style": "SIMPLEX",
-        "octaves": 3,
-        "zoom": 0.3,
-        "fracture": {
-          "style": "STATIC",
-          "multiplier": 8
-        }
+        "zoom": 0.7
       },
-      "chance": 0.2,
+      "chance": 0.236,
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
@@ -121,8 +104,8 @@
         "generated/mine/deep-mine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 40,
-      "separation": 16,
+      "spacing": 67,
+      "separation": 29,
       "salt": 7307
     }
   ],
@@ -164,25 +147,19 @@
         "place": [
           "procedural/undergrowth/mountain/gorse"
         ],
-        "chance": 0.25
+        "chance": 0.42
       },
       {
         "place": [
           "procedural/undergrowth/mountain/heath-cushions"
         ],
-        "chance": 0.25
+        "chance": 0.55
       },
       {
         "place": [
           "procedural/rocks/highland/balanced-rock"
         ],
         "chance": 0.012
-      },
-      {
-        "place": [
-          "procedural/rocks/megalith/stone-circle"
-        ],
-        "chance": 0.002
       }
     ]
   }

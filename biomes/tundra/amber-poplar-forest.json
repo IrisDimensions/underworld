@@ -1,4 +1,51 @@
 {
+  "structures": [
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/northern-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 87,
+      "separation": 37,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/northern-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/stone-circle/northern-stone-circle",
+        "generated/henge/northern-henge",
+        "generated/graveyard/northern-graveyard",
+        "generated/temple/mountain-temple",
+        "generated/camp/plains-camp"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 42,
+      "separation": 18,
+      "salt": 7301
+    },
+    {
+      "placementId": "generated-dungeons",
+      "structures": [
+        "generated/dungeon/stone-dungeon",
+        "generated/dungeon/dwarven-hall"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 141,
+      "separation": 61,
+      "salt": 7310
+    }
+  ],
   "name": "Sable Hyphae Forest",
   "color": "#667C7F",
   "rarity": 3,
@@ -304,7 +351,12 @@
   },
   "decorators": [
     {
-      "chance": 0.11,
+      "chance": 0.283,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
@@ -323,7 +375,12 @@
       ]
     },
     {
-      "chance": 0.06,
+      "chance": 0.208,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.75
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -336,7 +393,12 @@
       ]
     },
     {
-      "chance": 0.12,
+      "chance": 0.272,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.0
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -349,7 +411,7 @@
       ]
     },
     {
-      "chance": 0.012,
+      "chance": 0.0041,
       "palette": [
         {
           "block": "minecraft:soul_fire"

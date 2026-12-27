@@ -126,11 +126,12 @@
   },
   "decorators": [
     {
-      "chance": 0.3,
+      "chance": 0.255,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 1.25
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:warped_roots",
@@ -142,10 +143,6 @@
         {
           "block": "minecraft:nether_sprouts",
           "weight": 2
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 5
         }
       ]
     },

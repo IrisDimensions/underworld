@@ -126,11 +126,12 @@
   },
   "decorators": [
     {
-      "chance": 0.3,
+      "chance": 0.233,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.5
+        "zoom": 1.0
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:warped_roots",
@@ -138,10 +139,6 @@
         },
         {
           "block": "minecraft:warped_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 6
         }
       ]
     },

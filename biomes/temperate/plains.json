@@ -99,36 +99,18 @@
         "slopeCondition": {
           "maximumSlope": 2
         }
-      },
-      {
-        "place": [
-          "procedural/remains/broken-cart"
-        ],
-        "chance": 0.003,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
-      },
-      {
-        "place": [
-          "procedural/remains/tent-camp"
-        ],
-        "chance": 0.005,
-        "slopeCondition": {
-          "maximumSlope": 1
-        }
       }
     ]
   },
   "decorators": [
     "snippet/decorator/roots/crimson-roots-mix-scatter-c0-4",
     {
-      "chance": 0.086,
+      "chance": 0.225,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.6,
-        "exponent": 2
+        "zoom": 0.55
       },
+      "patchFill": 0.25,
       "whitelist": [
         {
           "block": "minecraft:netherrack"
@@ -137,10 +119,6 @@
       "palette": [
         {
           "block": "minecraft:fire"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },

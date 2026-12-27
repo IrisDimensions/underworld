@@ -1,0 +1,914 @@
+{
+  "variants": 8,
+  "seed": 9485,
+  "materials": [
+    {
+      "role": "plank",
+      "block": "minecraft:crimson_planks",
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab",
+        "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "hull_two",
+      "block": "minecraft:crimson_planks",
+      "forms": {
+        "stairs": "minecraft:crimson_stairs",
+        "slab": "minecraft:crimson_slab"
+      }
+    },
+    {
+      "role": "rock",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "drift",
+      "block": "minecraft:stripped_warped_hyphae",
+      "forms": {
+        "stairs": "minecraft:warped_stairs",
+        "slab": "minecraft:warped_slab",
+        "fence": "minecraft:warped_fence"
+      }
+    },
+    {
+      "role": "log",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:crimson_stem",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:stripped_crimson_stem"
+          }
+        ]
+      }
+    },
+    {
+      "role": "sand",
+      "block": "minecraft:soul_sand"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "y": -1,
+                  "z": 1
+                },
+                "drawing": {
+                  "legend": [
+                    {
+                      "symbol": "#",
+                      "role": "rock"
+                    },
+                    {
+                      "symbol": "%",
+                      "role": "plank"
+                    },
+                    {
+                      "symbol": "&",
+                      "role": "rock",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "@",
+                      "fixture": {
+                        "block": "minecraft:smooth_quartz_stairs[facing=east]"
+                      }
+                    },
+                    {
+                      "symbol": "=",
+                      "fixture": {
+                        "block": "minecraft:barrel[facing=south]",
+                        "loot": [
+                          "minecraft:chests/shipwreck_supply"
+                        ]
+                      }
+                    },
+                    {
+                      "symbol": "+",
+                      "fixture": {
+                        "block": "minecraft:decorated_pot[facing=west]"
+                      }
+                    },
+                    {
+                      "symbol": "*",
+                      "fixture": {
+                        "block": "minecraft:lava_cauldron"
+                      }
+                    },
+                    {
+                      "symbol": "o",
+                      "fixture": {
+                        "block": "minecraft:barrel[facing=up]"
+                      }
+                    },
+                    {
+                      "symbol": "x",
+                      "fixture": {
+                        "block": "minecraft:soul_campfire[facing=north]"
+                      }
+                    },
+                    {
+                      "symbol": "$",
+                      "role": "drift",
+                      "turn": 0
+                    },
+                    {
+                      "symbol": "A",
+                      "role": "drift",
+                      "turn": 90
+                    },
+                    {
+                      "symbol": "B",
+                      "fixture": {
+                        "block": "minecraft:glow_lichen[down=true]"
+                      }
+                    },
+                    {
+                      "symbol": "D",
+                      "role": "plank",
+                      "form": "SLAB",
+                      "upper": true
+                    },
+                    {
+                      "symbol": "E",
+                      "role": "hull_two",
+                      "form": "SLAB",
+                      "upper": true
+                    },
+                    {
+                      "symbol": "G",
+                      "role": "hull_two",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "H",
+                      "role": "plank",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "I",
+                      "fixture": {
+                        "block": "minecraft:soul_lantern[hanging=true]"
+                      }
+                    }
+                  ],
+                  "layers": [
+                    {
+                      "rows": [
+                        "             ##",
+                        "    ###   #######",
+                        "   ####  #########",
+                        "  #####  #########",
+                        " ######%%%%#######",
+                        " ######%%%%######",
+                        "  #####    ##",
+                        "  #####",
+                        "              ###",
+                        "         #   #####",
+                        " ##          ######",
+                        "####         ######",
+                        " ####        ######",
+                        " ####    ##  ######",
+                        " ###    ####   ##",
+                        "        #####",
+                        "         ###",
+                        "          ##"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        "             ##",
+                        "&    ##   #######",
+                        "&  ###############",
+                        "  ##### @#=#######",
+                        " ######  #+######",
+                        "  #####   #######",
+                        "  ##### &  ##",
+                        "  #####    &&  &",
+                        "        &&  *o###",
+                        "  &   & &x&  #####",
+                        " ##   $  &&  ######",
+                        "####& $      ######",
+                        " ####   AA   ######",
+                        " ####     #  ######",
+                        "  ##     ###   ##",
+                        "         ####",
+                        "         ###",
+                        "    #    ###"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "rows": [
+                        "            ##",
+                        "    #B   ######&",
+                        "  ##### ########&",
+                        " #####  #########",
+                        "&#####   #######",
+                        " #####   #######",
+                        " #####    ##",
+                        " #####",
+                        "             ###",
+                        "            #####",
+                        "&B          ######",
+                        "###         ######",
+                        "###&        ######",
+                        "&##B     B  #####&",
+                        " &&     &&&   &#",
+                        "        &##",
+                        "        &#&",
+                        "         B"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 1,
+                      "rows": [
+                        "    &     #####",
+                        "  &#############",
+                        " #####  B#######",
+                        " #####   #######",
+                        " #####   ######&",
+                        " ####&    #&",
+                        " ####",
+                        "             B&&",
+                        "            B####",
+                        "            &####&",
+                        "&&          #####&",
+                        "&#&         #####&",
+                        " &&         &###&",
+                        "",
+                        "          B"
+                      ]
+                    },
+                    {
+                      "right": 2,
+                      "out": 1,
+                      "rows": [
+                        "         B&##",
+                        "  &&D DD&#####&",
+                        "&###&EDD######&",
+                        "####&GHI######&",
+                        "####    B##&&",
+                        "####     B",
+                        "B##&",
+                        "",
+                        "            B&&",
+                        "            &##&",
+                        "            &##&",
+                        "B          B&#&B",
+                        "            B&B"
+                      ]
+                    },
+                    {
+                      "right": 2,
+                      "out": 1,
+                      "rows": [
+                        "            B",
+                        "         &&#&&",
+                        " ###     ####&",
+                        "&###   D &#&&&",
+                        "&###HGHHG&G",
+                        " ##AAAAAAAA",
+                        " &&",
+                        "",
+                        "",
+                        "",
+                        "              B",
+                        "             B"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "out": 3,
+                      "rows": [
+                        " B       BB",
+                        "##&",
+                        "&#B",
+                        " &"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "out": 4,
+                      "rows": [
+                        "B"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": 9,
+                  "z": 8
+                },
+                "choose": [
+                  {
+                    "part": "snippet/procedural-part/sites/buried-cache/mark-cross"
+                  },
+                  {
+                    "part": "snippet/procedural-part/sites/buried-cache/mark-logs"
+                  },
+                  {
+                    "part": "snippet/procedural-part/sites/buried-cache/mark-stakes"
+                  },
+                  {
+                    "part": "snippet/procedural-part/sites/buried-cache/mark-grave"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "y": -1,
+                  "z": 1
+                },
+                "drawing": {
+                  "legend": [
+                    {
+                      "symbol": "#",
+                      "role": "rock"
+                    },
+                    {
+                      "symbol": "%",
+                      "role": "plank"
+                    },
+                    {
+                      "symbol": "&",
+                      "role": "rock",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "@",
+                      "fixture": {
+                        "block": "minecraft:barrel[facing=south]",
+                        "loot": [
+                          "minecraft:chests/shipwreck_supply"
+                        ]
+                      }
+                    },
+                    {
+                      "symbol": "=",
+                      "fixture": {
+                        "block": "minecraft:smooth_quartz_stairs[facing=north]"
+                      }
+                    },
+                    {
+                      "symbol": "+",
+                      "fixture": {
+                        "block": "minecraft:decorated_pot[facing=east]"
+                      }
+                    },
+                    {
+                      "symbol": "*",
+                      "fixture": {
+                        "block": "minecraft:soul_campfire[facing=north]"
+                      }
+                    },
+                    {
+                      "symbol": "o",
+                      "role": "drift",
+                      "turn": 0
+                    },
+                    {
+                      "symbol": "x",
+                      "fixture": {
+                        "block": "minecraft:lava_cauldron"
+                      }
+                    },
+                    {
+                      "symbol": "$",
+                      "fixture": {
+                        "block": "minecraft:barrel[facing=up]"
+                      }
+                    },
+                    {
+                      "symbol": "A",
+                      "role": "drift",
+                      "turn": 90
+                    },
+                    {
+                      "symbol": "B",
+                      "fixture": {
+                        "block": "minecraft:glow_lichen[down=true]"
+                      }
+                    },
+                    {
+                      "symbol": "D",
+                      "fixture": {
+                        "block": "minecraft:soul_lantern[hanging=true]"
+                      }
+                    },
+                    {
+                      "symbol": "E",
+                      "role": "plank",
+                      "form": "SLAB"
+                    }
+                  ],
+                  "layers": [
+                    {
+                      "out": 1,
+                      "rows": [
+                        "   ##       ##",
+                        "  ####  # #####",
+                        " ######## ######",
+                        "########%%########",
+                        "########%%########",
+                        "########%%#########",
+                        " #######%%#########",
+                        " #######%%#########",
+                        "########%%########",
+                        "########  ########",
+                        " #######   ##  ###",
+                        "   ###        #####",
+                        "   ##    #    #####",
+                        " ###           ####",
+                        " ####           ##",
+                        "  ##"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        "      &",
+                        "   ##&    & ## #",
+                        "  ####    #####",
+                        " ###############",
+                        "########@&########",
+                        "######## =########",
+                        "########& #########",
+                        " #######+ #########",
+                        " #######  #########",
+                        "########  ########",
+                        "########  ########",
+                        " #######   ##   ##",
+                        "   ###  &&    #####",
+                        "   ##   &*&   #####",
+                        "  #&  o  &&x$  ####",
+                        " ###  o    #    #",
+                        "  #    #AAA",
+                        "&"
+                      ]
+                    },
+                    {
+                      "out": 1,
+                      "rows": [
+                        "   ##       &&",
+                        "  ###     #####",
+                        " ##### &########",
+                        "########  #######&",
+                        "########  ########",
+                        "########  #########",
+                        " #######  #########",
+                        " #######  ########",
+                        "########  ########",
+                        "########  ####&##B",
+                        " #######   ##    B",
+                        "   ###        B&&&",
+                        "   ##          ###&",
+                        "               &#&B",
+                        "  #&",
+                        "  B"
+                      ]
+                    },
+                    {
+                      "out": 1,
+                      "rows": [
+                        "   #&",
+                        "  ###      ###B",
+                        " #####  ########",
+                        "&#######  #######",
+                        "########  ########",
+                        "########  ########B",
+                        " #######  ########&",
+                        " #######  ########",
+                        "&#######  ########",
+                        "&#######  ###& ##",
+                        "  ######   ##",
+                        "   ##",
+                        "   #&           B"
+                      ]
+                    },
+                    {
+                      "out": 1,
+                      "rows": [
+                        "   &",
+                        "  ###      ##",
+                        " &####  #######&",
+                        " ######   #######",
+                        "########  ########",
+                        "&#######  ########",
+                        " ####### D########",
+                        " #######  &#######",
+                        " #######  #######&",
+                        " #######  ###  &#",
+                        "  #####&   &B",
+                        "   ##",
+                        "   &"
+                      ]
+                    },
+                    {
+                      "out": 2,
+                      "rows": [
+                        "  ###      #&",
+                        "  ####     ###&",
+                        " ######EEE######",
+                        "&######&EE#######",
+                        " #######EE#######&",
+                        " ######AAAA#######",
+                        " ####### EE######&",
+                        " #######   ######",
+                        " #######  B##",
+                        "  &####",
+                        "   ##"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 2,
+                      "rows": [
+                        "  ##",
+                        " ###      &&B",
+                        "######   B####&",
+                        "######   &#####",
+                        "######&  B######",
+                        "&######   ######B",
+                        "&######   &#####",
+                        "#######   &&BB&&",
+                        "######B   &",
+                        "  &###"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "out": 2,
+                      "rows": [
+                        "  #",
+                        " &##",
+                        "B####B    &&&B",
+                        "######    &##&B",
+                        "&#####    &##&&",
+                        " #####     &##&&",
+                        " #####      &&&",
+                        " #####B",
+                        "  B###",
+                        "    &"
+                      ]
+                    },
+                    {
+                      "right": 2,
+                      "out": 2,
+                      "rows": [
+                        " B",
+                        " &&",
+                        " &#",
+                        "&###B      B",
+                        "####&     B",
+                        "####&",
+                        "&###&",
+                        "B&###",
+                        "  B##"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "out": 5,
+                      "rows": [
+                        " &",
+                        "&#&",
+                        "##&",
+                        "&#&",
+                        " B&B",
+                        "  BB"
+                      ]
+                    },
+                    {
+                      "right": 3,
+                      "out": 6,
+                      "rows": [
+                        " B",
+                        "B"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": -9,
+                  "z": 9
+                },
+                "choose": [
+                  {
+                    "part": "snippet/procedural-part/sites/buried-cache/mark-cross"
+                  },
+                  {
+                    "part": "snippet/procedural-part/sites/buried-cache/mark-logs"
+                  },
+                  {
+                    "part": "snippet/procedural-part/sites/buried-cache/mark-stakes"
+                  },
+                  {
+                    "part": "snippet/procedural-part/sites/buried-cache/mark-grave"
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "part": {
+            "children": [
+              {
+                "offset": {
+                  "y": -1
+                },
+                "drawing": {
+                  "legend": [
+                    {
+                      "symbol": "#",
+                      "role": "rock"
+                    },
+                    {
+                      "symbol": "%",
+                      "role": "plank"
+                    },
+                    {
+                      "symbol": "&",
+                      "fixture": {
+                        "block": "minecraft:smooth_quartz_stairs[facing=east]"
+                      }
+                    },
+                    {
+                      "symbol": "@",
+                      "fixture": {
+                        "block": "minecraft:decorated_pot[facing=south]"
+                      }
+                    },
+                    {
+                      "symbol": "=",
+                      "role": "drift"
+                    },
+                    {
+                      "symbol": "+",
+                      "fixture": {
+                        "block": "minecraft:barrel[facing=east]",
+                        "loot": [
+                          "minecraft:chests/shipwreck_supply"
+                        ]
+                      }
+                    },
+                    {
+                      "symbol": "*",
+                      "fixture": {
+                        "block": "minecraft:lava_cauldron"
+                      }
+                    },
+                    {
+                      "symbol": "o",
+                      "fixture": {
+                        "block": "minecraft:barrel[facing=up]"
+                      }
+                    },
+                    {
+                      "symbol": "x",
+                      "role": "rock",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "$",
+                      "role": "drift",
+                      "turn": 0
+                    },
+                    {
+                      "symbol": "A",
+                      "fixture": {
+                        "block": "minecraft:soul_campfire[facing=north]"
+                      }
+                    },
+                    {
+                      "symbol": "B",
+                      "fixture": {
+                        "block": "minecraft:glow_lichen[down=true]"
+                      }
+                    },
+                    {
+                      "symbol": "D",
+                      "role": "plank",
+                      "form": "SLAB",
+                      "upper": true
+                    },
+                    {
+                      "symbol": "E",
+                      "role": "hull_two",
+                      "form": "SLAB",
+                      "upper": true
+                    },
+                    {
+                      "symbol": "G",
+                      "role": "drift",
+                      "turn": 90
+                    },
+                    {
+                      "symbol": "H",
+                      "role": "plank",
+                      "form": "SLAB"
+                    },
+                    {
+                      "symbol": "I",
+                      "role": "hull_two",
+                      "form": "SLAB"
+                    }
+                  ],
+                  "layers": [
+                    {
+                      "rows": [
+                        "     ####    ###",
+                        "   ####### #####",
+                        "   ####### #####",
+                        " ###############",
+                        "##### %#%%######",
+                        "##### %   ######",
+                        "#####  %%  #######",
+                        " #### %%%%   # ####",
+                        " ###  % %%    #####",
+                        "  #           #####",
+                        "               ####",
+                        "               ###",
+                        "   ##    #      #",
+                        "  ###",
+                        " #####       ###",
+                        " #####      #####",
+                        "  ###        ###"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        "     ####    ###",
+                        "   ####### #####",
+                        "   #############",
+                        " ######### #####",
+                        "#####  #&@######",
+                        "#####=+   ######",
+                        "#####     =#######",
+                        " ####        # ####",
+                        " ### =        #####",
+                        "  #       = *o#####",
+                        "              x####",
+                        " x    $ xx $   ###",
+                        "   #  $ xAx$    #",
+                        "  ###    xx",
+                        " ##### x     ##",
+                        " #####  #   #####",
+                        "  ###    #    ##"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        "     ####    ###",
+                        "    ######  ####",
+                        "   ########x####",
+                        " ######### #####",
+                        "B###x  x# ######",
+                        "####x=    x####",
+                        "x####     =####x##",
+                        " ###         B ####",
+                        " ### =        x####",
+                        "          =    ####",
+                        "               ####",
+                        "               ###",
+                        "   x",
+                        "  ###",
+                        " x####       xx",
+                        " #####       ##x",
+                        "  x#x"
+                      ]
+                    },
+                    {
+                      "rows": [
+                        "     B#xB    ##x",
+                        "    x####x  ###x",
+                        "   ############x",
+                        " xxx#####x #####",
+                        " ##x      x#####",
+                        "B### =     ####",
+                        " ###      =Bx#x xx",
+                        " ###           ###B",
+                        " B#B =         ###x",
+                        "    DD DED=D   ###x",
+                        "               ###",
+                        "               x##",
+                        "",
+                        "   xx",
+                        "  x##B",
+                        "  x#xB       BB",
+                        "   B"
+                      ]
+                    },
+                    {
+                      "right": 1,
+                      "rows": [
+                        "            xB",
+                        "    xxxx   x#x",
+                        "  Bxx###  x###",
+                        "    xxxx  ####B",
+                        "B         ####",
+                        "xx G=GGGGGx##x",
+                        "x#xDDD ED=D B",
+                        "Bx HHHHIH H   x#x",
+                        "   HHH IHHH   ##x",
+                        "         H    ###",
+                        "              x#x",
+                        "                B",
+                        "",
+                        "",
+                        "  B"
+                      ]
+                    },
+                    {
+                      "right": 2,
+                      "out": 2,
+                      "rows": [
+                        "     B    xx",
+                        "  HHHHIHHH##x",
+                        "  HHHH HHBxxx",
+                        "  HHHHIHHHB",
+                        "B       H",
+                        "              B",
+                        "",
+                        "             B"
+                      ]
+                    },
+                    {
+                      "right": 11,
+                      "out": 3,
+                      "rows": [
+                        " B",
+                        "H"
+                      ]
+                    }
+                  ]
+                }
+              },
+              {
+                "offset": {
+                  "x": 9,
+                  "z": -9
+                },
+                "choose": [
+                  {
+                    "part": "snippet/procedural-part/sites/buried-cache/mark-cross"
+                  },
+                  {
+                    "part": "snippet/procedural-part/sites/buried-cache/mark-logs"
+                  },
+                  {
+                    "part": "snippet/procedural-part/sites/buried-cache/mark-stakes"
+                  },
+                  {
+                    "part": "snippet/procedural-part/sites/buried-cache/mark-grave"
+                  }
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

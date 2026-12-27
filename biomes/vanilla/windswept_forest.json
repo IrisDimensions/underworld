@@ -53,7 +53,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.36,
+      "chance": 0.42,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.05
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -126,16 +131,36 @@
     {
       "placementId": "generated-sites",
       "structures": [
-        "generated/stone-circle/plains-stone-circle",
-        "generated/henge/plains-henge",
-        "generated/graveyard/plains-graveyard",
-        "generated/temple/plains-temple",
+        "generated/stone-circle/northern-stone-circle",
+        "generated/henge/northern-henge",
+        "generated/graveyard/northern-graveyard",
+        "generated/temple/mountain-temple",
         "generated/camp/plains-camp"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 26,
-      "separation": 11,
+      "spacing": 42,
+      "separation": 18,
       "salt": 7301
+    },
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/northern-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 87,
+      "separation": 37,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/northern-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
     }
   ],
   "proceduralObjects": {
@@ -170,7 +195,7 @@
         "place": [
           "procedural/undergrowth/mountain/heath-cushions"
         ],
-        "chance": 0.2
+        "chance": 0.44
       },
       {
         "place": [

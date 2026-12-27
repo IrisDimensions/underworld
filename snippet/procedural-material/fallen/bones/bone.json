@@ -1,0 +1,42 @@
+{
+  "role": "bone",
+  "palette": {
+    "style": {
+      "style": "SIMPLEX"
+    },
+    "zoom": 0.16,
+    "palette": [
+      {
+        "block": "minecraft:tuff",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:smooth_basalt",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:basalt"
+      }
+    ]
+  },
+  "rules": [
+    {
+      "block": "minecraft:soul_soil",
+      "face": "UP",
+      "chance": 0.28,
+      "pattern": "PATCHES",
+      "scale": 5
+    },
+    {
+      "block": "minecraft:smooth_basalt",
+      "face": "DOWN",
+      "chance": 0.6
+    },
+    {
+      "block": "minecraft:deepslate",
+      "chance": 0.1,
+      "pattern": "PATCHES",
+      "scale": 4
+    }
+  ]
+}

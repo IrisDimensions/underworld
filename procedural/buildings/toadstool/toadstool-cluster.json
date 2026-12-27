@@ -1636,7 +1636,7 @@
                         " ..........b",
                         " .........b",
                         "     ....b",
-                        "     ea.a",
+                        "     eaaa",
                         "      ...",
                         "      ..."
                       ]
@@ -1655,7 +1655,7 @@
                         "..........j.a",
                         " .........kaa",
                         "    b.....b",
-                        "     bb.bb",
+                        "     bbabb",
                         "       ."
                       ]
                     },
@@ -1712,37 +1712,37 @@
                       ]
                     },
                     {
-                      "right": 3,
+                      "right": 2,
                       "out": 8,
                       "rows": [
-                        "  aaaeaaa",
-                        " aa.....aa",
-                        "aagn.....aa",
-                        "a.........a",
-                        "a.........a",
-                        "b.........e",
-                        "b.........a",
-                        "b.........a",
-                        "aa.......aa",
-                        " aa.....aa",
-                        "  aaaebaa"
+                        "   aaaeaaa",
+                        "  aa.....aa",
+                        " aagn.....aa",
+                        "aa.........a",
+                        " a.........a",
+                        " b.........e",
+                        " b.........a",
+                        " b.........a",
+                        " aa.......aa",
+                        "  aa.....aa",
+                        "   aaaebaa"
                       ]
                     },
                     {
-                      "right": 3,
+                      "right": 2,
                       "out": 8,
                       "rows": [
-                        "  abbaaaa",
-                        " aam....aa",
-                        "aa.h.....aa",
-                        "a.........a",
-                        "a.........a",
-                        "b.........a",
-                        "b.........a",
-                        "a.........a",
-                        "aa.......aa",
-                        " aa.....aa",
-                        "  aaaaaaa"
+                        "   abbaaaa",
+                        "  aam....aa",
+                        " aa.h.....aa",
+                        " a.........a",
+                        "aa.........a",
+                        " b.........a",
+                        " b.........a",
+                        " a.........a",
+                        " aa.......aa",
+                        "  aa.....aa",
+                        "   aaaaaaa"
                       ]
                     },
                     {
@@ -4071,6 +4071,10 @@
                       "role": "door",
                       "form": "DOOR",
                       "turn": 180
+                    },
+                    {
+                      "symbol": "q",
+                      "role": "roof"
                     }
                   ],
                   "layers": [
@@ -4266,7 +4270,9 @@
                         " a......aa",
                         " a.....aa",
                         " aaa.aaa",
-                        "   aaa"
+                        "   aaa",
+                        "",
+                        "   q"
                       ]
                     },
                     {
@@ -5460,26 +5466,26 @@
                       ]
                     },
                     {
-                      "right": 4,
+                      "right": 3,
                       "out": 2,
                       "rows": [
-                        "      ddddd",
-                        "    ddcccccdd",
-                        "   dcccccccccd",
-                        "  dcccccccccccd",
-                        "  dccccccccccccd",
-                        "a dccccccccccccd",
-                        "adcccccc..cccccd",
-                        "adccccccc.ccccccd",
-                        "adccccccchccccccd",
-                        "adccccccccccccccd",
-                        "adcccccccccccccd",
-                        "a dccccccccccccd",
-                        "  dccccccccccccd",
-                        "  dcccccccccccd",
-                        "   dcccccccccd",
-                        "    ddcccccdd",
-                        "      ddddd"
+                        "       ddddd",
+                        "     ddcccccdd",
+                        "    dcccccccccd",
+                        "   dcccccccccccd",
+                        "   dccccccccccccd",
+                        " a dccccccccccccd",
+                        " adcccccc..cccccd",
+                        " adccccccc.ccccccd",
+                        "aadccccccchccccccd",
+                        " adccccccccccccccd",
+                        " adcccccccccccccd",
+                        " a dccccccccccccd",
+                        "   dccccccccccccd",
+                        "   dcccccccccccd",
+                        "    dcccccccccd",
+                        "     ddcccccdd",
+                        "       ddddd"
                       ]
                     },
                     {
@@ -10364,6 +10370,10 @@
                       "form": "DOOR",
                       "upper": true,
                       "turn": 0
+                    },
+                    {
+                      "symbol": "w",
+                      "role": "roof"
                     }
                   ],
                   "layers": [
@@ -10444,7 +10454,7 @@
                         " b..........",
                         "  b.........",
                         "   b....",
-                        "    a.ae",
+                        "    aaae",
                         "    ...",
                         "    ..."
                       ]
@@ -10526,7 +10536,7 @@
                         "  aaaeaaa",
                         " aa.....aa",
                         "aa.......aa",
-                        "e.........a",
+                        "e.........aa",
                         "am........a",
                         "ag........b",
                         "a.........b",
@@ -10544,7 +10554,7 @@
                         " aa.....aa",
                         "aa.......aa",
                         "am........a",
-                        "ag........a",
+                        "ag........aa",
                         "a.........b",
                         "a.........b",
                         "a.........a",
@@ -10763,7 +10773,7 @@
                       "right": 3,
                       "out": 3,
                       "rows": [
-                        "      b",
+                        "      b     w",
                         "    bbbbbbbb",
                         "   bb......bb",
                         " bbb........bb",
@@ -12825,6 +12835,10 @@
                       "role": "door",
                       "form": "DOOR",
                       "turn": 180
+                    },
+                    {
+                      "symbol": "q",
+                      "role": "roof"
                     }
                   ],
                   "layers": [
@@ -13016,7 +13030,9 @@
                         "aa......a",
                         " aa.....a",
                         "  aaa.aaa",
-                        "    aaa"
+                        "    aaa",
+                        "",
+                        "      q"
                       ]
                     },
                     {
@@ -14209,7 +14225,7 @@
                         " dccccccccccccd a",
                         " dcccccccccccccda",
                         "dccccccccccccccda",
-                        "dccccccccccccccda",
+                        "dccccccccccccccdaa",
                         "dccccccccccccccda",
                         " dccccci.ccccccda",
                         " dcccccc..ccccd a",

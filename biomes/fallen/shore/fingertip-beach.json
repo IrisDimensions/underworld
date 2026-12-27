@@ -79,9 +79,10 @@
     "recipes": [
       {
         "place": [
-          "procedural/fallen/coast/fingertips"
+          "procedural/fallen/shore/fingertips"
         ],
-        "chance": 0.05,
+        "chance": 0.03,
+        "separation": 56,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -90,13 +91,16 @@
             "max": 360,
             "interval": 90
           }
-        }
+        },
+        "mirror": "RANDOM"
       },
       {
         "place": [
-          "procedural/fallen/coast/small-hands"
+          "procedural/fallen/bones/finger-bones",
+          "procedural/fallen/bones/lone-rib"
         ],
-        "chance": 0.025,
+        "chance": 0.03,
+        "separation": 64,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -105,24 +109,8 @@
             "max": 360,
             "interval": 90
           }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/coast/maimed-hand",
-          "procedural/fallen/coast/limp-hand"
-        ],
-        "chance": 0.05,
-        "separation": 48,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 90
-          }
-        }
+        },
+        "mirror": "RANDOM"
       }
     ]
   },

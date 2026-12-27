@@ -99,21 +99,17 @@
           "procedural/rocks/swamp/bog-stones"
         ],
         "chance": 0.05
-      },
-      {
-        "place": [
-          "procedural/remains/broken-cart"
-        ],
-        "chance": 0.004,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.42,
+      "chance": 0.447,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.0
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -141,11 +137,10 @@
       ]
     },
     {
-      "chance": 0.071,
+      "chance": 0.197,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4,
-        "exponent": 2
+        "zoom": 0.55
       },
       "whitelist": [
         {
@@ -155,10 +150,6 @@
       "palette": [
         {
           "block": "minecraft:soul_fire"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },

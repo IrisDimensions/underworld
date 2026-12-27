@@ -30,7 +30,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.35,
+      "chance": 0.401,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "patchFill": 0.45,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -38,11 +43,12 @@
       ]
     },
     {
-      "chance": 0.4,
+      "chance": 0.401,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 1.25
       },
+      "patchFill": 0.45,
       "palette": [
         {
           "block": "minecraft:nether_sprouts",
@@ -55,7 +61,7 @@
       ]
     },
     {
-      "chance": 0.06,
+      "chance": 0.04,
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -63,7 +69,12 @@
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.184,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -71,7 +82,7 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.034,
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -79,7 +90,7 @@
       ]
     },
     {
-      "chance": 0.008,
+      "chance": 0.0055,
       "palette": [
         {
           "block": "minecraft:shroomlight"
@@ -87,7 +98,7 @@
       ]
     },
     {
-      "chance": 0.01,
+      "chance": 0.0068,
       "palette": [
         {
           "block": "minecraft:twisting_vines"
@@ -233,26 +244,6 @@
             "max": 270,
             "interval": 90
           }
-        }
-      },
-      {
-        "place": [
-          "procedural/remains/old-grave"
-        ],
-        "chance": 0.003,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "slopeCondition": {
-          "minimumSlope": 0,
-          "maximumSlope": 2
         }
       }
     ]

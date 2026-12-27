@@ -66,11 +66,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.02,
+      "chance": 0.198,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.4
+        "style": "SIMPLEX",
+        "zoom": 1.0
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -109,8 +110,8 @@
         "generated/mine/plains-mine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 40,
-      "separation": 16,
+      "spacing": 67,
+      "separation": 29,
       "salt": 7307
     },
     {
@@ -119,8 +120,8 @@
         "generated/snow-house/snow-house"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 36,
-      "separation": 15,
+      "spacing": 80,
+      "separation": 34,
       "salt": 7321
     }
   ],

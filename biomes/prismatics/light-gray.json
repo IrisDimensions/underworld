@@ -16,22 +16,32 @@
     }
   ],
   "wall": {
+    "zoom": 1,
     "style": {
-      "style": "MARBLE",
-      "zoom": 0.6
+      "style": "SIMPLEX",
+      "zoom": 0.6,
+      "octaves": 2,
+      "fracture": {
+        "style": "STATIC",
+        "multiplier": 2
+      }
     },
     "palette": [
       {
-        "block": "minecraft:smooth_basalt"
+        "block": "minecraft:diorite",
+        "weight": 3
       },
       {
-        "block": "minecraft:quartz_bricks"
+        "block": "minecraft:andesite",
+        "weight": 4
       },
       {
-        "block": "minecraft:andesite"
+        "block": "minecraft:clay",
+        "weight": 2
       },
       {
-        "block": "minecraft:light_gray_stained_glass"
+        "block": "minecraft:stone",
+        "weight": 2
       }
     ]
   },
@@ -39,61 +49,124 @@
     {
       "minHeight": 2,
       "maxHeight": 4,
-      "palette": [
-        {
-          "block": "minecraft:quartz_bricks"
-        }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 1,
-      "palette": [
-        {
-          "block": "minecraft:light_gray_stained_glass"
-        }
-      ]
-    },
-    {
-      "minHeight": 2,
-      "maxHeight": 4,
+      "zoom": 1,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
       },
       "palette": [
         {
-          "block": "minecraft:smooth_basalt"
+          "block": "minecraft:clay",
+          "weight": 2
         },
         {
-          "block": "minecraft:quartz_bricks"
+          "block": "minecraft:diorite",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:stone"
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 2,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
+        {
+          "block": "minecraft:andesite",
+          "weight": 2
+        },
         {
           "block": "minecraft:clay"
         }
       ]
     },
     {
-      "minHeight": 1,
-      "maxHeight": 3,
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:andesite"
+          "block": "minecraft:diorite",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:andesite",
+          "weight": 3
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 2,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:light_gray_stained_glass"
+          "block": "minecraft:clay",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:diorite"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 3,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
+      "palette": [
+        {
+          "block": "minecraft:andesite",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:stone"
         }
       ]
     }
@@ -109,7 +182,7 @@
       "fogColor": "#687075",
       "waterColor": "#B04418",
       "waterFogColor": "#5C2118",
-      "grassColor": "#A6B0AF",
+      "grassColor": "#FFFFFF",
       "foliageColor": "#D2DCDC",
       "ambientParticle": {
         "particle": "minecraft:ash",
@@ -146,32 +219,6 @@
           "block": "minecraft:dead_horn_coral",
           "data": {
             "waterlogged": false
-          }
-        }
-      ]
-    },
-    {
-      "chance": 0.004,
-      "palette": [
-        {
-          "block": "minecraft:light_gray_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:light_gray_candle",
-          "data": {
-            "candles": 2,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:light_gray_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
           }
         }
       ]

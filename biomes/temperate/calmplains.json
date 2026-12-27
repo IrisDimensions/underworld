@@ -89,18 +89,17 @@
           "procedural/rocks/woodland/bare-rock"
         ],
         "chance": 0.04
-      },
-      {
-        "place": [
-          "procedural/rocks/megalith/dolmen"
-        ],
-        "chance": 0.002
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.45,
+      "chance": 0.47,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.0
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"

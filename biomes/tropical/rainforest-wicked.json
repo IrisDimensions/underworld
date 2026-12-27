@@ -65,7 +65,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.55,
+      "chance": 0.514,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.1
+      },
+      "patchFill": 0.45,
       "palette": [
         {
           "block": "minecraft:crimson_roots",
@@ -78,11 +83,12 @@
       ]
     },
     {
-      "chance": 0.3,
+      "chance": 0.248,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.75
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:crimson_fungus",
@@ -90,10 +96,6 @@
         },
         {
           "block": "minecraft:nether_wart_block"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
@@ -112,7 +114,12 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.207,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.75
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
@@ -120,7 +127,12 @@
       ]
     },
     {
-      "chance": 0.15,
+      "chance": 0.292,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.15
+      },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
@@ -205,46 +217,6 @@
             "max": 270,
             "interval": 90
           }
-        }
-      },
-      {
-        "place": [
-          "procedural/remains/jungle-cache"
-        ],
-        "chance": 0.002,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "slopeCondition": {
-          "minimumSlope": 0,
-          "maximumSlope": 2
-        }
-      },
-      {
-        "place": [
-          "procedural/remains/jungle-lean-to"
-        ],
-        "chance": 0.002,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "slopeCondition": {
-          "minimumSlope": 0,
-          "maximumSlope": 1
         }
       }
     ]

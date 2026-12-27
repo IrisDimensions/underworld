@@ -1,0 +1,31 @@
+{
+  "variants": 10,
+  "seed": 6649,
+  "params": [
+    {
+      "name": "size",
+      "value": [12, 20]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/pale/bone",
+    "snippet/procedural-material/fallen/pale/joint"
+  ],
+  "parts": [
+    "snippet/procedural-part/fallen/bones/finger-bones"
+  ],
+  "joined": true,
+  "leafDecay": false,
+  "decorations": [
+    {
+      "on": [
+        "bone",
+        "joint"
+      ],
+      "at": "BELOW",
+      "block": "minecraft:weeping_vines",
+      "chance": 0.04,
+      "length": [1, 4]
+    }
+  ]
+}

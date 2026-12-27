@@ -20,20 +20,26 @@
         "style": {
           "style": "SIMPLEX"
         },
-        "zoom": 0.3,
+        "zoom": 0.25,
         "palette": [
           {
-            "block": "minecraft:soul_soil"
+            "block": "minecraft:soul_sand"
           },
           {
-            "block": "minecraft:soul_sand"
+            "block": "minecraft:soul_soil",
+            "weight": 2
           }
         ]
       },
       "face": "UP",
-      "chance": 0.21,
+      "chance": 0.28,
       "pattern": "PATCHES",
       "scale": 4
+    },
+    {
+      "block": "minecraft:blackstone",
+      "face": "DOWN",
+      "chance": 0.5
     }
   ]
 }

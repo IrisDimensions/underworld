@@ -60,22 +60,6 @@
     "snippet/decorator/shared/surface-quartz"
   ],
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
-  "structures": [
-    {
-      "placementId": "generated-sites",
-      "structures": [
-        "generated/stone-circle/plains-stone-circle",
-        "generated/henge/plains-henge",
-        "generated/graveyard/plains-graveyard",
-        "generated/temple/plains-temple",
-        "generated/camp/plains-camp"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 26,
-      "separation": 11,
-      "salt": 7301
-    }
-  ],
   "proceduralObjects": {
     "recipes": [
       {
@@ -138,15 +122,6 @@
         "chance": 0.015,
         "slopeCondition": {
           "maximumSlope": 2
-        }
-      },
-      {
-        "place": [
-          "procedural/remains/tent-camp"
-        ],
-        "chance": 0.006,
-        "slopeCondition": {
-          "maximumSlope": 1
         }
       }
     ]

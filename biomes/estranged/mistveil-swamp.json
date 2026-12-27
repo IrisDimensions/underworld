@@ -152,7 +152,12 @@
   },
   "decorators": [
     {
-      "chance": 0.22,
+      "chance": 0.348,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "patchFill": 0.35,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -160,17 +165,13 @@
         {
           "block": "minecraft:warped_roots"
         }
-      ],
-      "variance": {
-        "style": "SIMPLEX",
-        "zoom": 0.5
-      }
+      ]
     },
     {
-      "chance": 0.1,
+      "chance": 0.236,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.5
+        "zoom": 0.7
       },
       "palette": [
         {
@@ -179,11 +180,12 @@
       ]
     },
     {
-      "chance": 0.04,
+      "chance": 0.247,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.4
+        "style": "SIMPLEX",
+        "zoom": 0.7
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -212,8 +214,8 @@
         "generated/bog-hut/bog-hut"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 36,
-      "separation": 15,
+      "spacing": 52,
+      "separation": 22,
       "salt": 7322,
       "allowWater": true
     }

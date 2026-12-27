@@ -158,320 +158,160 @@
         "legend": [
           {
             "symbol": "#",
-            "role": "core"
-          },
-          {
-            "symbol": "=",
             "role": "inner"
           },
           {
-            "symbol": "+",
-            "role": "casing"
-          },
-          {
             "symbol": "%",
-            "role": "drift"
-          },
-          {
-            "symbol": "&",
             "role": "pave"
           },
           {
-            "symbol": "^>v<",
-            "role": "casing",
-            "form": "STAIRS"
-          },
-          {
-            "symbol": "@",
-            "role": "band"
-          },
-          {
-            "symbol": "$",
-            "role": "statue"
-          },
-          {
-            "symbol": "*",
-            "role": "accent"
-          },
-          {
-            "symbol": "~",
-            "role": "carved"
-          },
-          {
-            "symbol": "|",
-            "role": "paint"
-          },
-          {
-            "symbol": "/",
-            "role": "column"
-          },
-          {
-            "symbol": "o",
-            "role": "core",
-            "form": "SLAB"
-          },
-          {
-            "symbol": "x",
+            "symbol": "&",
             "role": "gilt"
           },
           {
-            "symbol": "n",
-            "role": "door",
-            "form": "FENCE"
+            "symbol": "@",
+            "fixture": {
+              "block": "minecraft:decorated_pot[facing=south]"
+            }
           },
           {
-            "symbol": "m",
+            "symbol": "=",
+            "fixture": {
+              "block": "minecraft:chest[facing=south]",
+              "loot": [
+                "minecraft:chests/nether_bridge"
+              ]
+            }
+          },
+          {
+            "symbol": "+",
             "fixture": {
               "block": "minecraft:ladder[facing=south]"
             }
           },
           {
-            "symbol": "w",
-            "role": "door"
-          },
-          {
-            "symbol": "b",
+            "symbol": "*",
             "fixture": {
-              "block": "minecraft:tnt"
+              "block": "minecraft:red_carpet",
+              "marker": "pyramids/parched"
             }
           },
           {
-            "symbol": "c",
+            "symbol": "o",
             "fixture": {
-              "block": "minecraft:soul_campfire[lit=true]"
+              "block": "minecraft:barrel[facing=up]",
+              "loot": [
+                "pyramids/royal"
+              ]
             }
           },
           {
-            "symbol": "↑→↓←",
-            "role": "inner",
-            "form": "STAIRS",
-            "upper": true
-          },
-          {
-            "symbol": "d",
+            "symbol": "x",
             "fixture": {
-              "block": "minecraft:barrel[facing=up]"
+              "block": "minecraft:chest[facing=north]",
+              "loot": [
+                "pyramids/royal"
+              ]
             }
           },
           {
-            "symbol": "f",
+            "symbol": "$",
             "fixture": {
               "block": "minecraft:decorated_pot[facing=north]"
             }
           },
           {
-            "symbol": "g",
+            "symbol": "A",
+            "fixture": {
+              "block": "minecraft:candle[candles=2,lit=true]"
+            }
+          },
+          {
+            "symbol": "B",
+            "fixture": {
+              "block": "minecraft:candle[candles=3,lit=true]"
+            }
+          },
+          {
+            "symbol": "D",
+            "role": "wall_light",
+            "turn": 0
+          },
+          {
+            "symbol": "E",
+            "role": "wall_light",
+            "turn": 90
+          },
+          {
+            "symbol": "G",
+            "role": "wall_light",
+            "turn": 270
+          },
+          {
+            "symbol": "H",
+            "fixture": {
+              "block": "minecraft:tnt"
+            }
+          },
+          {
+            "symbol": "I",
+            "role": "door",
+            "form": "TRAPDOOR"
+          },
+          {
+            "symbol": "J",
+            "role": "paint"
+          },
+          {
+            "symbol": "K",
+            "role": "band"
+          },
+          {
+            "symbol": "L",
+            "role": "accent"
+          },
+          {
+            "symbol": "M",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]"
+            }
+          },
+          {
+            "symbol": "N",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]",
+              "loot": [
+                "pyramids/offerings"
+              ]
+            }
+          },
+          {
+            "symbol": "P",
+            "role": "door"
+          },
+          {
+            "symbol": "Q",
             "fixture": {
               "block": "minecraft:red_carpet",
               "marker": "pyramids/husk"
             }
           },
           {
-            "symbol": "h",
-            "fixture": {
-              "block": "minecraft:suspicious_gravel",
-              "loot": [
-                "minecraft:archaeology/desert_pyramid"
-              ]
-            }
-          },
-          {
-            "symbol": "i",
-            "fixture": {
-              "block": "minecraft:iron_chain[axis=y]"
-            }
-          },
-          {
-            "symbol": "j",
-            "role": "door",
-            "form": "SLAB"
-          },
-          {
-            "symbol": "⇑⇒⇓⇐",
-            "role": "wall_light",
-            "turn": 0
-          },
-          {
-            "symbol": "k",
-            "fixture": {
-              "block": "minecraft:candle[candles=2,lit=true]"
-            }
-          },
-          {
-            "symbol": "l",
-            "role": "inner",
-            "form": "SLAB"
-          },
-          {
-            "symbol": "p",
-            "fixture": {
-              "block": "minecraft:candle[candles=3,lit=true]"
-            }
-          },
-          {
-            "symbol": "q",
-            "fixture": {
-              "block": "minecraft:decorated_pot[facing=south]"
-            }
-          },
-          {
-            "symbol": "r",
-            "role": "casing",
-            "form": "SLAB"
-          },
-          {
-            "symbol": "s",
-            "role": "eye"
-          },
-          {
-            "symbol": "t",
-            "fixture": {
-              "block": "minecraft:barrel[facing=up]",
-              "loot": [
-                "pyramids/offerings"
-              ]
-            }
-          },
-          {
-            "symbol": "u",
-            "fixture": {
-              "block": "minecraft:chest[facing=north]",
-              "loot": [
-                "minecraft:chests/nether_bridge"
-              ]
-            }
-          },
-          {
-            "symbol": "y",
-            "fixture": {
-              "block": "minecraft:chest[facing=south]",
-              "loot": [
-                "minecraft:chests/nether_bridge"
-              ]
-            }
-          },
-          {
-            "symbol": "z",
-            "fixture": {
-              "block": "minecraft:cobweb"
-            }
-          },
-          {
-            "symbol": "A",
-            "fixture": {
-              "block": "minecraft:crimson_slab"
-            }
-          },
-          {
-            "symbol": "B",
-            "fixture": {
-              "block": "minecraft:decorated_pot[facing=east]"
-            }
-          },
-          {
-            "symbol": "C",
-            "role": "accent",
-            "form": "SLAB",
-            "upper": true
-          },
-          {
-            "symbol": "D",
-            "fixture": {
-              "block": "minecraft:barrel[facing=up]",
-              "loot": [
-                "pyramids/royal"
-              ]
-            }
-          },
-          {
-            "symbol": "F",
-            "fixture": {
-              "block": "minecraft:bone_block[axis=x]"
-            }
-          },
-          {
-            "symbol": "G",
-            "fixture": {
-              "block": "minecraft:chest[facing=east]",
-              "loot": [
-                "minecraft:chests/nether_bridge"
-              ]
-            }
-          },
-          {
-            "symbol": "H",
-            "fixture": {
-              "block": "minecraft:chest[facing=north]",
-              "loot": [
-                "pyramids/royal"
-              ]
-            }
-          },
-          {
-            "symbol": "I",
-            "fixture": {
-              "block": "minecraft:chest[facing=south]",
-              "loot": [
-                "pyramids/offerings"
-              ]
-            }
-          },
-          {
-            "symbol": "J",
-            "fixture": {
-              "block": "minecraft:chest[facing=west]",
-              "loot": [
-                "minecraft:chests/nether_bridge"
-              ]
-            }
-          },
-          {
-            "symbol": "K",
+            "symbol": "R",
             "fixture": {
               "block": "minecraft:chest[facing=west]"
             }
           },
           {
-            "symbol": "L",
+            "symbol": "S",
             "fixture": {
-              "block": "minecraft:crafting_table"
-            }
-          },
-          {
-            "symbol": "M",
-            "fixture": {
-              "block": "minecraft:decorated_pot[facing=west]"
-            }
-          },
-          {
-            "symbol": "O",
-            "fixture": {
-              "block": "minecraft:nether_wart_block"
-            }
-          },
-          {
-            "symbol": "P",
-            "fixture": {
-              "block": "minecraft:piglin_head[rotation=2]"
-            }
-          },
-          {
-            "symbol": "Q",
-            "fixture": {
-              "block": "minecraft:piglin_head[rotation=6]"
-            }
-          },
-          {
-            "symbol": "R",
-            "fixture": {
-              "block": "minecraft:polished_blackstone_stairs[facing=east]"
+              "block": "minecraft:cobweb"
             }
           },
           {
             "symbol": "T",
-            "fixture": {
-              "block": "minecraft:polished_blackstone_stairs[facing=north]"
-            }
+            "role": "inner",
+            "form": "SLAB"
           },
           {
             "symbol": "U",
@@ -483,1523 +323,1515 @@
           {
             "symbol": "V",
             "fixture": {
-              "block": "minecraft:red_carpet",
-              "marker": "pyramids/parched"
-            }
-          },
-          {
-            "symbol": "X",
-            "fixture": {
               "block": "minecraft:stone_pressure_plate"
             }
           },
           {
-            "symbol": "△▷▽◁",
-            "role": "accent",
-            "form": "STAIRS"
-          },
-          {
-            "symbol": "⇧⇨⇩⇦",
-            "role": "door",
-            "form": "STAIRS"
-          },
-          {
-            "symbol": "Y",
-            "role": "door",
-            "form": "TRAPDOOR",
-            "turn": 0
-          },
-          {
-            "symbol": "Z",
-            "role": "floor",
-            "form": "SLAB"
-          },
-          {
-            "symbol": "0",
+            "symbol": "W",
             "role": "gold"
           },
           {
-            "symbol": "1",
-            "role": "hung_light"
+            "symbol": "X",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=6]"
+            }
           },
           {
-            "symbol": "2",
+            "symbol": "Y",
+            "fixture": {
+              "block": "minecraft:decorated_pot[facing=east]"
+            }
+          },
+          {
+            "symbol": "Z",
+            "fixture": {
+              "block": "minecraft:bone_block[axis=x]"
+            }
+          },
+          {
+            "symbol": "a",
+            "fixture": {
+              "block": "minecraft:chest[facing=west]",
+              "loot": [
+                "minecraft:chests/nether_bridge"
+              ]
+            }
+          },
+          {
+            "symbol": "b",
             "role": "pave",
             "form": "STAIRS",
             "turn": 180
           },
           {
-            "symbol": "3",
-            "role": "torch"
+            "symbol": "c",
+            "fixture": {
+              "block": "minecraft:chest[facing=north]",
+              "loot": [
+                "minecraft:chests/nether_bridge"
+              ]
+            }
           },
           {
-            "symbol": "4",
+            "symbol": "d",
+            "fixture": {
+              "block": "minecraft:soul_campfire[lit=true]"
+            }
+          },
+          {
+            "symbol": "e",
+            "role": "column"
+          },
+          {
+            "symbol": "f",
+            "role": "carved"
+          },
+          {
+            "symbol": "g",
+            "role": "core"
+          },
+          {
+            "symbol": "h",
+            "role": "wall_light",
+            "turn": 180
+          },
+          {
+            "symbol": "i",
+            "role": "wall_flag",
+            "turn": 270
+          },
+          {
+            "symbol": "j",
+            "role": "wall_flag",
+            "turn": 180
+          },
+          {
+            "symbol": "k",
+            "role": "inner",
+            "form": "STAIRS",
+            "turn": 180,
+            "upper": true
+          },
+          {
+            "symbol": "l",
+            "role": "inner",
+            "form": "STAIRS",
+            "turn": 90,
+            "upper": true
+          },
+          {
+            "symbol": "m",
+            "role": "inner",
+            "form": "STAIRS",
+            "turn": 270,
+            "upper": true
+          },
+          {
+            "symbol": "n",
+            "role": "inner",
+            "form": "STAIRS",
+            "upper": true
+          },
+          {
+            "symbol": "p",
+            "fixture": {
+              "block": "minecraft:polished_blackstone_stairs[facing=north]"
+            }
+          },
+          {
+            "symbol": "q",
             "role": "trim"
           },
           {
-            "symbol": "5",
+            "symbol": "r",
+            "fixture": {
+              "block": "minecraft:crimson_slab"
+            }
+          },
+          {
+            "symbol": "s",
+            "fixture": {
+              "block": "minecraft:chest[facing=east]",
+              "loot": [
+                "minecraft:chests/nether_bridge"
+              ]
+            }
+          },
+          {
+            "symbol": "t",
+            "fixture": {
+              "block": "minecraft:polished_blackstone_stairs[facing=east]"
+            }
+          },
+          {
+            "symbol": "u",
+            "role": "door",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "w",
+            "role": "door",
+            "form": "STAIRS",
+            "turn": 270
+          },
+          {
+            "symbol": "y",
+            "fixture": {
+              "block": "minecraft:crafting_table"
+            }
+          },
+          {
+            "symbol": "z",
+            "fixture": {
+              "block": "minecraft:iron_chain[axis=y]"
+            }
+          },
+          {
+            "symbol": "0",
             "role": "trim",
             "form": "STAIRS",
             "turn": 270
           },
           {
-            "symbol": "⇡⇢⇣⇠",
-            "role": "wall_flag",
-            "turn": 0
+            "symbol": "1",
+            "role": "floor",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "2",
+            "role": "door",
+            "form": "FENCE"
+          },
+          {
+            "symbol": "3",
+            "role": "casing"
+          },
+          {
+            "symbol": "4",
+            "role": "drift"
+          },
+          {
+            "symbol": "5",
+            "role": "casing",
+            "form": "STAIRS",
+            "turn": 180
+          },
+          {
+            "symbol": "6",
+            "role": "inner",
+            "form": "STAIRS",
+            "turn": 180
+          },
+          {
+            "symbol": "7",
+            "role": "casing",
+            "form": "STAIRS",
+            "turn": 270
+          },
+          {
+            "symbol": "8",
+            "role": "inner",
+            "form": "STAIRS",
+            "turn": 270
+          },
+          {
+            "symbol": "9",
+            "role": "casing",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "!",
+            "role": "inner",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "?",
+            "role": "hung_light"
+          },
+          {
+            "symbol": "/",
+            "fixture": {
+              "block": "minecraft:nether_wart_block"
+            }
+          },
+          {
+            "symbol": "|",
+            "fixture": {
+              "block": "minecraft:decorated_pot[facing=west]"
+            }
+          },
+          {
+            "symbol": "~",
+            "role": "core",
+            "form": "SLAB"
+          },
+          {
+            "symbol": ";",
+            "fixture": {
+              "block": "minecraft:suspicious_gravel",
+              "loot": [
+                "minecraft:archaeology/desert_pyramid"
+              ]
+            }
+          },
+          {
+            "symbol": ":",
+            "fixture": {
+              "block": "minecraft:chest[facing=south]",
+              "loot": [
+                "pyramids/offerings"
+              ]
+            }
+          },
+          {
+            "symbol": ",",
+            "fixture": {
+              "block": "minecraft:piglin_head[rotation=2]"
+            }
+          },
+          {
+            "symbol": ".",
+            "role": "casing",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "-",
+            "role": "inner",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "_",
+            "role": "casing",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "(",
+            "role": "torch"
+          },
+          {
+            "symbol": ")",
+            "role": "door",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "{",
+            "role": "casing",
+            "form": "SLAB",
+            "upper": true
           }
         ],
         "layers": [
           {
-            "rows": [
-              "                                                             ",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "                                   =========",
-              "                                   =&&&&&&&=",
-              "                                   =&&&&&&&=",
-              "                                   =&&&&&&&=",
-              "                                   =&&&&&&&=",
-              "                                   =&&&&&&&=",
-              "                                   =========",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              ""
-            ]
-          },
-          {
-            "right": 35,
+            "right": 37,
             "out": 29,
             "rows": [
-              "=========",
-              "=x qy m =",
-              "=x      =",
-              "=      V=",
-              "=      D=",
-              "= Hfff  =",
-              "========="
+              "#########",
+              "#%%%%%%%#",
+              "#%%%%%%%#",
+              "#%%%%%%%#",
+              "#%%%%%%%#",
+              "#%%%%%%%#",
+              "#########"
             ]
           },
           {
-            "right": 35,
+            "right": 37,
             "out": 29,
             "rows": [
-              "=========",
-              "=k    m =",
-              "=k      =",
-              "=       =",
-              "=      p=",
-              "=       =",
-              "========="
+              "#########",
+              "#& @= + #",
+              "#&      #",
+              "#      *#",
+              "#      o#",
+              "# x$$$  #",
+              "#########"
             ]
           },
           {
-            "right": 35,
+            "right": 37,
             "out": 29,
             "rows": [
-              "=========",
-              "=   ⇑ m =",
-              "=       =",
-              "=       =",
-              "=      ⇒=",
-              "=⇐      =",
-              "========="
+              "#########",
+              "#A    + #",
+              "#A      #",
+              "#       #",
+              "#      B#",
+              "#       #",
+              "#########"
             ]
           },
           {
-            "right": 27,
+            "right": 37,
             "out": 29,
             "rows": [
-              "        =========",
-              "        =     m =",
-              "        =       =",
-              "        =       =",
-              "===     =       =",
-              "===     =       =",
-              "===     ========="
+              "#########",
+              "#   D + #",
+              "#       #",
+              "#       #",
+              "#      E#",
+              "#G      #",
+              "#########"
             ]
           },
           {
-            "right": 27,
+            "right": 29,
             "out": 29,
             "rows": [
-              "        =========",
-              "        ======m==",
-              "        =========",
-              "        =========",
-              "bbb     =========",
-              "bbb     =========",
-              "bbb     ========="
+              "        #########",
+              "        #     + #",
+              "        #       #",
+              "        #       #",
+              "###     #       #",
+              "###     #       #",
+              "###     #########"
             ]
           },
           {
-            "right": 20,
+            "right": 29,
+            "out": 29,
+            "rows": [
+              "        #########",
+              "        ######+##",
+              "        #########",
+              "        #########",
+              "HHH     #########",
+              "HHH     #########",
+              "HHH     #########"
+            ]
+          },
+          {
+            "right": 22,
             "out": 25,
             "rows": [
-              "    ====",
-              "    =&&=",
-              "=====&&======",
-              "=&&&&&&&&&&&=============",
-              "=&&&&&&&&&&&==&&&&&&&&&&=",
-              "=&&&&&&&&&&&==&&&&&&&Y&&=",
-              "=&&&&&&&&&&&==&&&&&&&&&&=",
-              "=&&&&&&&&&&&&&&&&&&&&&&&=",
-              "=&&&&&&|@|&&&&&&&&&&&&&&=",
-              "=&&&&&&@*@&&==&&&&&&&&&&=",
-              "=&&&&&&|@|&&==&&&&&&&&&&=",
-              "=&&&&&&&&&&&==&&&&&&&&&&=",
-              "=&&&&&&&&&&&==&&&&&&&&&&=",
-              "==============&&&&&&&&&&=",
-              "             ============"
+              "    ####",
+              "    #%%#",
+              "#####%%######",
+              "#%%%%%%%%%%%#############",
+              "#%%%%%%%%%%%##%%%%%%%%%%#",
+              "#%%%%%%%%%%%##%%%%%%%I%%#",
+              "#%%%%%%%%%%%##%%%%%%%%%%#",
+              "#%%%%%%%%%%%%%%%%%%%%%%%#",
+              "#%%%%%%JKJ%%%%%%%%%%%%%%#",
+              "#%%%%%%KLK%%##%%%%%%%%%%#",
+              "#%%%%%%JKJ%%##%%%%%%%%%%#",
+              "#%%%%%%%%%%%##%%%%%%%%%%#",
+              "#%%%%%%%%%%%##%%%%%%%%%%#",
+              "##############%%%%%%%%%%#",
+              "             ############"
             ]
           },
           {
-            "right": 20,
+            "right": 22,
             "out": 25,
             "rows": [
-              "    ====",
-              "    =m =",
-              "=====  ======",
-              "= d       d =============",
-              "=           ==t@qq@y    =",
-              "=w          ==      g   =",
-              "=   g      K==  @       =",
-              "=           z         @ =",
-              "=   ll            U     =",
-              "=       X  d==    @0@g  =",
-              "=  @x@   Q  ==B         =",
-              "=      F    ==B @      J=",
-              "= d   f2u   ==          =",
-              "==============  u  @f @ =",
-              "             ============"
+              "    ####",
+              "    #+ #",
+              "#####  ######",
+              "# M       M #############",
+              "#           ##NK@@K=    #",
+              "#P          ##      Q   #",
+              "#   Q      R##  K       #",
+              "#           S         K #",
+              "#   TT            U     #",
+              "#       V  M##    KWKQ  #",
+              "#  K&K   X  ##Y         #",
+              "#      Z    ##Y K      a#",
+              "# M   $bc   ##          #",
+              "##############  c  K$ K #",
+              "             ############"
             ]
           },
           {
-            "right": 20,
+            "right": 22,
             "out": 25,
             "rows": [
-              "    ====",
-              "    =m =",
-              "=====  ======",
-              "= p         =============",
-              "=           ==pc  c     =",
-              "=k          ==          =",
-              "=           ==  /       =",
-              "=                     / =",
-              "=           z           =",
-              "=          p==    lll   =",
-              "=           ==          =",
-              "=           ==  /       =",
-              "=           ==          =",
-              "==============     c  / =",
-              "             ============"
+              "    ####",
+              "    #+ #",
+              "#####  ######",
+              "# B         #############",
+              "#           ##Bd  d     #",
+              "#A          ##          #",
+              "#           ##  e       #",
+              "#                     e #",
+              "#           S           #",
+              "#          B##    TTT   #",
+              "#           ##          #",
+              "#           ##  e       #",
+              "#           ##          #",
+              "##############     d  e #",
+              "             ############"
             ]
           },
           {
-            "right": 20,
+            "right": 22,
             "out": 25,
             "rows": [
-              "    ====",
-              "    =m =",
-              "=~@~~  ~~@~~=",
-              "~ ⇑       ⇑ @=~||~~@~~||=",
-              "~           |~    ⇑     ~",
-              "|           ~~          ~",
-              "@           ~~  /       |",
-              "|           ##        / @",
-              "~           #           |",
-              "~           ||         ⇒~",
-              "~           @~⇐         ~",
-              "~           |~  /       ~",
-              "|⇐         ⇓~~          ~",
-              "=~~||~~@~~||=~     ⇓  / |",
-              "             =|~~@~~||~~="
+              "    ####",
+              "    #+ #",
+              "#fKff  ffKff#",
+              "f D       D K#fJJffKffJJ#",
+              "f           Jf    D     f",
+              "J           ff          f",
+              "K           ff  e       J",
+              "J           gg        e K",
+              "f           g           J",
+              "f           JJ         Ef",
+              "f           KfG         f",
+              "f           Jf  e       f",
+              "JG         hff          f",
+              "#ffJJffKffJJ#f     h  e J",
+              "             #JffKffJJff#"
             ]
           },
           {
-            "right": 20,
+            "right": 22,
             "out": 25,
             "rows": [
-              "    ====",
-              "    =m =",
-              "=====  ======",
-              "=           =============",
-              "=           ==          =",
-              "=           ==          =",
-              "=           ==  /       =",
-              "=           ==        / =",
-              "=           ==⇠         =",
-              "=           ==          =",
-              "=           ==          =",
-              "=           ==  /       =",
-              "=           ==          =",
-              "==============⇣       / =",
-              "             ============"
+              "    ####",
+              "    #+ #",
+              "#####  ######",
+              "#           #############",
+              "#           ##          #",
+              "#           ##          #",
+              "#           ##  e       #",
+              "#           ##        e #",
+              "#           ##i         #",
+              "#           ##          #",
+              "#           ##          #",
+              "#           ##  e       #",
+              "#           ##          #",
+              "##############j       e #",
+              "             ############"
             ]
           },
           {
-            "right": 20,
+            "right": 22,
             "out": 25,
             "rows": [
-              "    ====",
-              "    =m =",
-              "=====  ======",
-              "=           =============",
-              "=           ==          =",
-              "=           ==          =",
-              "=           ==  /       =",
-              "=           ==        / =",
-              "=           ==          =",
-              "=           ==          =",
-              "=           ==          =",
-              "=           ==  /       =",
-              "=           ==          =",
-              "==============        / =",
-              "             ============"
+              "    ####",
+              "    #+ #",
+              "#####  ######",
+              "#           #############",
+              "#           ##          #",
+              "#           ##          #",
+              "#           ##  e       #",
+              "#           ##        e #",
+              "#           ##          #",
+              "#           ##          #",
+              "#           ##          #",
+              "#           ##  e       #",
+              "#           ##          #",
+              "##############        e #",
+              "             ############"
             ]
           },
           {
-            "right": 20,
+            "right": 22,
             "out": 25,
             "rows": [
-              "    ====",
-              "    =m =",
-              "=====  ======",
-              "=========================",
-              "==============          =",
-              "==============  ↓       =",
-              "============== →@←    ↓ =",
-              "==============  ↑    →@←=",
-              "==============        ↑ =",
-              "==============          =",
-              "==============  ↓       =",
-              "============== →@←      =",
-              "==============  ↑     ↓ =",
-              "==============       →@←=",
-              "             ============"
+              "    ####",
+              "    #+ #",
+              "#####  ######",
+              "#########################",
+              "##############          #",
+              "##############  k       #",
+              "############## lKm    k #",
+              "##############  n    lKm#",
+              "##############        n #",
+              "##############          #",
+              "##############  k       #",
+              "############## lKm      #",
+              "##############  n     k #",
+              "##############       lKm#",
+              "             ############"
             ]
           },
           {
-            "right": 24,
+            "right": 26,
             "out": 25,
             "rows": [
-              "====",
-              "=m =",
-              "=  =",
-              "====     ============",
-              "         ============",
-              "         ============",
-              "         ============",
-              "         ============",
-              "         ============",
-              "         ============",
-              "         ============",
-              "         ============",
-              "         ============",
-              "         ============",
-              "         ============"
+              "####",
+              "#+ #",
+              "#  #",
+              "####     ############",
+              "         ############",
+              "         ############",
+              "         ############",
+              "         ############",
+              "         ############",
+              "         ############",
+              "         ############",
+              "         ############",
+              "         ############",
+              "         ############",
+              "         ############"
             ]
           },
           {
-            "right": 24,
+            "right": 26,
             "out": 25,
             "rows": [
-              "====",
-              "=m =",
-              "=  =",
-              "===="
+              "####",
+              "#+ #",
+              "#  #",
+              "####"
             ]
           },
           {
-            "right": 24,
+            "right": 26,
             "out": 18,
             "rows": [
-              "                =========",
-              "                =&&&&&&&=",
-              "                =&&&&&&&=",
-              "                =&&&&&&&=",
-              "                =&&&&&&&=",
-              "                =&&&&&&&=",
-              "                =&&&&&&&=",
-              "====            =&&&&&&&##",
-              "=m =            =&&&&&&####",
-              "=  =            =&&&&&&####",
-              "====            =&&&&&&&=",
-              "                ###======",
-              "                ###",
-              "                ###",
-              "                 ##"
+              "                #########",
+              "                #%%%%%%%#",
+              "                #%%%%%%%#",
+              "                #%%%%%%%#",
+              "                #%%%%%%%#",
+              "                #%%%%%%%#",
+              "                #%%%%%%%#",
+              "####            #%%%%%%%gg",
+              "#+ #            #%%%%%%gggg",
+              "#  #            #%%%%%%gggg",
+              "####            #%%%%%%%#",
+              "                ggg######",
+              "                ggg",
+              "                ggg",
+              "                 gg"
             ]
           },
           {
-            "right": 24,
+            "right": 26,
             "out": 18,
             "rows": [
-              "                =========",
-              "                =Tt  d4 =",
-              "                =A      =",
-              "                =       =",
-              "                =     g =",
-              "                =G    AR=",
-              "                =  ⇨c⇦  ## ##",
-              "====            =L        ###",
-              "=m =            =          ##",
-              "= i=            =          #",
-              "====            #   d5fx###",
-              "               #   #=====",
-              "               #   #",
-              "               #   #",
-              "                #  #",
-              "                ###"
+              "                #########",
+              "                #pN  Mq #",
+              "                #r      #",
+              "                #       #",
+              "                #     Q #",
+              "                #s    rt#",
+              "                #  udw  gg gg",
+              "####            #y        ggg",
+              "#+ #            #          gg",
+              "# z#            #          g",
+              "####            g   M0$&ggg",
+              "               g   g#####",
+              "               g   g",
+              "               g   g",
+              "                g  g",
+              "                ggg"
             ]
           },
           {
-            "right": 24,
+            "right": 26,
             "out": 18,
             "rows": [
-              "                =========",
-              "                =    Z  =",
-              "                =       =",
-              "                =       =",
-              "                =       =",
-              "                =       =  ##",
-              "                =       ##n  #",
-              "====            =k           ##",
-              "=m =            =            #",
-              "= i=            =          ##",
-              "====            #   k   ##n",
-              "               #   #=====",
-              "               #   #",
-              "               #   #",
-              "               #   #",
-              "               #   #",
-              "                ###"
+              "                #########",
+              "                #    1  #",
+              "                #       #",
+              "                #       #",
+              "                #       #",
+              "                #       #  gg",
+              "                #       gg2  g",
+              "####            #A           gg",
+              "#+ #            #            g",
+              "# z#            #          gg",
+              "####            g   A   gg2",
+              "               g   g#####",
+              "               g   g",
+              "               g   g",
+              "               g   g",
+              "               g   g",
+              "                ggg"
             ]
           },
           {
-            "right": 6,
+            "right": 8,
             "out": 7,
             "rows": [
-              "+++++++++++++++++++++++++++++++++++++++++++++++++",
-              "+###############################################+",
-              "+###############################################+",
-              "+###############################################+",
-              "+###############################################+",
-              "+###############################################+",
-              "+################################################",
-              "+################################################",
-              "+###############################################+",
-              "+###############################################+",
-              "+###############################################+",
-              "+#################################=========#####+",
-              "+#################################=  ⇑    =#####+",
-              "+#################################=       =#####+",
-              "+#################################=       =#####+",
-              "+#################################=       =#####+",
-              "+#################################=      ⇒=####n#",
-              "+#################################=       ##n   ###",
-              "+#################====############=              ##",
-              "+##############====m ==============             +#",
-              "+##############=&&&wi&&&&&&&&&&&&==⇐         ##n+",
-              "+##############=&&&&&&&&&&&&&&&&&==       ##n###+",
-              "+##############=&&&&&&&&&&&&&&&&&=# #======#####+",
-              "+##############=&&&&&&&&&&&&&&&&&#   ###########+",
-              "+##############=&&&&&&&&&&&&&&&&&#   ###########+",
-              "+##############=&&&&&&&&&&&&&&&&##   ###########+",
-              "+##############=&&&&&&&&&&&&&&&###   ###########+",
-              "+##############=&&&&&&&&&&&&&&&#### #############",
-              "+##############=&&&&&&&&&&&&&&&&&=###############",
-              "+##############=&&&&&&&&&&&&&&&&&=##############+",
-              "+##############=&&&&&&&&&&&&&&&&&=##############+",
-              "+##############=&&&&&&&&&&&&&&&&&=##############+",
-              "+##############=&&&&&&&&&&&&&&&&&=##############+",
-              "+##############========&&&========##############+",
-              "+#####################=&&&=#####################+",
-              "+#####################=&&&=#####################+",
-              "+#####################=&&&=#####################+",
-              "+#####################=&&&=######################",
-              "+#####################=====######################",
-              "+###############################################+",
-              "+#####################=====#####################+",
-              "+#####################=&&&=#####################+",
-              "+#####################=&&&=#####################+",
-              "+#####################=&&&=#####################+",
-              "+#####################=&&&=#####################+",
-              "+#####################=&&&=#####################+",
-              "+##########+++++++####=&&&=####+++++++##########+",
-              "+##########+++++++####=&&&=####+++++++##########+",
-              "+++#####++++++++++#++++&&&=###++++++++####++++++#",
-              "           +++++++    =&&&=    +++++++",
-              "           +++++++    =&&&=    +++++++",
-              "           +++++++    =&&&=    +++++++",
-              "           +++++++    =====    +++++++$$*",
-              "           +++++++             +++++++$$*",
-              "                                      $$*"
+              "3333333333333333333333333333333333333333333333333",
+              "3ggggggggggggggggggggggggggggggggggggggggggggggg3",
+              "3ggggggggggggggggggggggggggggggggggggggggggggggg3",
+              "3ggggggggggggggggggggggggggggggggggggggggggggggg3",
+              "3ggggggggggggggggggggggggggggggggggggggggggggggg3",
+              "3ggggggggggggggggggggggggggggggggggggggggggggggg3",
+              "3gggggggggggggggggggggggggggggggggggggggggggggggg",
+              "3gggggggggggggggggggggggggggggggggggggggggggggggg",
+              "3ggggggggggggggggggggggggggggggggggggggggggggggg3",
+              "3ggggggggggggggggggggggggggggggggggggggggggggggg3",
+              "3ggggggggggggggggggggggggggggggggggggggggggggggg3",
+              "3ggggggggggggggggggggggggggggggggg#########ggggg3",
+              "3ggggggggggggggggggggggggggggggggg#  D    #ggggg3",
+              "3ggggggggggggggggggggggggggggggggg#       #ggggg3",
+              "3ggggggggggggggggggggggggggggggggg#       #ggggg3",
+              "3ggggggggggggggggggggggggggggggggg#       #ggggg3",
+              "3ggggggggggggggggggggggggggggggggg#      E#gggg2g",
+              "3ggggggggggggggggggggggggggggggggg#       gg2   ggg",
+              "3ggggggggggggggggg####gggggggggggg#              gg",
+              "3gggggggggggggg####+ ##############             3g",
+              "3gggggggggggggg#%%%Pz%%%%%%%%%%%%##G         gg23",
+              "3gggggggggggggg#%%%%%%%%%%%%%%%%%##       gg2ggg3",
+              "3gggggggggggggg#%%%%%%%%%%%%%%%%%#g g######ggggg3",
+              "3gggggggggggggg#%%%%%%%%%%%%%%%%%g   ggggggggggg3",
+              "3gggggggggggggg#%%%%%%%%%%%%%%%%%g   ggggggggggg3",
+              "3gggggggggggggg#%%%%%%%%%%%%%%%%gg   ggggggggggg3",
+              "3gggggggggggggg#%%%%%%%%%%%%%%%ggg   ggggggggggg3",
+              "3gggggggggggggg#%%%%%%%%%%%%%%%gggg ggggggggggggg",
+              "3gggggggggggggg#%%%%%%%%%%%%%%%%%#ggggggggggggggg",
+              "3gggggggggggggg#%%%%%%%%%%%%%%%%%#gggggggggggggg3",
+              "3gggggggggggggg#%%%%%%%%%%%%%%%%%#gggggggggggggg3",
+              "3gggggggggggggg#%%%%%%%%%%%%%%%%%#gggggggggggggg3",
+              "3gggggggggggggg#%%%%%%%%%%%%%%%%%#gggggggggggggg3",
+              "3gggggggggggggg########%%%########gggggggggggggg3",
+              "3ggggggggggggggggggggg#%%%#ggggggggggggggggggggg3",
+              "3ggggggggggggggggggggg#%%%#ggggggggggggggggggggg3",
+              "3ggggggggggggggggggggg#%%%#ggggggggggggggggggggg3",
+              "3ggggggggggggggggggggg#%%%#gggggggggggggggggggggg",
+              "3ggggggggggggggggggggg#####gggggggggggggggggggggg",
+              "3ggggggggggggggggggggggggggggggggggggggggggggggg3",
+              "3ggggggggggggggggggggg#####ggggggggggggggggggggg3",
+              "3ggggggggggggggggggggg#%%%#ggggggggggggggggggggg3",
+              "3ggggggggggggggggggggg#%%%#ggggggggggggggggggggg3",
+              "3ggggggggggggggggggggg#%%%#ggggggggggggggggggggg3",
+              "3ggggggggggggggggggggg#%%%#ggggggggggggggggggggg3",
+              "3ggggggggggggggggggggg#%%%#ggggggggggggggggggggg3",
+              "3ggggggggggggggggggggg#%%%#ggggggggggggggggggggg3",
+              "3ggggggggggggggggggggg#%%%#ggggggggggggggggggggg3",
+              "333gg333333333333333333%%%#333333333333333333333g",
+              "                      #%%%#",
+              "                      #%%%#",
+              "                      #%%%#",
+              "                      #####"
             ]
           },
           {
             "rows": [
-              "                                %%%",
-              "                               %%%%%%%%",
-              "           %%%                %%%%%%%%%%",
-              "         %%%%%%%             %%%%%%%%%%%     %%%%%",
-              "         %%%%%%%            %%%%%%%%%%%%%   %%%%%%%",
-              "       %%%%%%%%%%           %%%%%%%%%%%%%  %%%%%%%%",
-              "        %%%%%%%%%           %%%%%%%%%%%%%% %%%%%%%%%",
-              "     %vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv",
-              "   %%%>###############################################<",
-              "  %%%%>###############################################<",
-              " %%%%%>###############################################<",
-              " %%%%%>################################################",
-              "%%%%%%>################################################",
-              " %%%%%>################################################",
-              "%%%%%%>################################################",
-              " %%%%%>################################################",
-              "  %%%%>###############################################<",
-              "    %%>###############################################<",
-              "      >#################################=========#####<",
-              "      >#################################=       =#####<",
-              "      >#################################=       =#####<%%%",
-              "      >#################################=       =######%%%",
-              "      >#################################=       =######n%wd",
-              "      >#################################=       =##",
-              "  %  %>#################################=       =#n",
-              "  %%%%>#################====############=       #",
-              " %%%%%>##############====m===============         1",
-              "%%%%%%>##############=  n ig      q    ==       #  ##n<n  gO",
-              " %%%%%>##############=                 =#       =#n###<",
-              " %%%%%>##############=   @         @  M#   #=====#####<",
-              "%%%%%%>##############=                 #   ###########<",
-              "%%%%%%>##############=fo               #   ###########<",
-              " %%%%%>##############=+oo       g          ############",
-              "  %%%%>##############=##h @                ############",
-              "   %%%>##############=###/o        @       ############",
-              "     %>##############=@++#@+           ################",
-              "      >##############=###@##h@         =###############",
-              "      >##############=%%#%##+hoo       =##############<",
-              "      >##############=%#%/###@+ho  @   =##############<",
-              "      >##############=%%##%++##%o#@    =##############<",
-              "      >##############========%#+========##############<",
-              "      >#####################=+##=#####################<",
-              "      >#####################=+#+=######################",
-              "      >#####################=++#=######################",
-              "      >#####################=#%#=######################",
-              "      >#####################=====######################",
-              "      >################################################",
-              "      >#####################=====#####################<",
-              "      >#####################=+#@=#####################<",
-              "      >#####################=#+@=#####################<",
-              "   #o >#####################=I P=#####################<",
-              "      >#####################=   =#####################<",
-              "      >###################+++   +++###################<",
-              "      >##########+++++++##+++   +++##+++++++###########",
-              "  #   >##########+++++++##+++   +++##+++++++###########",
-              "      ^########^^+++++++##+++   +++##+++++++#####^^^^##",
-              "      @ @        +++++++  +++   +++  +++++++%%%%%%%%%",
-              "     +o          +++++++  @       @  +++++++%%%%%%%%%",
-              "             ++  +++++++             +++++++%%%%%%%%%",
-              "            #    +++++++             +++++++$$*%%%%%%",
-              "                 +++++++             +++++++$$*%%%%",
-              "              #                            %$$*%%%",
-              "                                             $% %"
+              "                        44        444",
+              "                  444444444  4   44444444           4444444",
+              "            4444444444444443g4444444444444        44444444444",
+              "     44444444444444444444444444444444444443    44444444444444",
+              "     44444444444444444444444444444444444444   444444444444444",
+              "    444444444444444444444444444444444444444344444444444444444",
+              "    44444444444444444444444444444444444444443444444444444444",
+              "   44444455555    455555555555555555    5555555555555565444",
+              "   444444gggggg444ggggggggggggggggggg  ggggggggggggggggg744",
+              "  444444 4ggggg444gggggggggggggggggggggggggggggggggggggg844",
+              " 4444444 4gggggggggggggggggggggggggggggggggggggggggggggg74",
+              "  444444 4ggggggggggggggggggggggggggggggggggggggggggggggg4",
+              "  444444 4ggggggggggggggggggggggggggggggggggggggggggggggg4",
+              "   44444 4ggggggggggggggggggggggggggggggggggggggggggggggg",
+              "  444444 4ggggggggggggggggggggggggggggggggggggggggggggggg",
+              "   444449gggggggggggggggggggggggggggggggggggggggggggggg44gg",
+              "   444449ggggggggggggggggggggggggggggggggggggggggggggg44gg4g",
+              "  4444449ggggggggggggggggggggggggggggggggggggggggggggg4g3443g",
+              "  444444!ggggggggggggggggggggggggggggggggg#########ggggg43ggg",
+              " 44444449ggggggggggggggggggggggggggggggggg#       #gggggg34g",
+              "44444444!ggggggggggggggggggggggggggggggggg#       #ggggg7444",
+              " 44444449ggggggggggggggggggggggggggggggggg#       #gggggg444g",
+              "  4444449ggggggggggggggggggggggggggggggggg#       #gggggg24PM",
+              "  4444449ggggggggggggggggggggggggggggggggg#       #ggg434 gg",
+              "  4444449ggggggggggggggggggggggggggggggggg#       #g23g34",
+              " 44444449ggggggggggggggggg####gggggggggggg#       g  444  3",
+              "444444449gggggggggggggg####+###############         ?4444",
+              " 44444449gggggggggggggg#  2 zQ      @    ##       g  gg272  Q/",
+              " 44444449gggggggggggggg#                 #g       #g2ggg7gg",
+              " 44444449gggggggggggggg#   3         3  |g   g#####ggggg7g 3",
+              " 44444449gggggggggggggg#                 g   ggggggggggg73ggg3",
+              "  4444449gggggggggggggg#$~               g   ggggggggggg734344",
+              "  444444 gggggggggggggg#3~~       Q          gggggggggggg4g43g",
+              "  44444444ggggggggggggg#gg; K                gggggggggggg4gg3",
+              "  444444444gggggggggggg#ggge~        3       gggggggggggg4444",
+              "   44444444gggggggggggg#333gK3           gggggggggggggggg444g",
+              "   g4444444gggggggggggg#gggKgg;3         #ggggggggggggggg444g4",
+              "   44444444gggggggggggg#44g4gg3;~~       #gggggggggggggg74444g",
+              "   4444444ggggggggggggg#4g4eggg33;~  3   #gggggggggggggg844g4g",
+              "    444444ggggggggggggg#ggggggggggggg    #gggggggggggggg74444",
+              "    444444ggggggggggggg########ggg########gggggggggggggg7444g",
+              "    g4444ggggggggggggggggggggg#ggg#ggggggggggggggggggggg844gg",
+              "    gggg9ggggggggggggggggggggg#ggg#gggggggggggggggggggggg444",
+              "    34339ggggggggggggggggggggg#ggg#gggggggggggggggggggggg444",
+              "    44gg9ggggggggggggggggggggg#ggg#gggggggggggggggggggggg444",
+              "   g4ggg9ggggggggggggggggggggg#####gggggggggggggggggggggg444",
+              "    3g439gggggggggggggggggggggggggggggggggggggggggggggggg444",
+              "   4gg449ggggggggggggggggggggg#####ggggggggggggggggggggg7444",
+              "     3339ggggggggggggggggggggg#ggg#ggggggggggggggggggggg8444",
+              "   444444ggggggggggggggggggggg#ggg#ggggggggggggggggggggg44444",
+              " 4444g~49ggggggggggggggggggggg#: ,#ggggggggggggggggggggg744444",
+              " 4444444!ggggggggggggggggggggg# 44#ggggggggggggggggggggg7 4444",
+              " 44444444gggggggggggggggggggggg444gggggggggggggggggggggg7 44444",
+              " 44444444gggggggggggggggggggggg444ggggggggggggggggggggggg 44444",
+              " 444g44444ggggggggggggggggggggg444ggggggggggggggg  3  ggg 444444",
+              "444444444444g.44..........g.-..444.............         g 4444444",
+              "44444444444444444444g34g4g3  33444334444444443344444444   4444444",
+              "44444443~44444444444g33g3g_3   44444444444444 g44444444   4444444",
+              " 4       4444444444  3gg44 !    444444444444  g44444444   444444",
+              "          444444444     g3         44444444    gg444444   44444",
+              "          44444444                    4444       4444      444",
+              "          444444                      444        444",
+              "           444                                    4"
             ]
           },
           {
             "right": 2,
             "out": 1,
             "rows": [
-              "                                  %",
-              "                              %%%%%%",
-              "                            %%%%%%%%",
-              "        %%%%                %%%%%%%%%%      %%%%",
-              "       %%%%%%%              %%%%%%%%%%%   %%%%%%",
-              "       %%%%%%%             %%%%%%%%%%%     %%%%%",
-              "      %%%%%%%%             %%%%%%%%%%%    %%%%%%%",
-              "     vv####vvvvvvv#####vvvvvvv####vvvvvvv####vvvvvvv",
-              "   %%>#############################################<",
-              "  %%%###############################################",
-              " %%%%###############################################",
-              "%%%%%###############################################",
-              " %%%%###############################################",
-              " %%%%###############################################",
-              "  %%%>#############################################<",
-              "     >#############################################<",
-              "     >#############################################<",
-              "     >################################=========####<",
-              "     >################################=========####<",
-              "     #################################=========#####",
-              "     #################################=========#####%%%",
-              "     #################################=========#####%n 3",
-              "     #################################=========##",
-              "     #################################=========#w",
-              "     #################################=========#w",
-              "  %  >#############==== ======================##w",
-              "  %%%>#############=  n i            ==========#w##< n",
-              "  %%%>#############=                 ==========#w##<",
-              "%%%%%>#############=   /         /   =###======####<",
-              "%%%%%>#############=                 =#############<",
-              "   %%##############=                 ###############",
-              "   %%##############=o                   ############",
-              "     ##############=@o  c                ###########",
-              "     ##############=##o/         /      ############",
-              "     ##############=###o             ###############",
-              "     >#############=@#@+ho           =#############<",
-              "     >#############=@#%++#o          =#############<",
-              "     >#############=@%@/@#+oo    /   =#############<",
-              "     >#############=%+@%@##@%+  c    =#############<",
-              "     >#############========%#%========#############<",
-              "     #####################=###=#####################",
-              "     #####################=%#%=#####################",
-              "     #####################=+%#=#####################",
-              "     #####################=###=#####################",
-              "     #####################=====#####################",
-              "     ###############################################",
-              "     >####################=====####################<",
-              "     >####################=@++=####################<",
-              "     >####################=@#+=####################<",
-              "     >####################=   =####################<",
-              "     >####################*   *#####################",
-              "     ###################+++   +++###################",
-              "     ##########@@@@@@@##+++   +++##@@@@@@@##########",
-              "     ##########@@@@@@@##+++   +++##@@@@@@@##########",
-              "               @@@@@@@  +++   +++  @@@@@@@%%%%%%%%",
-              "               @@@@@@@  +++   +++  @@@@@@@%%%%%%%",
-              "               @@@@@@@  c       c  @@@@@@@%%%%%%%",
-              "               @@@@@@@             @@@@@@@%%%%%%%",
-              "               @@@@@@@             @@@@@@@$$*%%%",
-              "               @@@@@@@             @@@@@@@$$*% %",
-              "                                          $$*",
-              "                                          s"
+              "                                    4",
+              "                                444444                44",
+              "          444444444   4444444444444444 _         4444444",
+              "     44444444444444444444444444444444444      4444444444",
+              "   4444444444444444444444444444444444444444_444444444444",
+              "   4444444444444444444444444444444444444g4g3 44444444444",
+              "   444444444    444444444444444444    44g4 3444444444444",
+              "  4444445gggg444_455gg3444545555ggg  555555gggg555545544",
+              "  4444 4ggggg4444ggggggg4gggggggggggggggggggggggggggg744",
+              " 44444 44ggggg_ggggggggg3ggggggggggggggggggggggggggggg4",
+              " 44444 4_ggggggggggggggggggggggggggggggggggggggggggggg_",
+              " 44444 4ggggggggggggggggggggggggggggggggggggggggggggg_",
+              "   444 44ggggggggggggggggggggggggggggggggggggggggggggg_",
+              "   444 4_ggggggggggggggggggggggggggggggggggggggggggggg",
+              "    444_4gggggggggggggggggggggggggggggggggggggggggggg   _",
+              "   44449gggggggggggggggggggggggggggggggggggggggggggg  _ 3",
+              "  44444!gggggggggggggggggggggggggggggggggggggggggggg4_",
+              "  444449gggggggggggggggggggggggggggggggg#########ggggg334_",
+              "   44449gggggggggggggggggggggggggggggggg#########gggg7",
+              "   4444_gggggggggggggggggggggggggggggggg#########ggggg",
+              "   4444ggggggggggggggggggggggggggggggggg#########ggggg444 _",
+              "  44444ggggggggggggggggggggggggggggggggg#########ggggg42g(",
+              " 444444ggggggggggggggggggggggggggggggggg#########gg 4_   _",
+              " 444444ggggggggggggggggggggggggggggggggg#########gP",
+              " 444444ggggggggggggggggggggggggggggggggg#########gP",
+              " 4444449ggggggggggggg#### ######################ggP4",
+              " 4444449ggggggggggggg#  2 z            ##########gPgg7 2",
+              "44444449ggggggggggggg#                 ##########gPgg7 __",
+              "44444449ggggggggggggg#   e         e   #ggg######gggg7g_",
+              "44444449ggggggggggggg#                 #ggggggggggggg7g 3__",
+              "4444444gggggggggggggg#                 ggggggggggggggg4gg3_",
+              " 44444 gggggggggggggg#~                   gggggggggggg_gg3 _",
+              " 4444444ggggggggggggg#K~  d                ggggggggggg4gg34",
+              " 44444444gggggggggggg#gg~e         e      gggggggggggg44ggg",
+              " _4444444gggggggggggg#ggg~             ggggggggggggggg44g3_",
+              "  4444444gggggggggggg#KgK3;~           #ggggggggggggg7443g__",
+              "  4444444gggggggggggg#Kg433g~          #ggggggggggggg744g___",
+              "   44444ggggggggggggg#K4Ke3g3~~    e   #ggggggggggggg8444_ _",
+              "   44444ggggggggggggg#gggggggggg  d    #ggggggggggggg7444_",
+              "    3444ggggggggggggg########ggg########ggggggggggggg7444",
+              "  _  444gggggggggggggggggggg#ggg#ggggggggggggggggggggg444",
+              "   _ g4ggggggggggggggggggggg#ggg#ggggggggggggggggggggg_44",
+              "  _ 34gggggggggggggggggggggg#ggg#ggggggggggggggggggggg444",
+              "   gg3gggggggggggggggggggggg#ggg#gggggggggggggggggggg3444",
+              "   443g_gggggggggggggggggggg#####ggggggggggggggggggggg_44",
+              "  _43ggggggggggggggggggggggggggggggggggggggggggggggggg444",
+              " __43_ 9gggggggggggggggggggg#####gggggggggggggggggggg7444",
+              "    g_ 9gggggggggggggggggggg#ggg#gggggggggggggggggggg7444",
+              "      49gggggggggggggggggggg#ggg#gggggggggggggggggggg744",
+              " 4444449gggggggggggggggggggg#   #gggggggggggggggggggg7",
+              " 4444444_gggggggggggggggggggg   ggggggggggggggggggggg3",
+              "4444444_ggggggggggggggggggggg   gggggggggggggggggggggg",
+              "444444444gggggggggggggggggggg  4gggggggggggggggggggggg_",
+              "44444444__4...g33g .-....__gg 44....ggggg......     g__",
+              " 44444444444444444 g4333   33 443344444444                 44",
+              "  4444444444444444 333gg_  33  43344444444   444444        444",
+              "      44444444444 _ g 43_        44444444   _444444       4444",
+              "        44444444      g           444444    _444444      4444",
+              "         4444444      _             444        444        44",
+              "          4444                                 4 4"
+            ]
+          },
+          {
+            "right": 3,
+            "out": 3,
+            "rows": [
+              "                          44      4",
+              "        44444444      44444444  444_4_           4444",
+              "     4444444444444   44444444444444444_  _    4 444444",
+              "    444444444444444444444444444444444g _g _  444444444",
+              "    4444444    444444444444444444     4 _     44444444",
+              "    444444444444444444444444444444  4_  g__  4 4444444",
+              "   44 44 ggg4    gg gg444g5553ggggg g _ g3ggggggg65g44",
+              "  444   ggggg ggggg3 4344ggggggggggg3gg_gggggggggggg",
+              "  444   gggggggggggggggggggggggggggggggggggggggggggg",
+              "   44 _  ggggggggggggggggggggggggggggggggggggggggggg",
+              "         gggggggggggggggggggggggggggggggggggggggggg_",
+              "        _gggggggggggggggggggggggggggggggggggggggggg7",
+              "         gggggggggggggggggggggggggggggggggggggggggg",
+              "      _ ggggggggggggggggggggggggggggggggggggggggggg",
+              "      _ ggggggggggggggggggggggggggggggggggggggggggg_",
+              "    44 gggggggggggggggggggggggggggggggggggggggggggg7_ _",
+              "   44g33ggggggggggggggggggggggggggggggggggggggggggg7",
+              "   44ggggggggggggggggggggggggggggggggggggggggggggggg",
+              "   444ggggggggggggggggggggggggggggggggggggggggggggg_   _",
+              "   44433gggggggggggggggggggggggggggggggggggggggggggg  2",
+              "  444443gggggggggggggggggggggggggggggggggggggggggg _",
+              "  44444ggggggggggggggggggggggggggggggggggggggggggg",
+              "  44444ggggggggggggggggggggggggggggggggggggggggggg",
+              "  444449gggggggggggg#JJff3ffJJff3ffJJf#ggggggggggg",
+              " 4444449ggggggggggggf  2 z            Jgggggggggggg7P 2",
+              " 4444449ggggggggggggJ                 3gggggggggggg7",
+              " 444444ggggggggggggg3   e         e   Jgggggggggggg7",
+              " 444444gggggggggggggJ                 fggggggggggggg",
+              "4444444gggggggggggggf                 gggggggggggg3g43g",
+              " 4444 4gggggggggggggf                   ggggggggggg434g4",
+              " 444444gggggggggggggf                    ggggggggggg44g3_",
+              " 4444444ggggggggggggf3~           e      gggggggggg344g34",
+              "  444444ggggggggggggJ33~              ggggggggggggg74444",
+              "  444444gggggggggggg33g;~             Jgggggggggggg7444",
+              "  444444ggggggggggggJggg4;            fgggggggggggg7444",
+              "   44449ggggggggggggfg3gegg~      e   fgggggggggggg7444",
+              "    444ggggggggggggggggggggggg        ggggggggggggg7444",
+              "     444gggggggggggg#ggggggggggggggggg#gggggggggggg7444",
+              "    gg 43gggggggggggggggggg#ggg#ggggggggggggggggggg4444",
+              "    4_4gggggggggggggggggggg#ggg#gggggggggggggggggg34444",
+              "    343gggggggggggggggggggg#ggg#gggggggggggggggggggg444",
+              "  _ 44ggggggggggggggggggggg#ggg#gggggggggggggggggggg444",
+              "  _3ggg_ggggggggggggggggggg#####gggggggggggggggggggg444",
+              "  _ __ gggggggggggggggggggggggggggggggggggggggggggg7444",
+              "       !ggggggggggggggggggg#####ggggggggggggggggggg7444",
+              "   _    ggggggggggggggggggg#ggg#ggggggggggggggggggg744",
+              "      49ggggggggggggggggggg# g #ggggggggggggggggggg7",
+              "     44gggggggggggggggggggg#   #ggggggggggggggggggg7",
+              " 4444444gggggggggggggggggggg   ggggggggggggggggggggg",
+              " 44444444ggggggggggggggggggg   gggggggggggggggggggg_",
+              "4444444444g3gggg3gg.  gg_ggg   ..ggggggggg...gggg3_g",
+              " 444444444444444   4_g    33   33444444     44",
+              "  44444444444444  _ _g4   33   33444444",
+              "     44444444444    gg    33   33444444     4444",
+              "       44444444       _          44444      444 4",
+              "        444444       _            444       4 4",
+              "          4444"
+            ]
+          },
+          {
+            "right": 4,
+            "out": 4,
+            "rows": [
+              "                       44444",
+              "       4444444        4444444     _               4",
+              "       44444444      44444444       _            444",
+              "     44444    444444444444444                   44444",
+              "       4444444      444444444          _         444",
+              "                    g 3444444",
+              "         ggg g5     _  g4g5ggggggg      ggg3g_gg5 _",
+              "        gggggggggg   4gggggggggggg_   ggggggggggg",
+              "         ggggggggggg  ggggggggggggggggggggggggggg",
+              "         gggggggggggggggggggggggggggggggggggggggg7",
+              "         gggggggggggggggggggggggggggggggggggggggg7",
+              "         gggggggggggggggggggggggggggggggggggggggg7",
+              "        ggggggggggggggggggggggggggggggggggggggggg7",
+              "       9ggggggggggggggggggggggggggggggggggggggggg7",
+              "      _gggggggggggggggggggggggggggggggggggggggggg7",
+              "     _ gggggggggggggggggggggggggggggggggggggggggg7",
+              "     _ 3ggggggggggggggggggggggggggggggggggggggggg7_",
+              "      _ggggggggggggggggggggggggggggggggggggggggggg",
+              "        ggggggggggggggggggggggggggggggggggggggggg7   2",
+              "        ggggggggggggggggggggggggggggggggggggggggg",
+              "   44   ggggggggggggggggggggggggggggggggggggggggg",
+              "   44  gggggggggggggggggggggggggggggggggggggggggg",
+              "   444 9ggggggggggg###################ggggggggggg",
+              "  44444 ggggggggggg#  PPPP   D       #ggggggggggg7   2",
+              " 444444gggggggggggg#G                #ggggggggggg7",
+              " 444444gggggggggggg#   e         eG  #ggggggggggg7",
+              " 4444444_gggggggggg#                 #ggggggggggg7",
+              " 4444444ggggggggggg#                 #gggggggggg",
+              " 444 44gggggggggggg#                 g  ggggggggg3gg _",
+              " 444444_ggggggggggg#                    gggggggg344g43",
+              " 444444gggggggggggg#             e  Eg gggggggggg4444",
+              "  44444gggggggggggg#3                #ggggggggggg4444_",
+              "  444449ggggggggggg#4~               #ggggggggggg7444",
+              "   44449ggggggggggg#g3g~             #ggggggggggg7444",
+              "    4449ggggggggggg#33g3 ~       e   #ggggggggggg7444",
+              "    444gggggggggggg#ggggggg       h  #ggggggggggg7444",
+              "       gggggggggggg########   ########ggggggggggg7444",
+              "        gggggggggggggggggg#   #ggggggggggggggggg4_444",
+              "        gggggggggggggggggg#ggg#gggggggggggggggggg44444",
+              "    __ _gggggggggggggggggg#ggg#gggggggggggggggggg44444",
+              "     _  _ggggggggggggggggg#ggg#gggggggggggggggggg4_444",
+              "     __ggggggggggggggggggg#####gggggggggggggggggg74444",
+              "       9ggggggggggggggggggggggggggggggggggggggggg7444",
+              "       9gggggggggggggggggg#####gggggggggggggggggg7444",
+              "       9gggggggggggggggggg#ggg#gggggggggggggggggg744",
+              "       ggggggggggggggggggg#   #gggggggggggggggggg7",
+              "      44gggggggggggggggggg#   #gggggggggggggggggg7",
+              "  44444_4gggggggggg _ggggg#   #gggggggggggggggggg7_",
+              " 444444444ggg_gggg    ggggg   .g_g__g__ggg.g__gggg",
+              "44444444444444           33   33",
+              " 4444444444444           33   33 444",
+              "  444444444444       _   33   3344444",
+              "      44444444      _            444",
+              "       444444                    44",
+              "         444"
+            ]
+          },
+          {
+            "right": 6,
+            "out": 5,
+            "rows": [
+              "        4            44444",
+              "      44444         444444",
+              "     444           44444444",
+              "                     44444",
+              "                    _ 4444",
+              "                     _4444",
+              "        gg555555    __5555533gg          ggg5",
+              "       ggggggggggg  _ggggggggg_     g  gggggg",
+              "       gggggggggggggggggggggggggg ggg3gggggggg",
+              "       ggggggggggggggggggggggggggggggggggggggg7",
+              "       ggggggggggggggggggggggggggggggggggggggg7",
+              "       ggggggggggggggggggggggggggggggggggggggg7",
+              "      9ggggggggggggggggggggggggggggggggggggggg7",
+              "      3ggggggggggggggggggggggggggggggggggggggg7",
+              "       ggggggggggggggggggggggggggggggggggggggg7",
+              "        gggggggggggggggggggggggggggggggggggggg7",
+              "        gggggggggggggggggggggggggggggggggggggg7",
+              "        gggggggggggggggggggggggggggggggggggggg7    )",
+              "       ggggggggggggggggggggggggggggggggggggggg7    )",
+              "       ggggggggggggggggggggggggggggggggggggggg7    )",
+              "      9ggggggggggggggggggggggggggggggggggggggg7    )",
+              "      9gggggggggg###################gggggggggg     )",
+              "  4   _3ggggggggg#                 #gggggggggg     )",
+              "  4     ggggggggg#                 #gggggggggg",
+              "444     ggggggggg#   e         e   #gggggggggg",
+              "444    gggggggggg#                 #gggggggggg",
+              " 44   ggggggggggg#                 #gggggggggg",
+              "   4  ggggggggggg#                 #gggggggggg_ _",
+              "  4   ggggggggggg#                 ggggggggggg  _",
+              "  4   9gggggggggg#             e   #gggggggggg 444",
+              "      9gggggggggg#                 #gggggggggg44444",
+              "     49gggggggggg#                 #gggggggggg74444",
+              "     49gggggggggg#gg               #gggggggggg74444",
+              "     44gggggggggg#3g~~         e   #gggggggggg74444",
+              "       gggggggggg#ggggg            #gggggggggg74444",
+              "     _ gggggggggg###################gggggggggg74444",
+              "      gggggggggggggggggg#####ggggggggggggggggg44444",
+              "       ggggggggggggggggg#####ggggggggggggggggg44444",
+              "       ggggggggggggggggg#####ggggggggggggggggg44444",
+              "       3gggggggggggggggg#####gggggggggggggggg444444",
+              "     _  gggggggggggggggg#####gggggggggggggggg444444",
+              "        _ggggggggggggggggggggggggggggggggggggg44444",
+              "       ggggggggggggggggg#####ggggggggggggggggg74444",
+              "      9ggggggggggggggggg#####ggggggggggggggggg7",
+              "     _ ggggggggggggg_ggg#####ggggggggggggggggg7",
+              "     44gggggggggggg  ggg#####ggggggggggggggggg7",
+              "    4444433gggg..    ggggg.##.-._gg_g. ....g_g7",
+              "44444444444 _ _       _3333333       _",
+              "44444444444            3333333",
+              "44444444444            3333333",
+              "   44444444            333333",
+              "      4444",
+              "       444"
             ]
           },
           {
             "right": 8,
-            "out": 3,
+            "out": 6,
             "rows": [
-              "                           %",
-              "                         %%% %",
-              "                        %%%%%%%        %",
-              "     %                  %%%%%%        %%%",
-              "   %                   %%%%%%%         %%%",
-              "                       %%%%%%%        % %",
-              "#######vvv#########vvv########vvv#########vv#",
-              "#############################################",
-              "#############################################",
-              "#############################################",
-              "#############################################",
-              "############################################<",
-              "############################################<",
-              ">###########################################<",
-              ">###########################################<",
-              "############################################<",
-              "############################################<",
-              "#############################################",
-              "#############################################",
-              "#############################################  n",
-              "###########################################",
-              "###########################################",
-              "###########################################",
-              ">############=||~~@~~||~~@~~||~=###########",
-              ">############~  n i            |############<w n",
-              ">############|                 @############<",
-              "#############@   /         /   |############<",
-              "#############|                 ~#############",
-              "#############~                 ##############",
-              "#############~                   ############",
-              "#############~                    ###########",
-              "#############~+o           /      ###########",
-              "#############|@@o              #############<",
-              "#############@+#ho             |############<",
-              ">############|###%h            ~############<",
-              ">############~#@#/##o      /   ~############<",
-              "#############~@##@%#@oo        ~############<",
-              "#############=||~~@~~+#%~@~~||~=############<",
-              "####################=+#+=####################",
-              "####################=%%%=####################",
-              "####################=%%%=####################",
-              "####################=+++=####################",
-              "####################=====####################",
-              "############################################<",
-              ">###################=====###################<",
-              ">###################=@@@=###################<",
-              ">###################= r =###################<",
-              "####################=   =###################<",
-              "####################@   @####################",
-              "##################+++   +++##################",
-              "#########+*++*++##+++   +++##+*++*++#########",
-              "         +*++*++  +++   +++  +*++*++%%%%%",
-              "         +*++*++  +++   +++  +*++*++%%%%%",
-              "                  +*+   +*+        %%%%%%",
-              "                                     %%% %",
-              "          $$ $$               $$ $$ %% %",
-              "          $$ $$               $$ $$ $$*",
-              "          $$ $$               $$ $$ $$*",
-              "                                    $$*"
-            ]
-          },
-          {
-            "right": 9,
-            "out": 10,
-            "rows": [
-              "#######v###########v##########v##########vv",
-              "###########################################",
-              "##########################################<",
-              "##########################################<",
-              "##########################################<",
-              ">#########################################<",
-              ">#########################################<",
-              ">#########################################<",
-              "##########################################<",
-              "##########################################<",
-              "##########################################<",
-              "###########################################",
-              "##########################################<   n",
-              "##########################################",
-              "##########################################",
-              "##########################################",
-              ">###########===================###########",
-              ">###########=  wwww   ⇑       =###########<   n",
-              "############=⇐                =###########<",
-              "############=   /         /⇐  =###########<",
-              "############=                 =###########<",
-              "############=                 =###########<",
-              "############=                 #  ##########",
-              "############=                    #########<",
-              "############=             /  ⇒# ##########<",
-              "############=+                =###########<",
-              ">###########=%o               =###########<",
-              ">###########=#@#o             =###########<",
-              ">###########=+@#+ o       /   =###########<",
-              "############=@%+##+o       ⇓  =###########<",
-              "############========   ========###########<",
-              "###################=   =##################<",
-              "###################=%+#=###################",
-              "###################=#%#=##################<",
-              "###################=#%%=##################<",
-              "###################=====##################<",
-              ">#########################################<",
-              ">##################=====##################<",
-              ">##################=#@@=##################<",
-              "###################=   =##################<",
-              "###################=   =##################<",
-              "###################=   =##################<",
-              "#######^#########+++   +++####^############",
-              "        *++*++*  +++   +++  *++*++*",
-              "        *++*++*  +++   +++  *++*++*",
-              "        *++*++*  +++   +++  *++*++*",
-              "",
-              "",
-              "         $$ $$               $$ $$",
-              "         $$ $$               $$ $$"
-            ]
-          },
-          {
-            "right": 10,
-            "out": 11,
-            "rows": [
-              "####vvvvvv#####vvvvvv######vvvvv######vvv",
-              "########################################<",
-              ">#######################################<",
-              ">#######################################<",
-              ">#######################################<",
-              ">#######################################<",
-              ">#######################################<",
-              "########################################<",
-              "########################################<",
-              "########################################<",
-              "########################################<",
-              "########################################<    j",
-              "########################################<    j",
-              ">#######################################<    j",
-              ">#######################################<    j",
-              ">##########===================##########<    j",
-              ">##########=                 =##########<    j",
-              ">##########=                 =##########<",
-              "###########=   /         /   =##########<",
-              "###########=                 =##########<",
-              "###########=                 =##########<",
-              "###########=                 =##########<",
-              "###########=                 ###########<",
-              ">##########=             /   =##########<",
-              ">##########=                 =##########<",
-              ">##########=                 =##########<",
-              ">##########=##               =##########<",
-              ">##########=+#oo         /   =##########<",
-              "###########=@%+%o            =##########<",
-              "###########===================##########<",
-              "##################=====#################<",
-              "##################=====#################<",
-              "##################=====#################<",
-              "##################=====#################<",
-              ">#################=====#################<",
-              ">#######################################<",
-              ">#################=====#################<",
-              ">#################=====#################<",
-              ">#################=====#################<",
-              "##################=====#################<",
-              "####^^^^^^#####^^^^^^==####^^^^^######^^<",
-              "                 +++++++",
-              "       ++*++*+   +++++++   ++*++*+",
-              "       ++*++*+   +++++++   ++*++*+",
-              "       ++*++*+   *+++++*   ++*++*+",
-              "",
-              "",
-              "        $$ $$               $$ $$",
-              "        $$ $$               $$ $$"
-            ]
-          },
-          {
-            "right": 11,
-            "out": 12,
-            "rows": [
-              "vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv",
-              ">#####################################<",
-              ">#####################################<",
-              ">#####################################<",
-              ">#####################################<",
-              ">#####################################<",
-              "######################################<",
-              "######################################<",
-              "######################################<",
-              "######################################<",
-              ">#####################################<",
-              ">#####################################<",
-              ">#####################################<",
-              ">#####################################<",
-              ">#########===================#########<",
-              ">#########=                 =#########<",
-              ">#########=                 =#########<",
-              "##########=   /         /   =#########<",
-              "##########=                 =#########<",
-              "##########=                 =#########<",
-              "##########=                 =#########<",
-              ">#########=                 =#########<",
-              ">#########=             /   =#########<",
-              ">#########=                 =#########<",
-              ">#########=                 =#########<",
-              ">#########=o                =#########<",
-              ">#########=@o           /   =#########<",
-              "##########=#%               =#########<",
-              "##########===================#########<",
-              "######################################<",
-              "######################################<",
-              ">#####################################<",
-              ">#####################################<",
-              ">#####################################<",
-              ">#####################################<",
-              ">#####################################<",
-              ">++###################################<",
-              ">+++##################################<",
-              "##^^^^^^^^###^^^^^^^^###^^^^^^^^^###^^<",
-              "",
-              "                +++++++",
-              "      +*++*++   +++++++   +*++*++",
-              "      +*++*++   +++++++   +*++*++",
-              "      +*++*++   +++++++   +*++*++",
-              "                 C▷x◁C",
-              "",
-              "        $*$                 $*$",
-              "        $ $                 $ $"
-            ]
-          },
-          {
-            "right": 12,
-            "out": 13,
-            "rows": [
-              "vvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvvv",
-              ">###################################<",
-              ">###################################<",
-              ">###################################<",
-              ">###################################<",
-              "####################################<",
-              "####################################<",
-              "####################################<",
-              ">###################################<",
-              ">###################################<",
-              ">###################################<",
-              ">###################################<",
-              ">###################################<",
-              ">########===================########<",
-              ">########=                 =########<",
-              "#########=   ↓         ↓   =########<",
-              "#########=  →@←       →@←  =########<",
-              "#########=   ↑         ↑   =########<",
-              "#########=                 =########<",
-              ">########=                 =########<",
-              ">########=             ↓   =########<",
-              ">########=            →@←  =########<",
-              ">########=             ↑   =########<",
-              ">########=                 =########<",
-              ">########=             ↓   =########<",
-              ">########=            →@←  =########<",
-              "#########=             ↑   =########<",
-              "#########===================########<",
-              "####################################<",
-              ">###################################<",
-              ">+##################################<",
-              ">+##################################<",
-              ">+##################################<",
-              ">###################################<",
-              "^^##################################<",
-              "  +#################################<",
-              "   ^^^^^^###^^^^^^^^####^^^^^^^^###^<",
-              "",
-              "",
-              "               ++   ++",
-              "     *++*++*   ++   ++",
-              "     *++*++*   ++   ++",
-              "               +++++++",
-              "      $$@$$               $$@$$",
-              "      $$@$$               $$@$$",
-              "      $$@$$               $$@$$",
-              "      $$ $$               $$ $$"
-            ]
-          },
-          {
-            "right": 13,
-            "out": 14,
-            "rows": [
-              "@v@@v@@v@@v@@v@@v@@v@@v@@v@@v@@v@@v",
-              ">#################################@",
-              "@##################################",
-              "###################################",
-              "###################################",
-              "###################################",
-              "###################################",
-              ">##################################",
-              "@#################################@",
-              "@#################################<",
-              ">#################################@",
-              "@#################################@",
-              "@#######===================#######<",
-              "########===================########",
-              "########===================########",
-              "########===================########",
-              "########===================########",
-              "########===================########",
-              "@#######===================#######<",
-              ">#######===================#######@",
-              "@#######===================#######@",
-              "@#######===================#######<",
-              ">#######===================#######@",
-              "@#######===================########",
-              "########===================########",
-              "########===================########",
-              "########===================########",
-              "###################################",
-              "^#################################@",
-              " @################################@",
-              " +################################<",
-              " @################################@",
-              "@#################################@",
-              " +################################<",
-              " @@^@@^#####^@@^@@######^@@^@######",
-              "",
-              "",
-              "",
-              "              ++   ++",
-              "    ++*++*+   ++   ++",
-              "    ++*++*+   ++   ++",
-              "     $$$$$    ++   ++    $$$$$",
-              "    $$$$$$$             $$$$$$$",
-              "    $$   $$             $$   $$",
-              "     $   $               $   $",
-              "     x   x               x   x"
+              "                      4",
+              "                    4444",
+              "                     44",
+              "                     44",
+              "                      4",
+              "      _",
+              "       5555 5555   555655555           5555",
+              "      ggggggggggggggggggggggggg  _     gggg7",
+              "     9ggggggggggggggggggggggggggggg  gggggg",
+              "     9gggggggggggggggggggggggggggggg3gggggg7",
+              "     _ggggggggggggggggggggggggggggggggggggg7",
+              "      ggggggggggggggggggggggggggggggggggggg7",
+              "      ggggggggggggggggggggggggggggggggggggg7",
+              "       gggggggggggggggggggggggggggggggggggg7",
+              "        ggggggggggggggggggggggggggggggggggg7",
+              "      _gggggggggggggggggggggggggggggggggggg7",
+              "       gggggggggggggggggggggggggggggggggggg7",
+              "      ggggggggggggggggggggggggggggggggggggg7",
+              "      ggggggggggggggggggggggggggggggggggggg7",
+              "     !ggggggggggggggggggggggggggggggggggggg7",
+              "      ggggggggg###################ggggggggg7",
+              "       gggggggg#                 #ggggggggg7",
+              "        ggggggg#                 #ggggggggg7",
+              "        ggggggg#   e         e   #ggggggggg8",
+              "       gggggggg#                 #ggggggggg7",
+              "       3ggggggg#                 #ggggggggg7",
+              "      ggggggggg#                 #ggggggggg7",
+              "     9ggggggggg#                 #ggggggggg7",
+              "     9ggggggggg#             e   #ggggggggg7",
+              "       gggggggg#                 #ggggggggg7 444",
+              "       gggggggg#                 #ggggggggg7 444",
+              "       _ggggggg#~                #ggggggggg7 444",
+              "        3gggggg#3~           e   #ggggggggg7 444",
+              "        ggggggg#gg               #ggggggggg7 444",
+              "       gggggggg###################ggggggggg74444",
+              "      ggggggggggggggggggggggggggggggggggggg_4444",
+              "       ggggggggggggggggggggggggggggggggggggg44444",
+              "       ggggggggggggggggggggggggggggggggggggg44444",
+              "       gggggggggggggggggggggggggggggggggggg444444",
+              "        ggggggggggggggggggggggggggggggggggg444444",
+              "        3gggggggggggggggggggggggggggggggggg744444",
+              "       gggggggggggggggggggggggggggggggggggg7",
+              "      g_3gggggggg  gggggggggggggggggggggggg7",
+              "     _   gggggg3   gggggggggggggggggggg_ggg8",
+              "         ......    ........... ..-.-...  ...",
+              "    44      _       _                    _",
+              "  44444              3333333",
+              "44444444             3333333",
+              "  444444             333333",
+              "    4444             33333",
+              "                      {9 7{"
             ]
           },
           {
             "right": 14,
-            "out": 15,
+            "out": 13,
             "rows": [
-              "vvvvv#######vvvvv######vvvvv#####",
-              "#################################",
-              "#################################",
-              "#################################",
-              "#################################",
-              "#################################",
-              ">################################",
-              ">################################",
-              ">################################",
-              ">################################",
-              ">################################",
-              "#################################",
-              "#################################",
-              "#################################",
-              "#################################",
-              "#################################",
-              "#################################",
-              ">################################",
-              ">################################",
-              ">################################",
-              ">################################",
-              ">################################",
-              "#################################",
-              "#################################",
-              "#################################",
-              "#################################",
-              "#################################",
-              ">################################",
-              ">################################",
-              ">################################",
-              ">#+++############################",
-              ">##++############################",
-              "#^^^#########^^^########^^^######",
-              "",
-              "",
-              "",
-              "",
-              "             ++   ++",
-              "   +*++*++   ++   ++",
-              "   +*++*++   ++   ++",
-              "    $$$$$    ++   ++    $$$$$",
-              "   $$$$$$$             $$$$$$$"
+              " 5555555555556555   55555        555",
+              "9gggggggggggggggggggggggggg     gggg7",
+              "9ggggggggggggggggggggggggggg    gggg7",
+              "  _gggggggggggggggggggggggggg_gggggg",
+              "  ggggggggggggggggggggggggggggggggg",
+              "   gggggggggggggggggggggggggggggggg_",
+              "   ggggggggggggggggggggggggggggggggg7",
+              "   ggggggggggggggggggggggggggggggggg7",
+              "  gggggggggggggggggggggggggggggggggg7",
+              " ggggggggggggggggggggggggggggggggggg7",
+              " ggggggggggggggggggggggggggggggggggg7",
+              "9ggggggggggggggggggggggggggggggggggg8",
+              " ggggggggggggggggggggggggggggggggggg7",
+              "  ggggggg###################gggggggg7",
+              "  ggggggg#                 #gggggggg7",
+              "   gggggg#   k         k   #gggggggg7",
+              "   3ggggg#  l3m       l3m  #gggggggg7",
+              "   gggggg#   n         n   #gggggggg7",
+              "   gggggg#                 #gggggggg7",
+              "   gggggg#                 #gggggggg",
+              "  ggggggg#             k   #gggggggg7",
+              "  ggggggg#            l3m  #gggggggg7",
+              "   gggggg#             n   #gggggggg7",
+              "   gggggg#                 #gggggggg7   4",
+              "   gggggg#             k   #gggggggg7   44",
+              "   3ggggg#            lKm  #gggggggg   444",
+              "   gggggg#             n   #gggggggg8   44",
+              "   gggggg###################gggggggg7   4",
+              "   ggggggggggggggggggggggggggggggggg7",
+              " _ 3ggggggggggggggggggggggggggggggggg   4",
+              "   gggggggggggggggggggggggggggggggggg  444",
+              " _ 3ggggggggggggggggggggggggggggggggg  444",
+              "  _ggggggggggggggggggggggggggggggggg7  444",
+              "   gggggggggggggggggggggggggggggg3gg7",
+              "   gggggg    ggggggggggggggggggg_ gg7",
+              "    3gg_     gggggggggggggggggg3",
+              "   _ -.      ....--..... -......"
             ]
           },
           {
             "right": 15,
-            "out": 16,
+            "out": 14,
             "rows": [
-              "###############################",
-              "###############################",
-              "###############################",
-              "###############################",
-              ">##############################",
-              ">##############################",
-              ">##############################",
-              ">##############################",
-              ">##############################",
-              ">##############################",
-              "###############################",
-              "###############################",
-              "###############################",
-              "###############################",
-              ">##############################",
-              ">##############################",
-              ">##############################",
-              ">##############################",
-              ">##############################",
-              ">##############################",
-              "###############################",
-              "###############################",
-              "###############################",
-              "###############################",
-              "###############################",
-              ">##############################",
-              ">##############################",
-              ">##############################",
-              ">^^+###########################",
-              "r   +##########################",
-              "^r  #######^^^^########^^^#####",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "            x     x",
-              "   $$$$$",
-              "  $$$$$$$             $     $"
+              " 5335K3533533533    KK5335     5336",
+              "9ggggggggggggggg   ggggggg     ggg3",
+              "  ggggggggggggggggggggggggg    ggg",
+              "   gggggggggggggggggggggggggggggg",
+              "   _ggggggggggggggggggggggggggggg",
+              "   gggggggggggggggggggggggggggggggg",
+              "   gggggggggggggggggggggggggggggggg",
+              "  3gggggggggggggggggggggggggggggggg",
+              "KgggggggggggggggggggggggggggggggggK",
+              "3ggggggggggggggggggggggggggggggggg7",
+              "9gggggggggggggggggggggggggggggggggK",
+              " gggggggggggggggggggggggggggggggggK",
+              "  gggggg###################ggggggg7",
+              " _ ggggg###################gggggggg",
+              "  _ggggg###################ggggggg3",
+              "   ggggg###################gggggggg",
+              "   ggggg###################ggggggg_",
+              "   ggggg###################gggggggg",
+              "   ggggg###################ggggggg7",
+              "   3gggg###################ggggggg3",
+              "   _gggg###################ggggggg3",
+              "   _gggg###################ggggggg7",
+              "   ggggg###################ggggggg3",
+              "   ggggg###################ggggggg3",
+              "   ggggg###################gggggggg",
+              "   ggggg###################ggggggg3",
+              "   ggggg###################ggggggg3",
+              "   ggggggggggggggggggggggggggggggg7",
+              "   gggggggggggggggggggggggggggggggg",
+              "  _ ggggggggggggggggggggggggggggggg",
+              "    ggggggggggggggggggggggggggggggg",
+              "   ggggggggggggggggggggggggggggggg_",
+              "   gggg     ggggggggggggggggggg",
+              "    g3      ggggggggggg_ggggggg",
+              "            .KK.KK.33.3 .33.33"
             ]
           },
           {
             "right": 16,
-            "out": 17,
+            "out": 15,
             "rows": [
-              "v###########v##########v#####",
-              ">############################",
-              ">############################",
-              ">############################",
-              ">############################",
-              ">###########################<",
-              ">############################",
-              ">############################",
-              ">############################",
-              ">############################",
-              "#############################",
-              ">############################",
-              ">############################",
-              ">############################",
-              ">############################",
-              ">###########################<",
-              ">############################",
-              ">############################",
-              ">############################",
-              ">############################",
-              ">############################",
-              ">############################",
-              ">############################",
-              ">############################",
-              ">############################",
-              ">###########################<",
-              "^+##########################<",
-              "  +##########################",
-              "   ^#####^^^^^^#####^^^^^^^##",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "  $$$$$",
-              " $$xxx$$             $     $"
+              "  555gggggg3555   ggg_g55     gg",
+              "   gggggggggggg  ggggggggg    gg",
+              "   ggggggggggggggggggggggggggggg",
+              "   ggggggggggggggggggggggggggggg",
+              "   gggggggggggggggggggggggggggggg_",
+              "   gggggggggggggggggggggggggggggg",
+              "  ggggggggggggggggggggggggggggggg",
+              "9gggggggggggggggggggggggggggggggg",
+              "9ggggggggggggggggggggggggggggggg_",
+              " _ggggggggggggggggggggggggggggggg",
+              "  _gggggggggggggggggggggggggggggg",
+              "   gggggggggggggggggggggggggggggg",
+              "  gggggggggggggggggggggggggggggg_",
+              "  ggggggggggggggggggggggggggggggg",
+              "   gggggggggggggggggggggggggggggg_",
+              "  _gggggggggggggggggggggggggggggg",
+              "   gggggggggggggggggggggggggggggg",
+              "   gggggggggggggggggggggggggggggg",
+              "   gggggggggggggggggggggggggggggg",
+              "   gggggggggggggggggggggggggggggg",
+              "   gggggggggggggggggggggggggggggg",
+              "   gggggggggggggggggggggggggggggg",
+              "  gggggggggggggggggggggggggggggg_",
+              "  ggggggggggggggggggggggggggggggg",
+              "  gggggggggggggggggggggggggggggg7",
+              "  gggggggggggggggggggggggggggggg7",
+              "  gggggggggggggggggggggggggggggg7",
+              "  ggggggggggggggggggggggggggggggg",
+              "   ggggggggggggggggggggggggggggg_",
+              "   gggggggggggggggggggggggggggggg",
+              "   gg_gg_  ggggggggggggggggggg  g",
+              "           ggggggggggggggggggg",
+              "           g3gg3... .g ggggg-"
             ]
           },
           {
             "right": 17,
-            "out": 18,
+            "out": 15,
             "rows": [
-              "vvvv###vvvvvvvv####vvvvvvvv",
-              ">#########################<",
-              ">#########################<",
-              ">#########################<",
-              ">#########################<",
-              ">#########################<",
-              ">#########################<",
-              ">##########################",
-              ">##########################",
-              ">##########################",
-              ">##########################",
-              ">#########################<",
-              ">#########################<",
-              ">#########################<",
-              ">#########################<",
-              ">#########################<",
-              ">#########################<",
-              ">##########################",
-              ">##########################",
-              ">##########################",
-              ">##########################",
-              ">#########################<",
-              ">#########################<",
-              ">#########################<",
-              ">#########################<",
-              "^#########################<",
-              " ^^^^^^^^^^^^^^^^^^^^^^^^^<",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "  xxx",
-              "  xxx",
-              "   x"
+              "        _",
+              "  gg    gg3ggg  _gg gg3gg    g",
+              "  gg_3ggggggggggggg_ggggggggggg",
+              "  gggggggggggggggggggggggggggg_",
+              "  ggggggggggggggggggggggggggg3",
+              "  _ggggggggggggggggggggggggggg",
+              "  gggggggggggggggggggggggggggg",
+              " ggggggggggggggggggggggggggggg",
+              "9ggggggggggggggggggggggggggggg",
+              " ggggggggggggggggggggggggggggg__",
+              "  gggggggggggggggggggggggggggg3",
+              "  ggggggggggggggggggggggggggggg",
+              " _ggggggggggggggggggggggggggggg",
+              " gggggggggggggggggggggggggggggg",
+              "  ggggggggggggggggggggggggggggg",
+              "   gggggggggggggggggggggggggggg_",
+              "  ggggggggggggggggggggggggggggg",
+              "  gggggggggggggggggggggggggggg3",
+              "  ggggggggggggggggggggggggggggg",
+              "  gggggggggggggggggggggggggggg_",
+              "  ggggggggggggggggggggggggggggg",
+              "  gggggggggggggggggggggggggggg",
+              " ggggggggggggggggggggggggggggg_",
+              " ggggggggggggggggggggggggggggg_",
+              " ggggggggggggggggggggggggggggg7",
+              " ggggggggggggggggggggggggggggg7",
+              " ggggggggggggggggggggggggggggg7",
+              " ggggggggggggggggggggggggggggg7",
+              "  ggggggggggggggggggggggggggggg",
+              "   g3ggggggggggggggggggggggggg_",
+              "  __ _g   ggggggggggggggggggg",
+              "          ggg3ggggggg3g33gg3",
+              "                      _"
             ]
           },
           {
             "right": 18,
-            "out": 19,
+            "out": 16,
             "rows": [
-              "vvvvvvvvvvvvvvvvvvvvvvvvv",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              ">#######################<",
-              "^^^^^^^^^^^^^^^^^^^^^^^^<",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "+$$$+",
-              "+$$$+",
-              "+$$$+",
-              "  x"
-            ]
-          },
-          {
-            "right": 18,
-            "out": 20,
-            "rows": [
-              " vvvvvvvvvvvvvvvvvvvvvvv",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " >#####################<",
-              " ^^^^^^^^^^^^^^^^^^^^^^<",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "*$$$*",
-              "*$$$*",
-              "+$$$+",
-              "  $"
-            ]
-          },
-          {
-            "right": 18,
-            "out": 21,
-            "rows": [
-              "  v###vvvvvvvvv##vvvvvv",
-              "  ####################<",
-              "  ####################<",
-              "  ####################<",
-              "  ####################<",
-              "  ####################<",
-              "  ####################<",
-              "  >###################<",
-              "  >###################<",
-              "  >###################<",
-              "  >###################<",
-              "  ####################<",
-              "  ####################<",
-              "  ####################<",
-              "  ####################<",
-              "  ####################<",
-              "  ####################<",
-              "  >###################<",
-              "  >###################<",
-              "  >###################<",
-              "  ^^^^^^^^^^^^^^^^^^^^<",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "+$$$+",
-              "+$$$+",
-              "+s$s+"
-            ]
-          },
-          {
-            "right": 18,
-            "out": 22,
-            "rows": [
-              "   #######@##########v",
-              "   ###################",
-              "   ###################",
-              "   ###################",
-              "   ##################@",
-              "   ##################@",
-              "   ##################<",
-              "   ##################@",
-              "   ##################@",
-              "   ##################<",
-              "   ##################@",
-              "   ###################",
-              "   ###################",
-              "   ###################",
-              "   ##################@",
-              "   ##################<",
-              "   ##################@",
-              "   ##################@",
-              "   ###^@@^@@^@####^@@<",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "*$$$*",
-              "*$$$*",
-              "*$$$*"
+              "  _             _",
+              "             gg3_      5g__",
+              "   g   gg33ggggggg3g  ggggg",
+              "  _gg  _ggggggggggggggggggg",
+              "  ggggggggggggggggggggggg_",
+              "  gggggggggggggggggggggggg",
+              "  gggggggggggggggggggggggg",
+              "  ggggggggggggggggggggggggg",
+              " ggggggggggggggggggggggggggg",
+              " ggggggggggggggggggggggggggg_",
+              " ggggggggggggggggggggggggggg3",
+              " gggggggggggggggggggggggggggg",
+              " gggggggggggggggggggggggggggg",
+              " ggggggggggggggggggggggggggg",
+              "  gggggggggggggggggggggggggg",
+              " gggggggggggggggggggggggggg",
+              " ggggggggggggggggggggggggggg",
+              " ggggggggggggggggggggggggggg",
+              " gggggggggggggggggggggggggg",
+              " gggggggggggggggggggggggg_",
+              " ggggggggggggggggggggggggg",
+              "9gggggggggggggggggggggggggg",
+              "9ggggggggggggggggggggggggg3",
+              "ggggggggggggggggggggggggggg",
+              "9ggggggggggggggggggggggggggg",
+              "gggggggggggggggggggggggggggg7",
+              "gggggggggggg3g3ggggggggggggg7",
+              " gggggggggg3   ggggggggggggg7",
+              "  _   gggg      gggggggggggg7",
+              "     _   g       g__gggggggg",
+              "          _      __  _"
             ]
           },
           {
             "right": 19,
-            "out": 23,
+            "out": 17,
             "rows": [
-              "   #################",
-              "   #################",
-              "   #################",
-              "   ################<",
-              "   ################<",
-              "   ################<",
-              "   ################<",
-              "   ################<",
-              "   ################<",
-              "   #################",
-              "   #################",
-              "   #################",
-              "   #################",
-              "   ################<",
-              "   ################<",
-              "   ################<",
-              "   ###^^^^^^^####^^<",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "+++",
-              "+++",
-              " x"
+              "            _",
+              "  _       _ 555g      565",
+              "           gggggg    ggg",
+              " 3gg   ggg_ggggggg3  ggg",
+              "  gggg3gggggggggggg_ggg_",
+              "  _gggggggggggggggggggg_",
+              "  gggggggggggggggggggggg",
+              "  ggggggggggggggggggggggg _",
+              "9gggggggggggggggggggggggggg",
+              "9gggggggggggggggggggggggggg",
+              "9gggggggggggggggggggggggggg",
+              " gggggggggggggggggggggggggg",
+              "9ggggggggggggggggggggggggg",
+              " gggggggggggggggggggggggg",
+              "!ggggggggggggggggggggggg",
+              "9ggggggggggggggggggggggg",
+              "9gggggggggggggggggggggg3",
+              "9gggggggggggggggggggggg3",
+              "9ggggggggggggggggggggggg",
+              "9ggggggggggggggggggggggg",
+              "9ggggggggggggggggggggggg",
+              "9ggggggggggggggggggggggg",
+              "9gggggggggggggggggggggggg",
+              "9gggggggggggggggggggggggg",
+              "9gggggggggggggggggggggggg",
+              "9gggggggggg   gggggggggggg",
+              " ggggggggg    _ggggggggggg",
+              "     ...g       ...-ggg.",
+              "                         _"
             ]
           },
           {
             "right": 20,
-            "out": 24,
+            "out": 19,
             "rows": [
-              "   ###vvvv########",
-              "   ##############<",
-              "   ##############<",
-              "   >#############<",
-              "   >#############<",
-              "   ##############<",
-              "   ##############<",
-              "   ###############",
-              "   ###############",
-              "   ###############",
-              "   ###############",
-              "   ##############<",
-              "   ##############<",
-              "   ##############<",
-              "   ^^^^^^^^^^^^^^<",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "*"
+              "           55        55",
+              "       _   ggggg    ggg",
+              " gg       gggggggg  gg",
+              "  ggggg_gggggggggggggg",
+              "   gggggggggggggggggggg",
+              " __gggggggggggggggggggg",
+              " ggggggggggggggggggggggg_",
+              "9ggggggggggggggggggggggg7_",
+              " ggggggggggggggggggggggg7_",
+              " ggggggggggggggggggggggg8",
+              "9ggggggggggggggggggggggg7",
+              "9ggggggggggggggggggggggg",
+              "9gggggggggggggggggggggg",
+              "9ggggggggggggggggggggg",
+              " ggggggggggggggggggggg",
+              "9ggggggggggggggggggggg",
+              "9gggggggggggggggggggggg",
+              "9gggggggggggggggggggggg",
+              "9gggggggggggggggggggggg",
+              "!gggggggggggggggggggggg",
+              "9ggggggggggggggggggggggg",
+              "9gggggggggggggggggggggg",
+              "9ggggggggg _  gggggggg_",
+              " _gggggggg     gggggggg",
+              "  .......      ....-. ."
             ]
           },
           {
-            "right": 20,
-            "out": 25,
+            "right": 21,
+            "out": 20,
             "rows": [
-              "    vvvvvvvvvvvvv",
-              "    >###########<",
-              "    >###########<",
-              "    >###########<",
-              "    >###########<",
-              "    >###########<",
-              "    #############",
-              "    #############",
-              "    #############",
-              "    >###########<",
-              "    >###########<",
-              "    >###########<",
-              "    ^^^^^^^^^^^^<",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "",
-              "*"
+              "          55_      555",
+              "!g       _ggggggg  gg",
+              " gggg    gggggggggggg",
+              "  gggggggggggggggggggg",
+              "  gggggggggggggggggggg",
+              " ggggggggggggggggggggg7",
+              "9ggggggggggggggggggggg7",
+              "9ggggggggggggggggggggg7",
+              "9ggggggggggggggggggggg7",
+              "9ggggggggggggggggggggg7",
+              "9ggggggggggggggggggggg7",
+              "9ggggggggggggggggggggg",
+              "9gggggggggggggggggggg",
+              "9gggggggggggggggggggg",
+              "9gggggggggggggggggggg",
+              "9gggggggggggggggggggg",
+              "9ggggggggggggggggggg3",
+              "9ggggggggggggggggggggg",
+              "9ggggggggggggggggggggg",
+              "9ggggggggggggggggggggg",
+              "9ggggggggg    ggggggg",
+              " gggggggg      g33ggg",
+              "  .......         ..."
+            ]
+          },
+          {
+            "right": 22,
+            "out": 21,
+            "rows": [
+              "         55   g5  55",
+              "ggg3     gg  ggggggg",
+              " 3gg_   gggggggggggg7",
+              " ggggggggggggggggggg7",
+              "gggggggggggggggggggg7",
+              "gggggggggggggggggggg7",
+              "gggggggggggggggggggg8",
+              "9ggggggggggggggggggg7",
+              "9ggggggggggggggggggg7",
+              "9ggggggggggggggggggg7",
+              "9ggggggggggggggggggg7",
+              "gggggggggggggggggggg",
+              "gggggggggggggggggggg",
+              "gggggggggggggggggggg",
+              "ggggggggggggggggggg",
+              "ggggggggggggggggggg",
+              "ggggggggggggggggggg",
+              "9gggggggggg3g3ggg_gg",
+              "9gggggggg         g",
+              "9ggggggg",
+              " .. ..gg"
+            ]
+          },
+          {
+            "right": 22,
+            "out": 22,
+            "rows": [
+              "  g      3g  gg_3g3",
+              "  gg     ggggggggggg",
+              "  gg    gggggggggggg",
+              "  gggggggggggggggggg",
+              " ggggggggggggggggggK",
+              " _ggggggggggggggggg3",
+              " gggggggggggggggggg7",
+              " _ggggggggggggggggg3",
+              " gggggggggggggggggg3",
+              " gggggggggggggggggg7",
+              " gggggggggggggggggg3",
+              " _gggggggggggggggggg",
+              "_ggggggggggggggggggg",
+              " 3ggggggggggggggggg",
+              " gggggggggggggggggg",
+              " _ggggggggggggggggg",
+              " gggggggggg       g",
+              "  gggggg_",
+              "  3ggggg"
+            ]
+          },
+          {
+            "right": 23,
+            "out": 22,
+            "rows": [
+              "             _",
+              " _      ggggg3_3g",
+              "  g     ggggggggg3",
+              " gg    ggggggggggg",
+              "_gggggggggggggggg7",
+              " gggggggggggggggg7",
+              " _ggggggggggggggg7",
+              " _ggggggggggggggg7",
+              " gggggggggggggggg7",
+              " gggggggggggggggg7",
+              " gggggggggggggggg_",
+              " 3gggggggggggggggg",
+              " ggggggggggggggggg",
+              " 3gggggggggggggggg",
+              " gggggggggggggggg7",
+              " _gggggggggg     7",
+              " ggggggggg       _",
+              " _ggg_g"
             ]
           },
           {
             "right": 25,
-            "out": 26,
+            "out": 24,
             "rows": [
-              "vvvvvvvvvvv",
-              ">#########<",
-              ">#########<",
-              ">#########<",
-              ">#########<",
-              ">##########",
-              ">##########",
-              ">#########<",
-              ">#########<",
-              ">#########<",
-              "^^^^^^^^^^<"
+              "g     5ggggg_",
+              "g    ggggggggg",
+              "gggggggggggggg7",
+              "9ggggggggggggg7",
+              "9ggggggggggggg",
+              "gggggggggggggg7",
+              "gggggggggggggg7",
+              "3gggggggggggggg",
+              "gggggggggggggg",
+              "3gggggggggggg",
+              "ggggggggggggg_",
+              "gggggggggggggg",
+              "gggggggggggg_g",
+              "gggggggggg",
+              " -......"
             ]
           },
           {
-            "right": 26,
-            "out": 27,
+            "right": 25,
+            "out": 24,
             "rows": [
-              "vvvvvvvvv",
-              ">#######<",
-              ">########",
-              ">########",
-              ">########",
-              ">########",
-              ">########",
-              ">#######<",
-              "^^^^^^^^<"
+              "_        _ _",
+              "     5555555",
+              " 9ggggggggggg",
+              " 9ggggggggggg7",
+              " 9ggggggggggg7",
+              " 9ggggggggggg7",
+              " 9ggggggggggg7",
+              " _gggggggggg_",
+              " gggggggggg",
+              "  ggggggggg _",
+              "_  gggggggg",
+              "   gggggggg  _",
+              "  _gggggggg",
+              "  ........"
             ]
           },
           {
             "right": 27,
-            "out": 28,
+            "out": 26,
             "rows": [
-              "vvvv###",
-              ">######",
-              ">######",
-              ">######",
-              ">######",
-              ">######",
-              "^^^^^^<"
+              "55555555",
+              "9ggggggggg",
+              "9ggggggggg",
+              " ggggggggg7",
+              "9ggggggggg7",
+              "9gggggggg",
+              "9gggggg_",
+              "_ggggggg",
+              "   ggggg",
+              "   ggggg",
+              "   ...-."
             ]
           },
           {
             "right": 28,
-            "out": 29,
+            "out": 27,
             "rows": [
-              "#####",
-              "#####",
-              "#####",
-              ">####",
-              "^^^##"
+              " 55555  _",
+              "  gggg",
+              " gggg g",
+              "9gggg ggg",
+              "9 gggggg",
+              "  gggg",
+              " _ g",
+              "  gggg",
+              "   ..."
             ]
           },
           {
             "right": 29,
-            "out": 30,
+            "out": 28,
             "rows": [
-              "###",
-              "###",
-              "^@#"
-            ]
-          },
-          {
-            "right": 30,
-            "out": 31,
-            "rows": [
-              "r"
+              "  55",
+              " g g",
+              "9 g",
+              "  ggg",
+              "    g",
+              "",
+              "   ."
             ]
           }
         ]

@@ -58,11 +58,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.24,
+      "chance": 0.207,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.45
+        "zoom": 1.2
       },
+      "patchFill": 0.2,
       "forceBlock": {
         "block": "minecraft:warped_nylium"
       },
@@ -73,10 +74,6 @@
         },
         {
           "block": "minecraft:nether_sprouts"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
@@ -139,8 +136,8 @@
         "generated/mine/deep-mine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 40,
-      "separation": 16,
+      "spacing": 67,
+      "separation": 29,
       "salt": 7307
     }
   ],
@@ -169,7 +166,7 @@
         "place": [
           "procedural/undergrowth/mountain/heath-cushions"
         ],
-        "chance": 0.25
+        "chance": 0.55
       },
       {
         "place": [

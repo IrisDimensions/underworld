@@ -16,22 +16,32 @@
     }
   ],
   "wall": {
+    "zoom": 1,
     "style": {
-      "style": "MARBLE",
-      "zoom": 0.6
+      "style": "SIMPLEX",
+      "zoom": 0.6,
+      "octaves": 2,
+      "fracture": {
+        "style": "STATIC",
+        "multiplier": 2
+      }
     },
     "palette": [
       {
-        "block": "minecraft:smooth_basalt"
+        "block": "minecraft:smooth_basalt",
+        "weight": 2
       },
       {
-        "block": "minecraft:basalt"
+        "block": "minecraft:basalt",
+        "weight": 4
       },
       {
-        "block": "minecraft:deepslate"
+        "block": "minecraft:tuff",
+        "weight": 3
       },
       {
-        "block": "minecraft:gray_stained_glass"
+        "block": "minecraft:deepslate",
+        "weight": 2
       }
     ]
   },
@@ -39,64 +49,125 @@
     {
       "minHeight": 2,
       "maxHeight": 4,
-      "palette": [
-        {
-          "block": "minecraft:polished_blackstone"
-        }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 1,
-      "palette": [
-        {
-          "block": "minecraft:gray_stained_glass"
-        }
-      ]
-    },
-    {
-      "minHeight": 2,
-      "maxHeight": 4,
+      "zoom": 1,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
       },
       "palette": [
         {
-          "block": "minecraft:smooth_basalt"
+          "block": "minecraft:basalt",
+          "weight": 2
         },
         {
-          "block": "minecraft:basalt"
+          "block": "minecraft:tuff",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 2
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 2,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:gray_glazed_terracotta",
-          "data": {
-            "facing": "north"
-          }
-        }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 3,
-      "palette": [
+          "block": "minecraft:smooth_basalt",
+          "weight": 3
+        },
         {
           "block": "minecraft:deepslate"
         }
       ]
     },
     {
-      "minHeight": 1,
-      "maxHeight": 2,
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:gray_stained_glass"
+          "block": "minecraft:tuff",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:basalt",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:deepslate",
+          "weight": 2
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 2,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
+      "palette": [
+        {
+          "block": "minecraft:smooth_basalt",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 3,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
+      "palette": [
+        {
+          "block": "minecraft:deepslate",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:tuff"
         }
       ]
     }
@@ -149,32 +220,6 @@
           "block": "minecraft:polished_blackstone_button",
           "data": {
             "face": "floor"
-          }
-        }
-      ]
-    },
-    {
-      "chance": 0.004,
-      "palette": [
-        {
-          "block": "minecraft:gray_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:gray_candle",
-          "data": {
-            "candles": 2,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:gray_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
           }
         }
       ]

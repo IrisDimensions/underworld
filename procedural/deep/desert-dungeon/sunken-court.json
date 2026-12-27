@@ -1,0 +1,716 @@
+{
+  "variants": 1,
+  "seed": 324,
+  "themes": [
+    "snippet/procedural-theme/sites/sandstone-dungeon"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 12
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      }
+    },
+    {
+      "role": "foundation",
+      "block": "minecraft:blackstone"
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:red_nether_bricks"
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:gilded_blackstone"
+    },
+    {
+      "role": "furniture",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "ceiling",
+      "block": "minecraft:polished_blackstone_bricks"
+    },
+    {
+      "role": "painted",
+      "block": "minecraft:waxed_oxidized_cut_copper"
+    },
+    {
+      "role": "ochre",
+      "block": "minecraft:orange_terracotta"
+    },
+    {
+      "role": "casket",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "offset": {
+        "y": -3
+      },
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "foundation"
+          },
+          {
+            "symbol": "%",
+            "fixture": {
+              "block": "minecraft:soul_lantern"
+            }
+          },
+          {
+            "symbol": "&",
+            "role": "floor"
+          },
+          {
+            "symbol": "@",
+            "fixture": {
+              "block": "minecraft:lava"
+            }
+          },
+          {
+            "symbol": "=",
+            "fixture": {
+              "block": "minecraft:chest[facing=north,waterlogged=true]",
+              "loot": [
+                "sites/dungeon"
+              ]
+            }
+          },
+          {
+            "symbol": "+",
+            "role": "trim"
+          },
+          {
+            "symbol": "*",
+            "fixture": {
+              "block": "minecraft:soul_sand"
+            }
+          },
+          {
+            "symbol": "o",
+            "fixture": {
+              "block": "minecraft:soul_soil"
+            }
+          },
+          {
+            "symbol": "x",
+            "role": "wall"
+          },
+          {
+            "symbol": "$",
+            "clear": true
+          },
+          {
+            "symbol": "A",
+            "fixture": {
+              "block": "minecraft:crimson_roots"
+            }
+          },
+          {
+            "symbol": "B",
+            "fixture": {
+              "block": "minecraft:lily_pad"
+            }
+          },
+          {
+            "symbol": "D",
+            "role": "casket"
+          },
+          {
+            "symbol": "E",
+            "role": "casket",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "G",
+            "role": "casket",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "H",
+            "role": "pillar"
+          },
+          {
+            "symbol": "I",
+            "role": "casket",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "J",
+            "role": "casket",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "K",
+            "fixture": {
+              "block": "minecraft:decorated_pot"
+            }
+          },
+          {
+            "symbol": "L",
+            "fixture": {
+              "block": "minecraft:candle[candles=3,lit=true]"
+            }
+          },
+          {
+            "symbol": "M",
+            "role": "ochre"
+          },
+          {
+            "symbol": "N",
+            "fixture": {
+              "block": "minecraft:soul_wall_torch[facing=south]"
+            }
+          },
+          {
+            "symbol": "P",
+            "fixture": {
+              "block": "minecraft:soul_wall_torch[facing=east]"
+            }
+          },
+          {
+            "symbol": "Q",
+            "fixture": {
+              "block": "minecraft:soul_wall_torch[facing=west]"
+            }
+          },
+          {
+            "symbol": "R",
+            "role": "painted"
+          },
+          {
+            "symbol": "S",
+            "fixture": {
+              "block": "minecraft:soul_wall_torch[facing=north]"
+            }
+          },
+          {
+            "symbol": "T",
+            "role": "trim",
+            "form": "STAIRS",
+            "turn": 180,
+            "upper": true
+          },
+          {
+            "symbol": "U",
+            "role": "trim",
+            "form": "STAIRS",
+            "turn": 90,
+            "upper": true
+          },
+          {
+            "symbol": "V",
+            "role": "trim",
+            "form": "STAIRS",
+            "turn": 270,
+            "upper": true
+          },
+          {
+            "symbol": "W",
+            "role": "trim",
+            "form": "STAIRS",
+            "upper": true
+          },
+          {
+            "symbol": "X",
+            "role": "ceiling"
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "#########################",
+              "#########################",
+              "#########################",
+              "#########################",
+              "#########################",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#####%%%%%%%%%%%%%%%#####",
+              "#########################",
+              "#########################",
+              "#########################",
+              "#########################",
+              "#########################"
+            ]
+          },
+          {
+            "rows": [
+              "#########################",
+              "#########################",
+              "#########################",
+              "#########################",
+              "#########################",
+              "#####&&&&&@###@@@@@@#####",
+              "#####&&&&&@###@@@@@@#####",
+              "#####&&&&&@###@@@@@@#####",
+              "#####&&&&&#####@@@@@#####",
+              "#####&&&&&#####@@@@@#####",
+              "#####@@@#########@@@#####",
+              "#########################",
+              "#########################",
+              "#########################",
+              "#####@@@#########@@@#####",
+              "#####@@@@@#####@@@@@#####",
+              "#####@@@@@#####@@@@@#####",
+              "#####@@@@@@###@@@@@@#####",
+              "#####@@@@@@###@@@=@@#####",
+              "#####@@@@@@###@@@@@@#####",
+              "#########################",
+              "#########################",
+              "#########################",
+              "#########################",
+              "#########################"
+            ]
+          },
+          {
+            "rows": [
+              "&&&&&&&&&&&&&&&&&&&&&&&&&",
+              "&&&&&&&&&&&&&&&&&&&&&&&&&",
+              "&&&&&&&&&&&&&&&&&&&&&&&&&",
+              "&&&&&&&&&&&&&&&&&&&&&&&&&",
+              "&&&&+++++++&&&+++++++&&&&",
+              "&&&&+*o**o+&&&+@@@@@+&&&&",
+              "&&&&+o****+&&&+@@@@@+&&&&",
+              "&&&&+*****+&&&+@@@@@+&&&&",
+              "&&&&+***o*+&&&+@@@@@+&&&&",
+              "&&&&+o*o**+&&&+@@@@@+&&&&",
+              "&&&&+++++++++++++++++&&&&",
+              "&&&&&&&&&&+&&&+&&&&&&&&&&",
+              "&&&&&&&&&&+&&&+&&&&&&&&&&",
+              "&&&&&&&&&&+&&&+&&&&&&&&&&",
+              "&&&&+++++++++++++++++&&&&",
+              "&&&&+@@@@@+&&&+@@@@@+&&&&",
+              "&&&&+@@@@@+&&&+@@@@@+&&&&",
+              "&&&&+@@@@@+&&&+@@@@@+&&&&",
+              "&&&&+@@@@@+&&&+@@@@@+&&&&",
+              "&&&&+@@@@@+&&&+@@@@@+&&&&",
+              "&&&&+++++++&&&+++++++&&&&",
+              "&&&&&&&&&&&&&&&&&&&&&&&&&",
+              "&&&&&&&&&&&&&&&&&&&&&&&&&",
+              "&&&&&&&&&&&&&&&&&&&&&&&&&",
+              "&&&&&&&&&&&&&&&&&&&&&&&&&"
+            ]
+          },
+          {
+            "rows": [
+              "xxxxxxxxxxxxxxxxxxxxxxxxx",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$+$$$$+$$$$$$$$$+$$$$+$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$A$$A$$$$$$$$$$$$$$x",
+              "x$$$$A**$$$$$$$$$$$$$$$$x",
+              "x$+$$$*$$$$$$$$$$$$$$$+$x",
+              "x$$$$$B$A$$$$$$$$$B$$$$$x",
+              "x$$$$A$A$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$D$$$D$$$$$$$$$x",
+              "x$$$$$$$$$$$E$$$$$$$$$$$x",
+              "x$$$$$$$$$$+G$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$D$H$$$$$$$$x",
+              "x$$$$$$$$$D$$$DI$$$$$$$$x",
+              "x$$$$$$$$$$$IIJD$$$$$$$$x",
+              "x$$$$$B$$$$$$$$$$$B$$$$$x",
+              "x$+$$$$$$$$$$$$$$$$$$$+$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$+$$$$+$$$$$$$$$+$$$$+$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "xxxxxxxxxxxxxxxxxxxxxxxxx"
+            ]
+          },
+          {
+            "rows": [
+              "xxxxxxxxxxxxxxxxxxxxxxxxx",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$H$$$$H$$$$$$$$$H$$$$H$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$H$$$$$$$$$$$$$$$$$$$H$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$H$$$H$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$KL$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$I$$$$$$$$$$x",
+              "x$$$$$$$$$H$$$H$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$H$$$$$$$$$$$$$$$$$$$H$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$H$$$$H$$$$$$$$$H$$$$H$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "xxxxxxxxxxxxxxxxxxxxxxxxx"
+            ]
+          },
+          {
+            "height": 2,
+            "rows": [
+              "xxxxxxxxxxxxxxxxxxxxxxxxx",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$H$$$$H$$$$$$$$$H$$$$H$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$H$$$$$$$$$$$$$$$$$$$H$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$H$$$H$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$H$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$H$$$$$$$$$$$$$$$$$$$H$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "x$H$$$$H$$$$$$$$$H$$$$H$x",
+              "x$$$$$$$$$$$$$$$$$$$$$$$x",
+              "xxxxxxxxxxxxxxxxxxxxxxxxx"
+            ]
+          },
+          {
+            "rows": [
+              "MMMMMMMMMMMMMMMMMMMMMMMMM",
+              "M$$$$N$$$$$$$$$$$$$N$$$$M",
+              "M$M$$$$M$$$$$$$$$M$$$$M$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "MP$$$$$$$$$$$$$$$$$$$$$QM",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$M$$$$$$$$$$$$$$$$$$$M$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$$$$$$$$$R$$$R$$$$$$$$$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$$$$$$$$$R$$$$$$$$$$$$$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$M$$$$$$$$$$$$$$$$$$$M$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "MP$$$$$$$$$$$$$$$$$$$$$QM",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$M$$$$M$$$$$$$$$M$$$$M$M",
+              "M$$$$S$$$$$$$$$$$$$S$$$$M",
+              "MMMMMMMMMMMMMMMMMMMMMMMMM"
+            ]
+          },
+          {
+            "rows": [
+              "MRMRMRMRMRMRMRMRMRMRMRMRM",
+              "R$$$$$$$$$$$$$$$$$$$$$$$R",
+              "M$R$$$$R$$$$$$$$$R$$$$R$M",
+              "R$$$$$$$$$$$$$$$$$$$$$$$R",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "R$$$$$$$$$$$$$$$$$$$$$$$R",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "R$R$$$$$$$$$$$$$$$$$$$R$R",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "R$$$$$$$$GGGGGGG$$$$$$$$R",
+              "M$$$$$$$$GDDDDDG$$$$$$$$M",
+              "R$$$$$$$$GDGGGDG$$$$$$$$R",
+              "M$$$$$$$$GDGGGD$$$$$$$$$M",
+              "R$$$$$$$$GDGG$$$$$$$$$$$R",
+              "M$$$$$$$$GDD$$$$$$$$$$$$M",
+              "R$$$$$$$$GG$$$$$$$$$$$$$R",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "R$R$$$$$$$$$$$$$$$$$$$R$R",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "R$$$$$$$$$$$$$$$$$$$$$$$R",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "R$$$$$$$$$$$$$$$$$$$$$$$R",
+              "M$R$$$$R$$$$$$$$$R$$$$R$M",
+              "R$$$$$$$$$$$$$$$$$$$$$$$R",
+              "MRMRMRMRMRMRMRMRMRMRMRMRM"
+            ]
+          },
+          {
+            "rows": [
+              "MMMMMMMMMMMMMMMMMMMMMMMMM",
+              "M$T$$$$T$$$$$$$$$T$$$$T$M",
+              "MU+V$$U+V$$$$$$$U+V$$U+VM",
+              "M$W$$$$W$$$$$$$$$W$$$$W$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$T$$$$$$$$$$$$$$$$$$$T$M",
+              "MU+V$$$$$$$$$$$$$$$$$U+VM",
+              "M$W$$$$$$$$$$$$$$$$$$$W$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$$$$$$$$$IIII$$$$$$$$$$M",
+              "M$$$$$$$$$I$$$I$$$$$$$$$M",
+              "M$$$$$$$$$I$$$I$$$$$$$$$M",
+              "M$$$$$$$$$I$$$$$$$$$$$$$M",
+              "M$$$$$$$$$$I$$$$$$$$$$$$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$T$$$$$$$$$$$$$$$$$$$T$M",
+              "MU+V$$$$$$$$$$$$$$$$$U+VM",
+              "M$W$$$$$$$$$$$$$$$$$$$W$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$$$$$$$$$$$$$$$$$$$$$$$M",
+              "M$T$$$$T$$$$$$$$$T$$$$T$M",
+              "MU+V$$U+V$$$$$$$U+V$$U+VM",
+              "M$W$$$$W$$$$$$$$$W$$$$W$M",
+              "MMMMMMMMMMMMMMMMMMMMMMMMM"
+            ]
+          },
+          {
+            "rows": [
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX",
+              "XXXXXXXXXXXXXXXXXXXXXXXXX"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "offset": {
+        "x": -7,
+        "z": -11
+      },
+      "blocks": [
+        {
+          "right": -1,
+          "role": "furniture",
+          "form": "STAIRS"
+        },
+        {
+          "role": "furniture",
+          "form": "STAIRS"
+        },
+        {
+          "right": 1,
+          "role": "furniture",
+          "form": "STAIRS"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 7,
+        "z": -11
+      },
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:chest[facing=south]",
+            "loot": [
+              "sites/dungeon"
+            ]
+          }
+        },
+        {
+          "right": -1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 7,
+        "z": 11
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "right": -1,
+          "role": "furniture",
+          "form": "STAIRS"
+        },
+        {
+          "role": "furniture",
+          "form": "STAIRS"
+        },
+        {
+          "right": 1,
+          "role": "furniture",
+          "form": "STAIRS"
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -7,
+        "z": 11
+      },
+      "turn": 180,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:potted_crimson_roots"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": -1,
+          "fixture": {
+            "block": "minecraft:candle[candles=3,lit=true]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": 11,
+        "z": 7
+      },
+      "turn": 90,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        },
+        {
+          "right": 1,
+          "fixture": {
+            "block": "minecraft:barrel[facing=up]"
+          }
+        }
+      ]
+    },
+    {
+      "offset": {
+        "x": -11,
+        "z": -7
+      },
+      "turn": 270,
+      "blocks": [
+        {
+          "fixture": {
+            "block": "minecraft:potted_crimson_roots"
+          }
+        },
+        {
+          "right": -1,
+          "fixture": {
+            "block": "minecraft:decorated_pot"
+          }
+        }
+      ]
+    }
+  ]
+}

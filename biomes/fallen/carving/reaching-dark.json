@@ -91,7 +91,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.16,
+      "chance": 0.313,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "patchFill": 0.25,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -113,14 +118,14 @@
     "recipes": [
       {
         "place": [
-          "procedural/fallen/dark/raised-claw"
+          "procedural/fallen/dark/hand-roots"
         ],
-        "chance": 0.12,
+        "chance": 0.34,
         "density": 1,
         "carvingSupport": "CARVING_ONLY",
         "surfaceSupportBuffer": 0,
         "headroom": {
-          "min": 20
+          "min": 15
         },
         "mode": "CEILING_HANG",
         "stiltSettings": {
@@ -140,45 +145,18 @@
       },
       {
         "place": [
-          "procedural/fallen/dark/limp-hand"
+          "procedural/fallen/dark/rising-hand"
         ],
-        "chance": 0.1,
+        "chance": 0.22,
         "density": 1,
         "carvingSupport": "CARVING_ONLY",
         "surfaceSupportBuffer": 0,
         "headroom": {
-          "min": 18
-        },
-        "mode": "CEILING_HANG",
-        "stiltSettings": {
-          "organicMaxScan": 5,
-          "organicJitter": 0,
-          "organicScratch": 0
-        },
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 30
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/dark/raised-open-hand"
-        ],
-        "chance": 0.09,
-        "density": 1,
-        "carvingSupport": "CARVING_ONLY",
-        "surfaceSupportBuffer": 0,
-        "headroom": {
-          "min": 20
+          "min": 19
         },
         "mode": "ORGANIC_STILT",
         "stiltSettings": {
-          "organicMaxScan": 4,
+          "organicMaxScan": 12,
           "organicJitter": 0,
           "organicScratch": 0
         },
@@ -194,88 +172,7 @@
       },
       {
         "place": [
-          "procedural/fallen/dark/raised-claw"
-        ],
-        "chance": 0.09,
-        "density": 1,
-        "carvingSupport": "CARVING_ONLY",
-        "surfaceSupportBuffer": 0,
-        "headroom": {
-          "min": 20
-        },
-        "mode": "ORGANIC_STILT",
-        "stiltSettings": {
-          "organicMaxScan": 4,
-          "organicJitter": 0,
-          "organicScratch": 0
-        },
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 30
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/dark/digging-hand"
-        ],
-        "chance": 0.08,
-        "density": 1,
-        "carvingSupport": "CARVING_ONLY",
-        "surfaceSupportBuffer": 0,
-        "headroom": {
-          "min": 10
-        },
-        "mode": "ORGANIC_STILT",
-        "stiltSettings": {
-          "organicMaxScan": 4,
-          "organicJitter": 0,
-          "organicScratch": 0
-        },
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 30
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/dark/closing-claws"
-        ],
-        "chance": 0.05,
-        "density": 1,
-        "carvingSupport": "CARVING_ONLY",
-        "surfaceSupportBuffer": 0,
-        "headroom": {
-          "min": 16
-        },
-        "mode": "ORGANIC_STILT",
-        "stiltSettings": {
-          "organicMaxScan": 4,
-          "organicJitter": 0,
-          "organicScratch": 0
-        },
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 30
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/dark/long-fingertips"
+          "procedural/fallen/dark/groping-hand"
         ],
         "chance": 0.12,
         "density": 1,
@@ -284,63 +181,37 @@
         "headroom": {
           "min": 18
         },
-        "mode": "ORGANIC_STILT",
-        "stiltSettings": {
-          "organicMaxScan": 4,
-          "organicJitter": 0,
-          "organicScratch": 0
-        },
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 30
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/dark/small-hands"
-        ],
-        "chance": 0.1,
-        "density": 1,
-        "carvingSupport": "CARVING_ONLY",
-        "surfaceSupportBuffer": 0,
-        "headroom": {
-          "min": 11
-        },
-        "mode": "ORGANIC_STILT",
-        "stiltSettings": {
-          "organicMaxScan": 4,
-          "organicJitter": 0,
-          "organicScratch": 0
-        },
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 30
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/dark/small-hands"
-        ],
-        "chance": 0.1,
-        "density": 1,
-        "carvingSupport": "CARVING_ONLY",
-        "surfaceSupportBuffer": 0,
-        "headroom": {
-          "min": 11
-        },
         "mode": "CEILING_HANG",
         "stiltSettings": {
           "organicMaxScan": 5,
+          "organicJitter": 0,
+          "organicScratch": 0
+        },
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 30
+          }
+        }
+      },
+      {
+        "place": [
+          "procedural/fallen/ossuary/finger-bones",
+          "procedural/fallen/ossuary/lone-rib"
+        ],
+        "chance": 0.14,
+        "density": 1,
+        "carvingSupport": "CARVING_ONLY",
+        "surfaceSupportBuffer": 0,
+        "headroom": {
+          "min": 11
+        },
+        "mode": "ORGANIC_STILT",
+        "stiltSettings": {
+          "organicMaxScan": 12,
           "organicJitter": 0,
           "organicScratch": 0
         },

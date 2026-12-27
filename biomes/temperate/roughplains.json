@@ -63,7 +63,7 @@
         "place": [
           "procedural/undergrowth/mountain/gorse"
         ],
-        "chance": 0.15
+        "chance": 0.25
       },
       {
         "place": [
@@ -76,18 +76,17 @@
           "procedural/rocks/highland/tor"
         ],
         "chance": 0.008
-      },
-      {
-        "place": [
-          "procedural/remains/cairn"
-        ],
-        "chance": 0.003
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.42,
+      "chance": 0.438,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -114,12 +113,12 @@
       ]
     },
     {
-      "chance": 0.095,
+      "chance": 0.23,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55,
-        "exponent": 2
+        "zoom": 0.8
       },
+      "patchFill": 0.2,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -134,10 +133,6 @@
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },
@@ -301,23 +296,21 @@
     {
       "placementId": "generated-hamlets",
       "structures": [
-        "generated/hamlet/abandoned-hamlet",
-        "generated/hamlet/storybook-hamlet"
+        "generated/hamlet/abandoned-hamlet"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 56,
-      "separation": 24,
+      "spacing": 87,
+      "separation": 37,
       "salt": 7302
     },
     {
       "placementId": "generated-towns",
       "structures": [
-        "generated/ruined-town/ruined-plains-town",
-        "generated/town/storybook-town"
+        "generated/ruined-town/ruined-plains-town"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 96,
-      "separation": 42,
+      "spacing": 240,
+      "separation": 103,
       "salt": 7303
     },
     {
@@ -326,40 +319,47 @@
         "generated/ruined-fort/ruined-plains-fort"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 66,
-      "separation": 28,
+      "spacing": 140,
+      "separation": 60,
       "salt": 7305
     },
     {
       "placementId": "generated-walled-towns",
       "structures": [
-        "generated/ruined-walled-town/ruined-plains-walled-town",
-        "generated/town/pagoda-town"
+        "generated/ruined-walled-town/ruined-plains-walled-town"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 68,
-      "separation": 30,
+      "spacing": 168,
+      "separation": 72,
       "salt": 7308
     },
     {
       "placementId": "generated-castles",
       "structures": [
         "generated/worn-castle/worn-plains-castle",
-        "generated/castle/pagoda-castle",
-        "generated/castle/storybook-castle"
+        "generated/monastery/ruined-monastery"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 78,
-      "separation": 34,
+      "spacing": 135,
+      "separation": 58,
       "salt": 7309
     },
     {
       "placementId": "generated-ruins",
       "structures": [
-        "generated/menhir/pale-menhir"
+        "generated/menhir/pale-menhir",
+        "generated/cairn/old-cairn",
+        "generated/pillars/old-pillars",
+        "generated/ruin/house-ruins",
+        "generated/watchtower/old-watchtower",
+        "generated/gibbet/old-gibbet",
+        "generated/ruin/fallen-watchtower",
+        "generated/cart/broken-cart",
+        "generated/well/old-well",
+        "generated/camp/lone-camp"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 18,
+      "spacing": 16,
       "separation": 7,
       "salt": 7311
     }

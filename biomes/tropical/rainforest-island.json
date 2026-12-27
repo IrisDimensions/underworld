@@ -55,7 +55,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.55,
+      "chance": 0.524,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.9
+      },
+      "patchFill": 0.45,
       "palette": [
         {
           "block": "minecraft:nether_sprouts",
@@ -67,11 +72,12 @@
       ]
     },
     {
-      "chance": 0.3,
+      "chance": 0.274,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 1.2
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:crimson_roots",
@@ -82,15 +88,11 @@
         },
         {
           "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.0133,
       "palette": [
         {
           "block": "minecraft:crimson_hyphae[axis=x]"
@@ -104,7 +106,7 @@
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.011,
       "palette": [
         {
           "block": "minecraft:nether_wart_block"
@@ -112,23 +114,24 @@
       ]
     },
     {
-      "chance": 0.1,
+      "chance": 0.236,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.3
+        "zoom": 0.6
       },
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.199,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.8
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
@@ -245,46 +248,6 @@
         "slopeCondition": {
           "minimumSlope": 0,
           "maximumSlope": 2
-        }
-      },
-      {
-        "place": [
-          "procedural/remains/jungle-cache"
-        ],
-        "chance": 0.002,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "slopeCondition": {
-          "minimumSlope": 0,
-          "maximumSlope": 2
-        }
-      },
-      {
-        "place": [
-          "procedural/remains/jungle-lean-to"
-        ],
-        "chance": 0.003,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "slopeCondition": {
-          "minimumSlope": 0,
-          "maximumSlope": 1
         }
       }
     ]

@@ -98,35 +98,16 @@
         "procedural/rocks/frost/boulder-nest"
       ],
       "chance": 0.04
-    },
-    {
-      "place": [
-        "procedural/rocks/megalith/stone-man"
-      ],
-      "chance": 0.004
-    },
-    {
-      "place": [
-        "procedural/remains/snowed-grave"
-      ],
-      "chance": 0.002,
-      "slopeCondition": {
-        "maximumSlope": 2
-      }
-    },
-    {
-      "place": [
-        "procedural/remains/snowbound-camp"
-      ],
-      "chance": 0.005,
-      "slopeCondition": {
-        "maximumSlope": 1
-      }
     }
   ],
   "decorators": [
     {
-      "chance": 0.1,
+      "chance": 0.278,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.15
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:warped_roots",

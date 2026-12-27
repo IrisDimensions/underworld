@@ -67,7 +67,12 @@
   },
   "decorators": [
     {
-      "chance": 0.4,
+      "chance": 0.43,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.05
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -94,11 +99,10 @@
       ]
     },
     {
-      "chance": 0.086,
+      "chance": 0.209,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.5,
-        "exponent": 2
+        "zoom": 0.6
       },
       "whitelist": [
         {
@@ -114,10 +118,6 @@
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },

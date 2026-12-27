@@ -1,4 +1,40 @@
 {
+  "structures": [
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/northern-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 87,
+      "separation": 37,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/northern-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/stone-circle/northern-stone-circle",
+        "generated/henge/northern-henge",
+        "generated/graveyard/northern-graveyard",
+        "generated/temple/mountain-temple",
+        "generated/camp/plains-camp"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 42,
+      "separation": 18,
+      "salt": 7301
+    }
+  ],
   "entitySpawners": [
     "nether/surface/basalt-deltas",
     "nether/cave"
@@ -47,11 +83,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.38,
+      "chance": 0.315,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55
+        "zoom": 1.1
       },
+      "patchFill": 0.25,
       "forceBlock": {
         "block": "minecraft:warped_nylium"
       },
@@ -62,10 +99,6 @@
         },
         {
           "block": "minecraft:warped_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },

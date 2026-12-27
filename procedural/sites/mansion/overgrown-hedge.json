@@ -1,0 +1,76 @@
+{
+  "variants": 8,
+  "seed": 8650,
+  "themes": [
+    "snippet/procedural-theme/mansion/wine",
+    "snippet/procedural-theme/mansion/moss",
+    "snippet/procedural-theme/mansion/ash"
+  ],
+  "materials": [
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "bark",
+      "block": "minecraft:crimson_hyphae"
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:polished_blackstone",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall"
+      }
+    },
+    {
+      "role": "leaf",
+      "block": "minecraft:nether_wart_block"
+    },
+    {
+      "role": "earth",
+      "block": "minecraft:crimson_nylium"
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": "snippet/procedural-part/mansion/overgrown-hedge-1"
+        },
+        {
+          "part": "snippet/procedural-part/mansion/overgrown-hedge-2"
+        },
+        {
+          "part": "snippet/procedural-part/mansion/overgrown-hedge-3"
+        },
+        {
+          "part": "snippet/procedural-part/mansion/overgrown-hedge-4"
+        }
+      ]
+    }
+  ]
+}

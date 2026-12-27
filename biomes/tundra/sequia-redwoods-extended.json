@@ -66,7 +66,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.1,
+      "chance": 0.264,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.2
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
@@ -95,7 +100,7 @@
       ]
     },
     {
-      "chance": 0.04,
+      "chance": 0.023,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -103,26 +108,23 @@
       ]
     },
     {
-      "chance": 0.22,
+      "chance": 0.183,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55
+        "zoom": 0.75
       },
+      "patchFill": 0.25,
       "forceBlock": {
         "block": "minecraft:crimson_nylium"
       },
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.012,
+      "chance": 0.0078,
       "whitelist": [
         {
           "block": "minecraft:soul_soil"
@@ -146,8 +148,8 @@
         "place": [
           "procedural/trees/tundra/giant-sequoia"
         ],
-        "chance": 0.22,
-        "separation": 22,
+        "chance": 0.5,
+        "separation": 19,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -179,8 +181,8 @@
         "place": [
           "procedural/trees/tundra/broken-sequoia"
         ],
-        "chance": 0.14,
-        "separation": 40,
+        "chance": 0.2,
+        "separation": 28,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -216,15 +218,6 @@
         ],
         "chance": 0.2,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/remains/woodland-lean-to"
-        ],
-        "chance": 0.003,
-        "slopeCondition": {
-          "maximumSlope": 1
-        }
       }
     ]
   }

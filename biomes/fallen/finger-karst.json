@@ -1,0 +1,360 @@
+{
+  "name": "Underworld Finger Karst",
+  "color": "#A2461F",
+  "rarity": 1,
+  "derivative": "minecraft:crimson_forest",
+  "vanillaDerivative": "minecraft:crimson_forest",
+  "customDerivitives": [
+    {
+      "id": "underworld_fallen_finger_karst",
+      "temperature": 2,
+      "humidity": 0,
+      "downfallType": "none",
+      "skyColor": "#1E0D08",
+      "fogColor": "#3E1A10",
+      "waterColor": "#D8641C",
+      "waterFogColor": "#6A220C",
+      "grassColor": "#7C2A34",
+      "foliageColor": "#8C3038",
+      "ambientParticle": {
+        "particle": "minecraft:ash",
+        "rarity": 40
+      }
+    }
+  ],
+  "generators": [
+    {
+      "generator": "woodland",
+      "min": 3,
+      "max": 16
+    },
+    {
+      "generator": "fallen-karst",
+      "min": 0,
+      "max": 104
+    }
+  ],
+  "hydrologyPolicy": {
+    "rainfall": 5,
+    "ponds": "BLOCK",
+    "climateZones": false
+  },
+  "wall": {
+    "style": {
+      "style": "SIMPLEX"
+    },
+    "zoom": 0.8,
+    "palette": [
+      {
+        "block": "minecraft:blackstone",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:basalt",
+        "weight": 3
+      },
+      {
+        "block": "minecraft:tuff",
+        "weight": 1
+      }
+    ]
+  },
+  "layers": [
+    {
+      "slopeCondition": {
+        "minimumSlope": 0,
+        "maximumSlope": 4
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.3
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_nylium",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:netherrack"
+        },
+        {
+          "block": "minecraft:crimson_nylium",
+          "weight": 6
+        },
+        {
+          "block": "minecraft:soul_soil"
+        }
+      ]
+    },
+    {
+      "minHeight": 1,
+      "maxHeight": 3,
+      "slopeCondition": {
+        "minimumSlope": 0,
+        "maximumSlope": 4
+      },
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:netherrack"
+        }
+      ]
+    },
+    {
+      "minHeight": 8,
+      "maxHeight": 20,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.4
+      },
+      "palette": [
+        {
+          "block": "minecraft:blackstone",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:basalt",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:tuff"
+        }
+      ]
+    }
+  ],
+  "proceduralObjects": {
+    "recipes": [
+      {
+        "place": [
+          "procedural/fallen/karst/lone-finger"
+        ],
+        "chance": 0.012,
+        "separation": 72,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/forest-oak"
+        ],
+        "chance": 0.52,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/fallen/trees/ledge-fig"
+        ],
+        "chance": 0.455,
+        "density": 2,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/temperate/honey-linden"
+        ],
+        "chance": 0.163,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/tropical/tree-fern"
+        ],
+        "chance": 0.227,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/bramble-thicket"
+        ],
+        "chance": 0.091,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/temperate/mossy-log"
+        ],
+        "chance": 0.065,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 45
+          }
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/fallen/bones/lone-rib",
+          "procedural/fallen/bones/finger-bones"
+        ],
+        "chance": 0.012,
+        "separation": 96,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 360,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM",
+        "slopeCondition": {
+          "minimumSlope": 0,
+          "maximumSlope": 2
+        }
+      }
+    ]
+  },
+  "decorators": [
+    {
+      "chance": 0.334,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.9
+      },
+      "palette": [
+        {
+          "block": "minecraft:crimson_roots",
+          "weight": 8
+        },
+        {
+          "block": "minecraft:crimson_fungus"
+        }
+      ]
+    },
+    {
+      "chance": 0.02,
+      "palette": [
+        {
+          "block": "minecraft:warped_roots"
+        }
+      ]
+    }
+  ],
+  "entitySpawners": [
+    "nether/surface/crimson-forest",
+    "nether/cave"
+  ],
+  "effects": [
+    {
+      "interval": 24000,
+      "sound": "minecraft:ambient.soul_sand_valley.mood",
+      "soundDistance": 8,
+      "volume": 3,
+      "minPitch": 0.3,
+      "maxPitch": 0.5,
+      "chance": 5
+    },
+    {
+      "particleEffect": "minecraft:ash",
+      "interval": 420,
+      "particleOffset": 3,
+      "particleAltX": 0.01,
+      "particleAltY": -0.012,
+      "particleAltZ": 0.01,
+      "chance": 2,
+      "particleCount": 0
+    }
+  ],
+  "structures": [
+    {
+      "structures": [
+        "generated/fallen/overflowing-hand",
+        "generated/fallen/finger-towers"
+      ],
+      "placementId": "generated-fallen-hands",
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 22,
+      "separation": 11,
+      "salt": 7421,
+      "allowWater": true
+    }
+  ],
+  "terrain3D": {
+    "enabled": true,
+    "seed": 41212,
+    "amplitude": 20,
+    "horizontalScale": 120,
+    "verticalScale": 40,
+    "densityStyle": {
+      "style": "SIMPLEX"
+    },
+    "crackDepth": 3,
+    "crackWidth": 2.5,
+    "crackScale": 380,
+    "crackStyle": {
+      "style": "SIMPLEX"
+    },
+    "minimumSlope": 0.9,
+    "slopeFade": 0.6,
+    "fluidClearance": 8,
+    "fluidFade": 24
+  }
+}

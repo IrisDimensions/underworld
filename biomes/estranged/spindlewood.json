@@ -140,11 +140,12 @@
   },
   "decorators": [
     {
-      "chance": 0.3,
+      "chance": 0.267,
       "style": {
-        "style": "VASCULAR",
-        "zoom": 0.6
+        "style": "SIMPLEX",
+        "zoom": 1.1
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -152,7 +153,12 @@
       ]
     },
     {
-      "chance": 0.28,
+      "chance": 0.374,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.0
+      },
+      "patchFill": 0.45,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -160,10 +166,10 @@
       ]
     },
     {
-      "chance": 0.04,
+      "chance": 0.22,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.4
+        "style": "SIMPLEX",
+        "zoom": 0.65
       },
       "palette": [
         {
@@ -175,7 +181,7 @@
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.0112,
       "palette": [
         {
           "block": "minecraft:twisting_vines_plant"

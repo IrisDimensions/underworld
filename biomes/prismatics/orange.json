@@ -16,19 +16,35 @@
     }
   ],
   "wall": {
+    "zoom": 1,
     "style": {
-      "style": "MARBLE",
-      "zoom": 0.6
+      "style": "SIMPLEX",
+      "zoom": 0.6,
+      "octaves": 2,
+      "fracture": {
+        "style": "STATIC",
+        "multiplier": 2
+      }
     },
     "palette": [
       {
-        "block": "minecraft:orange_terracotta"
+        "block": "minecraft:terracotta",
+        "weight": 2
       },
       {
-        "block": "minecraft:red_sandstone"
+        "block": "minecraft:orange_terracotta",
+        "weight": 5
       },
       {
-        "block": "minecraft:orange_stained_glass"
+        "block": "minecraft:red_sandstone",
+        "weight": 4
+      },
+      {
+        "block": "minecraft:orange_terracotta",
+        "weight": 2
+      },
+      {
+        "block": "minecraft:netherrack"
       }
     ]
   },
@@ -36,9 +52,28 @@
     {
       "minHeight": 2,
       "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:magma_block"
+          "block": "minecraft:orange_terracotta",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:red_sandstone",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:terracotta",
+          "weight": 2
         },
         {
           "block": "minecraft:netherrack"
@@ -47,53 +82,94 @@
     },
     {
       "minHeight": 1,
-      "maxHeight": 1,
+      "maxHeight": 2,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:orange_stained_glass"
+          "block": "minecraft:terracotta",
+          "weight": 2
+        },
+        {
+          "block": "minecraft:orange_terracotta"
         }
       ]
     },
     {
       "minHeight": 2,
       "maxHeight": 4,
+      "zoom": 1,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
       },
       "palette": [
         {
-          "block": "minecraft:orange_terracotta"
+          "block": "minecraft:red_sandstone",
+          "weight": 3
         },
         {
-          "block": "minecraft:red_sandstone"
+          "block": "minecraft:orange_terracotta",
+          "weight": 3
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 2,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:resin_block"
+          "block": "minecraft:orange_terracotta",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:yellow_terracotta"
         }
       ]
     },
     {
       "minHeight": 1,
       "maxHeight": 3,
-      "palette": [
-        {
-          "block": "minecraft:orange_terracotta"
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
         }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 2,
+      },
       "palette": [
         {
-          "block": "minecraft:orange_stained_glass"
+          "block": "minecraft:orange_terracotta",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:terracotta"
         }
       ]
     }
@@ -147,32 +223,6 @@
       "whitelist": [
         {
           "block": "minecraft:netherrack"
-        }
-      ]
-    },
-    {
-      "chance": 0.004,
-      "palette": [
-        {
-          "block": "minecraft:orange_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:orange_candle",
-          "data": {
-            "candles": 2,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:orange_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
         }
       ]
     },

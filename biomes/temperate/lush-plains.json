@@ -98,30 +98,17 @@
         "slopeCondition": {
           "maximumSlope": 2
         }
-      },
-      {
-        "place": [
-          "procedural/remains/toppled-statue"
-        ],
-        "chance": 0.002,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
-      },
-      {
-        "place": [
-          "procedural/remains/tent-camp"
-        ],
-        "chance": 0.005,
-        "slopeCondition": {
-          "maximumSlope": 1
-        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.42,
+      "chance": 0.451,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.9
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -133,10 +120,6 @@
           "block": "minecraft:soul_soil"
         }
       ],
-      "variance": {
-        "style": "CELLULAR",
-        "zoom": 0.4
-      },
       "palette": [
         {
           "block": "minecraft:crimson_roots",

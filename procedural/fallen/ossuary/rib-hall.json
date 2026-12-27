@@ -1,0 +1,32 @@
+{
+  "variants": 8,
+  "seed": 6600,
+  "params": [
+    {
+      "name": "size",
+      "value": [8, 12]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/pale/bone",
+    "snippet/procedural-material/fallen/pale/joint",
+    "snippet/procedural-material/fallen/pale/growth"
+  ],
+  "parts": [
+    "snippet/procedural-part/fallen/bones/rib-hall"
+  ],
+  "joined": true,
+  "leafDecay": false,
+  "decorations": [
+    {
+      "on": [
+        "bone",
+        "joint"
+      ],
+      "at": "BELOW",
+      "block": "minecraft:weeping_vines",
+      "chance": 0.04,
+      "length": [1, 4]
+    }
+  ]
+}

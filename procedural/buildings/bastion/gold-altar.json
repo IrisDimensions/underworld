@@ -1,0 +1,469 @@
+{
+  "variants": 2,
+  "seed": 9216,
+  "materials": [
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall",
+        "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "wall",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 6
+          },
+          {
+            "block": "minecraft:cracked_polished_blackstone_bricks",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:gilded_blackstone",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_brick_stairs",
+        "slab": "minecraft:polished_blackstone_brick_slab",
+        "wall": "minecraft:polished_blackstone_brick_wall",
+        "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "masonry-trim",
+      "block": "minecraft:polished_blackstone",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:crimson_fence",
+        "button": "minecraft:polished_blackstone_button",
+        "pressurePlate": "minecraft:polished_blackstone_pressure_plate"
+      }
+    },
+    {
+      "role": "trim",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone",
+            "weight": 5
+          },
+          {
+            "block": "minecraft:chiseled_polished_blackstone",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:crimson_fence",
+        "button": "minecraft:polished_blackstone_button",
+        "pressurePlate": "minecraft:polished_blackstone_pressure_plate"
+      }
+    },
+    {
+      "role": "pillar",
+      "block": "minecraft:polished_basalt",
+      "forms": {
+        "stairs": "minecraft:polished_blackstone_stairs",
+        "slab": "minecraft:polished_blackstone_slab",
+        "wall": "minecraft:polished_blackstone_wall",
+        "fence": "minecraft:crimson_fence",
+        "button": "minecraft:polished_blackstone_button",
+        "pressurePlate": "minecraft:polished_blackstone_pressure_plate"
+      }
+    },
+    {
+      "role": "gold",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:gold_block",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:raw_gold_block",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:waxed_cut_copper_stairs",
+        "slab": "minecraft:waxed_cut_copper_slab",
+        "wall": "minecraft:blackstone_wall",
+        "fence": "minecraft:crimson_fence"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "foundation"
+                },
+                {
+                  "symbol": "%",
+                  "role": "trim"
+                },
+                {
+                  "symbol": "&",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "@",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:soul_campfire"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "role": "pillar"
+                },
+                {
+                  "symbol": "*",
+                  "role": "masonry-trim",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:raw_gold_block"
+                  }
+                },
+                {
+                  "symbol": "x",
+                  "role": "masonry-trim",
+                  "form": "STAIRS",
+                  "turn": 90
+                },
+                {
+                  "symbol": "$",
+                  "role": "masonry-trim",
+                  "form": "STAIRS",
+                  "turn": 270
+                },
+                {
+                  "symbol": "A",
+                  "role": "gold"
+                },
+                {
+                  "symbol": "B",
+                  "fixture": {
+                    "block": "minecraft:candle[candles=3,lit=true]"
+                  }
+                },
+                {
+                  "symbol": "D",
+                  "fixture": {
+                    "block": "minecraft:gold_block"
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    " #####",
+                    "#######",
+                    "#######",
+                    "#######",
+                    "#######",
+                    "#######",
+                    "#######",
+                    "#######",
+                    " #####"
+                  ]
+                },
+                {
+                  "rows": [
+                    " %%%%%",
+                    "%&&&&&%",
+                    "%&&&&&%",
+                    "%&&&&&%",
+                    "%&&&&&%",
+                    "%&&&&&%",
+                    "%&&&&&%",
+                    "%&&&&&%",
+                    " %%%%%"
+                  ]
+                },
+                {
+                  "out": 1,
+                  "rows": [
+                    "@%%%%%@",
+                    " %%%%%",
+                    " %&&&%",
+                    " %&&&%",
+                    " %&&&%",
+                    " %%%%%",
+                    "=%%%%%="
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "+ *++",
+                    "",
+                    " %%%",
+                    " %&%",
+                    " %&%o",
+                    "x%%$@"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "+   +",
+                    "",
+                    " AAB",
+                    " **D",
+                    " **"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "+",
+                    "",
+                    " A"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "*"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "foundation"
+                },
+                {
+                  "symbol": "%",
+                  "role": "trim"
+                },
+                {
+                  "symbol": "&",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "@",
+                  "fixture": {
+                    "block": "minecraft:decorated_pot"
+                  }
+                },
+                {
+                  "symbol": "=",
+                  "fixture": {
+                    "block": "minecraft:soul_campfire"
+                  }
+                },
+                {
+                  "symbol": "+",
+                  "role": "pillar"
+                },
+                {
+                  "symbol": "*",
+                  "role": "masonry-trim",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:raw_gold_block"
+                  }
+                },
+                {
+                  "symbol": "x",
+                  "role": "masonry-trim",
+                  "form": "STAIRS",
+                  "turn": 90
+                },
+                {
+                  "symbol": "$",
+                  "role": "masonry-trim",
+                  "form": "STAIRS",
+                  "turn": 270
+                },
+                {
+                  "symbol": "A",
+                  "role": "gold"
+                },
+                {
+                  "symbol": "B",
+                  "fixture": {
+                    "block": "minecraft:candle[candles=3,lit=true]"
+                  }
+                },
+                {
+                  "symbol": "D",
+                  "fixture": {
+                    "block": "minecraft:gold_block"
+                  }
+                },
+                {
+                  "symbol": "E",
+                  "fixture": {
+                    "block": "minecraft:chest[facing=south]",
+                    "loot": [
+                      "minecraft:chests/bastion_other"
+                    ]
+                  }
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    " #####",
+                    "#######",
+                    "#######",
+                    "#######",
+                    "#######",
+                    "#######",
+                    "#######",
+                    "#######",
+                    " #####"
+                  ]
+                },
+                {
+                  "rows": [
+                    " %%%%%",
+                    "%&&&&&%",
+                    "%&&&&&%",
+                    "%&&&&&%",
+                    "%&&&&&%",
+                    "%&&&&&%",
+                    "%&&&&&%",
+                    "%&&&&&%",
+                    " %%%%%"
+                  ]
+                },
+                {
+                  "out": 1,
+                  "rows": [
+                    "@%%%%%@",
+                    " %%%%%",
+                    " %&&&%",
+                    " %&&&%",
+                    " %&&&%",
+                    " %%%%%",
+                    "=%%%%%="
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "+ *++",
+                    "",
+                    " %%%",
+                    " %&%",
+                    " %&%o",
+                    "x%%$@"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "+   +",
+                    "",
+                    " AAB",
+                    " **D",
+                    " *E"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "+",
+                    "",
+                    " D"
+                  ]
+                },
+                {
+                  "right": 1,
+                  "out": 1,
+                  "rows": [
+                    "*"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

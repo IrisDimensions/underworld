@@ -1,0 +1,31 @@
+{
+  "variants": 8,
+  "seed": 6142,
+  "params": [
+    {
+      "name": "size",
+      "value": [16, 26]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/bones/bone",
+    "snippet/procedural-material/fallen/bones/joint"
+  ],
+  "parts": [
+    "snippet/procedural-part/fallen/bones/shoulder-blade"
+  ],
+  "joined": true,
+  "leafDecay": false,
+  "decorations": [
+    {
+      "on": [
+        "bone",
+        "joint"
+      ],
+      "at": "BELOW",
+      "block": "minecraft:weeping_vines",
+      "chance": 0.04,
+      "length": [1, 4]
+    }
+  ]
+}

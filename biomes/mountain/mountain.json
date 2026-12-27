@@ -31,11 +31,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.34,
+      "chance": 0.291,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55
+        "zoom": 1.05
       },
+      "patchFill": 0.2,
       "forceBlock": {
         "block": "minecraft:warped_nylium"
       },
@@ -46,10 +47,6 @@
         },
         {
           "block": "minecraft:warped_roots"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
@@ -131,9 +128,43 @@
         "generated/mine/deep-mine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 40,
-      "separation": 16,
+      "spacing": 67,
+      "separation": 29,
       "salt": 7307
+    },
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/northern-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 87,
+      "separation": 37,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/northern-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/stone-circle/northern-stone-circle",
+        "generated/henge/northern-henge",
+        "generated/graveyard/northern-graveyard",
+        "generated/temple/mountain-temple",
+        "generated/camp/plains-camp"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 42,
+      "separation": 18,
+      "salt": 7301
     }
   ],
   "proceduralObjects": {
@@ -156,12 +187,6 @@
           "procedural/undergrowth/mountain/creeping-pine"
         ],
         "chance": 0.12
-      },
-      {
-        "place": [
-          "procedural/remains/cairn"
-        ],
-        "chance": 0.003
       }
     ]
   }

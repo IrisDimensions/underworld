@@ -49,7 +49,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.38,
+      "chance": 0.418,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.15
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -72,11 +77,10 @@
       ]
     },
     {
-      "chance": 0.095,
+      "chance": 0.231,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4,
-        "exponent": 2
+        "zoom": 0.6
       },
       "whitelist": [
         {
@@ -92,10 +96,6 @@
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },
@@ -111,12 +111,34 @@
         "generated/henge/plains-henge",
         "generated/graveyard/plains-graveyard",
         "generated/temple/plains-temple",
-        "generated/camp/plains-camp"
+        "generated/camp/plains-camp",
+        "generated/hamlet/abandoned-hamlet"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 26,
-      "separation": 11,
+      "spacing": 42,
+      "separation": 18,
       "salt": 7301
+    },
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/plains-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 87,
+      "separation": 37,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/plains-town",
+        "generated/town/grand-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
     }
   ],
   "proceduralObjects": {

@@ -57,7 +57,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.6,
+      "chance": 0.541,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.1
+      },
+      "patchFill": 0.45,
       "palette": [
         {
           "block": "minecraft:nether_sprouts",
@@ -69,10 +74,10 @@
       ]
     },
     {
-      "chance": 0.3,
+      "chance": 0.24,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.65
       },
       "palette": [
         {
@@ -81,10 +86,6 @@
         },
         {
           "block": "minecraft:crimson_roots"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 4
         }
       ]
     },

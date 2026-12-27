@@ -499,105 +499,91 @@
                   "role": "foundation"
                 },
                 {
-                  "symbol": "=",
+                  "symbol": "%",
                   "role": "floor"
                 },
                 {
-                  "symbol": "+",
-                  "fixture": {
-                    "block": "minecraft:polished_blackstone",
-                    "marker": "bastion/brute"
-                  }
-                },
-                {
-                  "symbol": "%",
+                  "symbol": "&",
                   "fixture": {
                     "block": "minecraft:polished_blackstone",
                     "marker": "bastion/piglin"
                   }
                 },
                 {
-                  "symbol": "&",
+                  "symbol": "@",
+                  "fixture": {
+                    "block": "minecraft:polished_blackstone",
+                    "marker": "bastion/brute"
+                  }
+                },
+                {
+                  "symbol": "=",
                   "role": "trim"
                 },
                 {
-                  "symbol": "$",
-                  "role": "wall"
-                },
-                {
-                  "symbol": "@",
-                  "role": "gold"
-                },
-                {
-                  "symbol": "*",
-                  "role": "chimney"
-                },
-                {
-                  "symbol": "o",
-                  "role": "window"
-                },
-                {
-                  "symbol": "x",
-                  "fixture": {
-                    "block": "minecraft:decorated_pot"
-                  }
-                },
-                {
-                  "symbol": "0",
-                  "fixture": {
-                    "block": "minecraft:iron_chain[axis=y]"
-                  }
-                },
-                {
-                  "symbol": "1",
-                  "fixture": {
-                    "block": "minecraft:soul_campfire"
-                  }
-                },
-                {
-                  "symbol": "2",
-                  "fixture": {
-                    "block": "minecraft:lava"
-                  }
-                },
-                {
-                  "symbol": "3",
-                  "fixture": {
-                    "block": "minecraft:soul_lantern[hanging=true]"
-                  }
-                },
-                {
-                  "symbol": "4",
-                  "fixture": {
-                    "block": "minecraft:blast_furnace[facing=east]"
-                  }
-                },
-                {
-                  "symbol": "5",
-                  "fixture": {
-                    "block": "minecraft:smithing_table"
-                  }
-                },
-                {
-                  "symbol": "6",
-                  "fixture": {
-                    "block": "minecraft:raw_gold_block"
-                  }
-                },
-                {
-                  "symbol": "7",
+                  "symbol": "+",
                   "fixture": {
                     "block": "minecraft:lava_cauldron"
                   }
                 },
                 {
-                  "symbol": "8",
+                  "symbol": "*",
+                  "fixture": {
+                    "block": "minecraft:lava"
+                  }
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:anvil[facing=north]"
+                  }
+                },
+                {
+                  "symbol": "x",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "$",
+                  "fixture": {
+                    "block": "minecraft:ladder[facing=east]"
+                  }
+                },
+                {
+                  "symbol": "A",
+                  "fixture": {
+                    "block": "minecraft:blast_furnace[facing=east]"
+                  }
+                },
+                {
+                  "symbol": "B",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]"
+                  }
+                },
+                {
+                  "symbol": "D",
                   "fixture": {
                     "block": "minecraft:gold_block"
                   }
                 },
                 {
-                  "symbol": "9",
+                  "symbol": "E",
+                  "fixture": {
+                    "block": "minecraft:smithing_table"
+                  }
+                },
+                {
+                  "symbol": "G",
+                  "role": "gold"
+                },
+                {
+                  "symbol": "H",
+                  "fixture": {
+                    "block": "minecraft:raw_gold_block"
+                  }
+                },
+                {
+                  "symbol": "I",
                   "fixture": {
                     "block": "minecraft:chest[facing=west]",
                     "loot": [
@@ -607,30 +593,83 @@
                   }
                 },
                 {
-                  "symbol": "a",
+                  "symbol": "J",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 90
+                },
+                {
+                  "symbol": "K",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 90,
+                  "upper": true
+                },
+                {
+                  "symbol": "L",
+                  "role": "trim",
+                  "form": "SLAB",
+                  "upper": true
+                },
+                {
+                  "symbol": "M",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 270,
+                  "upper": true
+                },
+                {
+                  "symbol": "N",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 270
+                },
+                {
+                  "symbol": "P",
+                  "role": "chimney"
+                },
+                {
+                  "symbol": "Q",
+                  "role": "trim",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "R",
                   "fixture": {
-                    "block": "minecraft:anvil[facing=north]"
+                    "block": "minecraft:soul_lantern[hanging=true]"
                   }
                 },
                 {
-                  "symbol": "b",
+                  "symbol": "S",
                   "fixture": {
-                    "block": "minecraft:barrel[facing=up]"
+                    "block": "minecraft:iron_chain[axis=y]"
                   }
                 },
                 {
-                  "symbol": "c",
+                  "symbol": "T",
                   "fixture": {
-                    "block": "minecraft:ladder[facing=east]"
+                    "block": "minecraft:iron_bars"
                   }
                 },
                 {
-                  "symbol": "d",
+                  "symbol": "U",
                   "role": "fence",
                   "form": "FENCE"
                 },
                 {
-                  "symbol": "e",
+                  "symbol": "V",
+                  "fixture": {
+                    "block": "minecraft:soul_lantern[hanging=false]"
+                  }
+                },
+                {
+                  "symbol": "W",
+                  "fixture": {
+                    "block": "minecraft:crimson_shelf[facing=east]"
+                  }
+                },
+                {
+                  "symbol": "X",
                   "fixture": {
                     "block": "minecraft:chest[facing=west]",
                     "loot": [
@@ -639,15 +678,15 @@
                   }
                 },
                 {
-                  "symbol": "f",
+                  "symbol": "Y",
                   "fixture": {
-                    "block": "minecraft:crimson_shelf[facing=east]"
+                    "block": "minecraft:decorated_pot"
                   }
                 },
                 {
-                  "symbol": "g",
+                  "symbol": "Z",
                   "fixture": {
-                    "block": "minecraft:soul_lantern[hanging=false]"
+                    "block": "minecraft:soul_campfire"
                   }
                 }
               ],
@@ -679,17 +718,17 @@
                   "rows": [
                     "       #",
                     "    #######",
-                    "   ##=====##",
-                    "  #=========#",
-                    " ##===###===##",
-                    " #====###====#",
-                    " #====###====#",
-                    "##===========##",
-                    " #========%==#",
-                    " #===+=======#",
-                    " ##=========##",
-                    "  #=========#",
-                    "   ##=====##",
+                    "   ##%%%%%##",
+                    "  #%%%%%%%%%#",
+                    " ##%%%###%%%##",
+                    " #%%%%###%%%%#",
+                    " #%%%%###%%%%#",
+                    "##%%%%%%%%%%%##",
+                    " #%%%%%%%%&%%#",
+                    " #%%%@%%%%%%%#",
+                    " ##%%%%%%%%%##",
+                    "  #%%%%%%%%%#",
+                    "   ##%%%%%##",
                     "    #######",
                     "       #"
                   ]
@@ -701,336 +740,335 @@
                     "       #",
                     "    #######",
                     "   ##     ##",
-                    "  #   &&&   #",
-                    " ##7 &222& a##",
-                    " #$c &222&   #",
-                    " #4  &222&  b#",
-                    "##4   &&&   8##",
-                    " #5         6#",
-                    " #           #",
-                    " ##6       9##",
+                    "  #   ===   #",
+                    " ##+ =***= o##",
+                    " #x$ =***=   #",
+                    " #A  =***=  B#",
+                    "##A   ===   D##",
+                    " #EGG       H#",
+                    " #  G        #",
+                    " ##H       I##",
                     "  #         #",
                     "   ##     ##",
-                    "    #&   &#",
-                    "     &   &"
+                    "    #=   =#",
+                    "     =   ="
                   ]
                 },
                 {
                   "right": 2,
                   "out": 2,
                   "rows": [
-                    "   $$$$$$#",
-                    "  $$     $$",
-                    " $         $",
-                    "$$         $$",
-                    "$$c         $",
-                    "$           $",
-                    "$4         6$",
-                    "$           $",
-                    "$           #",
-                    "#$         #$",
-                    " $         $",
-                    "  $$     #$",
-                    "   $&   &$",
-                    "    &   &"
+                    "   xxxxxx#",
+                    "  xx     xx",
+                    " x         x",
+                    "xx         xx",
+                    "xx$         x",
+                    "x           x",
+                    "xA         Hx",
+                    "x           x",
+                    "x  G        #",
+                    "#x         #x",
+                    " x         x",
+                    "  xx     #x",
+                    "   x=   =x",
+                    "    =   ="
                   ]
                 },
                 {
                   "right": 2,
                   "out": 2,
                   "rows": [
-                    "   $$$#$$$",
-                    "  $$     $$",
-                    " $$       $$",
-                    "$$         $$",
-                    "$$c         $",
-                    "$           #",
-                    "#           $",
-                    "$           $",
-                    "$           $",
-                    "$$         $$",
-                    " $$       $$",
-                    "  $$     $$",
-                    "   $&   &$",
-                    "    &   &"
+                    "   xxx#xxx",
+                    "  xx     xx",
+                    " xx       xx",
+                    "xx         xx",
+                    "xx$         x",
+                    "x           #",
+                    "#           x",
+                    "x           x",
+                    "x           x",
+                    "xx         xx",
+                    " xx       xx",
+                    "  xx     xx",
+                    "   x=   =x",
+                    "    =   ="
                   ]
                 },
                 {
                   "right": 2,
                   "out": 2,
                   "rows": [
-                    "   #$$$$$$",
-                    "  #$     $$",
-                    " #$       $$",
-                    "#$         #$",
-                    "$$c         $",
-                    "$           $",
-                    "$           $",
-                    "$           $",
-                    "$           $",
-                    "$$         $$",
-                    " $$       $$",
-                    "  $#     $$",
-                    "   $@   @$",
-                    "    @   @"
+                    "   #xxxxxx",
+                    "  #x     xx",
+                    " #x       xx",
+                    "#x         #x",
+                    "xx$         x",
+                    "x           x",
+                    "x           x",
+                    "x           x",
+                    "x           x",
+                    "xx         xx",
+                    " xx       xx",
+                    "  x#     xx",
+                    "   x=   =x",
+                    "    JKLMN"
                   ]
                 },
                 {
                   "right": 2,
                   "out": 2,
                   "rows": [
-                    "    $$$$$",
-                    "  $$$   $$#",
-                    " **       **",
-                    " $         $",
-                    "$$c        $$",
-                    "$           $",
-                    "$           $",
-                    "$           $",
-                    "$$         $$",
-                    " $         $",
-                    " #$       $$",
-                    "  $$$   $$$",
-                    "    $@ @$",
-                    "     @ @"
+                    "    xxxxx",
+                    "  xxx   xx#",
+                    " PP       PP",
+                    " x         x",
+                    "xx$        xx",
+                    "x           x",
+                    "x           x",
+                    "x           x",
+                    "xx         xx",
+                    " x         x",
+                    " #x       xx",
+                    "  xxx   xxx",
+                    "    x= =x",
+                    "     JQN"
                   ]
                 },
                 {
                   "right": 2,
                   "out": 2,
                   "rows": [
-                    "    $$$$#",
-                    "***$$$ #$$***",
-                    "****     ****",
-                    " **       **",
-                    "$$c   3    $$",
-                    "$$          $",
-                    "$           $",
-                    "$#          #",
-                    "#$         #$",
-                    " $         $",
-                    "  $       $$",
-                    "   $$$ $#$$",
-                    "    $$@#$",
-                    "      @"
+                    "    xxxx#",
+                    "PPPxxx #xxPPP",
+                    "PPPP     PPPP",
+                    " PP       PP",
+                    "xx$   R    xx",
+                    "xx          x",
+                    "x           x",
+                    "x#          #",
+                    "#x         #x",
+                    " x         x",
+                    "  x       xx",
+                    "   xxx x#xx",
+                    "    x###x"
                   ]
                 },
                 {
                   "right": 1,
                   "out": 2,
                   "rows": [
-                    " *    &&&    *",
-                    "*** &&===&& ***",
-                    " ***=======***",
-                    "  &=========&",
-                    "  &c===0====&&",
-                    " &&===   ====&",
-                    " &&===    ===&",
-                    " &&===   ====&",
-                    "  &=========&",
-                    "  &&========&",
-                    "   &&==%===&",
-                    "    &&&=&&&",
-                    "      &&&"
+                    " P    ===    P",
+                    "PPP ==%%%== PPP",
+                    " PPP%%%%%%%PPP",
+                    "  =%%%%%%%%%=",
+                    "  =$%%%S%%%%==",
+                    " ==%%%   %%%%=",
+                    " ==%%%    %%%=",
+                    " ==%%%   %%%%=",
+                    "  =%%%%%%%%T=",
+                    "  ==%%%%%%%%=",
+                    "   ==%%&%%%=",
+                    "    ===%===",
+                    "      ==="
                   ]
                 },
                 {
                   "right": 1,
                   "out": 2,
                   "rows": [
-                    "**     $$    **",
-                    "*** $$$$$$$ ***",
-                    " * $$     $$ *",
-                    "   $       #$",
-                    "  $   d0dd  $",
-                    "  $  d   d  $$",
-                    "  $  d      $$",
-                    "  $  d   d g$$",
-                    "  $$  ddd   $",
-                    "   $f     e$$",
-                    "   $ox    o$",
-                    "     $$$$oo"
+                    "PP     xx    PP",
+                    "PPP xxxxxxx PPP",
+                    " P xx     xx P",
+                    "   x       #x",
+                    "  x   USUU  x",
+                    "  x  U   U  xx",
+                    "  x  U      xx",
+                    "  x  U   U Vxx",
+                    "  xx  UUU   x",
+                    "   xW     Xxx",
+                    "   xTY    xx",
+                    "     xxxxxx"
                   ]
                 },
                 {
                   "out": 1,
                   "rows": [
-                    " **           **",
-                    "****         ****",
-                    " **   $$$$$#  **",
-                    "     $$    $$",
-                    "    $$      $$",
-                    "   $    0    $",
-                    "   $$        $$",
-                    "   $$        $$",
-                    "   $$        $",
-                    "    #        $",
-                    "    $o      $$",
-                    "     oo$  oo$",
-                    "      $$$$$"
+                    " PP           PP",
+                    "PPPP         PPPP",
+                    " PP   xxxxx#  PP",
+                    "     xx    xx",
+                    "    xx      xx",
+                    "   x    S    x",
+                    "   xx        xx",
+                    "   xx        xx",
+                    "   xx        x",
+                    "    #        x",
+                    "    xx      xx",
+                    "     Txx  xxx",
+                    "      xxxxx"
                   ]
                 },
                 {
                   "out": 1,
                   "rows": [
-                    " *             *",
-                    "***           ***",
-                    " *    $$#$$$   *",
-                    "     $$#  $$$",
-                    "    $$      $$",
-                    "    $   0    $",
-                    "    #        $",
-                    "    $        $",
-                    "    $        #",
-                    "    $$      #$",
-                    "     $$    #$",
-                    "      $$$$#$",
-                    "        $#$"
+                    " P             P",
+                    "PPP           PPP",
+                    " P    xx#xxx   P",
+                    "     xx#  xxx",
+                    "    xx      xx",
+                    "    x   S    x",
+                    "    #        x",
+                    "    x        x",
+                    "    x        #",
+                    "    xx      #x",
+                    "     xx    #x",
+                    "      xxxx#x",
+                    "        x#x"
                   ]
                 },
                 {
                   "out": 1,
                   "rows": [
-                    " *             *",
-                    "***           ***",
-                    " *     $$$$    *",
-                    "      $$$$$$$",
-                    "     $$     $$",
-                    "    $$  0   $#",
-                    "    $$       $",
-                    "    $$       $",
-                    "    $$       $",
-                    "     $      $$",
-                    "     $$$   $$",
-                    "      $#$$$$"
+                    " P             P",
+                    "PPP           PPP",
+                    " P     xxxx    P",
+                    "      xxxxxxx",
+                    "     xx     xx",
+                    "    xx  S   x#",
+                    "    xx       x",
+                    "    xx       x",
+                    "    xx       x",
+                    "     x      xx",
+                    "     xxx   xx",
+                    "      x#xxxx"
                   ]
                 },
                 {
                   "rows": [
-                    " *             *",
-                    "***           ***",
-                    " *             *",
-                    "        $$$",
-                    "      $$$$$$#",
-                    "     $$    #$",
-                    "     $$ 0   $$",
-                    "     $       $",
-                    "     $       $",
-                    "     $      $$",
-                    "     $#     $$",
-                    "      $$$$$$$",
-                    "       $$$$"
-                  ]
-                },
-                {
-                  "right": 1,
-                  "rows": [
-                    " *           **",
-                    "***         ****",
-                    " *           **",
-                    "",
-                    "      $$#$$",
-                    "     $$#$$$$",
-                    "    $$#0$$$$$",
-                    "    $#$   $$$",
-                    "    #$$   $$$",
-                    "    $$$$$$$$$",
-                    "     $$$$$$$",
-                    "      $$$$$"
+                    " P             P",
+                    "PPP           PPP",
+                    " P             P",
+                    "        xxx",
+                    "      xxxxxx#",
+                    "     xx    #x",
+                    "     xx S   xx",
+                    "     x       x",
+                    "     x       x",
+                    "     x      xx",
+                    "     x#     xx",
+                    "      xxxxxxx",
+                    "       xxxx"
                   ]
                 },
                 {
                   "right": 1,
                   "rows": [
-                    " *           *",
-                    "***         ***",
-                    " *           *",
+                    " P           PP",
+                    "PPP         PPPP",
+                    " P           PP",
                     "",
-                    "",
-                    "        &&",
-                    "       0&&&",
-                    "      &&  &",
-                    "      &&  &",
-                    "       &&&&",
-                    "        &"
+                    "      xx#xx",
+                    "     xx#xxxx",
+                    "    xx#Sxxxxx",
+                    "    x#x   xxx",
+                    "    #xx   xxx",
+                    "    xxxxxxxxx",
+                    "     xxxxxxx",
+                    "      xxxxx"
                   ]
                 },
                 {
                   "right": 1,
                   "rows": [
-                    " *           *",
-                    "***         ***",
-                    "**           *",
+                    " P           P",
+                    "PPP         PPP",
+                    " P           P",
                     "",
                     "",
-                    "        $$$",
-                    "          $#",
-                    "      $    $",
-                    "      $$   $",
-                    "       $# $",
-                    "        $$"
+                    "        ==",
+                    "       S===",
+                    "      ==  =",
+                    "      ==  =",
+                    "       ====",
+                    "        ="
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    " P           P",
+                    "PPP         PPP",
+                    "PP           P",
+                    "",
+                    "",
+                    "        xxx",
+                    "          x#",
+                    "      x    x",
+                    "      xx   x",
+                    "       x# x",
+                    "        xx"
                   ]
                 },
                 {
                   "rows": [
-                    "  *           *",
-                    " ***         ***",
-                    "***           **",
-                    " *",
+                    "  P           P",
+                    " PPP         PPP",
+                    "PPP           PP",
+                    " P",
                     "",
-                    "        $$#$$",
-                    "        $   $",
-                    "       $    $$",
-                    "       #$   $",
-                    "        $$ $$",
-                    "         $$$"
+                    "        xx#xx",
+                    "        x   x",
+                    "       x    xx",
+                    "       #x   x",
+                    "        xx xx",
+                    "         xxx"
                   ]
                 },
                 {
                   "rows": [
-                    "              *",
-                    " **          ***",
-                    "***           ***",
-                    " *             *",
-                    "         $$$",
-                    "        $$ $$",
-                    "        $    $",
-                    "       $$    $",
-                    "       $$    $",
-                    "        $$  $",
-                    "         $$$"
+                    "              P",
+                    " PP          PPP",
+                    "PPP           PPP",
+                    " P             P",
+                    "         xxx",
+                    "        xx xx",
+                    "        x    x",
+                    "       xx    x",
+                    "       xx    x",
+                    "        xx  x",
+                    "         xxx"
                   ]
                 },
                 {
                   "right": 1,
                   "out": 1,
                   "rows": [
-                    "             **",
-                    "1            ***",
-                    "              *",
-                    "        &&&&",
-                    "       &&  &&",
-                    "       &    &",
-                    "      &&    &&",
-                    "       &    &",
-                    "       &&  &&",
-                    "        &&&&"
+                    "             PP",
+                    "Z            PPP",
+                    "              P",
+                    "        ====",
+                    "       ==  ==",
+                    "       =    =",
+                    "      ==    ==",
+                    "       =    =",
+                    "       ==  ==",
+                    "        ===="
                   ]
                 },
                 {
                   "right": 14,
                   "out": 1,
                   "rows": [
-                    " *",
-                    "***",
-                    " *"
+                    " P",
+                    "PPP",
+                    " P"
                   ]
                 },
                 {
                   "right": 15,
                   "out": 2,
                   "rows": [
-                    "1"
+                    "Z"
                   ]
                 }
               ]
@@ -1049,104 +1087,91 @@
                   "role": "foundation"
                 },
                 {
-                  "symbol": "=",
+                  "symbol": "%",
                   "role": "floor"
                 },
                 {
-                  "symbol": "+",
-                  "fixture": {
-                    "block": "minecraft:polished_blackstone",
-                    "marker": "bastion/brute"
-                  }
-                },
-                {
-                  "symbol": "%",
+                  "symbol": "&",
                   "fixture": {
                     "block": "minecraft:polished_blackstone",
                     "marker": "bastion/piglin"
                   }
                 },
                 {
-                  "symbol": "&",
+                  "symbol": "@",
+                  "fixture": {
+                    "block": "minecraft:polished_blackstone",
+                    "marker": "bastion/brute"
+                  }
+                },
+                {
+                  "symbol": "=",
                   "role": "trim"
                 },
                 {
-                  "symbol": "$",
-                  "role": "wall"
-                },
-                {
-                  "symbol": "@",
-                  "role": "gold"
-                },
-                {
-                  "symbol": "*",
-                  "role": "chimney"
-                },
-                {
-                  "symbol": "o",
-                  "role": "window"
-                },
-                {
-                  "symbol": "x",
-                  "fixture": {
-                    "block": "minecraft:iron_chain[axis=y]"
-                  }
-                },
-                {
-                  "symbol": "0",
-                  "fixture": {
-                    "block": "minecraft:soul_campfire"
-                  }
-                },
-                {
-                  "symbol": "1",
-                  "fixture": {
-                    "block": "minecraft:lava"
-                  }
-                },
-                {
-                  "symbol": "2",
-                  "role": "fence",
-                  "form": "FENCE"
-                },
-                {
-                  "symbol": "3",
-                  "fixture": {
-                    "block": "minecraft:soul_lantern[hanging=true]"
-                  }
-                },
-                {
-                  "symbol": "4",
-                  "fixture": {
-                    "block": "minecraft:blast_furnace[facing=east]"
-                  }
-                },
-                {
-                  "symbol": "5",
-                  "fixture": {
-                    "block": "minecraft:smithing_table"
-                  }
-                },
-                {
-                  "symbol": "6",
-                  "fixture": {
-                    "block": "minecraft:raw_gold_block"
-                  }
-                },
-                {
-                  "symbol": "7",
+                  "symbol": "+",
                   "fixture": {
                     "block": "minecraft:lava_cauldron"
                   }
                 },
                 {
-                  "symbol": "8",
+                  "symbol": "*",
+                  "fixture": {
+                    "block": "minecraft:lava"
+                  }
+                },
+                {
+                  "symbol": "o",
+                  "fixture": {
+                    "block": "minecraft:anvil[facing=north]"
+                  }
+                },
+                {
+                  "symbol": "x",
+                  "role": "wall"
+                },
+                {
+                  "symbol": "$",
+                  "fixture": {
+                    "block": "minecraft:ladder[facing=east]"
+                  }
+                },
+                {
+                  "symbol": "A",
+                  "fixture": {
+                    "block": "minecraft:blast_furnace[facing=east]"
+                  }
+                },
+                {
+                  "symbol": "B",
+                  "fixture": {
+                    "block": "minecraft:barrel[facing=up]"
+                  }
+                },
+                {
+                  "symbol": "D",
                   "fixture": {
                     "block": "minecraft:gold_block"
                   }
                 },
                 {
-                  "symbol": "9",
+                  "symbol": "E",
+                  "fixture": {
+                    "block": "minecraft:smithing_table"
+                  }
+                },
+                {
+                  "symbol": "G",
+                  "role": "gold"
+                },
+                {
+                  "symbol": "H",
+                  "fixture": {
+                    "block": "minecraft:raw_gold_block"
+                  }
+                },
+                {
+                  "symbol": "I",
                   "fixture": {
                     "block": "minecraft:chest[facing=west]",
                     "loot": [
@@ -1156,39 +1181,91 @@
                   }
                 },
                 {
-                  "symbol": "a",
+                  "symbol": "J",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 90
+                },
+                {
+                  "symbol": "K",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 90,
+                  "upper": true
+                },
+                {
+                  "symbol": "L",
+                  "role": "trim",
+                  "form": "SLAB",
+                  "upper": true
+                },
+                {
+                  "symbol": "M",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 270,
+                  "upper": true
+                },
+                {
+                  "symbol": "N",
+                  "role": "trim",
+                  "form": "STAIRS",
+                  "turn": 270
+                },
+                {
+                  "symbol": "P",
+                  "role": "chimney"
+                },
+                {
+                  "symbol": "Q",
+                  "role": "trim",
+                  "form": "SLAB"
+                },
+                {
+                  "symbol": "R",
                   "fixture": {
-                    "block": "minecraft:anvil[facing=north]"
+                    "block": "minecraft:soul_lantern[hanging=true]"
                   }
                 },
                 {
-                  "symbol": "b",
+                  "symbol": "S",
                   "fixture": {
-                    "block": "minecraft:barrel[facing=up]"
+                    "block": "minecraft:iron_bars"
                   }
                 },
                 {
-                  "symbol": "c",
+                  "symbol": "T",
+                  "role": "fence",
+                  "form": "FENCE"
+                },
+                {
+                  "symbol": "U",
                   "fixture": {
-                    "block": "minecraft:ladder[facing=east]"
+                    "block": "minecraft:soul_lantern[hanging=false]"
                   }
                 },
                 {
-                  "symbol": "d",
+                  "symbol": "V",
                   "fixture": {
                     "block": "minecraft:crimson_shelf[facing=east]"
                   }
                 },
                 {
-                  "symbol": "e",
+                  "symbol": "W",
                   "fixture": {
                     "block": "minecraft:decorated_pot"
                   }
                 },
                 {
-                  "symbol": "f",
+                  "symbol": "X",
                   "fixture": {
-                    "block": "minecraft:soul_lantern[hanging=false]"
+                    "block": "minecraft:iron_chain[axis=y]"
+                  }
+                },
+                {
+                  "symbol": "Y",
+                  "fixture": {
+                    "block": "minecraft:soul_campfire"
                   }
                 }
               ],
@@ -1220,17 +1297,17 @@
                   "rows": [
                     "       #",
                     "    #######",
-                    "   ##=====##",
-                    "  #=========#",
-                    " ##===###===##",
-                    " #====###====#",
-                    " #====###====#",
-                    "##===========##",
-                    " #========%==#",
-                    " #===+=======#",
-                    " ##=========##",
-                    "  #=========#",
-                    "   ##=====##",
+                    "   ##%%%%%##",
+                    "  #%%%%%%%%%#",
+                    " ##%%%###%%%##",
+                    " #%%%%###%%%%#",
+                    " #%%%%###%%%%#",
+                    "##%%%%%%%%%%%##",
+                    " #%%%%%%%%&%%#",
+                    " #%%%@%%%%%%%#",
+                    " ##%%%%%%%%%##",
+                    "  #%%%%%%%%%#",
+                    "   ##%%%%%##",
                     "    #######",
                     "       #"
                   ]
@@ -1242,347 +1319,346 @@
                     "       #",
                     "    #######",
                     "   ##     ##",
-                    "  #   &&&   #",
-                    " ##7 &111& a##",
-                    " #$c &111&   #",
-                    " #4  &111&  b#",
-                    "##4   &&&   8##",
-                    " #5         6#",
-                    " #           #",
-                    " ##6       9##",
+                    "  #   ===   #",
+                    " ##+ =***= o##",
+                    " #x$ =***=   #",
+                    " #A  =***=  B#",
+                    "##A   ===   D##",
+                    " #EGG       H#",
+                    " #  G        #",
+                    " ##H       I##",
                     "  #         #",
                     "   ##     ##",
-                    "    #&   &#",
-                    "     &   &"
+                    "    #=   =#",
+                    "     =   ="
                   ]
                 },
                 {
                   "right": 2,
                   "out": 2,
                   "rows": [
-                    "   $$$$$$#",
-                    "  $$     $$",
-                    " $         $",
-                    "$$         $$",
-                    "$$c         $",
-                    "$           $",
-                    "$4         6$",
-                    "$           $",
-                    "$           #",
-                    "#$         #$",
-                    " $         $",
-                    "  $$     #$",
-                    "   $&   &$",
-                    "    &   &"
+                    "   xxxxxx#",
+                    "  xx     xx",
+                    " x         x",
+                    "xx         xx",
+                    "xx$         x",
+                    "x           x",
+                    "xA         Hx",
+                    "x           x",
+                    "x  G        #",
+                    "#x         #x",
+                    " x         x",
+                    "  xx     #x",
+                    "   x=   =x",
+                    "    =   ="
                   ]
                 },
                 {
                   "right": 2,
                   "out": 2,
                   "rows": [
-                    "   $$$#$$$",
-                    "  $$     $$",
-                    " $$       $$",
-                    "$$         $$",
-                    "$$c         $",
-                    "$           #",
-                    "#           $",
-                    "$           $",
-                    "$           $",
-                    "$$         $$",
-                    " $$       $$",
-                    "  $$     $$",
-                    "   $&   &$",
-                    "    &   &"
+                    "   xxx#xxx",
+                    "  xx     xx",
+                    " xx       xx",
+                    "xx         xx",
+                    "xx$         x",
+                    "x           #",
+                    "#           x",
+                    "x           x",
+                    "x           x",
+                    "xx         xx",
+                    " xx       xx",
+                    "  xx     xx",
+                    "   x=   =x",
+                    "    =   ="
                   ]
                 },
                 {
                   "right": 2,
                   "out": 2,
                   "rows": [
-                    "   #$$$$$$",
-                    "  #$     $$",
-                    " #$       $$",
-                    "#$         #$",
-                    "$$c         $",
-                    "$           $",
-                    "$           $",
-                    "$           $",
-                    "$           $",
-                    "$$         $$",
-                    " $$       $$",
-                    "  $#     $$",
-                    "   $@   @$",
-                    "    @   @"
+                    "   #xxxxxx",
+                    "  #x     xx",
+                    " #x       xx",
+                    "#x         #x",
+                    "xx$         x",
+                    "x           x",
+                    "x           x",
+                    "x           x",
+                    "x           x",
+                    "xx         xx",
+                    " xx       xx",
+                    "  x#     xx",
+                    "   x=   =x",
+                    "    JKLMN"
                   ]
                 },
                 {
                   "right": 2,
                   "out": 2,
                   "rows": [
-                    "    $$$$$",
-                    "  $$$   $$#",
-                    " **       **",
-                    " $         $",
-                    "$$c        $$",
-                    "$           $",
-                    "$           $",
-                    "$           $",
-                    "$$         $$",
-                    " $         $",
-                    " #$       $$",
-                    "  $$$   $$$",
-                    "    $@ @$",
-                    "     @ @"
+                    "    xxxxx",
+                    "  xxx   xx#",
+                    " PP       PP",
+                    " x         x",
+                    "xx$        xx",
+                    "x           x",
+                    "x           x",
+                    "x           x",
+                    "xx         xx",
+                    " x         x",
+                    " #x       xx",
+                    "  xxx   xxx",
+                    "    x= =x",
+                    "     JQN"
                   ]
                 },
                 {
                   "right": 2,
                   "out": 2,
                   "rows": [
-                    "    $$$$#",
-                    "***$$$ #$$***",
-                    "****     ****",
-                    " **       **",
-                    "$$c   3    $$",
-                    "$          $$",
-                    "$           $",
-                    "$          $#",
-                    "#$         #$",
-                    " $         $",
-                    " $$       $",
-                    "  $$$$ $#$$",
-                    "    $$@#$",
-                    "      @"
+                    "    xxxx#",
+                    "PPPxxx #xxPPP",
+                    "PPPP     PPPP",
+                    " PP       PP",
+                    "xx$   R    xx",
+                    "x          xx",
+                    "x           x",
+                    "x          x#",
+                    "#x         #x",
+                    " x         x",
+                    " xx       x",
+                    "  xxxx x#xx",
+                    "    x###x"
                   ]
                 },
                 {
                   "right": 1,
                   "out": 2,
                   "rows": [
-                    " *    &&&    *",
-                    "*** &&&=&&& ***",
-                    " ***======&***",
-                    "  &========&&",
-                    "  &c========&",
-                    " &====   ===&&",
-                    " &===    ===&&",
-                    " &====   ===&&",
-                    " &&==== ====&",
-                    "  &=========&",
-                    "   &===%===&",
-                    "    &&===&&",
-                    "      &&&"
+                    " P    ===    P",
+                    "PPP ===%=== PPP",
+                    " PPP%%%%%%=PPP",
+                    "  =%%%%%%%%==",
+                    "  =$%%%%%%%%=",
+                    " =%%%%   %%%==",
+                    " =%%%    %%%==",
+                    " =%%%%   %%%==",
+                    " ==%%%% %%%S=",
+                    "  =%%%%%%%%%=",
+                    "   =%%%&%%%=",
+                    "    ==%%%==",
+                    "      ==="
                   ]
                 },
                 {
                   "right": 1,
                   "out": 2,
                   "rows": [
-                    "**           **",
-                    "*** $$$$$$  ***",
-                    " * $$    $$$ *",
-                    "  $$       #",
-                    "  $   222  $$",
-                    " $$  2   2  $",
-                    " $$      2  $",
-                    " $$  2   2 f$",
-                    "  $  22 2  $$",
-                    "  $$d     8$",
-                    "   $oe    o$",
-                    "    oo$$$oo",
-                    "      $$"
+                    "PP           PP",
+                    "PPP xxxxxx  PPP",
+                    " P xx    xxx P",
+                    "  xx       #",
+                    "  x   TTT  xx",
+                    " xx  T   T  x",
+                    " xx      T  x",
+                    " xx  T   T Ux",
+                    "  x  TT T  Sx",
+                    "  xxV     Dx",
+                    "   xSW    xx",
+                    "    xxxxxxx",
+                    "      xx"
                   ]
                 },
                 {
                   "out": 1,
                   "rows": [
-                    " **           **",
-                    "****         ****",
-                    " **   $$$$$   **",
-                    "    $$$  $#$",
-                    "   $$      $$",
-                    "   $    x   $",
-                    "   $        $$",
-                    "  $$        $$",
-                    "  $$        $$",
-                    "   $        $$",
-                    "   #$      o$",
-                    "    $o    oo",
-                    "     oo$$$$"
+                    " PP           PP",
+                    "PPPP         PPPP",
+                    " PP   xxxxx   PP",
+                    "    xxx  x#x",
+                    "   xx      xx",
+                    "   x    X   x",
+                    "   x        xx",
+                    "  xx        xx",
+                    "  xx        xx",
+                    "   x        xx",
+                    "   #x      xx",
+                    "    xS    xx",
+                    "     xxxxxx"
                   ]
                 },
                 {
                   "out": 1,
                   "rows": [
-                    " *             *",
-                    "***           ***",
-                    " *    $$#      *",
-                    "     $$#$$$",
-                    "    $$    $$",
-                    "   $$   x  $$",
-                    "   $        $",
-                    "   #        $",
-                    "   $        $",
-                    "   $        #",
-                    "   $$      #$",
-                    "    $$$  $#$",
-                    "     $$$$#$"
+                    " P             P",
+                    "PPP           PPP",
+                    " P    xx#      P",
+                    "     xx#xxx",
+                    "    xx    xx",
+                    "   xx   X  xx",
+                    "   x        x",
+                    "   #        x",
+                    "   x        x",
+                    "   x        #",
+                    "   xx      #x",
+                    "    xxx  x#x",
+                    "     xxxx#x"
                   ]
                 },
                 {
                   "out": 1,
                   "rows": [
-                    " *             *",
-                    "***           ***",
-                    " *             *",
-                    "     $$$$$$",
-                    "    $$   $$$",
-                    "   $$   x  $",
-                    "   $       $#",
-                    "   $       #$",
-                    "   $       $$",
-                    "   $$      $$",
-                    "   $$     $$",
-                    "    $$$#$$$",
-                    "      #$$$"
+                    " P             P",
+                    "PPP           PPP",
+                    " P             P",
+                    "     xxxxxx",
+                    "    xx   xxx",
+                    "   xx   X  x",
+                    "   x       x#",
+                    "   x       #x",
+                    "   x       xx",
+                    "   xx      xx",
+                    "   xx     xx",
+                    "    xxx#xxx",
+                    "      #xxx"
                   ]
                 },
                 {
                   "rows": [
-                    " *             *",
-                    "***           ***",
-                    " *             *",
+                    " P             P",
+                    "PPP           PPP",
+                    " P             P",
                     "",
-                    "      $$$$",
-                    "    $$$$$$$",
-                    "   $$   x #$",
-                    "   $$      $",
-                    "   $       $",
-                    "   $       $",
-                    "   $$     $$",
-                    "    $#    $$",
-                    "    #$$$$$$",
-                    "      $$$"
-                  ]
-                },
-                {
-                  "right": 1,
-                  "rows": [
-                    " *           **",
-                    "***         ****",
-                    " *           **",
-                    "",
-                    "",
-                    "    $$$#$",
-                    "   $$$#x$$",
-                    "  $$$#$$$$$",
-                    "  $$#   $$$",
-                    "  $#$   $$$",
-                    "  #$$$$$$$$",
-                    "   $$$$$$$",
-                    "    $$$$$"
+                    "      xxxx",
+                    "    xxxxxxx",
+                    "   xx   X #x",
+                    "   xx      x",
+                    "   x       x",
+                    "   x       x",
+                    "   xx     xx",
+                    "    x#    xx",
+                    "    #xxxxxx",
+                    "      xxx"
                   ]
                 },
                 {
                   "right": 1,
                   "rows": [
-                    " *           *",
-                    "***         ***",
-                    " *           *",
+                    " P           PP",
+                    "PPP         PPPP",
+                    " P           PP",
                     "",
                     "",
-                    "",
-                    "      &x",
-                    "    &&&&",
-                    "    &  &&",
-                    "    &  &&",
-                    "    &&&&",
-                    "     &&"
+                    "    xxx#x",
+                    "   xxx#Xxx",
+                    "  xxx#xxxxx",
+                    "  xx#   xxx",
+                    "  x#x   xxx",
+                    "  #xxxxxxxx",
+                    "   xxxxxxx",
+                    "    xxxxx"
                   ]
                 },
                 {
                   "right": 1,
                   "rows": [
-                    " *           *",
-                    "***         ***",
-                    "**           *",
+                    " P           P",
+                    "PPP         PPP",
+                    " P           P",
                     "",
                     "",
                     "",
-                    "     $$",
-                    "    $ $$",
-                    "   $   $$",
-                    "   $    #",
-                    "   $$  #",
-                    "    $$#"
+                    "      =X",
+                    "    ====",
+                    "    =  ==",
+                    "    =  ==",
+                    "    ====",
+                    "     =="
+                  ]
+                },
+                {
+                  "right": 1,
+                  "rows": [
+                    " P           P",
+                    "PPP         PPP",
+                    "PP           P",
+                    "",
+                    "",
+                    "",
+                    "     xx",
+                    "    x xx",
+                    "   x   xx",
+                    "   x    #",
+                    "   xx  #",
+                    "    xx#"
                   ]
                 },
                 {
                   "rows": [
-                    "  *           *",
-                    " ***         ***",
-                    "***           **",
-                    " *",
+                    "  P           P",
+                    " PPP         PPP",
+                    "PPP           PP",
+                    " P",
                     "",
                     "",
-                    "     $$$",
-                    "    $$ $#",
-                    "    $   $$",
-                    "   $$    $",
-                    "    $   $",
-                    "    #$$$$"
+                    "     xxx",
+                    "    xx x#",
+                    "    x   xx",
+                    "   xx    x",
+                    "    x   x",
+                    "    #xxxx"
                   ]
                 },
                 {
                   "rows": [
-                    "              *",
-                    " **          ***",
-                    "***           ***",
-                    " *             *",
+                    "              P",
+                    " PP          PPP",
+                    "PPP           PPP",
+                    " P             P",
                     "",
                     "",
-                    "     $#$",
-                    "    $  $$",
-                    "   $    $$",
-                    "   #    $$",
-                    "   $    $",
-                    "    $$ $$",
-                    "     $$$"
+                    "     x#x",
+                    "    x  xx",
+                    "   x    xx",
+                    "   #    xx",
+                    "   x    x",
+                    "    xx xx",
+                    "     xxx"
                   ]
                 },
                 {
                   "right": 1,
                   "out": 1,
                   "rows": [
-                    "             **",
-                    "0            ***",
-                    "              *",
+                    "             PP",
+                    "Y            PPP",
+                    "              P",
                     "",
                     "",
-                    "   &&&&",
-                    "  &&  &&",
-                    "  &    &",
-                    " &&    &&",
-                    "  &    &",
-                    "  &&  &&",
-                    "   &&&&"
+                    "   ====",
+                    "  ==  ==",
+                    "  =    =",
+                    " ==    ==",
+                    "  =    =",
+                    "  ==  ==",
+                    "   ===="
                   ]
                 },
                 {
                   "right": 14,
                   "out": 1,
                   "rows": [
-                    " *",
-                    "***",
-                    " *"
+                    " P",
+                    "PPP",
+                    " P"
                   ]
                 },
                 {
                   "right": 15,
                   "out": 2,
                   "rows": [
-                    "0"
+                    "Y"
                   ]
                 }
               ]

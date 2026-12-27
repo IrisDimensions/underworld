@@ -68,11 +68,12 @@
       ]
     },
     {
-      "chance": 0.035,
+      "chance": 0.239,
       "style": {
-        "style": "WOOD",
-        "zoom": 0.6
+        "style": "SIMPLEX",
+        "zoom": 1.1
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -107,14 +108,23 @@
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
   "structures": [
     {
-      "placementId": "generated-ruins",
+      "placementId": "generated-sparse-ruins",
       "structures": [
-        "generated/ruin/house-ruins"
+        "generated/ruin/house-ruins",
+        "generated/well/old-well",
+        "generated/cairn/old-cairn",
+        "generated/menhir/mossy-menhir",
+        "generated/cart/broken-cart",
+        "generated/ruin/fallen-watchtower",
+        "generated/fallen-toadstool/fallen-toadstool",
+        "generated/camp/lone-camp",
+        "generated/graveyard/old-graves",
+        "generated/pillars/old-pillars"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 18,
-      "separation": 7,
-      "salt": 7311
+      "spacing": 22,
+      "separation": 9,
+      "salt": 7411
     }
   ],
   "proceduralObjects": {

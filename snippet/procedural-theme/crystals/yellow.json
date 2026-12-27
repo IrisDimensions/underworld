@@ -10,22 +10,22 @@
         "zoom": 0.16,
         "palette": [
           {
-            "block": "minecraft:resin_block",
+            "block": "minecraft:yellow_terracotta",
             "weight": 5
           },
           {
-            "block": "minecraft:blackstone",
+            "block": "minecraft:sulfur",
             "weight": 2
           },
           {
-            "block": "minecraft:basalt"
+            "block": "minecraft:potent_sulfur"
           }
         ]
       }
     },
     {
       "role": "seam",
-      "block": "minecraft:resin_block"
+      "block": "minecraft:sulfur"
     },
     {
       "role": "rubble",
@@ -36,11 +36,11 @@
         "zoom": 2,
         "palette": [
           {
-            "block": "minecraft:resin_block",
+            "block": "minecraft:yellow_terracotta",
             "weight": 3
           },
           {
-            "block": "minecraft:blackstone",
+            "block": "minecraft:sulfur",
             "weight": 2
           }
         ]
@@ -55,28 +55,28 @@
         "zoom": 0.16,
         "palette": [
           {
-            "block": "minecraft:resin_block",
+            "block": "minecraft:yellow_terracotta",
             "weight": 3
           },
           {
-            "block": "minecraft:gravel"
+            "block": "minecraft:potent_sulfur"
           }
         ]
       }
     },
     {
       "role": "crystal",
-      "block": "minecraft:yellow_stained_glass",
+      "block": "minecraft:potent_sulfur",
       "rules": [
         {
-          "block": "minecraft:resin_block",
+          "block": "minecraft:sulfur",
           "along": {
             "from": 0,
             "to": 0.5
           }
         },
         {
-          "block": "minecraft:resin_block",
+          "block": "minecraft:sulfur",
           "along": {
             "from": 0.5,
             "to": 0.64
@@ -89,7 +89,7 @@
     },
     {
       "role": "shell",
-      "block": "minecraft:blackstone"
+      "block": "minecraft:sulfur"
     }
   ]
 }

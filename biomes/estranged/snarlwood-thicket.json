@@ -147,7 +147,12 @@
   },
   "decorators": [
     {
-      "chance": 0.3,
+      "chance": 0.391,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.9
+      },
+      "patchFill": 0.45,
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -158,11 +163,7 @@
         {
           "block": "minecraft:nether_sprouts"
         }
-      ],
-      "variance": {
-        "style": "CELLULAR",
-        "zoom": 0.3
-      }
+      ]
     },
     {
       "chance": 0.06,
@@ -175,10 +176,10 @@
       "stackMax": 4
     },
     {
-      "chance": 0.05,
+      "chance": 0.233,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.4
+        "style": "SIMPLEX",
+        "zoom": 0.55
       },
       "palette": [
         {

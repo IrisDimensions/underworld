@@ -69,7 +69,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.15,
+      "chance": 0.292,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.0
+      },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
@@ -77,7 +82,7 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.027,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -85,11 +90,12 @@
       ]
     },
     {
-      "chance": 0.28,
+      "chance": 0.244,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.55
+        "zoom": 1.2
       },
+      "patchFill": 0.2,
       "forceBlock": {
         "block": "minecraft:crimson_nylium"
       },
@@ -100,10 +106,6 @@
         },
         {
           "block": "minecraft:crimson_fungus"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
@@ -129,7 +131,7 @@
       ]
     },
     {
-      "chance": 0.005,
+      "chance": 0.0033,
       "whitelist": [
         {
           "block": "minecraft:soul_soil"
@@ -150,40 +152,13 @@
   "terrain3D": "snippet/terrain-3d/rolling/amp10-perlin-crack392",
   "structures": [
     {
-      "placementId": "generated-hamlets",
-      "structures": [
-        "generated/hamlet/northern-hamlet",
-        "generated/hamlet/crooked-hamlet"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 56,
-      "separation": 24,
-      "salt": 7302
-    },
-    {
-      "placementId": "generated-sites",
-      "structures": [
-        "generated/stone-circle/northern-stone-circle",
-        "generated/henge/northern-henge",
-        "generated/graveyard/northern-graveyard",
-        "generated/temple/mountain-temple",
-        "generated/camp/plains-camp",
-        "generated/manor/haunted-manor",
-        "generated/graveyard/crooked-graveyard"
-      ],
-      "distribution": "RANDOM_SPREAD",
-      "spacing": 26,
-      "separation": 11,
-      "salt": 7301
-    },
-    {
       "placementId": "generated-outposts",
       "structures": [
         "generated/outpost/taiga-outpost"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 44,
-      "separation": 18,
+      "spacing": 107,
+      "separation": 46,
       "salt": 7331
     }
   ],
@@ -193,8 +168,8 @@
         "place": [
           "procedural/trees/tundra/giant-sequoia"
         ],
-        "chance": 0.34,
-        "separation": 22,
+        "chance": 0.9,
+        "separation": 16,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -226,8 +201,8 @@
         "place": [
           "procedural/trees/tundra/broken-sequoia"
         ],
-        "chance": 0.08,
-        "separation": 40,
+        "chance": 0.1,
+        "separation": 34,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -266,15 +241,6 @@
         ],
         "chance": 0.2,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/remains/supply-cache"
-        ],
-        "chance": 0.003,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
       }
     ]
   }

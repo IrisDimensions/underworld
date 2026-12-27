@@ -151,7 +151,7 @@
       "chance": 0.32,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.6
+        "zoom": 0.95
       },
       "palette": [
         {
@@ -160,7 +160,12 @@
       ]
     },
     {
-      "chance": 0.12,
+      "chance": 0.279,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.25
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -168,7 +173,7 @@
       ]
     },
     {
-      "chance": 0.025,
+      "chance": 0.0161,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -176,7 +181,7 @@
       ]
     },
     {
-      "chance": 0.03,
+      "chance": 0.019,
       "palette": [
         {
           "block": "minecraft:twisting_vines_plant"
@@ -186,11 +191,12 @@
       "stackMax": 6
     },
     {
-      "chance": 0.02,
+      "chance": 0.197,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.5
+        "style": "SIMPLEX",
+        "zoom": 0.6
       },
+      "patchFill": 0.25,
       "palette": [
         {
           "block": "minecraft:resin_clump",

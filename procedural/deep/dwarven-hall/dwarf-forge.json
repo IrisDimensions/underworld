@@ -23,18 +23,6 @@
       }
     },
     {
-      "role": "beard",
-      "block": "minecraft:bone_block",
-      "forms": {
-        "stairs": "minecraft:quartz_stairs",
-        "slab": "minecraft:quartz_slab"
-      }
-    },
-    {
-      "role": "glow",
-      "block": "minecraft:blast_furnace[facing=south,lit=true]"
-    },
-    {
       "role": "metal",
       "block": "minecraft:gilded_blackstone",
       "forms": {
@@ -58,6 +46,10 @@
     {
       "role": "boards",
       "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "rubble",
+      "block": "minecraft:blackstone"
     }
   ],
   "parts": [
@@ -164,141 +156,6 @@
         "y": 6,
         "z": -11
       }
-    },
-    {
-      "blocks": [
-        {
-          "right": -2,
-          "up": 5,
-          "out": -11,
-          "role": "skin",
-          "form": "STAIRS",
-          "turn": 270,
-          "upper": true
-        },
-        {
-          "right": -2,
-          "up": 5,
-          "out": -12,
-          "role": "skin",
-          "form": "STAIRS",
-          "turn": 270,
-          "upper": true
-        },
-        {
-          "right": 2,
-          "up": 5,
-          "out": -11,
-          "role": "skin",
-          "form": "STAIRS",
-          "turn": 90,
-          "upper": true
-        },
-        {
-          "right": 2,
-          "up": 5,
-          "out": -12,
-          "role": "skin",
-          "form": "STAIRS",
-          "turn": 90,
-          "upper": true
-        }
-      ]
-    },
-    {
-      "role": "beard",
-      "box": {
-        "width": 9,
-        "height": 2,
-        "depth": 1
-      },
-      "offset": {
-        "y": 6,
-        "z": -10
-      }
-    },
-    {
-      "role": "skin",
-      "box": {
-        "width": 3,
-        "height": 3,
-        "depth": 2
-      },
-      "offset": {
-        "y": 7,
-        "z": -9
-      }
-    },
-    {
-      "role": "beard",
-      "box": {
-        "width": 3,
-        "height": 6,
-        "depth": 1
-      },
-      "offset": {
-        "x": 4,
-        "y": 1,
-        "z": -10
-      }
-    },
-    {
-      "role": "glow",
-      "box": {
-        "width": 4,
-        "height": 2,
-        "depth": 1
-      },
-      "offset": {
-        "x": 5,
-        "y": 9,
-        "z": -11
-      }
-    },
-    {
-      "role": "metal",
-      "box": {
-        "width": 6,
-        "height": 1,
-        "depth": 1
-      },
-      "offset": {
-        "x": 5,
-        "y": 11,
-        "z": -10
-      }
-    },
-    {
-      "role": "metal",
-      "box": {
-        "width": 6,
-        "height": 1,
-        "depth": 1
-      },
-      "offset": {
-        "x": 5,
-        "y": 11,
-        "z": -11
-      }
-    },
-    {
-      "blocks": [
-        {
-          "right": 6,
-          "up": 6,
-          "out": -10,
-          "role": "beard",
-          "form": "STAIRS",
-          "turn": 90,
-          "upper": true
-        },
-        {
-          "right": 6,
-          "up": 5,
-          "out": -10,
-          "role": "beard"
-        }
-      ]
     },
     {
       "role": "pillar",
@@ -424,75 +281,167 @@
       ]
     },
     {
-      "role": "beard",
-      "box": {
-        "width": 3,
-        "height": 6,
-        "depth": 1
-      },
       "offset": {
-        "x": -4,
         "y": 1,
         "z": -10
-      }
-    },
-    {
-      "role": "glow",
-      "box": {
-        "width": 4,
-        "height": 2,
-        "depth": 1
       },
-      "offset": {
-        "x": -4,
-        "y": 9,
-        "z": -11
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "fixture": {
+              "block": "minecraft:magma_block"
+            }
+          },
+          {
+            "symbol": "%",
+            "fixture": {
+              "block": "minecraft:soul_campfire[facing=south,lit=false]"
+            }
+          },
+          {
+            "symbol": "&",
+            "role": "rubble"
+          },
+          {
+            "symbol": "@",
+            "role": "rubble",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "=",
+            "role": "pillar"
+          },
+          {
+            "symbol": "+",
+            "role": "trim"
+          },
+          {
+            "symbol": "*",
+            "role": "stone"
+          },
+          {
+            "symbol": "o",
+            "role": "trim",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "x",
+            "role": "pillar",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "$",
+            "role": "trim",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "A",
+            "role": "stone",
+            "form": "STAIRS",
+            "upper": true
+          },
+          {
+            "symbol": "B",
+            "role": "stone",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "D",
+            "role": "stone",
+            "form": "STAIRS",
+            "turn": 270
+          },
+          {
+            "symbol": "E",
+            "role": "trim",
+            "form": "SLAB",
+            "upper": true
+          },
+          {
+            "symbol": "G",
+            "role": "trim",
+            "form": "STAIRS"
+          }
+        ],
+        "layers": [
+          {
+            "rows": [
+              "     #%%#&",
+              "      %@@@",
+              "",
+              "=  +*     **  =",
+              "           +ox",
+              "          $ x"
+            ]
+          },
+          {
+            "rows": [
+              "        @",
+              "",
+              "",
+              "=  **     *+  ="
+            ]
+          },
+          {
+            "out": 3,
+            "rows": [
+              "=  *+     +*  ="
+            ]
+          },
+          {
+            "out": 3,
+            "rows": [
+              "A  +*     **  A"
+            ]
+          },
+          {
+            "out": 3,
+            "rows": [
+              "=  **     *+  ="
+            ]
+          },
+          {
+            "out": 3,
+            "rows": [
+              "=  B+*   *+D  ="
+            ]
+          },
+          {
+            "out": 3,
+            "rows": [
+              "=   **+**+*   ="
+            ]
+          },
+          {
+            "out": 3,
+            "rows": [
+              "A      +      A"
+            ]
+          },
+          {
+            "out": 3,
+            "rows": [
+              "= +++++++++   =",
+              "  EEEEEEE"
+            ]
+          },
+          {
+            "out": 3,
+            "rows": [
+              "= GGGGGGGGG   ="
+            ]
+          },
+          {
+            "out": 3,
+            "rows": [
+              "=             ="
+            ]
+          }
+        ]
       }
-    },
-    {
-      "role": "metal",
-      "box": {
-        "width": 6,
-        "height": 1,
-        "depth": 1
-      },
-      "offset": {
-        "x": -4,
-        "y": 11,
-        "z": -10
-      }
-    },
-    {
-      "role": "metal",
-      "box": {
-        "width": 6,
-        "height": 1,
-        "depth": 1
-      },
-      "offset": {
-        "x": -4,
-        "y": 11,
-        "z": -11
-      }
-    },
-    {
-      "blocks": [
-        {
-          "right": -6,
-          "up": 6,
-          "out": -10,
-          "role": "beard",
-          "form": "STAIRS",
-          "turn": 270,
-          "upper": true
-        },
-        {
-          "right": -6,
-          "up": 5,
-          "out": -10,
-          "role": "beard"
-        }
-      ]
     },
     {
       "role": "pillar",
@@ -2550,21 +2499,16 @@
     "decay": 0,
     "keep": [
       "wall",
-      "inner",
       "floor",
       "trim",
       "pillar",
       "ceiling",
-      "steps",
       "metal",
-      "beard",
       "stone",
       "skin",
       "grate",
-      "glow",
       "lava",
-      "foundation",
-      "fence"
+      "foundation"
     ]
   }
 }

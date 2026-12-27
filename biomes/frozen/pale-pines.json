@@ -1,4 +1,25 @@
 {
+  "structures": [
+    {
+      "placementId": "generated-sparse-ruins",
+      "structures": [
+        "generated/graveyard/pallid-graves",
+        "generated/gibbet/pallid-gibbet",
+        "generated/ruin/house-ruins",
+        "generated/pillars/old-pillars",
+        "generated/menhir/pale-menhir",
+        "generated/watchtower/old-watchtower",
+        "generated/ruin/fallen-watchtower",
+        "generated/well/old-well",
+        "generated/cache/supply-cache",
+        "generated/cairn/old-cairn"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 22,
+      "separation": 9,
+      "salt": 7411
+    }
+  ],
   "entitySpawners": [
     "nether/surface/soul-sand-valley",
     "nether/cave"
@@ -128,18 +149,15 @@
   ],
   "decorators": [
     {
-      "chance": 0.36,
+      "chance": 0.292,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.45
+        "zoom": 1.0
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:nether_sprouts",
-          "weight": 2
-        },
-        {
-          "block": "minecraft:air",
           "weight": 2
         }
       ]
@@ -216,15 +234,6 @@
           "procedural/rocks/pale/boulder-nest"
         ],
         "chance": 0.04
-      },
-      {
-        "place": [
-          "procedural/remains/pallid-grave"
-        ],
-        "chance": 0.003,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
       }
     ]
   }

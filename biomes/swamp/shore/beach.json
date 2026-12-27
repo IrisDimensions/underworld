@@ -43,7 +43,7 @@
       ]
     },
     {
-      "chance": 0.02,
+      "chance": 0.0176,
       "palette": [
         {
           "block": "minecraft:crimson_button[face=floor]"
@@ -70,18 +70,15 @@
       ]
     },
     {
-      "chance": 0.35,
+      "chance": 0.195,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.6
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:fire"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 12
         }
       ]
     },
@@ -120,8 +117,8 @@
         "generated/buried-cache/mild-shore-cache"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 20,
-      "separation": 8,
+      "spacing": 28,
+      "separation": 12,
       "salt": 7325,
       "allowWater": true
     }

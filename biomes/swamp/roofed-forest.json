@@ -27,7 +27,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.2,
+      "chance": 0.309,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.1
+      },
+      "patchFill": 0.25,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -38,8 +43,9 @@
       "chance": 0.45,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 1.0
       },
+      "patchFill": 0.45,
       "palette": [
         {
           "block": "minecraft:nether_sprouts",
@@ -51,7 +57,12 @@
       ]
     },
     {
-      "chance": 0.08,
+      "chance": 0.213,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.9
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -59,7 +70,12 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.192,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.75
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:warped_fungus"
@@ -67,7 +83,7 @@
       ]
     },
     {
-      "chance": 0.06,
+      "chance": 0.021,
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -75,7 +91,7 @@
       ]
     },
     {
-      "chance": 0.006,
+      "chance": 0.0026,
       "palette": [
         {
           "block": "minecraft:warped_button[face=floor]"
@@ -182,46 +198,6 @@
           "procedural/fungi/surface/fairy-ring"
         ],
         "chance": 0.03,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "slopeCondition": {
-          "minimumSlope": 0,
-          "maximumSlope": 2
-        }
-      },
-      {
-        "place": [
-          "procedural/remains/gibbet"
-        ],
-        "chance": 0.002,
-        "density": 1,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 270,
-            "interval": 90
-          }
-        },
-        "slopeCondition": {
-          "minimumSlope": 0,
-          "maximumSlope": 2
-        }
-      },
-      {
-        "place": [
-          "procedural/remains/old-grave"
-        ],
-        "chance": 0.003,
         "density": 1,
         "rotation": {
           "enabled": true,

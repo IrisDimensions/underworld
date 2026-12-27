@@ -1,0 +1,159 @@
+{
+  "variants": 12,
+  "seed": 415,
+  "materials": [
+    {
+      "role": "pave",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_basalt",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    }
+  ],
+  "parts": [
+    {
+      "choose": [
+        {
+          "part": {
+            "offset": {
+              "y": -1,
+              "z": 1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "pave"
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "#",
+                    " ##",
+                    "  #",
+                    " ####",
+                    " ## #",
+                    " ####",
+                    "  ##",
+                    "   #",
+                    "  ##",
+                    "   #"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -1,
+              "z": 1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "pave"
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "  #",
+                    "   ###",
+                    "  ###",
+                    " #####",
+                    "  ####",
+                    "# ## #",
+                    " ###",
+                    " ##",
+                    "  ##"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "pave"
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "    #",
+                    "  #",
+                    " #",
+                    "##    #",
+                    "####  #",
+                    "### # #",
+                    "####",
+                    "#####",
+                    " #",
+                    "    #"
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "drawing": {
+              "legend": [
+                {
+                  "symbol": "#",
+                  "role": "pave"
+                }
+              ],
+              "layers": [
+                {
+                  "rows": [
+                    "   #",
+                    "   #",
+                    " ## #",
+                    "# #####",
+                    "   ###",
+                    "# #",
+                    "  ##",
+                    "# #",
+                    " ##",
+                    "   # #"
+                  ]
+                }
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

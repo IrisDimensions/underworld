@@ -6,7 +6,7 @@
     "snippet/procedural-theme/sunken-ruins/sandstone",
     "snippet/procedural-theme/sunken-ruins/red-sandstone",
     "snippet/procedural-theme/sunken-ruins/coral",
-    "snippet/procedural-theme/sunken-ruins/marble"
+    "snippet/procedural-theme/sunken-ruins/fieldstone"
   ],
   "materials": [
     {
@@ -208,27 +208,6 @@
       "block": "minecraft:nether_brick_fence"
     },
     {
-      "role": "statue",
-      "palette": {
-        "style": {
-          "style": "STATIC"
-        },
-        "palette": [
-          {
-            "block": "minecraft:blackstone",
-            "weight": 3
-          },
-          {
-            "block": "minecraft:gilded_blackstone"
-          }
-        ]
-      }
-    },
-    {
-      "role": "metal",
-      "block": "minecraft:waxed_cut_copper"
-    },
-    {
       "role": "cloth",
       "block": "minecraft:nether_wart_block"
     },
@@ -364,7 +343,7 @@
                       "offset": {
                         "y": -4
                       },
-                      "drawing": "snippet/procedural-drawing/sunken-ruins/temple-leaning",
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/hall-leaning",
                       "turn": 90
                     }
                   }
@@ -379,7 +358,7 @@
                       "offset": {
                         "y": -4
                       },
-                      "drawing": "snippet/procedural-drawing/sunken-ruins/temple-broken",
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/hall-broken",
                       "turn": 90
                     }
                   }
@@ -546,7 +525,7 @@
                       "offset": {
                         "y": -4
                       },
-                      "drawing": "snippet/procedural-drawing/sunken-ruins/hand-leaning"
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/bell-frame-leaning"
                     }
                   }
                 }
@@ -560,7 +539,7 @@
                       "offset": {
                         "y": -4
                       },
-                      "drawing": "snippet/procedural-drawing/sunken-ruins/hand-broken"
+                      "drawing": "snippet/procedural-drawing/sunken-ruins/bell-frame-broken"
                     }
                   }
                 }
@@ -724,19 +703,27 @@
         "radius": 12.0,
         "facing": 90,
         "part": {
-          "chance": 0.8,
+          "chance": 0.35,
           "role": "column",
           "offset": {
-            "y": -1
+            "y": -1,
+            "x": [
+              -2,
+              2
+            ],
+            "z": [
+              -2,
+              2
+            ]
           },
           "mode": "FILL",
           "stem": {
             "length": [
-              3,
-              10
+              1,
+              6
             ],
             "pitch": [
-              82,
+              70,
               90
             ],
             "azimuth": [
@@ -877,8 +864,7 @@
       "on": [
         "wall",
         "base",
-        "column",
-        "statue"
+        "column"
       ],
       "at": "SIDE",
       "chance": 0.1,

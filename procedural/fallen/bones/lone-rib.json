@@ -1,0 +1,29 @@
+{
+  "variants": 12,
+  "seed": 6163,
+  "params": [
+    {
+      "name": "size",
+      "value": [13, 24]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/bones/bone"
+  ],
+  "parts": [
+    "snippet/procedural-part/fallen/bones/lone-rib"
+  ],
+  "joined": true,
+  "leafDecay": false,
+  "decorations": [
+    {
+      "on": [
+        "bone"
+      ],
+      "at": "BELOW",
+      "block": "minecraft:weeping_vines",
+      "chance": 0.04,
+      "length": [1, 4]
+    }
+  ]
+}

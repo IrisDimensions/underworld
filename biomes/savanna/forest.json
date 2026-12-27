@@ -74,7 +74,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.45,
+      "chance": 0.47,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.15
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -111,8 +116,8 @@
         "generated/well/savanna-well"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 38,
-      "separation": 16,
+      "spacing": 64,
+      "separation": 28,
       "salt": 7323
     }
   ],
@@ -170,15 +175,6 @@
           "procedural/rocks/savanna/termite-mound"
         ],
         "chance": 0.06
-      },
-      {
-        "place": [
-          "procedural/remains/desert-cache"
-        ],
-        "chance": 0.0025,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
       }
     ]
   }

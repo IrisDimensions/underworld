@@ -25,8 +25,8 @@
   "generators": [
     {
       "generator": "underwater",
-      "min": -30,
-      "max": -9
+      "min": -29,
+      "max": -11
     }
   ],
   "layers": [
@@ -75,15 +75,12 @@
     "recipes": [
       {
         "place": [
-          "procedural/fallen/coast/raised-claw",
-          "procedural/fallen/coast/towering-arm",
-          "procedural/fallen/coast/overhanging-claw",
-          "procedural/fallen/coast/sweeping-arm",
-          "procedural/fallen/coast/closing-claws"
+          "procedural/fallen/sea/rib-hall",
+          "procedural/fallen/sea/spine-ridge",
+          "procedural/fallen/sea/pelvis"
         ],
-        "chance": 0.07,
-        "separation": 56,
-        "underwater": true,
+        "chance": 0.016,
+        "separation": 80,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -92,18 +89,19 @@
             "max": 360,
             "interval": 90
           }
-        }
+        },
+        "mirror": "RANDOM",
+        "underwater": true
       },
       {
         "place": [
-          "procedural/fallen/coast/limp-hand",
-          "procedural/fallen/coast/crooked-arm",
-          "procedural/fallen/coast/maimed-hand",
-          "procedural/fallen/coast/fingertips"
+          "procedural/fallen/sea/finger-bones",
+          "procedural/fallen/sea/long-bone",
+          "procedural/fallen/sea/lone-rib",
+          "procedural/fallen/sea/shoulder-blade"
         ],
-        "chance": 0.08,
-        "separation": 32,
-        "underwater": true,
+        "chance": 0.035,
+        "separation": 48,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -112,40 +110,9 @@
             "max": 360,
             "interval": 90
           }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/coast/small-hands"
-        ],
-        "chance": 0.03,
-        "underwater": true,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 90
-          }
-        }
-      },
-      {
-        "place": [
-          "procedural/fallen/coast/rib-cage",
-          "procedural/fallen/coast/beast-skull"
-        ],
-        "chance": 0.01,
-        "underwater": true,
-        "rotation": {
-          "enabled": true,
-          "yAxis": {
-            "enabled": true,
-            "min": 0,
-            "max": 360,
-            "interval": 90
-          }
-        }
+        },
+        "mirror": "RANDOM",
+        "underwater": true
       }
     ]
   },
@@ -162,6 +129,19 @@
       "minPitch": 0.3,
       "maxPitch": 0.5,
       "chance": 4
+    }
+  ],
+  "structures": [
+    {
+      "structures": [
+        "generated/fallen/raised-hand"
+      ],
+      "placementId": "generated-fallen-sea-hands",
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 40,
+      "separation": 20,
+      "salt": 7422,
+      "underwater": true
     }
   ]
 }

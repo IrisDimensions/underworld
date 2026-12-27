@@ -1,4 +1,40 @@
 {
+  "structures": [
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/northern-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 87,
+      "separation": 37,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/northern-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/stone-circle/northern-stone-circle",
+        "generated/henge/northern-henge",
+        "generated/graveyard/northern-graveyard",
+        "generated/temple/mountain-temple",
+        "generated/camp/plains-camp"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 42,
+      "separation": 18,
+      "salt": 7301
+    }
+  ],
   "entitySpawners": [
     "nether/surface/soul-sand-valley",
     "nether/cave"
@@ -85,11 +121,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.3,
+      "chance": 0.242,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.45
+        "zoom": 0.95
       },
+      "patchFill": 0.2,
       "forceBlock": {
         "block": "minecraft:warped_nylium"
       },
@@ -97,15 +134,16 @@
         {
           "block": "minecraft:nether_sprouts",
           "weight": 2
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 3
         }
       ]
     },
     {
-      "chance": 0.08,
+      "chance": 0.257,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.25
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -134,7 +172,7 @@
       ]
     },
     {
-      "chance": 0.012,
+      "chance": 0.0058,
       "whitelist": [
         {
           "block": "minecraft:soul_soil"

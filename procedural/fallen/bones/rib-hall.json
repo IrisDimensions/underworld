@@ -1,0 +1,51 @@
+{
+  "variants": 8,
+  "seed": 6100,
+  "params": [
+    {
+      "name": "size",
+      "value": [30, 44]
+    }
+  ],
+  "materials": [
+    "snippet/procedural-material/fallen/bones/bone",
+    "snippet/procedural-material/fallen/bones/joint",
+    "snippet/procedural-material/fallen/bones/growth"
+  ],
+  "parts": [
+    "snippet/procedural-part/fallen/bones/rib-hall",
+    {
+      "cluster": {
+        "layout": "SURFACE",
+        "on": "bone",
+        "face": "UP",
+        "count": [2, 5],
+        "spacing": 7,
+        "part": {
+          "object": {
+            "place": [
+              "procedural/fallen/trees/ledge-bush",
+              "procedural/fallen/trees/ledge-fig",
+              "procedural/fallen/trees/ledge-pine"
+            ],
+            "mirror": "RANDOM"
+          }
+        }
+      }
+    }
+  ],
+  "joined": true,
+  "leafDecay": false,
+  "decorations": [
+    {
+      "on": [
+        "bone",
+        "joint"
+      ],
+      "at": "BELOW",
+      "block": "minecraft:weeping_vines",
+      "chance": 0.04,
+      "length": [1, 4]
+    }
+  ]
+}

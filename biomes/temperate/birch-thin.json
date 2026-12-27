@@ -1,4 +1,42 @@
 {
+  "structures": [
+    {
+      "placementId": "generated-hamlets",
+      "structures": [
+        "generated/hamlet/plains-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 87,
+      "separation": 37,
+      "salt": 7302
+    },
+    {
+      "placementId": "generated-towns",
+      "structures": [
+        "generated/town/plains-town",
+        "generated/town/grand-town"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 240,
+      "separation": 103,
+      "salt": 7303
+    },
+    {
+      "placementId": "generated-sites",
+      "structures": [
+        "generated/stone-circle/plains-stone-circle",
+        "generated/henge/plains-henge",
+        "generated/graveyard/plains-graveyard",
+        "generated/temple/plains-temple",
+        "generated/camp/plains-camp",
+        "generated/hamlet/abandoned-hamlet"
+      ],
+      "distribution": "RANDOM_SPREAD",
+      "spacing": 42,
+      "separation": 18,
+      "salt": 7301
+    }
+  ],
   "entitySpawners": [
     "nether/surface/nether-wastes",
     "nether/cave"
@@ -107,21 +145,17 @@
         ],
         "chance": 0.1,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/remains/broken-cart"
-        ],
-        "chance": 0.003,
-        "slopeCondition": {
-          "maximumSlope": 2
-        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.35,
+      "chance": 0.408,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.9
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -145,12 +179,12 @@
       ]
     },
     {
-      "chance": 0.071,
+      "chance": 0.234,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.45,
-        "exponent": 2
+        "zoom": 0.55
       },
+      "patchFill": 0.2,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -165,9 +199,6 @@
       "palette": [
         {
           "block": "minecraft:warped_fungus"
-        },
-        {
-          "block": "minecraft:air"
         }
       ]
     },

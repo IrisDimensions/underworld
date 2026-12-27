@@ -75,7 +75,12 @@
   ],
   "decorators": [
     {
-      "chance": 0.08,
+      "chance": 0.26,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.0
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:nether_sprouts"
@@ -83,7 +88,7 @@
       ]
     },
     {
-      "chance": 0.006,
+      "chance": 0.0039,
       "stackMin": 1,
       "stackMax": 2,
       "palette": [
@@ -93,7 +98,7 @@
       ]
     },
     {
-      "chance": 0.01,
+      "chance": 0.0059,
       "whitelist": [
         {
           "block": "minecraft:soul_soil"
@@ -120,8 +125,8 @@
         "generated/mine/northern-mine"
       ],
       "distribution": "RANDOM_SPREAD",
-      "spacing": 40,
-      "separation": 16,
+      "spacing": 67,
+      "separation": 29,
       "salt": 7307
     }
   ]

@@ -16,51 +16,81 @@
     }
   ],
   "wall": {
+    "zoom": 1,
     "style": {
-      "style": "MARBLE",
-      "zoom": 0.6
+      "style": "SIMPLEX",
+      "zoom": 0.6,
+      "octaves": 2,
+      "fracture": {
+        "style": "STATIC",
+        "multiplier": 2
+      }
     },
     "palette": [
       {
-        "block": "minecraft:warped_wart_block"
+        "block": "minecraft:prismarine",
+        "weight": 4
       },
       {
-        "block": "minecraft:prismarine"
+        "block": "minecraft:warped_wart_block",
+        "weight": 5
       },
       {
-        "block": "minecraft:cyan_stained_glass"
+        "block": "minecraft:prismarine",
+        "weight": 2
       }
     ]
   },
   "layers": [
     {
-      "minHeight": 2,
-      "maxHeight": 4,
+      "minHeight": 1,
+      "maxHeight": 1,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.6,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:warped_nylium"
+          "block": "minecraft:prismarine",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:warped_wart_block",
+          "weight": 4
+        },
+        {
+          "block": "minecraft:warped_nylium",
+          "weight": 7
+        },
+        {
+          "block": "minecraft:prismarine",
+          "weight": 3
         }
       ]
     },
     {
       "minHeight": 1,
-      "maxHeight": 1,
-      "palette": [
-        {
-          "block": "minecraft:cyan_stained_glass"
-        }
-      ]
-    },
-    {
-      "minHeight": 2,
-      "maxHeight": 4,
+      "maxHeight": 3,
+      "zoom": 1,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.4
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
       },
       "palette": [
         {
-          "block": "minecraft:warped_wart_block"
+          "block": "minecraft:warped_wart_block",
+          "weight": 3
         },
         {
           "block": "minecraft:prismarine"
@@ -68,14 +98,26 @@
       ]
     },
     {
-      "minHeight": 1,
-      "maxHeight": 2,
+      "minHeight": 2,
+      "maxHeight": 4,
+      "zoom": 1,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7,
+        "octaves": 2,
+        "fracture": {
+          "style": "STATIC",
+          "multiplier": 3
+        }
+      },
       "palette": [
         {
-          "block": "minecraft:cyan_glazed_terracotta",
-          "data": {
-            "facing": "north"
-          }
+          "block": "minecraft:prismarine",
+          "weight": 3
+        },
+        {
+          "block": "minecraft:warped_wart_block",
+          "weight": 2
         }
       ]
     },
@@ -84,21 +126,11 @@
       "maxHeight": 3,
       "palette": [
         {
-          "block": "minecraft:prismarine"
-        }
-      ]
-    },
-    {
-      "minHeight": 1,
-      "maxHeight": 2,
-      "palette": [
-        {
-          "block": "minecraft:cyan_stained_glass"
+          "block": "minecraft:warped_wart_block"
         }
       ]
     }
   ],
-  "lockLayers": true,
   "customDerivitives": [
     {
       "id": "underworld_prismatics_cyan_5dc9b2ab",
@@ -139,32 +171,6 @@
       "palette": [
         {
           "block": "minecraft:warped_fungus"
-        }
-      ]
-    },
-    {
-      "chance": 0.004,
-      "palette": [
-        {
-          "block": "minecraft:cyan_candle",
-          "data": {
-            "candles": 1,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:cyan_candle",
-          "data": {
-            "candles": 2,
-            "lit": true
-          }
-        },
-        {
-          "block": "minecraft:cyan_candle",
-          "data": {
-            "candles": 3,
-            "lit": true
-          }
         }
       ]
     },

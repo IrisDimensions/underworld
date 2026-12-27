@@ -1,0 +1,819 @@
+{
+  "variants": 2,
+  "seed": 863,
+  "themes": [
+    "snippet/procedural-theme/deep/spider-nest"
+  ],
+  "materials": [
+    {
+      "role": "wall",
+      "block": "minecraft:netherrack"
+    },
+    {
+      "role": "daub",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:netherrack",
+            "weight": 3
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab",
+        "wall": "minecraft:nether_brick_wall"
+      }
+    },
+    {
+      "role": "roof_two",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "stone",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:blackstone",
+            "weight": 1
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab",
+        "wall": "minecraft:blackstone_wall"
+      }
+    },
+    {
+      "role": "boards",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "roof",
+      "block": "minecraft:crimson_planks"
+    },
+    {
+      "role": "frame",
+      "block": "minecraft:crimson_stem"
+    },
+    {
+      "role": "floor",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:netherrack",
+            "weight": 2
+          }
+        ]
+      }
+    },
+    {
+      "role": "foundation",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:soul_soil",
+            "weight": 2
+          },
+          {
+            "block": "minecraft:netherrack",
+            "weight": 1
+          }
+        ]
+      }
+    },
+    {
+      "role": "trim",
+      "block": "minecraft:warped_hyphae"
+    }
+  ],
+  "parts": [
+    {
+      "role": "wall",
+      "box": {
+        "width": 23,
+        "height": 16,
+        "depth": 25
+      },
+      "offset": {
+        "y": -1
+      }
+    },
+    {
+      "role": "floor",
+      "box": {
+        "width": 21,
+        "height": 1,
+        "depth": 23
+      }
+    },
+    {
+      "mode": "CARVE",
+      "blob": {
+        "radius": 10.0,
+        "height": 13,
+        "depth": 0,
+        "stretchZ": 1.1,
+        "roughness": 0.5,
+        "profile": [
+          [
+            0,
+            1
+          ],
+          [
+            0.6,
+            1
+          ],
+          [
+            0.85,
+            0.85
+          ],
+          [
+            1,
+            0.5
+          ]
+        ]
+      },
+      "offset": {
+        "y": 1
+      }
+    },
+    {
+      "mode": "CARVE",
+      "box": {
+        "width": 3,
+        "height": 3,
+        "depth": 23
+      },
+      "offset": {
+        "y": 1
+      }
+    },
+    {
+      "mode": "CARVE",
+      "box": {
+        "width": 21,
+        "height": 3,
+        "depth": 3
+      },
+      "offset": {
+        "y": 1
+      }
+    },
+    {
+      "drawing": {
+        "legend": [
+          {
+            "symbol": "#",
+            "role": "floor"
+          },
+          {
+            "symbol": "%",
+            "role": "boards"
+          },
+          {
+            "symbol": "&",
+            "role": "boards",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "@",
+            "role": "frame"
+          },
+          {
+            "symbol": "=",
+            "role": "trim"
+          },
+          {
+            "symbol": "+",
+            "fixture": {
+              "block": "minecraft:cobweb"
+            }
+          },
+          {
+            "symbol": "*",
+            "fixture": {
+              "block": "minecraft:smooth_quartz_stairs[facing=west]"
+            }
+          },
+          {
+            "symbol": "o",
+            "clear": true
+          },
+          {
+            "symbol": "x",
+            "fixture": {
+              "block": "minecraft:chest[facing=south]",
+              "loot": [
+                "deep/spider-nest"
+              ]
+            }
+          },
+          {
+            "symbol": "$",
+            "fixture": {
+              "block": "minecraft:spawner",
+              "spawner": "minecraft:magma_cube"
+            }
+          },
+          {
+            "symbol": "A",
+            "role": "foundation"
+          },
+          {
+            "symbol": "B",
+            "fixture": {
+              "block": "minecraft:barrel[facing=up]"
+            }
+          },
+          {
+            "symbol": "D",
+            "role": "stone"
+          },
+          {
+            "symbol": "E",
+            "fixture": {
+              "block": "minecraft:soul_campfire[facing=east,lit=false]"
+            }
+          },
+          {
+            "symbol": "G",
+            "fixture": {
+              "block": "minecraft:crimson_fence"
+            }
+          },
+          {
+            "symbol": "H",
+            "fixture": {
+              "block": "minecraft:crimson_stairs[facing=east]"
+            }
+          },
+          {
+            "symbol": "I",
+            "fixture": {
+              "block": "minecraft:barrel[facing=east]"
+            }
+          },
+          {
+            "symbol": "J",
+            "fixture": {
+              "block": "minecraft:loom[facing=north]"
+            }
+          },
+          {
+            "symbol": "K",
+            "fixture": {
+              "block": "minecraft:decorated_pot[facing=south]"
+            }
+          },
+          {
+            "symbol": "L",
+            "fixture": {
+              "block": "minecraft:flower_pot"
+            }
+          },
+          {
+            "symbol": "M",
+            "role": "boards",
+            "form": "FENCE"
+          },
+          {
+            "symbol": "N",
+            "fixture": {
+              "block": "minecraft:nether_wart_block"
+            }
+          },
+          {
+            "symbol": "P",
+            "fixture": {
+              "block": "minecraft:chest[facing=west]",
+              "loot": [
+                "deep/spider-nest"
+              ]
+            }
+          },
+          {
+            "symbol": "Q",
+            "fixture": {
+              "block": "minecraft:decorated_pot"
+            }
+          },
+          {
+            "symbol": "R",
+            "fixture": {
+              "block": "minecraft:smoker[facing=north,lit=false]"
+            }
+          },
+          {
+            "symbol": "S",
+            "fixture": {
+              "block": "minecraft:crimson_shelf[facing=south]"
+            }
+          },
+          {
+            "symbol": "T",
+            "role": "daub"
+          },
+          {
+            "symbol": "U",
+            "fixture": {
+              "block": "minecraft:crimson_pressure_plate"
+            }
+          },
+          {
+            "symbol": "V",
+            "fixture": {
+              "block": "minecraft:soul_lantern"
+            }
+          },
+          {
+            "symbol": "W",
+            "role": "roof_two",
+            "form": "STAIRS",
+            "turn": 180
+          },
+          {
+            "symbol": "X",
+            "role": "roof",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "Y",
+            "role": "frame",
+            "turn": 90
+          },
+          {
+            "symbol": "Z",
+            "role": "frame",
+            "turn": 0
+          },
+          {
+            "symbol": "a",
+            "role": "roof_two",
+            "form": "STAIRS",
+            "turn": 90
+          },
+          {
+            "symbol": "b",
+            "role": "roof_two",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "c",
+            "role": "roof",
+            "form": "STAIRS",
+            "turn": 180
+          },
+          {
+            "symbol": "d",
+            "role": "roof",
+            "form": "STAIRS"
+          },
+          {
+            "symbol": "e",
+            "role": "roof_two",
+            "form": "STAIRS",
+            "turn": 270
+          },
+          {
+            "symbol": "f",
+            "role": "roof",
+            "form": "STAIRS",
+            "turn": 270
+          },
+          {
+            "symbol": "g",
+            "role": "roof"
+          },
+          {
+            "symbol": "h",
+            "role": "stone",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "i",
+            "role": "roof",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "j",
+            "role": "roof_two",
+            "form": "SLAB"
+          },
+          {
+            "symbol": "k",
+            "role": "roof_two"
+          }
+        ],
+        "layers": [
+          {
+            "right": 1,
+            "out": 1,
+            "rows": [
+              "#%%%%#%",
+              "#%%%%%#       %%%%###",
+              "#%%%###       %%%%###",
+              "#%%%#%%       ##%%%%%",
+              "%##%#%%       %#%%%%%",
+              "%#%%%%#       #%#%%%%",
+              "%%%%%%%       %%%%###",
+              "%#%##%%       %##%%%#",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "             %#%#%##%",
+              " %%%%%%      %%%#%%##",
+              " #%%#%%      ##%%%%%#",
+              " %%%%%%      ###%%#%%",
+              " %%%#%%      %#%#%#%%",
+              "&%##%##      %%%#%%%#",
+              " %%%%%#      %%%%%##%",
+              " #%#%#%"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              " @=%%@%@          +&",
+              " %*+o+x%       @+o%@%@",
+              " =+ooo+%&&     %$%AAB=",
+              "D%E+GHo+I      =&=A%%%",
+              " @+oooo@       o+%GH==",
+              " %+ooooo       @o%AA%@",
+              " =JoooK+       oLooo&=",
+              " @%%%@%@       @%%%@%@",
+              "             M",
+              "",
+              "",
+              "",
+              "",
+              "        M     N+",
+              "              @==%@%%@",
+              "  @%%o@@      +*ooo+P%",
+              "  oxooL%      oooQooo%",
+              "  +oooo+      %ooGHoo%",
+              "  %+GH+%      @oooooo@",
+              " D@AA=A@     M%&oo+RB%",
+              " %%KA=S=     M@%%%@=%@",
+              " +@++=@@     M     D",
+              "    AA"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              " @TTT@%@",
+              " %+ooooT      +@T+Mooo",
+              " %oooooT       To+&=&&",
+              "D+ooUoo+       +o&AA+o",
+              " @ooooo@       oo+UA%%",
+              " Toooooo       @o&o&&@",
+              " Tooooo+       %ooooo+",
+              " @%+%@T@      +@TT+@T@",
+              "             V+",
+              "",
+              "",
+              "",
+              "",
+              "        V",
+              "              @o%%@TT@",
+              "  @+%+@@      Tooooo+T",
+              "  %ooooT      oooooooT",
+              "  %ooooT      TooUooo+",
+              " +MoUoo+      @oooooo@",
+              " D@oAA&@      TooooooT",
+              " +T&A&++      @%%%@TT@",
+              "  @%%+@@           D+",
+              "    &"
+            ]
+          },
+          {
+            "rows": [
+              "WW",
+              " @TT+@%@      X+",
+              " +oooooT      X@YY+ooo",
+              " %oooooT      XZoooooo",
+              "D+oooooo      aZoo&Aoo",
+              " @ooooo@      XZoooooo",
+              " ToooooZ      +@oooooo",
+              " +oooo+T      XZoooooo",
+              " @%%%@T@      X@YYoooo",
+              " b    +       a",
+              "              +",
+              "              +",
+              "",
+              "",
+              "",
+              "              @%%%cWccW",
+              "  @%oY@@+     T+oooooT",
+              "  ooooo+      Zoooooo+",
+              "  +ooooT+     TooooooT",
+              "  ooooo+      @oooooo@",
+              " Dooooo@      Tooooooo",
+              "  ooooo+ ++   @%%%@T+@",
+              "  ooo+@@      +  + D",
+              "                  dbddb"
+            ]
+          },
+          {
+            "rows": [
+              "    cWWcc",
+              "WWYYY@Y@+      X",
+              " ZoooooZ       X+++",
+              " ZoooooZ       Xooooo",
+              "DZoooooZ       aooooo",
+              " @ooooo@       Xooooo",
+              " ZoooooZ        ooooo",
+              " Z+ooooZ   +++  ooooo",
+              " bYYY@Y@+      X%%+",
+              "    dbbdd     +a+",
+              "              +",
+              "              +",
+              "        +",
+              "        +",
+              "        +",
+              "        e    cccWWoooo",
+              " a@YYY@@e    +@YYYcWccW",
+              " XZooo+Zf     Zooooo+Z",
+              "  ZooooZf +   ZooooooZ",
+              "  ZooooZ      ZooooooZ",
+              " Dooooo@      @oooooo@",
+              "  oooooZ ++   Z+oooooZ",
+              "  oooY@@      @YYYdDddb",
+              "              ddbb+"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "    c Wcc       X",
+              "WWW+ooo+        X+",
+              " %+oooo%    +++ Xooo",
+              "D%ooooo%  ++    a+oo",
+              " %ooooo%        Xooo",
+              " %+oooo%         ooo",
+              " bb+o+o%  ++++++ ooo",
+              "  +ddbbdd     + X%",
+              "        +",
+              "        +",
+              "        +",
+              "        +      +",
+              "        +      +",
+              "        +",
+              "       e",
+              "  a++++e+    cccWW",
+              "   ooo+f     +%+oo WccW",
+              "   oooof  +   %oooooo%",
+              "   oooo       %oooooo%",
+              " D oooo    ++ %oooooo%",
+              "   oooo++     %oo+dbddb",
+              "              dd+b D"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "                 g",
+              "   cc Wcc        g",
+              "gggoooo%         goo",
+              "D%ooooo% ++      goo",
+              " %ooooo%         goo",
+              "ggg+o++%+        ooo",
+              "  +ddbbdd+     + ooo",
+              "        +        g",
+              "        +        g",
+              "",
+              "",
+              "",
+              "",
+              "               +",
+              "   a+ e +      +",
+              "   a%+e +      +",
+              "   Xoof +    cccWW",
+              "   Xoof ++ +++%+ooggggg",
+              "    oo        %ooooo+%",
+              " D  oo       +%++ogggg",
+              "    oo        ddbb",
+              "                   D"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "                 X",
+              "                 X",
+              "WWWggoog         Xo",
+              "D%+oooo% +       a+",
+              " ++oooo+         X+",
+              "bbbgggggg         o",
+              "        +         o",
+              "                 X",
+              "                 a+",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "    g",
+              "    gg         +   +",
+              "    gg  +",
+              "    go       gggggcWccW",
+              "    oo        +oooooo%",
+              " h  oo       gggggdbdd",
+              "    oo",
+              "                   D"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "                  g",
+              "                  g",
+              "   cc  c          g",
+              "Dgg+oo+%+         g",
+              " gg++o+%+         g",
+              "   ddbbdd         g",
+              "                  g",
+              "     +            g",
+              "                  g",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "    a            +",
+              "    ae            ++",
+              "    Xf               +",
+              "    X        cccWW",
+              "             +%oooggggg",
+              "             dddbb",
+              "",
+              "                   D"
+            ]
+          },
+          {
+            "out": 1,
+            "rows": [
+              "                  i",
+              "                  i",
+              "                  i",
+              "DWWggoggg         j",
+              " bbgggggg         i",
+              "   +              j",
+              "    +             i",
+              "     +            i",
+              "      +           j",
+              "       +",
+              "",
+              "",
+              "",
+              "               ++",
+              "",
+              "                    +",
+              "                     +",
+              "",
+              "             ggggggkiij",
+              "",
+              "",
+              "                   D"
+            ]
+          },
+          {
+            "out": 4,
+            "rows": [
+              "D+ cc+Wcc",
+              "   ddbbdd",
+              "",
+              "",
+              "",
+              "",
+              "       +",
+              "",
+              "",
+              "             +",
+              "              +",
+              "",
+              "",
+              "",
+              "",
+              "             gggkj",
+              "",
+              "",
+              "                   h"
+            ]
+          },
+          {
+            "out": 4,
+            "rows": [
+              "h",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "        +",
+              "",
+              "             +"
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "children": [
+        {
+          "mode": "CARVE",
+          "box": {
+            "width": 1,
+            "height": 1,
+            "depth": 1
+          },
+          "offset": {
+            "x": 1,
+            "y": 9,
+            "z": 8
+          }
+        },
+        {
+          "mode": "CARVE",
+          "box": {
+            "width": 1,
+            "height": 1,
+            "depth": 1
+          },
+          "offset": {
+            "x": 0,
+            "y": 14,
+            "z": 5
+          }
+        },
+        {
+          "mode": "CARVE",
+          "box": {
+            "width": 1,
+            "height": 1,
+            "depth": 1
+          },
+          "offset": {
+            "x": 5,
+            "y": 14,
+            "z": -1
+          }
+        }
+      ]
+    }
+  ],
+  "wear": {
+    "decay": 0,
+    "keep": [
+      "wall",
+      "floor",
+      "trim",
+      "foundation",
+      "frame",
+      "boards",
+      "daub",
+      "roof",
+      "roof_two",
+      "stone"
+    ]
+  }
+}

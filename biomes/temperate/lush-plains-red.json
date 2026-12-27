@@ -97,27 +97,17 @@
         "slopeCondition": {
           "maximumSlope": 2
         }
-      },
-      {
-        "place": [
-          "procedural/rocks/megalith/menhir"
-        ],
-        "chance": 0.003
-      },
-      {
-        "place": [
-          "procedural/remains/tent-camp"
-        ],
-        "chance": 0.005,
-        "slopeCondition": {
-          "maximumSlope": 1
-        }
       }
     ]
   },
   "decorators": [
     {
-      "chance": 0.42,
+      "chance": 0.447,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 1.05
+      },
+      "patchFill": 0.45,
       "whitelist": [
         {
           "block": "minecraft:crimson_nylium"
@@ -141,12 +131,12 @@
       ]
     },
     {
-      "chance": 0.086,
+      "chance": 0.225,
       "style": {
         "style": "SIMPLEX",
-        "zoom": 0.5,
-        "exponent": 2
+        "zoom": 0.65
       },
+      "patchFill": 0.25,
       "whitelist": [
         {
           "block": "minecraft:netherrack"
@@ -155,10 +145,6 @@
       "palette": [
         {
           "block": "minecraft:fire"
-        },
-        {
-          "block": "minecraft:air",
-          "weight": 2
         }
       ]
     },

@@ -210,7 +210,11 @@
   },
   "decorators": [
     {
-      "chance": 0.2,
+      "chance": 0.321,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.95
+      },
       "palette": [
         {
           "block": "minecraft:warped_roots"
@@ -223,11 +227,12 @@
       ]
     },
     {
-      "chance": 0.12,
+      "chance": 0.261,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.4
+        "style": "SIMPLEX",
+        "zoom": 1.25
       },
+      "patchFill": 0.2,
       "palette": [
         {
           "block": "minecraft:crimson_roots"
@@ -240,7 +245,12 @@
       ]
     },
     {
-      "chance": 0.05,
+      "chance": 0.233,
+      "style": {
+        "style": "SIMPLEX",
+        "zoom": 0.7
+      },
+      "patchFill": 0.15,
       "palette": [
         {
           "block": "minecraft:crimson_fungus"
@@ -253,10 +263,10 @@
       ]
     },
     {
-      "chance": 0.1,
+      "chance": 0.259,
       "style": {
-        "style": "CELLULAR",
-        "zoom": 0.4
+        "style": "SIMPLEX",
+        "zoom": 0.7
       },
       "palette": [
         {
