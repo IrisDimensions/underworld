@@ -2,10 +2,10 @@
   "name": "Underworld Amethyst Cavern",
   "derivative": "minecraft:soul_sand_valley",
   "vanillaDerivative": "minecraft:soul_sand_valley",
-  "wall": "snippet/biome-palette/soul/obsidian-crying-glowstone",
+  "wall": "snippet/biome-palette/soul/obsidian-amethyst",
   "layers": [
-    "snippet/biome-palette/soul/obsidian-crying-glowstone-2-2",
-    "snippet/biome-palette/soul/obsidian-crying-glowstone"
+    "snippet/biome-palette/soul/obsidian-amethyst-2-2",
+    "snippet/biome-palette/soul/obsidian-amethyst"
   ],
   "proceduralObjects": {
     "recipes": [
@@ -150,36 +150,9 @@
       }
     ]
   },
-  "decorators": [
-    {
-      "chance": 0.055,
-      "palette": [
-        {
-          "block": "minecraft:crying_obsidian",
-          "weight": 3
-        },
-        {
-          "block": "minecraft:glowstone"
-        }
-      ]
-    },
-    {
-      "partOf": "CEILING",
-      "chance": 0.055,
-      "palette": [
-        {
-          "block": "minecraft:crying_obsidian",
-          "weight": 3
-        },
-        {
-          "block": "minecraft:glowstone"
-        }
-      ]
-    }
-  ],
   "caveCeilingLayers": [
-    "snippet/biome-palette/soul/obsidian-crying-glowstone-2-2",
-    "snippet/biome-palette/soul/obsidian-crying-glowstone"
+    "snippet/biome-palette/soul/obsidian-amethyst-2-2",
+    "snippet/biome-palette/soul/obsidian-amethyst"
   ],
   "caves": [
     "noise/shared/crystal/geode-caverns",

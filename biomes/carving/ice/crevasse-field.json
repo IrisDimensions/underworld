@@ -223,29 +223,8 @@
       }
     },
     {
-      "chance": 0.01,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.35
-      },
-      "absoluteMaxStack": 1,
-      "whitelist": [
-        {
-          "block": "minecraft:soul_soil"
-        },
-        {
-          "block": "minecraft:soul_sand"
-        }
-      ],
-      "palette": [
-        {
-          "block": "minecraft:soul_fire"
-        }
-      ]
-    },
-    {
       "partOf": "CEILING",
-      "chance": 0.03,
+      "chance": 0.0092,
       "style": {
         "style": "SIMPLEX",
         "zoom": 0.35
@@ -279,59 +258,9 @@
       ],
       "palette": [
         {
-          "block": "minecraft:glow_lichen",
-          "weight": 8,
-          "data": {
-            "up": true
-          }
-        },
-        {
-          "block": "minecraft:diorite_wall",
-          "weight": 4
-        },
-        {
-          "block": "minecraft:shroomlight"
+          "block": "minecraft:diorite_wall"
         }
       ]
-    },
-    {
-      "partOf": "CEILING",
-      "chance": 0.008,
-      "absoluteMaxStack": 1,
-      "whitelist": [
-        {
-          "block": "minecraft:soul_soil"
-        },
-        {
-          "block": "minecraft:smooth_basalt"
-        },
-        {
-          "block": "minecraft:bone_block"
-        },
-        {
-          "block": "minecraft:basalt"
-        },
-        {
-          "block": "minecraft:soul_sand"
-        },
-        {
-          "block": "minecraft:quartz_block"
-        },
-        {
-          "block": "minecraft:quartz_bricks"
-        },
-        {
-          "block": "minecraft:smooth_quartz"
-        }
-      ],
-      "palette": [
-        {
-          "block": "minecraft:glowstone"
-        }
-      ],
-      "headroom": {
-        "min": 6
-      }
     }
   ],
   "proceduralObjects": {
@@ -416,11 +345,7 @@
         "zoom": 1,
         "palette": [
           {
-            "block": "minecraft:smooth_basalt",
-            "weight": 5
-          },
-          {
-            "block": "minecraft:magma_block"
+            "block": "minecraft:smooth_basalt"
           }
         ]
       },
@@ -439,19 +364,12 @@
             "weight": 3
           },
           {
-            "block": "minecraft:glowstone",
-            "weight": 2
-          },
-          {
             "block": "minecraft:bone_block",
             "weight": 4
           },
           {
             "block": "minecraft:smooth_quartz",
             "weight": 2
-          },
-          {
-            "block": "minecraft:glowstone"
           }
         ]
       },
@@ -464,7 +382,7 @@
           "zoom": 1,
           "palette": [
             {
-              "block": "minecraft:magma_block"
+              "block": "minecraft:soul_sand"
             }
           ]
         },

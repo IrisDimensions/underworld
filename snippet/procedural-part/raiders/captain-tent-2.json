@@ -65,7 +65,7 @@
             "fixture": {
               "block": "minecraft:chest[facing=east]",
               "loot": [
-                "raiders/captain"
+                "raiders/stores"
               ]
             }
           },
@@ -104,15 +104,12 @@
           },
           {
             "symbol": "c",
-            "fixture": {
-              "block": "minecraft:piglin_head[rotation=15]"
-            }
+            "role": "flag"
           },
           {
             "symbol": "d",
-            "fixture": {
-              "block": "minecraft:piglin_wall_head[facing=east]"
-            }
+            "role": "wall_light",
+            "turn": 270
           },
           {
             "symbol": "f",
@@ -124,7 +121,7 @@
             "symbol": "g",
             "fixture": {
               "block": "minecraft:red_carpet",
-              "marker": "raiders/captain"
+              "marker": "raiders/pillager"
             }
           },
           {

@@ -123,29 +123,6 @@
   "decorators": [
     {
       "chance": 0.02,
-      "absoluteMaxStack": 1,
-      "whitelist": [
-        {
-          "block": "minecraft:smooth_basalt"
-        },
-        {
-          "block": "minecraft:blackstone"
-        },
-        {
-          "block": "minecraft:netherrack"
-        },
-        {
-          "block": "minecraft:gilded_blackstone"
-        }
-      ],
-      "palette": [
-        {
-          "block": "minecraft:magma_block"
-        }
-      ]
-    },
-    {
-      "chance": 0.02,
       "scaleStack": false,
       "stackMin": 1,
       "stackMax": 2,
@@ -228,36 +205,6 @@
       ]
     },
     {
-      "partOf": "CEILING",
-      "chance": 0.012,
-      "absoluteMaxStack": 1,
-      "whitelist": [
-        {
-          "block": "minecraft:smooth_basalt"
-        },
-        {
-          "block": "minecraft:blackstone"
-        },
-        {
-          "block": "minecraft:netherrack"
-        },
-        {
-          "block": "minecraft:gilded_blackstone"
-        },
-        {
-          "block": "minecraft:basalt"
-        }
-      ],
-      "palette": [
-        {
-          "block": "minecraft:shroomlight"
-        }
-      ],
-      "headroom": {
-        "min": 6
-      }
-    },
-    {
       "partOf": "WALL",
       "chance": 0.04,
       "style": {
@@ -330,7 +277,7 @@
         "zoom": 1,
         "palette": [
           {
-            "block": "minecraft:magma_block",
+            "block": "minecraft:smooth_basalt",
             "weight": 12
           },
           {
@@ -355,7 +302,7 @@
             "weight": 4
           },
           {
-            "block": "minecraft:magma_block"
+            "block": "minecraft:smooth_basalt"
           },
           {
             "block": "minecraft:polished_blackstone",

@@ -28,7 +28,7 @@
       }
     },
     {
-      "role": "wall",
+      "role": "board",
       "palette": {
         "style": {
           "style": "STATIC"
@@ -36,14 +36,11 @@
         "palette": [
           {
             "block": "minecraft:polished_basalt",
-            "weight": 3
+            "weight": 5
           },
           {
             "block": "minecraft:smooth_basalt",
-            "weight": 3
-          },
-          {
-            "block": "minecraft:blackstone"
+            "weight": 2
           }
         ]
       },
@@ -51,6 +48,28 @@
         "stairs": "minecraft:polished_blackstone_stairs",
         "slab": "minecraft:polished_blackstone_slab",
         "fence": "minecraft:nether_brick_fence"
+      }
+    },
+    {
+      "role": "daub",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:gray_wool",
+            "weight": 3
+          },
+          {
+            "block": "minecraft:cobbled_deepslate",
+            "weight": 2
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:cobbled_deepslate_stairs",
+        "slab": "minecraft:cobbled_deepslate_slab"
       }
     },
     {
@@ -143,31 +162,6 @@
     {
       "role": "wall_flag",
       "block": "minecraft:light_blue_wall_banner[facing=south]"
-    },
-    {
-      "role": "bone",
-      "palette": {
-        "style": {
-          "style": "STATIC"
-        },
-        "palette": [
-          {
-            "block": "minecraft:tuff",
-            "weight": 3
-          },
-          {
-            "block": "minecraft:dead_tube_coral_block",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:smooth_basalt"
-          }
-        ]
-      },
-      "forms": {
-        "stairs": "minecraft:tuff_stairs",
-        "slab": "minecraft:tuff_slab"
-      }
     },
     {
       "role": "spike",

@@ -51,9 +51,7 @@
           },
           {
             "symbol": "|",
-            "fixture": {
-              "block": "minecraft:piglin_head[rotation=0]"
-            }
+            "role": "light"
           },
           {
             "symbol": "/",
@@ -77,26 +75,11 @@
             }
           },
           {
-            "symbol": "m",
-            "fixture": {
-              "block": "minecraft:piglin_head[rotation=3]"
-            }
-          },
-          {
             "symbol": "w",
             "fixture": {
               "block": "minecraft:red_carpet",
               "marker": "raiders/beast"
             }
-          },
-          {
-            "symbol": "b",
-            "role": "bone",
-            "turn": 0
-          },
-          {
-            "symbol": "c",
-            "role": "bone"
           },
           {
             "symbol": "d",
@@ -106,7 +89,7 @@
         "layers": [
           {
             "rows": [
-              "             ",
+              "",
               "    =====",
               "   =======",
               "  =========",
@@ -134,8 +117,8 @@
               "#           #",
               "#     w     #",
               "#        xn #",
-              "##mc       ##",
-              " ##b      ##",
+              "##         ##",
+              " ##       ##",
               "  ##     ##",
               "   ##   ##",
               "    #@@@#"

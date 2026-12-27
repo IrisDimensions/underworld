@@ -14,12 +14,12 @@
       "temperature": 2.0,
       "humidity": 0.0,
       "downfallType": "none",
-      "skyColor": "#121A20",
-      "fogColor": "#254857",
-      "waterColor": "#5A838B",
-      "waterFogColor": "#253B3F",
-      "grassColor": "#65767A",
-      "foliageColor": "#799095",
+      "skyColor": "#161A2A",
+      "fogColor": "#3A4678",
+      "waterColor": "#6C80B0",
+      "waterFogColor": "#262E50",
+      "grassColor": "#7884A0",
+      "foliageColor": "#8E9CC0",
       "ambientParticle": {
         "particle": "minecraft:white_ash",
         "rarity": 45
@@ -130,10 +130,9 @@
     "recipes": [
       {
         "place": [
-          "procedural/trees/tundra/halo-tree"
+          "procedural/trees/magic/mist-mast"
         ],
-        "chance": 0.6,
-        "separation": 22,
+        "chance": 0.62,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -147,9 +146,9 @@
       },
       {
         "place": [
-          "procedural/trees/tundra/young-halo-tree"
+          "procedural/trees/magic/drop-tree"
         ],
-        "chance": 0.6,
+        "chance": 0.1,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -163,9 +162,9 @@
       },
       {
         "place": [
-          "procedural/trees/tundra/crook-tree"
+          "procedural/trees/magic/young-mist-mast"
         ],
-        "chance": 0.3,
+        "chance": 0.7,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -179,9 +178,42 @@
       },
       {
         "place": [
-          "procedural/rocks/highland/needles"
+          "procedural/rocks/megalith/magic-obelisk"
         ],
-        "chance": 0.02
+        "chance": 0.008,
+        "separation": 40,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/magic/pale-shards"
+        ],
+        "chance": 0.05,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/cairn"
+        ],
+        "chance": 0.006
       },
       {
         "place": [
@@ -189,12 +221,6 @@
         ],
         "chance": 0.25,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/rocks/megalith/cairn"
-        ],
-        "chance": 0.006
       },
       {
         "place": [

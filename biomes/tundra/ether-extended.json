@@ -14,12 +14,12 @@
       "temperature": 2.0,
       "humidity": 0.0,
       "downfallType": "none",
-      "skyColor": "#12191D",
-      "fogColor": "#2B4C5D",
-      "waterColor": "#4F7781",
-      "waterFogColor": "#284248",
-      "grassColor": "#627479",
-      "foliageColor": "#708487",
+      "skyColor": "#141C28",
+      "fogColor": "#335A78",
+      "waterColor": "#5E90A8",
+      "waterFogColor": "#20384A",
+      "grassColor": "#6A8898",
+      "foliageColor": "#7CA4B4",
       "ambientParticle": {
         "particle": "minecraft:white_ash",
         "rarity": 45
@@ -109,10 +109,9 @@
     "recipes": [
       {
         "place": [
-          "procedural/trees/tundra/halo-tree"
+          "procedural/trees/magic/drop-tree"
         ],
-        "chance": 0.35,
-        "separation": 22,
+        "chance": 0.45,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -126,9 +125,9 @@
       },
       {
         "place": [
-          "procedural/trees/tundra/young-halo-tree"
+          "procedural/trees/magic/mist-mast"
         ],
-        "chance": 0.5,
+        "chance": 0.08,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -142,9 +141,9 @@
       },
       {
         "place": [
-          "procedural/trees/tundra/crook-tree"
+          "procedural/trees/magic/young-mist-mast"
         ],
-        "chance": 0.65,
+        "chance": 0.3,
         "rotation": {
           "enabled": true,
           "yAxis": {
@@ -158,9 +157,36 @@
       },
       {
         "place": [
-          "procedural/rocks/highland/bare-rock"
+          "procedural/rocks/megalith/magic-obelisk"
         ],
-        "chance": 0.06
+        "chance": 0.014,
+        "separation": 40,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/magic/pale-shards"
+        ],
+        "chance": 0.08,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
       },
       {
         "place": [
@@ -168,12 +194,6 @@
         ],
         "chance": 0.15,
         "mode": "PAINT"
-      },
-      {
-        "place": [
-          "procedural/rocks/megalith/menhir"
-        ],
-        "chance": 0.006
       }
     ]
   }

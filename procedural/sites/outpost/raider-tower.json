@@ -1,5 +1,5 @@
 {
-  "variants": 18,
+  "variants": 12,
   "seed": 8100,
   "themes": [
     "snippet/procedural-theme/raiders/plains",
@@ -36,7 +36,7 @@
       }
     },
     {
-      "role": "wall",
+      "role": "board",
       "palette": {
         "style": {
           "style": "STATIC"
@@ -44,14 +44,10 @@
         "palette": [
           {
             "block": "minecraft:crimson_planks",
-            "weight": 4
+            "weight": 6
           },
           {
-            "block": "minecraft:stripped_crimson_hyphae",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:nether_bricks"
+            "block": "minecraft:stripped_crimson_hyphae"
           }
         ]
       },
@@ -59,6 +55,27 @@
         "stairs": "minecraft:crimson_stairs",
         "slab": "minecraft:crimson_slab",
         "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "daub",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:polished_blackstone_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:blackstone"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:blackstone_stairs",
+        "slab": "minecraft:blackstone_slab"
       }
     },
     {
@@ -148,31 +165,6 @@
     {
       "role": "wall_flag",
       "block": "minecraft:black_wall_banner[facing=south]"
-    },
-    {
-      "role": "bone",
-      "palette": {
-        "style": {
-          "style": "STATIC"
-        },
-        "palette": [
-          {
-            "block": "minecraft:tuff",
-            "weight": 3
-          },
-          {
-            "block": "minecraft:dead_tube_coral_block",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:smooth_basalt"
-          }
-        ]
-      },
-      "forms": {
-        "stairs": "minecraft:tuff_stairs",
-        "slab": "minecraft:tuff_slab"
-      }
     },
     {
       "role": "spike",
@@ -312,31 +304,106 @@
     {
       "choose": [
         {
-          "part": "snippet/procedural-part/raiders/raider-tower-1"
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "drawing": "snippet/procedural-drawing/raiders/leaning-stack"
+          }
         },
         {
-          "part": "snippet/procedural-part/raiders/raider-tower-2"
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "mirror": true,
+            "drawing": "snippet/procedural-drawing/raiders/leaning-stack"
+          }
         },
         {
-          "part": "snippet/procedural-part/raiders/raider-tower-3"
+          "part": {
+            "offset": {
+              "y": -3
+            },
+            "drawing": "snippet/procedural-drawing/raiders/dead-tree"
+          }
         },
         {
-          "part": "snippet/procedural-part/raiders/raider-tower-4"
+          "part": {
+            "offset": {
+              "y": -3
+            },
+            "mirror": true,
+            "drawing": "snippet/procedural-drawing/raiders/dead-tree"
+          }
         },
         {
-          "part": "snippet/procedural-part/raiders/raider-tower-5"
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "drawing": "snippet/procedural-drawing/raiders/two-brothers"
+          }
         },
         {
-          "part": "snippet/procedural-part/raiders/raider-tower-6"
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "mirror": true,
+            "drawing": "snippet/procedural-drawing/raiders/two-brothers"
+          }
         },
         {
-          "part": "snippet/procedural-part/raiders/raider-tower-7"
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "drawing": "snippet/procedural-drawing/raiders/captured-keep"
+          }
         },
         {
-          "part": "snippet/procedural-part/raiders/raider-tower-8"
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "mirror": true,
+            "drawing": "snippet/procedural-drawing/raiders/captured-keep"
+          }
         },
         {
-          "part": "snippet/procedural-part/raiders/raider-tower-9"
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "drawing": "snippet/procedural-drawing/raiders/fire-crane"
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "mirror": true,
+            "drawing": "snippet/procedural-drawing/raiders/fire-crane"
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "drawing": "snippet/procedural-drawing/raiders/upended-ship"
+          }
+        },
+        {
+          "part": {
+            "offset": {
+              "y": -1
+            },
+            "mirror": true,
+            "drawing": "snippet/procedural-drawing/raiders/upended-ship"
+          }
         }
       ]
     }

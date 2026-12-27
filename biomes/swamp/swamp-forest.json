@@ -14,7 +14,7 @@
       "humidity": 0.0,
       "downfallType": "none",
       "skyColor": "#081E1F",
-      "fogColor": "#150821",
+      "fogColor": "#0C2E30",
       "waterColor": "#2AAE9B",
       "waterFogColor": "#0E5253",
       "grassColor": "#2E8988",
@@ -190,19 +190,37 @@
     "recipes": [
       {
         "place": [
-          "procedural/trees/swamp/bearded-cypress"
+          "procedural/trees/magic/mire-tree"
         ],
-        "chance": 0.9,
-        "mirror": "RANDOM",
-        "density": 1
+        "chance": 0.6,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
       },
       {
         "place": [
-          "procedural/trees/swamp/water-tupelo"
+          "procedural/trees/magic/bowing-tree"
         ],
-        "chance": 0.35,
-        "mirror": "RANDOM",
-        "density": 1
+        "chance": 0.22,
+        "density": 1,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
       },
       {
         "place": [
@@ -238,9 +256,25 @@
       },
       {
         "place": [
+          "procedural/undergrowth/magic/fallen-rope-tree"
+        ],
+        "chance": 0.04,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
           "procedural/undergrowth/swamp/rotten-stump"
         ],
-        "chance": 0.08,
+        "chance": 0.1,
         "density": 1,
         "rotation": {
           "enabled": true,

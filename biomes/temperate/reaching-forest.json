@@ -14,12 +14,12 @@
       "temperature": 2.0,
       "humidity": 0.0,
       "downfallType": "none",
-      "skyColor": "#29080B",
-      "fogColor": "#2F0B12",
+      "skyColor": "#29060C",
+      "fogColor": "#450A14",
       "waterColor": "#D7541F",
       "waterFogColor": "#69250F",
-      "grassColor": "#774121",
-      "foliageColor": "#7F3E2E",
+      "grassColor": "#8A3A24",
+      "foliageColor": "#8F3230",
       "ambientParticle": {
         "particle": "minecraft:ash",
         "rarity": 45
@@ -170,10 +170,9 @@
     "recipes": [
       {
         "place": [
-          "procedural/trees/temperate/reaching-hand-tree"
+          "procedural/trees/magic/reaching-tree"
         ],
-        "chance": 0.62,
-        "density": 2,
+        "chance": 0.8,
         "carvingSupport": "SURFACE_ONLY",
         "rotation": {
           "enabled": true,
@@ -183,7 +182,62 @@
             "max": 270,
             "interval": 90
           }
-        }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/magic/young-rope-tree"
+        ],
+        "chance": 0.2,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/magic/fallen-rope-tree"
+        ],
+        "chance": 0.07,
+        "slopeCondition": {
+          "maximumSlope": 2
+        },
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/magic-obelisk"
+        ],
+        "chance": 0.012,
+        "separation": 40,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
       },
       {
         "place": [
@@ -194,21 +248,19 @@
       },
       {
         "place": [
-          "procedural/rocks/woodland/split-boulder"
+          "procedural/rocks/magic/leaning-shards"
         ],
-        "chance": 0.05
-      },
-      {
-        "place": [
-          "procedural/rocks/highland/needles"
-        ],
-        "chance": 0.012
-      },
-      {
-        "place": [
-          "procedural/rocks/megalith/menhir"
-        ],
-        "chance": 0.006
+        "chance": 0.06,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
       }
     ]
   }

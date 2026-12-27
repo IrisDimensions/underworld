@@ -28,22 +28,18 @@
       }
     },
     {
-      "role": "wall",
+      "role": "board",
       "palette": {
         "style": {
           "style": "STATIC"
         },
         "palette": [
           {
-            "block": "minecraft:stripped_crimson_hyphae",
-            "weight": 3
-          },
-          {
             "block": "minecraft:crimson_planks",
-            "weight": 3
+            "weight": 6
           },
           {
-            "block": "minecraft:resin_bricks"
+            "block": "minecraft:stripped_crimson_hyphae"
           }
         ]
       },
@@ -51,6 +47,27 @@
         "stairs": "minecraft:crimson_stairs",
         "slab": "minecraft:crimson_slab",
         "fence": "minecraft:crimson_fence"
+      }
+    },
+    {
+      "role": "daub",
+      "palette": {
+        "style": {
+          "style": "STATIC"
+        },
+        "palette": [
+          {
+            "block": "minecraft:nether_bricks",
+            "weight": 4
+          },
+          {
+            "block": "minecraft:cracked_nether_bricks"
+          }
+        ]
+      },
+      "forms": {
+        "stairs": "minecraft:nether_brick_stairs",
+        "slab": "minecraft:nether_brick_slab"
       }
     },
     {
@@ -139,31 +156,6 @@
     {
       "role": "wall_flag",
       "block": "minecraft:orange_wall_banner[facing=south]"
-    },
-    {
-      "role": "bone",
-      "palette": {
-        "style": {
-          "style": "STATIC"
-        },
-        "palette": [
-          {
-            "block": "minecraft:tuff",
-            "weight": 3
-          },
-          {
-            "block": "minecraft:dead_tube_coral_block",
-            "weight": 2
-          },
-          {
-            "block": "minecraft:smooth_basalt"
-          }
-        ]
-      },
-      "forms": {
-        "stairs": "minecraft:tuff_stairs",
-        "slab": "minecraft:tuff_slab"
-      }
     },
     {
       "role": "spike",

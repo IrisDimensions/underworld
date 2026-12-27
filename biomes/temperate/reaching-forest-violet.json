@@ -14,12 +14,12 @@
       "temperature": 2.0,
       "humidity": 0.0,
       "downfallType": "none",
-      "skyColor": "#2D090A",
-      "fogColor": "#2F0F02",
-      "waterColor": "#D64007",
-      "waterFogColor": "#621B07",
-      "grassColor": "#7A361F",
-      "foliageColor": "#7E432C",
+      "skyColor": "#24082A",
+      "fogColor": "#3E0C40",
+      "waterColor": "#B03A8C",
+      "waterFogColor": "#4A1248",
+      "grassColor": "#7E3466",
+      "foliageColor": "#8C3A74",
       "ambientParticle": {
         "particle": "minecraft:ash",
         "rarity": 45
@@ -222,10 +222,9 @@
     "recipes": [
       {
         "place": [
-          "procedural/trees/temperate/chandelier-tree"
+          "procedural/trees/magic/bell-tree"
         ],
-        "chance": 0.55,
-        "density": 2,
+        "chance": 0.42,
         "carvingSupport": "SURFACE_ONLY",
         "rotation": {
           "enabled": true,
@@ -235,7 +234,59 @@
             "max": 270,
             "interval": 90
           }
-        }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/trees/magic/young-bell-tree"
+        ],
+        "chance": 0.6,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/undergrowth/magic/bowed-bush"
+        ],
+        "chance": 0.12,
+        "carvingSupport": "SURFACE_ONLY",
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
+      },
+      {
+        "place": [
+          "procedural/rocks/megalith/magic-obelisk"
+        ],
+        "chance": 0.01,
+        "separation": 40,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
       },
       {
         "place": [
@@ -246,15 +297,19 @@
       },
       {
         "place": [
-          "procedural/rocks/woodland/outcrop"
+          "procedural/rocks/magic/leaning-shards"
         ],
-        "chance": 0.05
-      },
-      {
-        "place": [
-          "procedural/rocks/woodland/bare-rock"
-        ],
-        "chance": 0.06
+        "chance": 0.08,
+        "rotation": {
+          "enabled": true,
+          "yAxis": {
+            "enabled": true,
+            "min": 0,
+            "max": 270,
+            "interval": 90
+          }
+        },
+        "mirror": "RANDOM"
       },
       {
         "place": [

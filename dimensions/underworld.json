@@ -21,60 +21,26 @@
   "importedStructures": {
     "disabled": [
       "minecraft:ancient_city",
+      "minecraft:bastion_remnant",
       "minecraft:buried_treasure",
       "minecraft:desert_pyramid",
       "minecraft:end_city",
+      "minecraft:fortress",
       "minecraft:igloo",
       "minecraft:jungle_pyramid",
       "minecraft:mansion",
       "minecraft:mineshaft",
       "minecraft:monument",
+      "minecraft:nether_fossil",
       "minecraft:ocean_ruin",
       "minecraft:pillager_outpost",
+      "minecraft:ruined_portal",
       "minecraft:shipwreck",
       "minecraft:stronghold",
       "minecraft:swamp_hut",
       "minecraft:trail_ruins",
       "minecraft:trial_chambers",
       "minecraft:village"
-    ],
-    "disabledExact": [
-      "minecraft:ruined_portal"
-    ],
-    "undergroundYShift": 0,
-    "frequencyOverrides": [
-      {
-        "structureSet": "minecraft:nether_complexes",
-        "multiplier": 1.1
-      },
-      {
-        "structureSet": "minecraft:ruined_portals",
-        "multiplier": 1.1
-      },
-      {
-        "structureSet": "minecraft:nether_fossils",
-        "multiplier": 1.1
-      }
-    ],
-    "adjustments": [
-      {
-        "match": [
-          "minecraft:fortress",
-          "minecraft:nether_fossil"
-        ],
-        "preserveSourceY": true
-      },
-      {
-        "match": [
-          "minecraft:bastion_remnant",
-          "minecraft:ruined_portal_nether"
-        ],
-        "terrain": {
-          "mode": "FLATTEN",
-          "horizontalPadding": 24,
-          "flattenRange": 64
-        }
-      }
     ]
   },
   "fullbright": true,
@@ -758,8 +724,6 @@
     "snippet/deposit/stone/quartz-block-y19-309",
     "snippet/deposit/stone/gravel-y19-389",
     "snippet/deposit/stone/magma-y5-51",
-    "snippet/deposit/glow/glowstone-low",
-    "snippet/deposit/glow/glowstone-wide",
     "snippet/deposit/stone/magma-y5-160",
     "snippet/deposit/ore/quartz-full",
     "snippet/deposit/ore/gold",
@@ -910,53 +874,6 @@
   },
   "subterrainFeatures": [
     {
-      "id": "lava-lamp-tubes",
-      "family": "LAVA_TUBE",
-      "biome": "carving/lava-lamp",
-      "worldYRange": {
-        "min": -172,
-        "max": -68
-      },
-      "spacing": 1280,
-      "probability": 0.2,
-      "length": 172,
-      "radius": 19,
-      "height": 29,
-      "fluid": "LAVA",
-      "fluidDepth": 3,
-      "chimneyHeight": 0,
-      "terraceCount": 3,
-      "pillarSpacing": 8,
-      "formationFraction": 0.11,
-      "solid": "minecraft:smooth_basalt",
-      "shapeWarp": 0.84,
-      "allowedRegions": [
-        "hot"
-      ]
-    },
-    {
-      "id": "ember-vaults",
-      "family": "CENOTE",
-      "biome": "carving/ember-vaults",
-      "worldYRange": {
-        "min": -158,
-        "max": -60
-      },
-      "spacing": 1024,
-      "probability": 0.2,
-      "length": 96,
-      "radius": 31,
-      "height": 34,
-      "fluid": "LAVA",
-      "fluidDepth": 0,
-      "chimneyHeight": 6,
-      "terraceCount": 4,
-      "pillarSpacing": 16,
-      "formationFraction": 0.21,
-      "solid": "minecraft:blackstone",
-      "shapeWarp": 0.92
-    },
-    {
       "id": "sculk-cathedrals",
       "family": "CENOTE",
       "biome": "carving/sculk-cathedral",
@@ -1047,6 +964,12 @@
       "id": "sulfur-colonnades",
       "family": "CENOTE",
       "biome": "carving/sulfur/chimney-field",
+      "allowedRegions": [
+        "estranged",
+        "hot",
+        "temperate",
+        "tropical"
+      ],
       "worldYRange": {
         "min": -156,
         "max": -52
@@ -1201,7 +1124,7 @@
       "shapeWarp": 0.86,
       "fluidDepth": 0,
       "solid": "minecraft:basalt",
-      "accent": "minecraft:magma_block"
+      "accent": "minecraft:smooth_basalt"
     },
     {
       "id": "upside-down-garden",
@@ -1299,7 +1222,7 @@
       "fluidDepth": 3,
       "fluid": "LAVA",
       "solid": "minecraft:red_sandstone",
-      "accent": "minecraft:magma_block"
+      "accent": "minecraft:warped_nylium"
     },
     {
       "id": "under-the-gills",
@@ -1323,7 +1246,7 @@
       "fluidDepth": 0,
       "pillarSpacing": 15,
       "solid": "minecraft:warped_wart_block",
-      "accent": "minecraft:shroomlight"
+      "accent": "minecraft:warped_hyphae"
     },
     {
       "id": "hollow-geode",
@@ -1345,7 +1268,7 @@
       "height": 44,
       "shapeWarp": 0.86,
       "fluidDepth": 0,
-      "solid": "minecraft:crying_obsidian",
+      "solid": "minecraft:obsidian",
       "accent": "minecraft:quartz_block"
     },
     {
@@ -1419,7 +1342,7 @@
       "shapeWarp": 0.86,
       "fluidDepth": 0,
       "solid": "minecraft:obsidian",
-      "accent": "minecraft:shroomlight"
+      "accent": "minecraft:polished_basalt"
     },
     {
       "id": "prismatic-black",
@@ -1467,7 +1390,7 @@
       "fluidDepth": 9,
       "fluid": "LAVA",
       "solid": "minecraft:blackstone",
-      "accent": "minecraft:crying_obsidian"
+      "accent": "minecraft:blue_terracotta"
     },
     {
       "id": "prismatic-brown",
@@ -1656,7 +1579,7 @@
     {
       "id": "prismatic-orange",
       "family": "GALLERY",
-      "layout": "VEINS",
+      "layout": "WAVE",
       "biome": "carving/prismatic-orange",
       "childBiome": "carving/prismatic-orange-child",
       "allowedRegions": [
@@ -1674,7 +1597,7 @@
       "shapeWarp": 0.86,
       "fluidDepth": 0,
       "solid": "minecraft:blackstone",
-      "accent": "minecraft:shroomlight"
+      "accent": "minecraft:orange_terracotta"
     },
     {
       "id": "prismatic-pink",
@@ -1721,12 +1644,12 @@
       "fluidDepth": 0,
       "pillarSpacing": 9,
       "solid": "minecraft:blackstone",
-      "accent": "minecraft:crying_obsidian"
+      "accent": "minecraft:amethyst_block"
     },
     {
       "id": "prismatic-red",
       "family": "GALLERY",
-      "layout": "GORGE",
+      "layout": "BROKEN_STAIR",
       "biome": "carving/prismatic-red",
       "childBiome": "carving/prismatic-red-child",
       "allowedRegions": [
@@ -1767,7 +1690,7 @@
       "shapeWarp": 0.86,
       "fluidDepth": 0,
       "solid": "minecraft:blackstone",
-      "accent": "minecraft:shroomlight"
+      "accent": "minecraft:smooth_quartz"
     },
     {
       "id": "prismatic-yellow",
@@ -1790,99 +1713,7 @@
       "shapeWarp": 0.86,
       "fluidDepth": 0,
       "solid": "minecraft:blackstone",
-      "accent": "minecraft:shroomlight"
-    },
-    {
-      "id": "stone-river",
-      "family": "GALLERY",
-      "layout": "GORGE",
-      "biome": "carving/rocky-cavebiome",
-      "childBiome": "carving/rocky-cavebiome-child",
-      "worldYRange": {
-        "min": -100,
-        "max": -32
-      },
-      "spacing": 440,
-      "probability": 0.72,
-      "length": 259,
-      "radius": 26,
-      "height": 26,
-      "shapeWarp": 0.93,
-      "fluidDepth": 2,
-      "fluid": "LAVA",
-      "solid": "minecraft:blackstone",
-      "accent": "minecraft:smooth_basalt"
-    },
-    {
-      "id": "root-arches",
-      "family": "GALLERY",
-      "layout": "ARCHES",
-      "biome": "carving/jungle",
-      "childBiome": "carving/jungle-child",
-      "worldYRange": {
-        "min": -66,
-        "max": 2
-      },
-      "spacing": 388,
-      "probability": 0.72,
-      "length": 158,
-      "radius": 20,
-      "height": 24,
-      "shapeWarp": 0.93,
-      "fluidDepth": 2,
-      "fluid": "LAVA",
-      "solid": "minecraft:blackstone",
-      "accent": "minecraft:smooth_basalt",
-      "allowedRegions": [
-        "tropical"
-      ]
-    },
-    {
-      "id": "basalt-run",
-      "family": "GALLERY",
-      "layout": "GORGE",
-      "biome": "carving/volcanic",
-      "childBiome": "carving/volcanic-child",
-      "worldYRange": {
-        "min": -162,
-        "max": -101
-      },
-      "spacing": 536,
-      "probability": 0.72,
-      "length": 221,
-      "radius": 21,
-      "height": 30,
-      "shapeWarp": 0.93,
-      "fluidDepth": 2,
-      "fluid": "LAVA",
-      "solid": "minecraft:basalt",
-      "accent": "minecraft:magma_block"
-    },
-    {
-      "id": "ember-arches",
-      "family": "GALLERY",
-      "layout": "ARCHES",
-      "biome": "carving/ember-rifts",
-      "childBiome": "carving/ember-rifts-child",
-      "worldYRange": {
-        "min": -145,
-        "max": -65
-      },
-      "spacing": 424,
-      "probability": 0.72,
-      "length": 166,
-      "radius": 20,
-      "height": 29,
-      "shapeWarp": 0.93,
-      "fluidDepth": 2,
-      "fluid": "LAVA",
-      "solid": "minecraft:basalt",
-      "accent": "minecraft:magma_block",
-      "allowedRegions": [
-        "hot",
-        "estranged",
-        "terralost"
-      ]
+      "accent": "minecraft:yellow_terracotta"
     }
   ]
 }

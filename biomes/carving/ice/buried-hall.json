@@ -227,45 +227,6 @@
       }
     },
     {
-      "partOf": "CEILING",
-      "chance": 0.014,
-      "absoluteMaxStack": 1,
-      "whitelist": [
-        {
-          "block": "minecraft:soul_soil"
-        },
-        {
-          "block": "minecraft:smooth_basalt"
-        },
-        {
-          "block": "minecraft:bone_block"
-        },
-        {
-          "block": "minecraft:basalt"
-        },
-        {
-          "block": "minecraft:soul_sand"
-        },
-        {
-          "block": "minecraft:quartz_block"
-        },
-        {
-          "block": "minecraft:quartz_bricks"
-        },
-        {
-          "block": "minecraft:smooth_quartz"
-        }
-      ],
-      "palette": [
-        {
-          "block": "minecraft:soul_lantern",
-          "data": {
-            "hanging": true
-          }
-        }
-      ]
-    },
-    {
       "chance": 0.02,
       "absoluteMaxStack": 1,
       "whitelist": [
@@ -297,46 +258,8 @@
       ]
     },
     {
-      "chance": 0.007,
-      "absoluteMaxStack": 1,
-      "whitelist": [
-        {
-          "block": "minecraft:quartz_bricks"
-        },
-        {
-          "block": "minecraft:smooth_quartz"
-        }
-      ],
-      "palette": [
-        {
-          "block": "minecraft:soul_lantern"
-        }
-      ]
-    },
-    {
-      "chance": 0.008,
-      "style": {
-        "style": "SIMPLEX",
-        "zoom": 0.35
-      },
-      "absoluteMaxStack": 1,
-      "whitelist": [
-        {
-          "block": "minecraft:soul_soil"
-        },
-        {
-          "block": "minecraft:soul_sand"
-        }
-      ],
-      "palette": [
-        {
-          "block": "minecraft:soul_fire"
-        }
-      ]
-    },
-    {
       "partOf": "CEILING",
-      "chance": 0.02,
+      "chance": 0.0062,
       "style": {
         "style": "SIMPLEX",
         "zoom": 0.35
@@ -370,49 +293,9 @@
       ],
       "palette": [
         {
-          "block": "minecraft:glow_lichen",
-          "weight": 8,
-          "data": {
-            "up": true
-          }
-        },
-        {
-          "block": "minecraft:diorite_wall",
-          "weight": 4
-        },
-        {
-          "block": "minecraft:shroomlight"
+          "block": "minecraft:diorite_wall"
         }
       ]
-    },
-    {
-      "partOf": "WALL",
-      "chance": 0.02,
-      "absoluteMaxStack": 1,
-      "whitelist": [
-        {
-          "block": "minecraft:quartz_bricks"
-        },
-        {
-          "block": "minecraft:smooth_quartz"
-        },
-        {
-          "block": "minecraft:soul_soil"
-        }
-      ],
-      "palette": [
-        {
-          "block": "minecraft:soul_wall_torch"
-        }
-      ],
-      "wallBand": {
-        "from": 0.06,
-        "to": 0.3,
-        "floorGap": 2
-      },
-      "headroom": {
-        "min": 7
-      }
     }
   ],
   "hydrologyPolicy": {
@@ -441,9 +324,6 @@
           {
             "block": "minecraft:smooth_basalt",
             "weight": 3
-          },
-          {
-            "block": "minecraft:magma_block"
           }
         ]
       },
@@ -471,11 +351,7 @@
         "zoom": 1,
         "palette": [
           {
-            "block": "minecraft:smooth_basalt",
-            "weight": 4
-          },
-          {
-            "block": "minecraft:magma_block"
+            "block": "minecraft:smooth_basalt"
           }
         ]
       },
