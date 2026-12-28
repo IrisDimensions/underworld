@@ -1,6 +1,24 @@
-# Underworld V4023
+![Underworld: a wooded valley of red trees and small lights below a dark stone cliff](.github/pictures/header.webp)
 
-Underworld is an Iris pack that preserves the shipping Overworld pack's terrain graph at the same seed and coordinates, then replaces its materials, biomes, caves, deposits, vegetation, objects, loot, ambience, and ecology with Nether counterparts.
+# Underworld
+
+An [Iris](https://github.com/VolmitSoftware/Iris) pack for the Nether. It builds the land of [Overworld](https://github.com/IrisDimensions/overworld) out of Nether blocks: the same 386 biomes in the same places, with lava in the rivers and seas.
+
+![Drowning Mire with its stone arches, on the left in Overworld and on the right in Underworld](.github/pictures/both-worlds.webp)
+
+## Biomes
+
+![The same sixteen places in both packs, here in Underworld: Ice Spikes, Mesa, Osaka Violet Forest, Mushroom Forest, Magnetics Glass, Tropical Volcanic Plains and ten more](.github/pictures/biomes.webp)
+
+The [biome catalog](https://docs.volmitsoftware.com/iris/44-biome-catalog) shows every one of them, with its settings.
+
+## Caves
+
+![Twelve cave biomes, among them Amethyst Cavern, Mushroom Tunnels, Lantern Grotto and Rime Garden](.github/pictures/caves.webp)
+
+## Coasts and seas
+
+![The same nine places in Underworld, where every sea is lava: Mushroom Ocean, Prismatics Shore, Tropical Beach Charred, Dark depths, Swamp Ocean and four more](.github/pictures/seas.webp)
 
 ## Generation contract
 
